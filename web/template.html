@@ -195,8 +195,13 @@
       <article class="doc-column">
         <div id="verbatimTools" class="verbatim-tools" style="display:none">
           <div class="verbatim-tools-meta" id="verbatimMeta"></div>
+          <div id="bilingualToggle" class="bi-toggle" style="display:none" role="group" aria-label="中英显示模式">
+            <button type="button" class="bi-btn active" data-bi="both">中英对照</button>
+            <button type="button" class="bi-btn" data-bi="zh">仅中文</button>
+            <button type="button" class="bi-btn" data-bi="en">仅英文</button>
+          </div>
           <div class="verbatim-search">
-            <input id="verbatimSearchInput" type="search" placeholder="检索关键词（回车跳转下一处）..." autocomplete="off">
+            <input id="verbatimSearchInput" type="search" placeholder="检索中英文关键词（回车跳转下一处）..." autocomplete="off">
             <span id="verbatimMatchCount" class="verbatim-match-count"></span>
             <button id="verbatimNextBtn" type="button" class="mini-tab-btn">下一处 ↓</button>
           </div>

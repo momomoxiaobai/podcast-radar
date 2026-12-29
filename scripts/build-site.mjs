@@ -265,6 +265,23 @@ function parseMarkdown(md, epId, tabId, assetErrors) {
         qLines.push(bodyLines[i].replace(/^>\s?/, ''));
         i++;
       }
+      // Bilingual translation pairing in verbatim.md: `> **译**：...` immediately after an English <p>
+      const joinedRaw = qLines.map((x) => x.trim()).filter(Boolean).join(' ');
+      const biMatch = tabId === 'verbatim' && joinedRaw.match(/^(?:\*\*译\*\*|译)[：:]\s*([\s\S]+)$/);
+      if (biMatch && out.length && out[out.length - 1].startsWith('<p>') && out[out.length - 1].endsWith('</p>')) {
+        const prevP = out.pop();
+        let enInner = prevP.slice(3, -4);
+        let metaHtml = '';
+        const prefixRe = /^((?:<strong>[^<]+<\/strong>\s*)?(?:<a class="ts-link"[^>]*>[^<]+<\/a>(?:\s*[：:])?\s*))/;
+        const pm = enInner.match(prefixRe);
+        if (pm && pm[1].trim()) {
+          metaHtml = `<div class="bi-meta">${pm[1].trim()}</div>`;
+          enInner = enInner.slice(pm[1].length).trim();
+        }
+        const zhHtml = renderInline(biMatch[1].trim(), ctx);
+        out.push(`<div class="bi-pair">${metaHtml}<p class="bi-en">${enInner}</p><p class="bi-zh">${zhHtml}</p></div>`);
+        continue;
+      }
       const paras = [];
       let cur = [];
       for (const ql of qLines) {
@@ -435,12 +452,17 @@ function main() {
     const assetsDir = path.join(epDir, 'assets');
     const assetFiles = fs.existsSync(assetsDir) ? fs.readdirSync(assetsDir) : [];
     const svgCount = assetFiles.filter((f) => f.endsWith('.svg') && f.startsWith('fig-')).length;
+    const verbatimOrigOnly = hasVerbatim
+      ? verbatimMd.replace(/^>\s*(?:\*\*译\*\*|译)[：:].*$/gm, '')
+      : '';
+    const hasBilingual = hasVerbatim && /^>\s*(?:\*\*译\*\*|译)[：:]/m.test(verbatimMd);
     meta.stats = {
       digestChars: countContentChars(digestMd),
       transcriptChars: countContentChars(transcriptMd),
       glossaryChars: countContentChars(glossaryMd),
-      verbatimChars: hasVerbatim ? countContentChars(verbatimMd) : 0,
+      verbatimChars: hasVerbatim ? countContentChars(verbatimOrigOnly) : 0,
       hasVerbatim,
+      hasBilingual,
       svgCount: svgCount || assetFiles.filter((f) => f.endsWith('.svg')).length,
       figureCount: assetFiles.filter((f) => /\.(svg|png|jpe?g|webp)$/i.test(f)).length,
     };

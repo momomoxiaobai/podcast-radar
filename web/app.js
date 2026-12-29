@@ -46,6 +46,7 @@
     epId: null,
     tab: 'digest',
     scale: Number(localStorage.getItem('pr_scale') || '1'),
+    biMode: localStorage.getItem('pr_bi_mode') || 'both',
     theme: localStorage.getItem('pr_theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
   };
 
@@ -91,6 +92,7 @@
     lightboxCap: document.getElementById('lightboxCap'),
     verbatimTools: document.getElementById('verbatimTools'),
     verbatimMeta: document.getElementById('verbatimMeta'),
+    bilingualToggle: document.getElementById('bilingualToggle'),
     verbatimSearchInput: document.getElementById('verbatimSearchInput'),
     verbatimMatchCount: document.getElementById('verbatimMatchCount'),
     verbatimNextBtn: document.getElementById('verbatimNextBtn'),
@@ -115,6 +117,18 @@
     document.documentElement.style.setProperty('--reader-scale', String(state.scale));
     els.scaleLabel.textContent = Math.round(state.scale * 100) + '%';
     localStorage.setItem('pr_scale', String(state.scale));
+  }
+
+  function applyBiMode() {
+    const mode = ['both', 'zh', 'en'].includes(state.biMode) ? state.biMode : 'both';
+    state.biMode = mode;
+    localStorage.setItem('pr_bi_mode', mode);
+    els.docContent.setAttribute('data-bi-mode', mode);
+    if (els.bilingualToggle) {
+      els.bilingualToggle.querySelectorAll('.bi-btn').forEach((b) => {
+        b.classList.toggle('active', b.dataset.bi === mode);
+      });
+    }
   }
 
   function formatChars(n) {
@@ -435,6 +449,7 @@
     const nodes = [];
     let node;
     while ((node = walker.nextNode())) {
+      if (node.parentElement && node.parentElement.offsetParent === null) continue;
       if (node.nodeValue && re.test(node.nodeValue)) {
         re.lastIndex = 0;
         nodes.push(node);
@@ -573,6 +588,22 @@
       }
 
       els.docContent.innerHTML = tabPayload.html;
+
+      if (state.tab === 'verbatim') {
+        const hasBi = Boolean(els.docContent.querySelector('.bi-pair'));
+        if (els.bilingualToggle) els.bilingualToggle.style.display = hasBi ? 'inline-flex' : 'none';
+        if (hasBi) {
+          const vChars = ep.stats?.verbatimChars || 0;
+          const vTag = ep.kind === 'blog' ? '100% 完整原文 · 中英对照' : '100% 完整逐字稿 · 中英对照';
+          els.verbatimMeta.innerHTML = `📜 <strong>${vTag}</strong> · 原文约 <strong>${vChars.toLocaleString('zh-CN')}</strong> 词`;
+          applyBiMode();
+        } else {
+          els.docContent.removeAttribute('data-bi-mode');
+        }
+      } else {
+        if (els.bilingualToggle) els.bilingualToggle.style.display = 'none';
+        els.docContent.removeAttribute('data-bi-mode');
+      }
 
       // Insert editorial dateline (原发布时间 + 收录更新时间 + 赛道) right below H1
       const h1 = els.docContent.querySelector('h1');
@@ -776,6 +807,14 @@
       jumpVerbatimHit(verbatimHitIdx + (ev.shiftKey ? -1 : 1));
     }
   });
+  if (els.bilingualToggle) {
+    els.bilingualToggle.addEventListener('click', (ev) => {
+      const btn = ev.target.closest('.bi-btn[data-bi]');
+      if (!btn) return;
+      state.biMode = btn.dataset.bi;
+      applyBiMode();
+    });
+  }
   els.verbatimNextBtn.addEventListener('click', () => jumpVerbatimHit(verbatimHitIdx + 1));
 
   els.cardsGrid.addEventListener('click', (ev) => {
