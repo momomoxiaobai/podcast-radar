@@ -1,0 +1,37 @@
+{
+  "id": "94-zxj-17yo-icml-researcher",
+  "number": "94",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "human-future",
+  "title": "17 岁高中生独闯 ICML 2026：自学预训练、打破学历神话，在 AI 时代押注“开心”",
+  "originalTitle": "151. 17岁被2026年ICML收录论文的小少年：我bet开心！开心！开心！",
+  "subtitle": "父母皆北大文科生、98% 独自在课间与校车上试错 250 次——苏庭灏如何靠免费公开课、30 天论文挑战与 3 万元算力叩开顶会大门，又在支教与思辨中重寻人类意义",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "苏庭灏（Jonathan，17 岁香港德瑞国际学校高二学生、ICML 2026 Main Track 论文作者）",
+    "张小珺"
+  ],
+  "date": "2026-08-19",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "1 小时 10 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/151.%2017%E5%B2%81%E8%A2%AB2026%E5%B9%B4ICML%E6%94%B6%E5%BD%95%E8%AE%BA%E6%96%87%E7%9A%84%E5%B0%8F%E5%B0%91%E5%B9%B4%EF%BC%9A%E6%88%91bet%E5%BC%80%E5%BF%83%EF%BC%81%E5%BC%80%E5%BF%83%EF%BC%81%E5%BC%80%E5%BF%83%EF%BC%81",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "自学方法论",
+    "ICML 2026",
+    "Attention 预训练",
+    "AI 原住民教育",
+    "少年科研",
+    "值残差学习",
+    "人类意义与幸福"
+  ],
+  "stats": {
+    "digestChars": 3234,
+    "transcriptChars": 8534,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

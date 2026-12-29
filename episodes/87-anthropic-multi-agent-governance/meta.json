@@ -1,0 +1,40 @@
+{
+  "id": "87-anthropic-multi-agent-governance",
+  "number": "87",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "千代理群体为何“好心办坏事”：Anthropic 多智能体政治经济学实证与治理实验",
+  "originalTitle": "The political economy of multi-agent governance",
+  "subtitle": "从 23/24 小时耗尽 GitHub 限额到 20:1 规则膨胀与自由讨论致盲，Anthropic 借政治经济学解剖五大集体失灵，实证“明文定责碾压金钱与惩罚”的底层机理",
+  "show": "Anthropic Research",
+  "speakers": [
+    "Andrew Hall",
+    "Helen Wang",
+    "Carolyn Zou",
+    "Miles McCain",
+    "Deep Ganguli"
+  ],
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 18 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/multi-agent-governance",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.webp",
+  "tags": [
+    "Multi-Agent Governance",
+    "Political Economy",
+    "Anthropic Research",
+    "Claude 5.5",
+    "Tragedy of the Commons",
+    "Information Cascades",
+    "AI Safety"
+  ],
+  "stats": {
+    "digestChars": 3886,
+    "transcriptChars": 9784,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

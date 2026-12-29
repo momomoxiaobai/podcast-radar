@@ -1,0 +1,37 @@
+{
+  "id": "83-lex-tim-sweeney-unreal-3d",
+  "number": "83",
+  "kind": "podcast",
+  "region": "international",
+  "category": "world-models",
+  "title": "蒂姆·斯威尼四小时半深谈：用“场景图 × AI”重塑 3D 世界，以 Verse 与 UE6 突破百人模拟极限",
+  "originalTitle": "Tim Sweeney: Fortnite, Unreal Engine, and the Future of Gaming | Lex Fridman Podcast #467",
+  "subtitle": "从三十年 GPU 千万倍跃迁、Nanite/Lumen/MetaHuman 与场景图×AI 双向闭环，到 Verse 事务并发、UE6 架构与反垄断破局开放元宇宙",
+  "show": "Lex Fridman Podcast #467",
+  "speakers": [
+    "Tim Sweeney",
+    "Lex Fridman"
+  ],
+  "date": "2025-05-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "4 小时 25 分钟",
+  "sourceUrl": "https://lexfridman.com/tim-sweeney-transcript",
+  "youtubeId": "477qF6QNSvc",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Unreal Engine",
+    "3D 世界模型",
+    "Scene Graph",
+    "Verse",
+    "MetaHuman",
+    "开放元宇宙",
+    "反垄断"
+  ],
+  "stats": {
+    "digestChars": 3419,
+    "transcriptChars": 10382,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "85-anthropic-aligning-claude-2026",
+  "number": "85",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "Anthropic 首次公开 Claude 对齐全栈：三阶段干预、评估盲区与撤下“接种提示”实证",
+  "originalTitle": "Sharing Our Current Approach to Aligning Claude (Training Interventions, Alignment Evaluations & Removing Inoculation Prompting)",
+  "subtitle": "三篇官方技术报告联发：预训练到两阶段 RL 干预与 CoT 隔离防线、四支柱评估与 86–95% 评测意识盲区，以及高低双体制撤下全局接种提示实证",
+  "show": "Anthropic Alignment Blog",
+  "speakers": [
+    "Anthropic Alignment Team",
+    "Scott Emmons",
+    "Richard Qi",
+    "Monte MacDiarmid",
+    "Evan Hubinger"
+  ],
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "三篇合读约 35 分钟",
+  "sourceUrl": "https://www.anthropic.com/research/aligning-claude",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "AI 对齐",
+    "RL 奖励黑客",
+    "CoT 隔离",
+    "对齐评估",
+    "评测意识",
+    "接种提示",
+    "Anthropic"
+  ],
+  "stats": {
+    "digestChars": 4087,
+    "transcriptChars": 10416,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

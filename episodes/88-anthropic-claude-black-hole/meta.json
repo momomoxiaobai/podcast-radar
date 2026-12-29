@@ -1,0 +1,37 @@
+{
+  "id": "88-anthropic-claude-black-hole",
+  "number": "88",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "Claude 攻克两大黑洞物理悬案：二十年三圈相变补全与 c/9.1266 理论极限证明",
+  "originalTitle": "Claude Fable 5.2 Solves Two Open Problems in Black Hole Physics",
+  "subtitle": "六周无特殊配置多智能体后台自治：补全 2003 年弱耦合霍金-佩奇三圈计算、借高维球体堆积引入谱曲线锁死 3D 引力模自举最优界 c/9.1266 并通过 Lean 验证",
+  "show": "Anthropic Research",
+  "speakers": [
+    "Anthropic Research",
+    "Hongbin Chen"
+  ],
+  "date": "2026-11-17",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/claude-black-hole-physics",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.webp",
+  "tags": [
+    "Claude Fable 5.2",
+    "黑洞物理",
+    "量子引力",
+    "霍金-佩奇相变",
+    "模自举",
+    "AI4Science",
+    "Lean 形式化验证"
+  ],
+  "stats": {
+    "digestChars": 3298,
+    "transcriptChars": 7257,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

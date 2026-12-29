@@ -1,0 +1,36 @@
+{
+  "id": "95-dario-adolescence-of-technology",
+  "number": "95",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "Dario Amodei《技术的青春期》：5000 万诺奖级 AI 将至，人类如何用「外科手术式防御」穿越五重文明考验",
+  "originalTitle": "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI",
+  "subtitle": "从「数据中心天才国度」的自主失控、生物武器滥用与极权红线，到 1–5 年 50% 白领冲击、30 万亿美元巨头与人类意义重塑",
+  "show": "Dario Amodei Personal Essays",
+  "speakers": [
+    "Dario Amodei（Anthropic CEO）"
+  ],
+  "date": "2026-01-26",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 45 分钟阅读",
+  "sourceUrl": "https://darioamodei.com/essay/the-adolescence-of-technology",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "技术的青春期",
+    "Dario Amodei",
+    "Anthropic",
+    "强人工智能治理",
+    "宪法 AI",
+    "生物安全",
+    "白领就业冲击"
+  ],
+  "stats": {
+    "digestChars": 3826,
+    "transcriptChars": 8642,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

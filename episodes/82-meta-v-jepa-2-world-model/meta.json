@@ -1,0 +1,36 @@
+{
+  "id": "82-meta-v-jepa-2-world-model",
+  "number": "82",
+  "kind": "blog",
+  "region": "international",
+  "category": "world-models",
+  "title": "Meta FAIR V-JEPA 2：用 100 万小时视频与 62 小时无标注交互，跑通物理世界的理解、预测与零样本规划",
+  "originalTitle": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+  "subtitle": "1B 潜空间掩码预测与 8.4× 渐进降温、62 小时 DROID 零样本机械臂抓放（15× 快于 Cosmos）及无语言预训练 8B 视频问答 SOTA",
+  "show": "Meta FAIR Technical Report (arXiv:2506.09985)",
+  "speakers": [
+    "Meta FAIR（Mahmoud Assran、Adrien Bardes、Nicolas Ballas、Michael Rabbat、Yann LeCun、Franziska Meier 等）"
+  ],
+  "date": "2025-06-11",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 22 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2506.09985",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "V-JEPA 2",
+    "世界模型",
+    "JEPA",
+    "自监督视频",
+    "零样本机器人规划",
+    "Meta FAIR",
+    "视频问答"
+  ],
+  "stats": {
+    "digestChars": 3808,
+    "transcriptChars": 10410,
+    "svgCount": 4,
+    "figureCount": 8
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "91-lex-demis-hassabis-2-agi",
+  "number": "91",
+  "kind": "podcast",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "宇宙本质是可学习的低维流形：哈萨比斯拆解 2030 AGI 双重验真、虚拟细胞与百倍工业革命冲击",
+  "originalTitle": "Demis Hassabis: Future of AI, Simulating Reality, Physics and Video Games (Lex Fridman Podcast #475)",
+  "subtitle": "从诺奖演讲猜想、Veo 3 被动观察直觉物理与 25 年虚拟细胞构想，到 50/50 研发双押、Gemini 半年英雄训练、拒绝 p(doom) 伪精确与 CERN 式协作",
+  "show": "Lex Fridman Podcast #475",
+  "speakers": [
+    "Demis Hassabis",
+    "Lex Fridman"
+  ],
+  "date": "2025-07-23",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 28 分钟",
+  "sourceUrl": "https://lexfridman.com/demis-hassabis-2-transcript",
+  "youtubeId": "-HzgcbRXUK8",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Demis Hassabis",
+    "AGI 2030",
+    "AI for Science",
+    "World Models",
+    "Virtual Cell",
+    "AI Safety"
+  ],
+  "stats": {
+    "digestChars": 3499,
+    "transcriptChars": 10789,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

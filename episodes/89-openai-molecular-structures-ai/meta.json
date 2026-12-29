@@ -1,0 +1,36 @@
+{
+  "id": "89-openai-molecular-structures-ai",
+  "number": "89",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "OpenAI GPT-6.2 Astra：脱离 RELION 与 Coot，用自研 GPU 代码在数小时内重构分子三维结构",
+  "originalTitle": "Reconstructing molecular structures with AI",
+  "subtitle": "OpenAI 联合 Ligo Biosciences 发布 100 项冷冻电镜基准 CryoAnalysisBench：GPT-6.2 Astra 在零联网 Codex 容器中自写 GPU 原生算法，数小时逼近乃至超越专家存档分辨率",
+  "show": "OpenAI Research Publication",
+  "speakers": [
+    "OpenAI"
+  ],
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 10 分钟阅读",
+  "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "OpenAI",
+    "GPT-6.2 Astra",
+    "CryoAnalysisBench",
+    "冷冻电镜",
+    "AI for Science",
+    "结构生物学",
+    "自主科研智能体"
+  ],
+  "stats": {
+    "digestChars": 3753,
+    "transcriptChars": 8891,
+    "svgCount": 4,
+    "figureCount": 7
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "93-anthropic-wellbeing-ai-use",
+  "number": "93",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "AI 让人更幸福了吗？Anthropic 追踪 2,000 名 Claude 用户发现：「怎么用」比「用多久」更关键",
+  "originalTitle": "Wellbeing and AI use: a study of 2,000 Claude users",
+  "subtitle": "基于自我决定理论对 2,192 名用户的横断面与 624 人半年追踪：使用自主性最稳健地指向自我认知与人际关系，18–24 岁能力感降幅达均值 3 倍，Claude.ai 时长几乎无关",
+  "show": "Anthropic Research · Societal Impacts",
+  "speakers": [
+    "Saffron Huang",
+    "Jerry Hong",
+    "Jane Leibrock",
+    "Deep Ganguli",
+    "Michael Stern"
+  ],
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/wellbeing-ai-use",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Anthropic",
+    "人类福祉",
+    "自我决定理论",
+    "使用自主性",
+    "Claude Code",
+    "阿谀奉承",
+    "年轻成人"
+  ],
+  "stats": {
+    "digestChars": 3325,
+    "transcriptChars": 9104,
+    "svgCount": 4,
+    "figureCount": 6
+  }
+}

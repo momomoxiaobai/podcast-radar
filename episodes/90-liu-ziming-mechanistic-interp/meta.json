@@ -1,0 +1,37 @@
+{
+  "id": "90-liu-ziming-mechanistic-interp",
+  "number": "90",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "safety-ai4s",
+  "title": "用 AI 的物理学造“元模型”：清华刘子鸣亲历中美 Neo Labs 狂潮，拆解非典型 AI for AI 与机制可解释性",
+  "originalTitle": "149. 亲历中美neo labs资本狂潮，和清华刘子鸣聊：AI for AI、机制可解释性和Max Tegmark",
+  "subtitle": "从波粒二象性 KAN 与天文学 0.5–1.5 坐标、60 天人体实验顿悟 Next Curve 元模型，到 OPHIS 科研语言、重估 Anthropic 机制可解释性与 100 元 Vibe Training",
+  "show": "《张小珺 Jùn｜商业访谈录》第 149 期",
+  "speakers": [
+    "刘子鸣",
+    "张小珺"
+  ],
+  "date": "2026-07-30",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "1 小时 41 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/149.%20%E4%BA%B2%E5%8E%86%E4%B8%AD%E7%BE%8Eneo%20labs%E8%B5%84%E6%9C%AC%E7%8B%82%E6%BD%AE%EF%BC%8C%E5%92%8C%E6%B8%85%E5%8D%8E%E5%88%98%E5%AD%90%E9%B8%A3%E8%81%8A%EF%BC%9AAI%20for%20AI%E3%80%81%E6%9C%BA%E5%88%B6%E5%8F%AF%E8%A7%A3%E9%87%8A%E6%80%A7%E5%92%8CMax%20Tegmark",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "AI for AI",
+    "Physics of AI",
+    "机制可解释性",
+    "KAN",
+    "Neo Labs",
+    "元模型",
+    "Vibe Training"
+  ],
+  "stats": {
+    "digestChars": 3582,
+    "transcriptChars": 10064,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

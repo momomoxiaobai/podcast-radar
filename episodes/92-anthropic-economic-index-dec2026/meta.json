@@ -1,0 +1,40 @@
+{
+  "id": "92-anthropic-economic-index-dec2026",
+  "number": "92",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "表面风平浪静，水下潜流涌动：Anthropic 2026 经济指数揭示普通职场人的“提效与加薪”真相",
+  "originalTitle": "Anthropic Economic Index report: Undercurrents",
+  "subtitle": "宏观失业率稳居 4.0%、时薪停滞同步，唯有高暴露行业生产率破水提速；水面之下，AI 自主任务半年升至 44%、非 IT 岗位靠写软件跨界扩权、普通雇员陷入“提效难加薪”鸿沟、计科招生骤降近 20% 且模块化外包率先承压",
+  "show": "Anthropic Research",
+  "speakers": [
+    "Russell Legate-Yang",
+    "Eva Lyubich",
+    "Ryan Heller",
+    "Maxim Massenkoff",
+    "Peter McCrory"
+  ],
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/economic-index-december-2026-report",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.webp",
+  "tags": [
+    "Anthropic Economic Index",
+    "劳动生产率",
+    "AI 与就业",
+    "跨界扩权",
+    "技能迁移",
+    "劳动收入份额",
+    "人类未来"
+  ],
+  "stats": {
+    "digestChars": 3969,
+    "transcriptChars": 9972,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

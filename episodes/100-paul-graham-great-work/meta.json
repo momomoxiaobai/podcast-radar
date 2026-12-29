@@ -1,0 +1,36 @@
+{
+  "id": "100-paul-graham-great-work",
+  "number": "100",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "保罗·格雷厄姆《如何做出伟大的工作》：好奇心、分形前沿与复利之道",
+  "originalTitle": "How to Do Great Work",
+  "subtitle": "Y Combinator 联合创始人横跨绘画、数学、物理与创业的毕生提炼：四步核心算法、保持逆风、严格破规、指数复利与深度优先探索",
+  "show": "Paul Graham Essays",
+  "speakers": [
+    "Paul Graham"
+  ],
+  "date": "2023-07-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 25 分钟阅读",
+  "sourceUrl": "https://paulgraham.com/greatwork.html",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Paul Graham",
+    "如何做出伟大的工作",
+    "好奇心",
+    "分形前沿",
+    "复利",
+    "原创思维",
+    "个人成长"
+  ],
+  "stats": {
+    "digestChars": 3539,
+    "transcriptChars": 7952,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

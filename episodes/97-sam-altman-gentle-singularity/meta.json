@@ -1,0 +1,35 @@
+{
+  "id": "97-sam-altman-gentle-singularity",
+  "number": "97",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "Sam Altman《温和的奇点》：已过事件视界，为什么超级智能将在「0.34 瓦时」与日常习惯中波澜不惊地展开",
+  "originalTitle": "The Gentle Singularity",
+  "subtitle": "从普通人视角重绘 2025—2035 平滑指数曲线、科研自举与百万机器人双飞轮、单次查询 0.34 Wh 与 1/15 茶匙水实测，到千年「假工作」镜像、人类社交护城河与「点子型人才」时代",
+  "show": "Sam Altman Personal Blog",
+  "speakers": [
+    "Sam Altman"
+  ],
+  "date": "2025-06-10",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "精读约 8 分钟",
+  "sourceUrl": "https://blog.samaltman.com/the-gentle-singularity",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "The Gentle Singularity",
+    "事件视界",
+    "超级智能",
+    "单次查询能耗",
+    "职业演化",
+    "集体对齐"
+  ],
+  "stats": {
+    "digestChars": 3906,
+    "transcriptChars": 8954,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

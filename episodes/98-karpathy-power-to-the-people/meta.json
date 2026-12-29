@@ -1,0 +1,36 @@
+{
+  "id": "98-karpathy-power-to-the-people",
+  "number": "98",
+  "kind": "blog",
+  "region": "international",
+  "category": "human-future",
+  "title": "把力量交到人民手中：Karpathy 揭秘大模型为何颠覆历史技术扩散剧本",
+  "originalTitle": "Power to the people: How LLMs flip the script on technology diffusion",
+  "subtitle": "为什么 4 亿普通人率先跑在巨头与政府前头、全能准专家如何解锁个体 0→1，以及「比尔·盖茨同款 GPT-4o」背后的资本动态范围博弈",
+  "show": "Andrej Karpathy Blog",
+  "speakers": [
+    "Andrej Karpathy"
+  ],
+  "date": "2025-04-07",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 6 分钟阅读",
+  "sourceUrl": "https://karpathy.bearblog.dev/power-to-the-people/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "技术扩散",
+    "Andrej Karpathy",
+    "个体赋权",
+    "准专家能力",
+    "Vibe Coding",
+    "资本动态范围",
+    "模型蒸馏"
+  ],
+  "stats": {
+    "digestChars": 3835,
+    "transcriptChars": 7941,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

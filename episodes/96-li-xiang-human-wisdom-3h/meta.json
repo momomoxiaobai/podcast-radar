@@ -1,0 +1,37 @@
+{
+  "id": "96-li-xiang-human-wisdom-3h",
+  "number": "96",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "human-future",
+  "title": "对抗人性与人类智慧：李想 3 小时复盘 VLA 司机、3–7 人能量场与亲密关系心法",
+  "originalTitle": "118. 对李想的第二次3小时访谈：CEO大模型、MoE、梁文锋、VLA、能量、记忆、对抗人性、亲密关系、人类的智慧",
+  "subtitle": "从“越用 AI 越加班”的熵减破局、DeepSeek 双闭环与 VLA 司机大模型，到 3–7 人能量场、亲密关系与留住完整人性",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "李想（理想汽车创始人兼 CEO）",
+    "张小珺"
+  ],
+  "date": "2025-10-30",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 46 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6902c5f7abb5e1cf581296be",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "VLA 司机",
+    "对抗人性",
+    "人类智慧",
+    "3–7 人能量场",
+    "亲密关系",
+    "AGI 终端",
+    "DeepSeek"
+  ],
+  "stats": {
+    "digestChars": 4282,
+    "transcriptChars": 9152,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "81-liu-xianming-xpeng-world-model",
+  "number": "81",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "“Language 是毒药”：小鹏自动驾驶新帅刘先明首访，拆掉 L、重塑世界模型与物理 AI 转型",
+  "originalTitle": "120. 小鹏新上任的刘先明首次访谈：Language是毒药、拆掉L、简单即美、换帅、小鹏的AI转型",
+  "subtitle": "上任三周深度复盘：连拆激光雷达、规则、旧端到端与显式语言层，27–30 万小时纯视频驱动 VLA 2.0 涌现、2026 广州推 L4 与组织“分—合—分”",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "刘先明（小鹏汽车自动驾驶中心负责人、世界基座模型负责人）",
+    "张小珺"
+  ],
+  "date": "2025-11-18",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "109 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/120.%20%E5%B0%8F%E9%B9%8F%E6%96%B0%E4%B8%8A%E4%BB%BB%E7%9A%84%E5%88%98%E5%85%88%E6%98%8E%E9%A6%96%E6%AC%A1%E8%AE%BF%E8%B0%88%EF%BC%9ALanguage%E6%98%AF%E6%AF%92%E8%8D%AF%E3%80%81%E6%8B%86%E6%8E%89L%E3%80%81%E7%AE%80%E5%8D%95%E5%8D%B3%E7%BE%8E%E3%80%81%E6%8D%A2%E5%B8%85%E3%80%81%E5%B0%8F%E9%B9%8F%E7%9A%84AI%E8%BD%AC%E5%9E%8B",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "世界模型",
+    "VLA 2.0",
+    "物理 AI",
+    "拆掉 L",
+    "Latent CoT",
+    "小鹏自动驾驶",
+    "Scaling Law"
+  ],
+  "stats": {
+    "digestChars": 3974,
+    "transcriptChars": 10994,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

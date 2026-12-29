@@ -1,0 +1,37 @@
+{
+  "id": "86-deepmind-gemini-4-science",
+  "number": "86",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "Gemini 4 科研加速实证：从 3D 量子记忆形式证明到 9 大开源仿真提速，可验证证据重塑智能体科学",
+  "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+  "subtitle": "Google DeepMind Science 实证报告：Lean 4 形式证明、CASP17 精度跃迁（0.66→0.84）、>800 种酶湿实验验证与 63 个上游合并补丁",
+  "show": "Google DeepMind Blog",
+  "speakers": [
+    "Google DeepMind Science Team",
+    "Patrick Hayden"
+  ],
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 15 分钟阅读",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Gemini 4",
+    "Google Antigravity",
+    "AI4S",
+    "Lean 4",
+    "AlphaFold 3",
+    "酶工程",
+    "开源科学仿真"
+  ],
+  "stats": {
+    "digestChars": 3879,
+    "transcriptChars": 8171,
+    "svgCount": 4,
+    "figureCount": 6
+  }
+}
