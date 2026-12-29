@@ -265,6 +265,8 @@
 
 [32:09](https://www.youtube.com/watch?v=O4wBUysNe2k&t=1929s) very art deco. It's it's like it's like futuristic art deco. Um, and um, it it does it like I think we want to change the aesthetic over time. You don't want the aesthetic to be constant over time. You want to evolve the aesthetic. Um, so um, you know, like my like I have a son who's he's like, you know, he's he's he's like even more autistic than me and um and, uh, but he's he has these great observations. Who is this? >> A Saxon. He has these great observations in the world uh because he's he just views the world through a different lens
 
+> **译**：非常有装饰艺术风格。它就像是、就像是未来的装饰艺术。嗯，而且、而且它——我觉得我们希望随着时间的推移改变这种美学。你不会希望美学一成不变，而是希望它不断演进。所以，你知道的，就像我——我有一个儿子，他——你知道，他——他甚至比我还自闭，嗯，而且，呃，但他对这个世界有很多精辟的观察。这是谁？ —— 萨克森（Saxon）。他对这个世界有着极佳的观察，呃，因为他只是通过一种不同的视角来看待世界。
+
 [32:47](https://www.youtube.com/watch?v=O4wBUysNe2k&t=1967s) than than most people. Um and he was like, "Dad, why does the world look like it's 2015?" [laughter] [clears throat] >> And I'm like, "Damn, the world does look like it's 2015." Like the aesthetic has not evolved since 2015. >> Oh, that's what it looks like. >> Yeah. >> Oh, wow. >> That's pretty cool. >> Oh, yeah. That's like >> like You'd want to see that going down the road, you know? >> Yeah. You'd be like, "Okay, this is we're in the future." You know, it doesn't look like 2015. >> What is that ancient science fiction
 
 > **译**：比绝大多数人都要。嗯，然后他就说：“爸爸，为什么这个世界看起来像是2015年？”（笑声）（清嗓子）——然后我说：“该死，这个世界看起来还真像是2015年。”就感觉审美自2015年以来就没进化过。——哦，原来是这样。——对。——哦，哇。——这挺酷的。——哦，对。那就像是——就像你走在路上会想看到的那种，你知道吗？——对。你会觉得，“好吧，这才是我们身处未来”，你知道的，它看起来不像是2015年。——那是什么古老的科幻小说
@@ -510,6 +512,8 @@
 > **译**：你可以发短信、发送文件、进行音视频通话，而且——而且，你知道的，我认为它会是所有消息系统中安全系数最高（编者注：原文为least insecure，即“最少不安全”）的。——你打算把它作为独立应用发布，还是会一直整合在X里面？——呃，我们两者都会有。所以————所以它会像Signal一样，任何人都可以获取——你将能够直接单独下载X Chat应用，就像我说的，你可以进行——短信、音视频通话，或者发送文件——而且会有一个专门的应用，它
 
 [1:05:23](https://www.youtube.com/watch?v=O4wBUysNe2k&t=3923s) you can text send files uh do audio video calls um and um and it's it's you know I think it'll be the least I would call it the least insecure of any messaging system. >> Are you going to launch it as a standalone app or is it will always be incorporated to X? >> Uh we'll have both. So um >> so so be like signal so anybody can get it >> you can get get the you'll be able to just get the X chat app by itself um and like I said you could do uh texts uh audio video calls uh or send files um and there'll be a dedicated app uh which
+
+> **译**：你可以发送文本、文件，进行音视频通话，而且——而且你知道的，我认为这将是所有消息系统中我所谓的“最安全、漏洞最少”的一个。 —— 你是打算把它作为一个独立应用推出，还是会一直整合在 X 里面？ —— 呃，我们两者都会有。所以，嗯—— —— 所以就像 Signal 一样，任何人都可以使用？ —— 你可以获取、你将能够单独获取 X 聊天应用，就像我说的，你可以进行文本、音视频通话或发送文件，而且会有一个专门的应用，它……
 
 [1:06:00](https://www.youtube.com/watch?v=O4wBUysNe2k&t=3960s) will hopefully release in a few months um but and then also integrated into the X system >> um the X phone people keeps talking keep Is that >> I have a lot on my plate man but it keeps coming up it keeps coming up where I I know I've asked you a couple times. I'm like, "This is [ __ ] right?" But like this one, so you're not working on >> I'm not working on on a on a phone. >> Okay. >> Um >> have you ever considered it? Has it ever popped into your head? >> Cuz you might be the only person that could get people off of the Apple
 
@@ -1242,6 +1246,8 @@
 > **译**：这样想。 —— 是的。嗯，我的意思是，如果就像我经常问人们的那样：“你想要什么样的未来？”他们不得不思考一会儿，因为，你知道的，他们通常被日常的各种挣扎纠缠着。但是，但是你问：“你想要什么样的未来？”嗯，而且……通常是可持续的丰饶，这些人会怎么说：“一个拥有可持续丰饶的未来怎么样？”就像：“哦，对，那是个相当不错的未来。”所以……你知道的，如果……而且……那个未来通过 AI 和机器人是可以实现的，但你知道的，就像我说的，并非每条路都是好路。这里有……但我认为如果我们把它推向最大程度地寻求真相和保持好奇的方向，那么我认为 AI 会想要照顾人类并培育……培育人类，因为我们很有趣；而且如果它没有被编程得认为“所有白人男性都该死”——（笑声）Gemini 至少在一开始基本上就是被这样编程的。嗯，你知道的，他们似乎已经修复了它。我希望他们已经修复了。
 
 [2:51:02](https://www.youtube.com/watch?v=O4wBUysNe2k&t=10262s) robotics um but but you know it's it's like I said there's not every path is a good path. uh there's this it's but I think if we if we push it in the direction of um maximally truth seeeking and curious then I think AI will want to take to to take care of humanity and foster uh foster humanity um because we're interesting um and if it hasn't been programmed to think that like all straight white male should die, [laughter] which Gemini was basically programmed to do at least at first. Um, you know, they seem to have fixed it. I hope they fixed
+
+> **译**：机器人技术，但是——但是你知道的，就像我说的，并非每条路径都是好路径。这里有，虽然有，但我认为如果我们把它推向“追求极致真相和好奇心”的方向，那么我认为 AI 就会想要照顾人类并培育人类——因为我们很有趣；而且如果它没有被编程想像成“所有直男白人我都该死”那样（笑声），Gemini 至少在一开始基本上就是被那样编程的。嗯，你知道的，他们似乎已经修复了，我希望他们已经修复了。
 
 [2:51:48](https://www.youtube.com/watch?v=O4wBUysNe2k&t=10308s) it. >> But don't you think culturally [laughter] like, oh, we're getting away from that mindset and that people realize how preposterous that all is. >> We are getting away from it. Um, so, uh, we are getting at least it knows the AI mostly knows to hide things. But like like I said, there is that I I think I still have that as or I had that as my like pinned post on X which was like uh hey wait a second guys we still have every AI except Grock uh is saying that uh basically straight white male should die um and this is a problem and
 
