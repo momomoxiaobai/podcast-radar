@@ -1,0 +1,36 @@
+{
+  "id": "21-kimi-k3-architecture-deep-read",
+  "number": "21",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "拆解 2.8T 开源旗舰 Kimi K3：混合注意力美学、多教师蒸馏与大模型的“忒修斯之船”",
+  "originalTitle": "152. 领读Kimi K3技术报告：从架构创新聊起，注意力美学、多教师蒸馏和开源MoE",
+  "subtitle": "从 3:1 混合注意力、NoPE 扩 1M、OPD 多教师合版到 104B 激活魄力与软硬协同极简基建",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "孙宇涛",
+    "张小珺"
+  ],
+  "date": "2026-08-26",
+  "durationOrReadTime": "2 小时 4 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Kimi K3",
+    "混合注意力",
+    "KDA",
+    "Latent MoE",
+    "多教师蒸馏",
+    "OPD",
+    "软硬协同"
+  ],
+  "stats": {
+    "digestChars": 3379,
+    "transcriptChars": 10860,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

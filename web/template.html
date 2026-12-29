@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Podcast Radar · 前沿大模型播客与技术博客精编库</title>
-  <meta name="description" content="仿 Open Artifacts 三 Tab（精华摘要 / 精编文稿 / 人物与术语）精选前沿大模型播客与技术博客知识库，含实景截图、原版 Slides 与原创 SVG 信息图。">
+  <meta name="description" content="仿 Open Artifacts 四 Tab（精华摘要 / 精编文稿 / 完整逐字稿 / 人物与术语）精选前沿大模型播客与技术博客知识库，按时间倒序覆盖 2026 最前沿动态。">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231d5fa8'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23fff' stroke-width='2.4'/><circle cx='16' cy='16' r='3' fill='%23fff'/></svg>">
   <link rel="stylesheet" href="./styles.css">
 </head>
@@ -43,32 +43,35 @@
   <!-- View 1: Library Catalog -->
   <main id="libraryView" class="library-view">
     <section class="hero">
-      <div class="hero-eyebrow">OPEN ARTIFACTS STYLE · FRONTIER LLM DIGESTS</div>
+      <div class="hero-eyebrow">OPEN ARTIFACTS 4-TAB · FRONTIER LLM RADAR (2026)</div>
       <h1>Podcast Radar · 前沿大模型播客与技术博客精编库</h1>
       <p class="hero-desc">
-        面向最前沿大模型演进的高密度中文精编知识库。每篇严格采用 Open Artifacts <strong>三 Tab 结构（精华摘要 · 精编文稿/精编全文 · 人物与术语）</strong>，保留真实视频截图、原版演讲 Slides 与官方图表，并为每篇定制原创结构化 SVG 信息图，支持时间戳直跳原片与 Markdown 源码浏览。
+        聚焦 Anthropic、OpenAI、Google DeepMind / Gemini、Thinking Machines、NVIDIA、AMI Labs、DeepSeek、智谱 GLM、Kimi 与 Qwen 等一线前沿动态，按发布日期从新到旧排列。每篇提供 <strong>四 Tab 结构（精华摘要 · 精编文稿/全文 · 完整逐字稿/原文 · 人物与术语）</strong>、实景截图 / 原版 Slides 与原创结构化 SVG 信息图。
       </p>
       <div class="hero-stats" id="heroStats"></div>
     </section>
 
-    <div class="filter-bar">
-      <div class="filter-pills" id="filterPills">
-        <button class="filter-pill active" data-filter="all">全部精选</button>
-        <button class="filter-pill" data-filter="podcast">🎙️ 播客与演讲</button>
-        <button class="filter-pill" data-filter="blog">📝 技术博客</button>
-        <button class="filter-pill" data-filter="international">🌍 海外前沿</button>
-        <button class="filter-pill" data-filter="domestic">🌏 国内前沿</button>
+    <div class="filter-panel">
+      <div class="filter-bar">
+        <div class="filter-pills" id="filterPills">
+          <button class="filter-pill active" data-filter="all">全部精选</button>
+          <button class="filter-pill" data-filter="podcast">🎙️ 播客与演讲</button>
+          <button class="filter-pill" data-filter="blog">📝 技术博客</button>
+          <button class="filter-pill" data-filter="international">🌍 海外前沿</button>
+          <button class="filter-pill" data-filter="domestic">🌏 国内前沿</button>
+        </div>
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索标题、嘉宾、机构、模型、术语..." autocomplete="off">
+        </div>
       </div>
-      <div class="search-box">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-        <input id="searchInput" type="search" placeholder="搜索标题、嘉宾、模型、术语..." autocomplete="off">
-      </div>
+      <div class="category-bar" id="categoryPills"></div>
     </div>
 
     <div id="cardsGrid" class="cards-grid"></div>
   </main>
 
-  <!-- View 2: Open Artifacts 3-Tab Document Reader -->
+  <!-- View 2: Open Artifacts 4-Tab Document Reader -->
   <div id="readerView" class="reader-layout" style="display:none">
     <aside id="sidebar" class="sidebar">
       <div class="sidebar-header">
@@ -87,6 +90,14 @@
 
     <main id="docStage" class="doc-stage">
       <article class="doc-column">
+        <div id="verbatimTools" class="verbatim-tools" style="display:none">
+          <div class="verbatim-tools-meta" id="verbatimMeta"></div>
+          <div class="verbatim-search">
+            <input id="verbatimSearchInput" type="search" placeholder="检索关键词（回车跳转下一处）..." autocomplete="off">
+            <span id="verbatimMatchCount" class="verbatim-match-count"></span>
+            <button id="verbatimNextBtn" type="button" class="mini-tab-btn">下一处 ↓</button>
+          </div>
+        </div>
         <div id="videoMount"></div>
         <div id="docContent" class="prose"></div>
       </article>

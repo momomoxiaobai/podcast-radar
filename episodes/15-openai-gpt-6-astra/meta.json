@@ -1,0 +1,36 @@
+{
+  "id": "15-openai-gpt-6-astra",
+  "number": "15",
+  "kind": "blog",
+  "region": "international",
+  "category": "foundation",
+  "title": "GPT-6 Astra：当 ARC-AGI-3、前沿数学与漏洞基准同步饱和，大模型迈入「可托付执行」时代",
+  "originalTitle": "GPT-6 Astra: A new generation of intelligence",
+  "subtitle": "ARC-AGI-3 冲上 99.9% 并追平人类效率、推进素数短/大间隔界限、Codex 跨窗可检记忆降耗 47%、零越界对齐与网安 Critical 三层防线",
+  "show": "OpenAI Official Release",
+  "speakers": [
+    "OpenAI"
+  ],
+  "date": "2026-09-03",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://openai.com/index/gpt-6-astra/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "GPT-6 Astra",
+    "ARC-AGI-3",
+    "FrontierMath",
+    "Computer Use",
+    "Codex",
+    "Cybersecurity",
+    "Alignment",
+    "Monitorability"
+  ],
+  "stats": {
+    "digestChars": 3992,
+    "transcriptChars": 8860,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

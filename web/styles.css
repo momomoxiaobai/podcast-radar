@@ -253,13 +253,117 @@ a:hover {
   color: var(--ink);
 }
 
+.filter-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 22px;
+}
+
+.category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cat-pill {
+  padding: 5px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-cream);
+  color: var(--ink-muted);
+  font-size: 12.5px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.14s;
+}
+.cat-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+.cat-pill.active {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.badge-cat {
+  background: var(--accent-warm-soft);
+  color: var(--accent-warm);
+  font-weight: 600;
+}
+
+/* Verbatim Tab Search Bar */
+.verbatim-tools {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--bg-cream) 94%, transparent);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.verbatim-tools-meta {
+  font-size: 12.5px;
+  color: var(--ink-muted);
+}
+.verbatim-tools-meta strong {
+  color: var(--ink);
+}
+.verbatim-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 280px;
+  justify-content: flex-end;
+}
+.verbatim-search input {
+  width: min(280px, 100%);
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--ink);
+  font-size: 12.5px;
+  font-family: inherit;
+  outline: none;
+}
+.verbatim-search input:focus {
+  border-color: var(--accent);
+}
+.verbatim-match-count {
+  font-size: 12px;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  white-space: nowrap;
+}
+mark.v-hit {
+  background: #fde047;
+  color: #111827;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+mark.v-hit.v-current {
+  background: #f97316;
+  color: #ffffff;
 }
 
 .filter-pills {

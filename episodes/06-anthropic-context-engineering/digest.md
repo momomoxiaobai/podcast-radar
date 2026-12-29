@@ -2,7 +2,7 @@
 
 > **原文**：[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · Anthropic Engineering Blog · 2025 年 9 月 29 日
 > **作者**：Anthropic 应用 AI 团队（Prithvi Rajasekaran、Ethan Dixon、Carly Ryan、Jeremy Hadfield 等）
-> **阅读说明**：这里是精华摘要，完整深度译读见 [[tab:transcript|精编全文]]，关键人物、系统与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整深度译读见 [[tab:transcript|精编全文]]，关键人物、系统与术语见 [[tab:verbatim|原文全文]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Prompt engineering vs. context engineering：单轮提示词工程与多轮智能体上下文策展的官方架构对比](assets/prompt-vs-context.png)

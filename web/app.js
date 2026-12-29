@@ -1,9 +1,22 @@
 (() => {
   const INDEX = JSON.parse(document.getElementById('boot-index').textContent || '[]');
   const cache = new Map();
+  const verbatimCache = new Map();
+
+  const CATEGORIES = [
+    { id: 'all', label: '全部赛道' },
+    { id: 'foundation', label: '🏗️ 基座模型与 Scaling' },
+    { id: 'rl-reasoning', label: '🧠 RL 后训练与推理' },
+    { id: 'agents-harness', label: '🤖 Agent 与 Harness' },
+    { id: 'infra-systems', label: '⚡ Infra 与算力系统' },
+    { id: 'world-models', label: '🌍 世界模型与具身' },
+    { id: 'safety-ai4s', label: '🛡️ 安全对齐与 AI4S' },
+  ];
+  const CAT_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 
   const state = {
     filter: 'all',
+    category: 'all',
     query: '',
     epId: null,
     tab: 'digest',
@@ -16,6 +29,7 @@
     readerView: document.getElementById('readerView'),
     heroStats: document.getElementById('heroStats'),
     filterPills: document.getElementById('filterPills'),
+    categoryPills: document.getElementById('categoryPills'),
     searchInput: document.getElementById('searchInput'),
     cardsGrid: document.getElementById('cardsGrid'),
     libraryBtn: document.getElementById('libraryBtn'),
@@ -38,9 +52,17 @@
     lightbox: document.getElementById('lightbox'),
     lightboxImg: document.getElementById('lightboxImg'),
     lightboxCap: document.getElementById('lightboxCap'),
+    verbatimTools: document.getElementById('verbatimTools'),
+    verbatimMeta: document.getElementById('verbatimMeta'),
+    verbatimSearchInput: document.getElementById('verbatimSearchInput'),
+    verbatimMatchCount: document.getElementById('verbatimMatchCount'),
+    verbatimNextBtn: document.getElementById('verbatimNextBtn'),
   };
 
   let scrollObserver = null;
+  let verbatimOriginalHtml = '';
+  let verbatimHits = [];
+  let verbatimHitIdx = -1;
 
   function esc(s) {
     return String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -66,14 +88,32 @@
   function renderHeroStats() {
     const podcasts = INDEX.filter((e) => e.kind === 'podcast').length;
     const blogs = INDEX.filter((e) => e.kind === 'blog').length;
-    const totalChars = INDEX.reduce((s, e) => s + (e.stats?.digestChars || 0) + (e.stats?.transcriptChars || 0) + (e.stats?.glossaryChars || 0), 0);
+    const totalChars = INDEX.reduce(
+      (s, e) => s + (e.stats?.digestChars || 0) + (e.stats?.transcriptChars || 0) + (e.stats?.glossaryChars || 0),
+      0
+    );
     const totalSvgs = INDEX.reduce((s, e) => s + (e.stats?.svgCount || 0), 0);
+    const verbatimCount = INDEX.filter((e) => e.stats?.hasVerbatim).length;
     els.heroStats.innerHTML = `
-      <span class="stat-chip"><strong>${INDEX.length}</strong> 篇前沿精编</span>
-      <span class="stat-chip">🎙️ <strong>${podcasts}</strong> 篇播客与演讲 · 📝 <strong>${blogs}</strong> 篇技术博客</span>
+      <span class="stat-chip"><strong>${INDEX.length}</strong> 篇前沿精编（按日期倒序）</span>
+      <span class="stat-chip">🎙️ <strong>${podcasts}</strong> 篇播客演讲 · 📝 <strong>${blogs}</strong> 篇技术博客</span>
+      <span class="stat-chip">📜 <strong>${verbatimCount}</strong> 篇含完整逐字稿/原文</span>
       <span class="stat-chip">🎨 <strong>${totalSvgs}</strong> 张原创 SVG 信息图</span>
-      <span class="stat-chip">📖 总计约 <strong>${(totalChars / 10000).toFixed(1)} 万字</strong> 中文精编内容</span>
+      <span class="stat-chip">📖 精编内容约 <strong>${(totalChars / 10000).toFixed(1)} 万字</strong></span>
     `;
+  }
+
+  function renderCategoryPills() {
+    const counts = { all: INDEX.length };
+    for (const e of INDEX) {
+      const c = e.category || 'foundation';
+      counts[c] = (counts[c] || 0) + 1;
+    }
+    els.categoryPills.innerHTML = CATEGORIES.map((c) => {
+      const n = counts[c.id] || 0;
+      const active = state.category === c.id ? 'active' : '';
+      return `<button class="cat-pill ${active}" data-cat="${c.id}">${esc(c.label)} <span style="opacity:.65">(${n})</span></button>`;
+    }).join('');
   }
 
   function renderLibrary() {
@@ -83,12 +123,14 @@
       if (state.filter === 'blog' && ep.kind !== 'blog') return false;
       if (state.filter === 'international' && ep.region !== 'international') return false;
       if (state.filter === 'domestic' && ep.region !== 'domestic') return false;
+      if (state.category !== 'all' && (ep.category || 'foundation') !== state.category) return false;
       if (!q) return true;
       const hay = [
         ep.title,
         ep.originalTitle,
         ep.subtitle,
         ep.show,
+        CAT_LABEL[ep.category] || '',
         ...(ep.speakers || []),
         ...(ep.tags || []),
       ].join(' ').toLowerCase();
@@ -107,7 +149,10 @@
       const regionBadge = ep.region === 'domestic'
         ? `<span class="badge badge-region">🌏 国内</span>`
         : `<span class="badge badge-region">🌍 海外</span>`;
+      const catLabel = (CAT_LABEL[ep.category] || '').replace(/^[^\s]+\s+/, '');
+      const catBadge = catLabel ? `<span class="badge badge-cat">${esc(catLabel)}</span>` : '';
       const transcriptLabel = ep.kind === 'podcast' ? '精编文稿' : '精编全文';
+      const verbatimLabel = ep.kind === 'podcast' ? '逐字稿' : '原文';
       const coverSrc = `./episodes/${ep.id}/${ep.cover}`;
       const isSvg = coverSrc.endsWith('.svg');
       const totalC = (ep.stats?.digestChars || 0) + (ep.stats?.transcriptChars || 0);
@@ -121,6 +166,7 @@
             <div class="ep-card-badges">
               ${kindBadge}
               ${regionBadge}
+              ${catBadge}
               <span class="badge badge-region">${esc(ep.date)}</span>
             </div>
             <h2 class="ep-card-title">${esc(ep.title)}</h2>
@@ -129,8 +175,9 @@
             <div class="ep-card-footer">
               <span>${formatChars(totalC)} · ${ep.stats?.svgCount || 3} 图</span>
               <div class="ep-card-actions">
-                <button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="digest">精华摘要</button>
+                <button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="digest">精华</button>
                 <button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="transcript">${transcriptLabel}</button>
+                ${ep.stats?.hasVerbatim ? `<button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="verbatim">${verbatimLabel}</button>` : ''}
               </div>
             </div>
           </div>
@@ -145,6 +192,15 @@
     if (!res.ok) throw new Error('Failed to load episode ' + id);
     const data = await res.json();
     cache.set(id, data);
+    return data;
+  }
+
+  async function loadVerbatim(id) {
+    if (verbatimCache.has(id)) return verbatimCache.get(id);
+    const res = await fetch(`./data/${id}-verbatim.json`);
+    if (!res.ok) throw new Error('Verbatim transcript unavailable for ' + id);
+    const data = await res.json();
+    verbatimCache.set(id, data);
     return data;
   }
 
@@ -216,14 +272,18 @@
     return h > 0 ? `${pad(h)}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
   }
 
-  function renderSidebar(epData) {
+  function renderSidebar(epData, verbatimOutline = []) {
     const ep = epData.meta;
     const transcriptLabel = ep.kind === 'podcast' ? '精编文稿' : '精编全文';
+    const verbatimLabel = ep.kind === 'podcast' ? '完整逐字稿' : '原文全文';
     const tabs = [
       { id: 'digest', label: '精华摘要', outline: epData.tabs.digest.outline },
       { id: 'transcript', label: transcriptLabel, outline: epData.tabs.transcript.outline },
-      { id: 'glossary', label: '人物与术语', outline: epData.tabs.glossary.outline },
     ];
+    if (ep.stats?.hasVerbatim) {
+      tabs.push({ id: 'verbatim', label: verbatimLabel, outline: verbatimOutline || epData.verbatimOutline || [] });
+    }
+    tabs.push({ id: 'glossary', label: '人物与术语', outline: epData.tabs.glossary.outline });
 
     els.sidebarBadge.textContent = ep.kind === 'podcast' ? '🎙️ 播客' : '📝 博客';
     els.tabsNav.innerHTML = tabs.map((t) => {
@@ -272,9 +332,114 @@
     headings.forEach((h) => scrollObserver.observe(h));
   }
 
+  function runVerbatimSearch(query) {
+    if (state.tab !== 'verbatim' || !verbatimOriginalHtml) return;
+    const q = query.trim();
+    els.docContent.innerHTML = verbatimOriginalHtml;
+    verbatimHits = [];
+    verbatimHitIdx = -1;
+    if (!q || q.length < 2) {
+      els.verbatimMatchCount.textContent = '';
+      wireContentLinks(cache.get(state.epId)?.meta);
+      return;
+    }
+    const re = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    const walker = document.createTreeWalker(els.docContent, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue && re.test(node.nodeValue)) {
+        re.lastIndex = 0;
+        nodes.push(node);
+      }
+    }
+    for (const tn of nodes) {
+      const frag = document.createDocumentFragment();
+      let last = 0;
+      const text = tn.nodeValue;
+      re.lastIndex = 0;
+      let m;
+      while ((m = re.exec(text)) !== null) {
+        if (m.index > last) frag.appendChild(document.createTextNode(text.slice(last, m.index)));
+        const mark = document.createElement('mark');
+        mark.className = 'v-hit';
+        mark.textContent = m[0];
+        frag.appendChild(mark);
+        verbatimHits.push(mark);
+        last = m.index + m[0].length;
+        if (verbatimHits.length >= 400) break;
+      }
+      if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+      tn.parentNode.replaceChild(frag, tn);
+      if (verbatimHits.length >= 400) break;
+    }
+    wireContentLinks(cache.get(state.epId)?.meta);
+    if (verbatimHits.length) {
+      jumpVerbatimHit(0);
+    } else {
+      els.verbatimMatchCount.textContent = '0 处匹配';
+    }
+  }
+
+  function jumpVerbatimHit(idx) {
+    if (!verbatimHits.length) return;
+    verbatimHits.forEach((m) => m.classList.remove('v-current'));
+    verbatimHitIdx = ((idx % verbatimHits.length) + verbatimHits.length) % verbatimHits.length;
+    const cur = verbatimHits[verbatimHitIdx];
+    cur.classList.add('v-current');
+    cur.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    els.verbatimMatchCount.textContent = `${verbatimHitIdx + 1} / ${verbatimHits.length}`;
+  }
+
+  function wireContentLinks(ep) {
+    if (!ep) return;
+    els.docContent.querySelectorAll('[data-tab]').forEach((btn) => {
+      btn.addEventListener('click', (ev) => {
+        ev.preventDefault();
+        navigate(ep.id, btn.dataset.tab);
+      });
+    });
+
+    els.docContent.querySelectorAll('a.ts-link[data-yt-sec]').forEach((a) => {
+      a.addEventListener('click', (ev) => {
+        if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+        if (ep.youtubeId && a.dataset.ytId === ep.youtubeId) {
+          ev.preventDefault();
+          const sec = Number(a.dataset.ytSec || '0');
+          renderVideoMount(ep, sec);
+          els.videoMount.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    els.docContent.querySelectorAll('a[href^="#"]').forEach((a) => {
+      const href = a.getAttribute('href');
+      if (href.startsWith('#/')) return;
+      a.addEventListener('click', (ev) => {
+        const targetId = href.slice(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+          ev.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    els.docContent.querySelectorAll('figure img').forEach((img) => {
+      img.addEventListener('click', () => {
+        const fig = img.closest('figure');
+        const cap = fig?.querySelector('figcaption')?.textContent || img.alt || '';
+        els.lightboxImg.src = img.src;
+        els.lightboxImg.alt = img.alt || '';
+        els.lightboxCap.textContent = cap;
+        els.lightbox.classList.add('open');
+      });
+    });
+  }
+
   async function renderReader(epId, tabId, anchorId = null) {
     state.epId = epId;
-    state.tab = ['digest', 'transcript', 'glossary'].includes(tabId) ? tabId : 'digest';
+    state.tab = ['digest', 'transcript', 'verbatim', 'glossary'].includes(tabId) ? tabId : 'digest';
 
     els.libraryView.style.display = 'none';
     els.readerView.style.display = 'flex';
@@ -285,80 +450,62 @@
     els.scaleUpBtn.style.display = '';
     els.rawMdLink.style.display = '';
     els.mobileSidebarBtn.style.display = '';
+    els.verbatimTools.style.display = 'none';
+    els.verbatimSearchInput.value = '';
+    els.verbatimMatchCount.textContent = '';
 
     els.docContent.innerHTML = `<p style="color:var(--ink-muted)">正在载入精编文档...</p>`;
 
     try {
       const epData = await loadEpisode(epId);
       const ep = epData.meta;
+      if (state.tab === 'verbatim' && !ep.stats?.hasVerbatim) {
+        state.tab = 'transcript';
+      }
       document.title = `${ep.title} · Podcast Radar`;
       els.topDocTitle.textContent = ep.title;
       els.rawMdLink.href = `https://github.com/momomoxiaobai/podcast-radar/blob/main/episodes/${ep.id}/${state.tab}.md`;
 
-      renderSidebar(epData);
+      let tabPayload;
+      if (state.tab === 'verbatim') {
+        tabPayload = await loadVerbatim(epId);
+        renderSidebar(epData, tabPayload.outline);
+        els.verbatimTools.style.display = 'flex';
+        const vChars = ep.stats?.verbatimChars || 0;
+        const vTag = ep.kind === 'blog' ? '100% 完整原文' : '100% 完整原始实录';
+        els.verbatimMeta.innerHTML = `📜 <strong>${vTag}</strong> · 约 <strong>${vChars.toLocaleString('zh-CN')}</strong> 字/词`;
+        verbatimOriginalHtml = tabPayload.html;
+      } else {
+        tabPayload = epData.tabs[state.tab];
+        renderSidebar(epData);
+        verbatimOriginalHtml = '';
+      }
 
-      const tabPayload = epData.tabs[state.tab];
       els.docContent.innerHTML = tabPayload.html;
 
       // Place YouTube player right below the H1 title (matching Open Artifacts Docs layout)
       els.videoMount.innerHTML = '';
-      if (state.tab !== 'glossary' && ep.youtubeId) {
+      if ((state.tab === 'digest' || state.tab === 'transcript') && ep.youtubeId) {
         const h1 = els.docContent.querySelector('h1');
         if (h1) {
           h1.insertAdjacentElement('afterend', els.videoMount);
         }
         renderVideoMount(ep, null);
+        // Hide redundant cover figure if it repeats the exact same cover image already shown in the YouTube poster
+        if (ep.cover) {
+          const coverSuffix = `/${ep.cover.replace(/^\.\//, '')}`;
+          els.docContent.querySelectorAll('figure').forEach((fig) => {
+            const img = fig.querySelector('img');
+            if (img && (img.getAttribute('src') || '').endsWith(coverSuffix)) {
+              fig.remove();
+            }
+          });
+        }
       } else {
         els.docContent.parentElement.insertBefore(els.videoMount, els.docContent);
       }
 
-      // Wire interactive mention chips
-      els.docContent.querySelectorAll('[data-tab]').forEach((btn) => {
-        btn.addEventListener('click', (ev) => {
-          ev.preventDefault();
-          navigate(ep.id, btn.dataset.tab);
-        });
-      });
-
-      // Wire timestamp links to seek the embedded YouTube player
-      els.docContent.querySelectorAll('a.ts-link[data-yt-sec]').forEach((a) => {
-        a.addEventListener('click', (ev) => {
-          if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
-          if (ep.youtubeId && a.dataset.ytId === ep.youtubeId) {
-            ev.preventDefault();
-            const sec = Number(a.dataset.ytSec || '0');
-            renderVideoMount(ep, sec);
-            els.videoMount.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        });
-      });
-
-      // Wire internal chapter anchors (#ch-1 etc.)
-      els.docContent.querySelectorAll('a[href^="#"]').forEach((a) => {
-        const href = a.getAttribute('href');
-        if (href.startsWith('#/')) return;
-        a.addEventListener('click', (ev) => {
-          const targetId = href.slice(1);
-          const target = document.getElementById(targetId);
-          if (target) {
-            ev.preventDefault();
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        });
-      });
-
-      // Wire image/SVG lightbox zoom
-      els.docContent.querySelectorAll('figure img').forEach((img) => {
-        img.addEventListener('click', () => {
-          const fig = img.closest('figure');
-          const cap = fig?.querySelector('figcaption')?.textContent || img.alt || '';
-          els.lightboxImg.src = img.src;
-          els.lightboxImg.alt = img.alt || '';
-          els.lightboxCap.textContent = cap;
-          els.lightbox.classList.add('open');
-        });
-      });
-
+      wireContentLinks(ep);
       setupScrollSpy();
 
       if (anchorId) {
@@ -435,10 +582,27 @@
     renderLibrary();
   });
 
+  els.categoryPills.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('.cat-pill');
+    if (!btn) return;
+    state.category = btn.dataset.cat;
+    els.categoryPills.querySelectorAll('.cat-pill').forEach((p) => p.classList.toggle('active', p === btn));
+    renderLibrary();
+  });
+
   els.searchInput.addEventListener('input', (ev) => {
     state.query = ev.target.value;
     renderLibrary();
   });
+
+  els.verbatimSearchInput.addEventListener('input', (ev) => runVerbatimSearch(ev.target.value));
+  els.verbatimSearchInput.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Enter') {
+      ev.preventDefault();
+      jumpVerbatimHit(verbatimHitIdx + (ev.shiftKey ? -1 : 1));
+    }
+  });
+  els.verbatimNextBtn.addEventListener('click', () => jumpVerbatimHit(verbatimHitIdx + 1));
 
   els.cardsGrid.addEventListener('click', (ev) => {
     const tabBtn = ev.target.closest('[data-open-ep]');
@@ -477,6 +641,7 @@
   applyTheme();
   applyScale();
   renderHeroStats();
+  renderCategoryPills();
   renderLibrary();
   handleRoute();
 })();

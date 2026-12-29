@@ -1,0 +1,35 @@
+{
+  "id": "19-thinking-machines-4bit-training",
+  "number": "19",
+  "kind": "blog",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "端到端 4-Bit 训练成真：Thinking Machines 如何用原生 NVFP4 把预训练到 RL 提速 20%",
+  "originalTitle": "End-to-End 4-Bit Training",
+  "subtitle": "前向 NVFP4、反向硬件随机舍入 MXFP8、32D 哈达玛 S2F6 量化通信与 BBBK 内核如何让 Inkling 2 Small 在 GB300 上 68 小时完成预训练",
+  "show": "Thinking Machines Lab · Connectionism",
+  "speakers": [
+    "Jack Cook",
+    "Thinking Machines Lab"
+  ],
+  "date": "2026-11-13",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "NVFP4",
+    "4-Bit Training",
+    "GB300 Blackwell",
+    "Stochastic Rounding",
+    "Hadamard Transform",
+    "MoE Kernels"
+  ],
+  "stats": {
+    "digestChars": 3964,
+    "transcriptChars": 9058,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

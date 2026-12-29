@@ -1,0 +1,40 @@
+{
+  "id": "18-anthropic-messages-api-rust",
+  "number": "18",
+  "kind": "blog",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "把生产系统变成验证器：Anthropic 零停机将 Messages API 迁至 Rust，CPU 降 70%",
+  "originalTitle": "Migrating our Messages API to Rust",
+  "subtitle": "一周写完初版却耗时数月攻克验证：以单次推理回放、脱敏差异指纹与内/外/记忆三层智能体闭环，实现单请求 CPU 降约 70%、中位 TTFT 降约 20%",
+  "show": "Anthropic Engineering",
+  "speakers": [
+    "Lance Martin",
+    "Jake Eaton",
+    "Arvin Aminpour",
+    "Emma Webb",
+    "Bharat Mediratta",
+    "Ravi Trivedi",
+    "Anthropic Engineering"
+  ],
+  "date": "2026-11-25",
+  "durationOrReadTime": "约 18 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.jpg",
+  "tags": [
+    "Rust Migration",
+    "Messages API",
+    "Shadow Verification",
+    "Agentic Loops",
+    "Claude Code",
+    "Systems Infrastructure"
+  ],
+  "stats": {
+    "digestChars": 3255,
+    "transcriptChars": 8632,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

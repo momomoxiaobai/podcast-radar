@@ -1,0 +1,37 @@
+{
+  "id": "25-luo-fuli-agent-post-train",
+  "number": "25",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "agents-harness",
+  "title": "范式变天：罗福莉复盘 OpenClaw、Agent 后训练、3:1:1 算力分配与组织平权",
+  "originalTitle": "138. 对罗福莉 3.5 小时访谈：AI 范式已然巨变！OpenClaw、Agent 范式很吃后训练、卡的分配、组织平权",
+  "subtitle": "从厚重协调层与 Hybrid Attention + MTP 架构留白，到 1T 基座入场券、3:1:1 算力重配与无职级平权组织",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "罗福莉（小米大模型负责人、前 DeepSeek 核心研究员）",
+    "张小珺"
+  ],
+  "date": "2026-04-24",
+  "durationOrReadTime": "3 小时 36 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=vG1RBqn1sG4",
+  "youtubeId": "vG1RBqn1sG4",
+  "bilibiliUrl": "https://www.bilibili.com/video/BV1iVoVBgERD/",
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "MiMo V2",
+    "OpenClaw",
+    "Agent 后训练",
+    "Hybrid Attention",
+    "MTP",
+    "3:1:1 算力",
+    "组织平权",
+    "群体智能"
+  ],
+  "stats": {
+    "digestChars": 3741,
+    "transcriptChars": 11007,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

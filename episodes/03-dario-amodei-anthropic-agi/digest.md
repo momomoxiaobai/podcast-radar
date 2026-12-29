@@ -2,7 +2,7 @@
 
 > **原视频**：[Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity｜Lex Fridman Podcast #452](https://www.youtube.com/watch?v=ugvHCXCOmm4)（2024 年 11 月 11 日，全长 5 小时 15 分钟）
 > **受访嘉宾**：Dario Amodei（Anthropic 联合创始人兼 CEO）、Amanda Askell（对齐微调与性格训练负责人）、Chris Olah（联合创始人、机械可解释性奠基人）｜**主持**：Lex Fridman
-> **阅读说明**：这里是精华摘要，完整六章对话见 [[tab:transcript|精编文稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整六章对话见 [[tab:transcript|精编文稿]]，完整实录见 [[tab:verbatim|完整逐字稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Dario Amodei 在 Lex Fridman 播客 #452 录影棚内发表观点](assets/studio-2.jpg)

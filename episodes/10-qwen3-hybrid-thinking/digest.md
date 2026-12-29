@@ -2,7 +2,7 @@
 
 > **原文**：[Qwen3: Think Deeper, Act Faster](https://qwenlm.github.io/blog/qwen3/)（Qwen 官方技术博客，2025-04-29）
 > **作者**：阿里巴巴通义千问团队（Qwen Team）
-> **阅读说明**：这里是精华摘要，完整精编、架构全表与代码拆解见 [[tab:transcript|精编全文]]，关键机构与核心术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整精编、架构全表与代码拆解见 [[tab:transcript|精编全文]]，关键机构与核心术语见 [[tab:verbatim|原文全文]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Qwen3 官方发布封面图](assets/qwen3-banner.png)

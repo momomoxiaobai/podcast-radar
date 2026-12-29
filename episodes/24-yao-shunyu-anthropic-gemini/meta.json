@@ -1,0 +1,37 @@
+{
+  "id": "24-yao-shunyu-anthropic-gemini",
+  "number": "24",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "冲浪者与浪：姚顺宇复盘在 Anthropic 与 Gemini 训模型、实验科学及英雄主义退潮",
+  "originalTitle": "140. 对姚顺宇的4小时访谈：请允许我小疯一下！在Anthropic和Gemini训模型、技术预测、英雄主义已过去",
+  "subtitle": "跨 Anthropic 与 Google DeepMind 一线复盘：联创集中豪赌 vs 大厂双轨全栈、破除 Scaling 撞墙假象与靠谱大于脑子的集体系统战",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "姚顺宇（Google DeepMind 研究科学家、前 Anthropic 研究员）",
+    "张小珺"
+  ],
+  "date": "2026-05-11",
+  "durationOrReadTime": "3 小时 50 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Anthropic",
+    "Google DeepMind",
+    "Gemini",
+    "Scaling Law",
+    "Long Horizon",
+    "ML Coding",
+    "强化学习",
+    "组织文化"
+  ],
+  "stats": {
+    "digestChars": 4132,
+    "transcriptChars": 11147,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

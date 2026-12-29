@@ -2,7 +2,7 @@
 
 > **原文**：[Kimi K2.5: Visual Agentic Intelligence](https://www.kimi.com/blog/kimi-k2-5.html)（Kimi Official Technical Blog，2026 年 1 月 27 日）
 > **作者**：Moonshot AI（月之暗面 Kimi 团队）
-> **阅读说明**：这里是精华摘要，完整技术拆解、45 项全栈基准与评测方法论见 [[tab:transcript|精编全文]]，关键机构与核心术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整技术拆解、45 项全栈基准与评测方法论见 [[tab:transcript|精编全文]]，关键机构与核心术语见 [[tab:verbatim|原文全文]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Kimi K2.5 与 GPT-5.2 xhigh 在三大 Agentic 基准上的成本与表现对比](assets/kimi-cost-perf.webp)

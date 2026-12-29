@@ -1,0 +1,35 @@
+{
+  "id": "27-jensen-huang-nvidia-4t",
+  "number": "27",
+  "kind": "podcast",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "从单芯片到吉瓦级“AI 工厂”：黄仁勋拆解极限协同、四重缩放定律与 3 万亿美元营收蓝图",
+  "originalTitle": "Jensen Huang: NVIDIA — The $4 Trillion Company & Future of AI",
+  "subtitle": "60 人直报零一对一、GeForce 押注 CUDA 险些吞光毛利、四重缩放闭环与“光速”第一性原理，黄仁勋两小时半全景拆解 4 万亿美元市值背后的底层操作系统",
+  "show": "Lex Fridman Podcast",
+  "speakers": [
+    "Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO）",
+    "Lex Fridman"
+  ],
+  "date": "2026-03-23",
+  "durationOrReadTime": "2 小时 25 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=vif8NQcjVf0",
+  "youtubeId": "vif8NQcjVf0",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "AI 工厂",
+    "极限协同设计",
+    "CUDA 护城河",
+    "四重缩放定律",
+    "Vera Rubin",
+    "第一性原理"
+  ],
+  "stats": {
+    "digestChars": 4193,
+    "transcriptChars": 10973,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "26-anthropic-harness-long-apps",
+  "number": "26",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "拆离“生成”与“评估”：Anthropic 长程自主开发 Harness 架构实战",
+  "originalTitle": "Harness design for long-running application development",
+  "subtitle": "受 GAN 启发打造“规划—生成—评估”三智能体闭环，从 200 美元复古游戏引擎到 124 美元浏览器 DAW，揭示模型能力外扩下的 Harness 简化与演进边界",
+  "show": "Anthropic Engineering",
+  "speakers": [
+    "Prithvi Rajasekaran",
+    "Anthropic Labs"
+  ],
+  "date": "2026-03-24",
+  "durationOrReadTime": "约 18 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-4.png",
+  "tags": [
+    "Agent Harness",
+    "Multi-Agent",
+    "Claude Opus 4.6",
+    "Playwright MCP",
+    "Long-Horizon Coding"
+  ],
+  "stats": {
+    "digestChars": 3426,
+    "transcriptChars": 9576,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

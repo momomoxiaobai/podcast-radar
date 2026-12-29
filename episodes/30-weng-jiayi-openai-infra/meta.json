@@ -1,0 +1,36 @@
+{
+  "id": "30-weng-jiayi-openai-infra",
+  "number": "30",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "infra-systems",
+  "title": "卖铲子比挖金更有杠杆：翁家翌拆解 OpenAI 后训练 RL Infra 与自定义评价体系",
+  "originalTitle": "翁家翌：OpenAI，GPT，强化学习，Infra，后训练，天授，tuixue，开源，CMU，清华｜WhynotTV Podcast #4",
+  "subtitle": "从清华开源、两周手撸天授到 GPT-3.5/4/5 后训练基建：为什么 idea 廉价、修完基建 Bug 与迭代吞吐决定模型上限，以及重写个人 Reward 的职业杠杆",
+  "show": "WhynotTV Podcast",
+  "speakers": [
+    "翁家翌（OpenAI 研究工程师、天授 Tianshou 作者）",
+    "WhynotTV 主持"
+  ],
+  "date": "2026-01-15",
+  "durationOrReadTime": "2 小时 2 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=I0DrcsDf3Os",
+  "youtubeId": "I0DrcsDf3Os",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "OpenAI",
+    "RL Infra",
+    "后训练",
+    "天授 Tianshou",
+    "卖铲子杠杆",
+    "工程迭代速度",
+    "自定义评价体系"
+  ],
+  "stats": {
+    "digestChars": 3855,
+    "transcriptChars": 10557,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

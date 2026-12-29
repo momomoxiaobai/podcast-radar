@@ -2,7 +2,7 @@
 
 > **原文**：[Why We Think](https://lilianweng.github.io/posts/2025-05-01-thinking/) · Lil'Log（2025-05-01）  
 > **作者**：Lilian Weng（翁丽莲，Thinking Machines Lab 联合创始人、前 OpenAI 安全系统副总裁；John Schulman 参与直接审校与修改）  
-> **快速导航**：[精华摘要](./digest.md) · [精编全文](./transcript.md) · [人物与术语](./glossary.md)
+> **快速导航**：[精华摘要](./digest.md) · [精编全文](./transcript.md) · [原文全文](./verbatim.md) · [人物与术语](./glossary.md)
 
 ![Lilian Weng 手绘并行采样与串行修正示意图](assets/parallel-vs-sequential.png)
 
@@ -25,5 +25,5 @@
 
 - [`digest.md`](./digest.md) — **Tab 1 · 精华摘要**：凝练核心判断、四大思考范式对比表、3 张原创架构图与精选原图
 - [`transcript.md`](./transcript.md) — **Tab 2 · 精编全文**：6 章完整中文技术综述，保留全部公式推导、实证数字、7 张图文混排与章节锚点
-- [`glossary.md`](./glossary.md) — **Tab 3 · 人物与术语**：14 组关键研究者/机构与 16 项核心概念速查表
+- [`verbatim.md` · `glossary.md`](./glossary.md) — **Tab 3 · 人物与术语**：14 组关键研究者/机构与 16 项核心概念速查表
 - `meta.json` — 结构化元数据与精确字数、图表统计

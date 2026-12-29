@@ -9,7 +9,7 @@
 
 - 📄 **[精华摘要 (`digest.md`)](./digest.md)** — 3,500+ 字高密度核心结论、三张原创结构图与阵营对比表
 - 🎙️ **[精编文稿 (`transcript.md`)](./transcript.md)** — 完整 6 章对话实录（覆盖原视频全部 26 个分章与可点击 YouTube 时间戳）
-- 📚 **[人物与术语 (`glossary.md`)](./glossary.md)** — 14 组关键人物/机构与 17 项核心技术术语索引
+- 📚 **[人物与术语 (`verbatim.md` · `glossary.md`)](./glossary.md)** — 14 组关键人物/机构与 17 项核心技术术语索引
 
 ## 一句话看点
 

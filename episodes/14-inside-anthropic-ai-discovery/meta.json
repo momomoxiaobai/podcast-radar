@@ -1,0 +1,44 @@
+{
+  "id": "14-inside-anthropic-ai-discovery",
+  "number": "14",
+  "kind": "podcast",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "21 小时挖出全新基因家族，复现率从 5% 飙至 95%：Anthropic 官方播客揭秘 AI 科学发现与安全底线",
+  "originalTitle": "Inside Anthropic: What Could AI Help Us Discover? & Welcome to Anthropic",
+  "subtitle": "“教授—研究生”多智能体 21 小时锁定逆转录酶新基因家族，Fable / Mythos 将科研顿悟复现率推至 95%，而 Jack Clark 警示情境意识与诚实披露底线",
+  "show": "Inside Anthropic (Official Podcast)",
+  "speakers": [
+    "Alex Albert（主持 / Anthropic 训练团队）",
+    "Eric Kauderer-Abrams（Anthropic 生命科学团队负责人）",
+    "Matt Durrant（Anthropic 生命科学研究员）",
+    "Nick Perry（Anthropic 分子生物学家）",
+    "Peter Yoon（Anthropic 生命科学团队 / 基因组挖掘专家）",
+    "Emmanuel Ameisen（Anthropic 可解释性团队研究员）",
+    "Stuart Ritchie（《科学虚构》作者 / Anthropic 同事）",
+    "Jack Clark（Anthropic 联合创始人）",
+    "Dario Amodei（Anthropic CEO，音频摘录）"
+  ],
+  "date": "2026-12-11",
+  "durationOrReadTime": "44 分 50 秒",
+  "sourceUrl": "https://www.anthropic.com/podcast/what-could-ai-help-us-discover",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "AI for Science",
+    "Anthropic",
+    "多智能体",
+    "基因组挖掘",
+    "机械可解释性",
+    "情境意识",
+    "AI 安全",
+    "Claude Mythos"
+  ],
+  "stats": {
+    "digestChars": 3493,
+    "transcriptChars": 9065,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

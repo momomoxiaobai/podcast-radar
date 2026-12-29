@@ -2,7 +2,7 @@
 
 > **原视频**：[Andrej Karpathy: Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)（Y Combinator AI Startup School 主题演讲，2025-06-17，约 39 分钟）
 > **演讲嘉宾**：Andrej Karpathy（Eureka Labs 创始人、OpenAI 联合创始人、前 Tesla AI 总监）
-> **阅读说明**：这里是精华摘要，完整内容见 [[tab:transcript|精编文稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整内容见 [[tab:transcript|精编文稿]]，完整实录见 [[tab:verbatim|完整逐字稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 

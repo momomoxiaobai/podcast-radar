@@ -1,0 +1,37 @@
+{
+  "id": "23-you-kaichao-vllm-infra",
+  "number": "23",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "infra-systems",
+  "title": "系统决定 AI 上限：游凯超复盘 vLLM 开源之路、模型与 Infra 的 Co-design 及开源终局",
+  "originalTitle": "148. 对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”",
+  "subtitle": "拒 2,000 万美元年薪坚守 Inferact、后摩尔四层 Co-design 与“开源模型终将胜利”的第一性原理",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "游凯超（vLLM 核心维护者）",
+    "张小珺"
+  ],
+  "date": "2026-07-28",
+  "durationOrReadTime": "3 小时",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "vLLM",
+    "Inferact",
+    "AI Infra",
+    "Co-design",
+    "PagedAttention",
+    "MoE 推理",
+    "投机解码",
+    "开源生态"
+  ],
+  "stats": {
+    "digestChars": 3859,
+    "transcriptChars": 10842,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "12-boris-cherny-claude-code",
+  "number": "12",
+  "kind": "podcast",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "Claude 100% 自写 Claude Code 之后：Harness 工程、百倍研发闭环与全民软件时代",
+  "originalTitle": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+  "subtitle": "Lex Fridman #507 深度对话 Claude Code 负责人 Boris Cherny 与平台工程负责人 Katelyn Lesse：拆解“不再读代码”的百倍效能、删除 80% 提示词的苦涩教训、四层安全纵深与多 Agent 拓扑",
+  "show": "Lex Fridman Podcast",
+  "speakers": [
+    "Boris Cherny",
+    "Katelyn Lesse",
+    "Lex Fridman"
+  ],
+  "date": "2026-12-20",
+  "durationOrReadTime": "2 小时 33 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+  "youtubeId": "Ghu6Od2nCuA",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Claude Code",
+    "Harness 工程",
+    "苦涩的教训",
+    "多 Agent 拓扑",
+    "纵深防御",
+    "Rust 重写",
+    "全民软件"
+  ],
+  "stats": {
+    "digestChars": 4045,
+    "transcriptChars": 10460,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

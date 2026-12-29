@@ -1,0 +1,36 @@
+{
+  "id": "13-openai-research-acceleration",
+  "number": "13",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "AI 研发加速的锯齿前沿与人类监督考题：当智能体接管 5.7 个工作日，人类知情率仅 51%",
+  "originalTitle": "Research acceleration: The jagged frontier & Staying in the loop",
+  "subtitle": "OpenAI 2026 年末双报告实证：2% 研发算力撬动 2.83× 实验与 OECI 翻倍提速，但 16× 代理决策暴露严重监督盲区",
+  "show": "OpenAI Research",
+  "speakers": [
+    "OpenAI Research Team"
+  ],
+  "date": "2026-12-18",
+  "durationOrReadTime": "约 25 分钟阅读",
+  "sourceUrl": "https://openai.com/index/research-acceleration-jagged-frontier/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "递归自我改进 RSI",
+    "锯齿前沿",
+    "人类监督",
+    "编码智能体",
+    "GPT-6.2 Astra",
+    "OECI",
+    "安全案",
+    "AI4S"
+  ],
+  "stats": {
+    "digestChars": 3550,
+    "transcriptChars": 8288,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

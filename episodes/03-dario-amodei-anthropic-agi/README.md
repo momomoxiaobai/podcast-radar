@@ -4,7 +4,7 @@
 
 ![Dario Amodei Lex Fridman Podcast #452 封面](assets/cover.jpg)
 
-**阅读导航**：[精华摘要 (`digest.md`)](./digest.md) · [六章精编文稿 (`transcript.md`)](./transcript.md) · [人物与术语 (`glossary.md`)](./glossary.md)
+**阅读导航**：[精华摘要 (`digest.md`)](./digest.md) · [六章精编文稿 (`transcript.md`)](./transcript.md) · [人物与术语 (`verbatim.md` · `glossary.md`)](./glossary.md)
 
 ---
 

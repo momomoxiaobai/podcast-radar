@@ -2,7 +2,7 @@
 
 > **原视频**：[《张小珺 Jùn｜商业访谈录》第 113 期](https://www.youtube.com/watch?v=ouG6jrkECrc)（[B 站完整版](https://www.bilibili.com/video/BV1hFe1zSEXp/) · 2025-08-27 · 100 分钟，录制于 2025 年 7 月）
 > **嘉宾**：杨植麟（月之暗面 Moonshot AI 创始人兼 CEO）｜**主持**：张小珺
-> **阅读说明**：这里是精华摘要，完整内容见 [[tab:transcript|精编文稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整内容见 [[tab:transcript|精编文稿]]，完整实录见 [[tab:verbatim|完整逐字稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![对话杨植麟访谈封面](assets/opening.jpg)

@@ -1,0 +1,34 @@
+{
+  "id": "29-zhipu-glm-5-agentic",
+  "number": "29",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "GLM-5：从“氛围编程”迈向智能体工程，744B 稀疏底座与异步 RL 如何重绘开源边界",
+  "originalTitle": "GLM-5: from Vibe Coding to Agentic Engineering",
+  "subtitle": "744B-A40B MoE + 20B 低成本无损 DSA 续训、slime 全异步智能体 RL、首个开源 Intelligence Index 50 分与七大国产芯片单机降本 50%",
+  "show": "智谱 AI（Zhipu AI · GLM-5 Technical Report）",
+  "speakers": [
+    "Zhipu AI / GLM-5 Team（唐杰等）"
+  ],
+  "date": "2026-02-17",
+  "durationOrReadTime": "约 22 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2602.15763",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.png",
+  "tags": [
+    "GLM-5",
+    "Agentic Engineering",
+    "DeepSeek Sparse Attention",
+    "Asynchronous RL",
+    "slime",
+    "Chinese Chips"
+  ],
+  "stats": {
+    "digestChars": 3819,
+    "transcriptChars": 8438,
+    "svgCount": 3,
+    "figureCount": 9
+  }
+}

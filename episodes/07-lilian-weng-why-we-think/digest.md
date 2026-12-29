@@ -2,7 +2,7 @@
 
 > **原文**：[Why We Think](https://lilianweng.github.io/posts/2025-05-01-thinking/) · Lil'Log（2025-05-01 · 原文约 40 分钟阅读）
 > **作者**：Lilian Weng（翁丽莲，Thinking Machines Lab 联合创始人、前 OpenAI 安全系统副总裁；John Schulman 参与直接审校与修改）
-> **阅读说明**：这里是精华摘要，完整技术综述见 [[tab:transcript|精编全文]]，关键人物与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整技术综述见 [[tab:transcript|精编全文]]，关键完整实录见 [[tab:verbatim|原文全文]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Lilian Weng 手绘并行采样与串行修正示意图](assets/parallel-vs-sequential.png)

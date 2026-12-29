@@ -1,0 +1,37 @@
+{
+  "id": "28-xie-saining-world-models-ami",
+  "number": "28",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "逃出硅谷催眠：谢赛宁七小时长谈世界模型、AMI Labs 与两次拒绝 Ilya",
+  "originalTitle": "133. 对谢赛宁的7小时马拉松访谈：世界模型、逃出硅谷、AMI Labs、两次拒绝Ilya、杨立昆、李飞飞和42",
+  "subtitle": "从“LLM 永不会死但终将凋零”到 JEPA 预测大脑、30 亿欧元投前“反向 OpenAI”与十二年表征树根",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "谢赛宁（NYU 纽约大学助理教授、上海交大 ACM 班、AMI Labs 联合创始人兼 CSO）",
+    "张小珺"
+  ],
+  "date": "2026-03-16",
+  "durationOrReadTime": "6 小时 45 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "世界模型",
+    "AMI Labs",
+    "JEPA",
+    "表征学习",
+    "杨立昆",
+    "DiT",
+    "何恺明",
+    "空间智能"
+  ],
+  "stats": {
+    "digestChars": 4175,
+    "transcriptChars": 10060,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

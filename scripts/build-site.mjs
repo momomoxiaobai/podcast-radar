@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Zero-dependency static builder for Podcast Radar (Open Artifacts 3-Tab GitHub Pages Reader).
-// Compiles episodes/<slug>/{meta.json, digest.md, transcript.md, glossary.md, assets/*} -> dist/
+// Zero-dependency static builder for Podcast Radar (Open Artifacts 4-Tab GitHub Pages Reader).
+// Compiles episodes/<slug>/{meta.json, digest.md, transcript.md, verbatim.md, glossary.md, assets/*} -> dist/
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -72,7 +72,7 @@ function renderInline(raw, ctx) {
 
   // Open Artifacts cross-tab mention pills: [[tab:transcript|精编文稿]]
   s = s.replace(/\[\[tab:([a-z]+)\|([^\]]+)\]\]/g, (_, tabId, label) => {
-    const icon = tabId === 'digest' ? '✨' : tabId === 'glossary' ? '📋' : '📄';
+    const icon = tabId === 'digest' ? '✨' : tabId === 'glossary' ? '📋' : tabId === 'verbatim' ? '📜' : '📄';
     return `<button type="button" class="tab-mention" data-tab="${tabId}">${icon} ${label}</button>`;
   });
 
@@ -413,6 +413,9 @@ function main() {
     const digestMd = fs.readFileSync(path.join(epDir, 'digest.md'), 'utf8');
     const transcriptMd = fs.readFileSync(path.join(epDir, 'transcript.md'), 'utf8');
     const glossaryMd = fs.readFileSync(path.join(epDir, 'glossary.md'), 'utf8');
+    const verbatimPath = path.join(epDir, 'verbatim.md');
+    const hasVerbatim = fs.existsSync(verbatimPath);
+    const verbatimMd = hasVerbatim ? fs.readFileSync(verbatimPath, 'utf8') : '';
 
     // Compute accurate char & asset counts
     const assetsDir = path.join(epDir, 'assets');
@@ -422,6 +425,8 @@ function main() {
       digestChars: countContentChars(digestMd),
       transcriptChars: countContentChars(transcriptMd),
       glossaryChars: countContentChars(glossaryMd),
+      verbatimChars: hasVerbatim ? countContentChars(verbatimMd) : 0,
+      hasVerbatim,
       svgCount: svgCount || assetFiles.filter((f) => f.endsWith('.svg')).length,
       figureCount: assetFiles.filter((f) => /\.(svg|png|jpe?g|webp)$/i.test(f)).length,
     };
@@ -434,6 +439,7 @@ function main() {
     const digest = parseMarkdown(digestMd, folder, 'digest', assetErrors);
     const transcript = parseMarkdown(transcriptMd, folder, 'transcript', assetErrors);
     const glossary = parseMarkdown(glossaryMd, folder, 'glossary', assetErrors);
+    const verbatim = hasVerbatim ? parseMarkdown(verbatimMd, folder, 'verbatim', assetErrors) : null;
 
     // Validate internal #anchor links inside each tab
     for (const [tabName, tabObj] of [['digest', digest], ['transcript', transcript], ['glossary', glossary]]) {
@@ -448,17 +454,30 @@ function main() {
     // Copy episode assets into dist/episodes/<folder>/assets
     copyDirRecursive(assetsDir, path.join(DIST_DIR, 'episodes', folder, 'assets'));
 
-    // Write episode JSON payload
+    // Write episode JSON payload (lightweight) + separate lazy-loaded verbatim payload
     fs.writeFileSync(
       path.join(DIST_DIR, 'data', `${folder}.json`),
-      JSON.stringify({ meta, tabs: { digest, transcript, glossary } })
+      JSON.stringify({
+        meta,
+        verbatimOutline: verbatim ? verbatim.outline : [],
+        tabs: { digest, transcript, glossary },
+      })
     );
+    if (verbatim) {
+      fs.writeFileSync(
+        path.join(DIST_DIR, 'data', `${folder}-verbatim.json`),
+        JSON.stringify(verbatim)
+      );
+    }
 
     index.push(meta);
     console.log(
-      `[BUILD] #${meta.number} ${folder.padEnd(36)} | digest=${meta.stats.digestChars} | full=${meta.stats.transcriptChars} | svgs=${meta.stats.svgCount}`
+      `[BUILD] #${meta.number} ${meta.date} ${folder.padEnd(36)} | d=${meta.stats.digestChars} | f=${meta.stats.transcriptChars} | v=${meta.stats.verbatimChars}`
     );
   }
+
+  // Sort library index strictly reverse-chronological by publish date (newest 2026-12 first!)
+  index.sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.number || '').localeCompare(a.number || ''));
 
   // Write index.html, styles.css, app.js, .nojekyll
   const tpl = fs.readFileSync(path.join(WEB_DIR, 'template.html'), 'utf8');

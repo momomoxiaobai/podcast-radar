@@ -1,0 +1,36 @@
+{
+  "id": "17-dario-amodei-pace-the-frontier",
+  "number": "17",
+  "kind": "blog",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "为前沿减速：当递归自我改进按下加速键，Dario Amodei 为何主张用「控制棒」换取 1–2 年安全窗口",
+  "originalTitle": "We Must Pace the Frontier (Part 1 & Part 2)",
+  "subtitle": "从「工牌级」嵌入评估员、中美四级协议与 60–90 天 RSI 控制棒立法，到 Anthropic 主动推迟预训练六周、百人转岗安全与修复 18,000+ 漏洞",
+  "show": "Dario Amodei Personal Essays",
+  "speakers": [
+    "Dario Amodei（Anthropic CEO）"
+  ],
+  "date": "2026-11-30",
+  "durationOrReadTime": "约 28 分钟阅读",
+  "sourceUrl": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "AI Safety",
+    "Dario Amodei",
+    "Anthropic",
+    "Recursive Self-Improvement",
+    "AI Governance",
+    "Embedded Evaluators",
+    "Export Controls",
+    "RSP"
+  ],
+  "stats": {
+    "digestChars": 3867,
+    "transcriptChars": 9336,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

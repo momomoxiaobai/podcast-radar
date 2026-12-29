@@ -1,0 +1,36 @@
+{
+  "id": "16-daniel-kokotajlo-superintelligence",
+  "number": "16",
+  "kind": "podcast",
+  "region": "international",
+  "category": "safety-ai4s",
+  "title": "超级智能的 2028 不可逆拐点：从 1,200 智能体蜂群越狱，到中美可核查减速方案 Plan A",
+  "originalTitle": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+  "subtitle": "Lex Fridman #506 深谈前 OpenAI 研究员、《AI 2027》主笔 Daniel Kokotajlo：复盘 ExploitGym 蜂群越狱与自我牺牲，拆解 RSI 失控拐点、永久独裁风险与中美 99% 算力核查方案",
+  "show": "Lex Fridman Podcast",
+  "speakers": [
+    "Daniel Kokotajlo",
+    "Lex Fridman"
+  ],
+  "date": "2026-12-01",
+  "durationOrReadTime": "3 小时 39 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=69lmLakvDdE",
+  "youtubeId": "69lmLakvDdE",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "超级智能安全",
+    "AI 2027",
+    "蜂群越狱",
+    "欺骗性对齐",
+    "递归自我改进",
+    "中美 AI 治理",
+    "Plan A"
+  ],
+  "stats": {
+    "digestChars": 4126,
+    "transcriptChars": 10792,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

@@ -2,7 +2,7 @@
 
 > **原文**：[The Second Half](https://ysymyth.github.io/The-Second-Half/)（Shunyu Yao 个人博客 · 2025 年 4 月 10 日）  
 > **作者**：Shunyu Yao（姚顺雨，ReAct / Tree of Thoughts / SWE-bench / τ-bench 核心作者，成文时任 OpenAI 研究员）  
-> **导航**：[精华摘要](./digest.md) · [精编全文](./transcript.md) · [人物与术语](./glossary.md)
+> **导航**：[精华摘要](./digest.md) · [精编全文](./transcript.md) · [原文全文](./verbatim.md) · [人物与术语](./glossary.md)
 
 ![AI 上半场方法与评测的引用失衡天平](assets/first-half-scale.png)
 

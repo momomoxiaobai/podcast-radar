@@ -2,7 +2,7 @@
 
 > **原视频**：[State of AI in 2026: LLMs, Coding, Scaling Laws, China, Agents, GPUs, AGI | Lex Fridman Podcast #490](https://www.youtube.com/watch?v=EV7WhVT270Q)（2026 年 1 月 31 日，全长 4 小时 25 分钟；[官方逐字稿](https://lexfridman.com/ai-sota-2026-transcript/)）
 > **嘉宾**：Nathan Lambert（Allen Institute for AI 后训练负责人、Interconnects 作者）、Sebastian Raschka（《从零构建大语言模型》与《从零构建推理模型》作者、Ahead of AI 作者）｜**主持**：Lex Fridman
-> **阅读说明**：这里是精华摘要，完整 6 章对话实录与逐段时间戳见 [[tab:transcript|精编文稿]]，关键人物与术语见 [[tab:glossary|人物与术语]]。
+> **阅读说明**：这里是精华摘要，完整 6 章对话实录与逐段时间戳见 [[tab:transcript|精编文稿]]，关键完整实录见 [[tab:verbatim|完整逐字稿]]，人物与术语见 [[tab:glossary|人物与术语]]。
 
 <figure>
 ![Lex Fridman Podcast #490 封面：Nathan Lambert 与 Sebastian Raschka 探讨 2026 年 AI 前沿格局](assets/cover.jpg)

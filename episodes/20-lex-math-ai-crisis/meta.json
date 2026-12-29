@@ -1,0 +1,38 @@
+{
+  "id": "20-lex-math-ai-crisis",
+  "number": "20",
+  "kind": "podcast",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "AI 数学“危机时刻”：七百项定理连夜告破后，数学家还剩下什么？",
+  "originalTitle": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
+  "subtitle": "Lex Fridman #503 紧急圆桌对谈 Steven Brunton、Alex Kontorovich 与 Ankur Moitra：复盘 1,300 万行 Lean 费马大定理、准黎曼猜想、Navier-Stokes 爆破与唯一博弈猜想，重思数学认识论与 AI 安全防火墙",
+  "show": "Lex Fridman Podcast #503",
+  "speakers": [
+    "Steven Brunton",
+    "Alex Kontorovich",
+    "Ankur Moitra",
+    "Lex Fridman"
+  ],
+  "date": "2026-10-26",
+  "durationOrReadTime": "3 小时 34 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=ZAzWPE9CItg",
+  "youtubeId": "ZAzWPE9CItg",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "AI 与数学",
+    "Lean 与 Mathlib",
+    "黎曼猜想",
+    "Navier-Stokes",
+    "复杂度理论",
+    "自动形式化",
+    "潜意识学习"
+  ],
+  "stats": {
+    "digestChars": 3558,
+    "transcriptChars": 8904,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

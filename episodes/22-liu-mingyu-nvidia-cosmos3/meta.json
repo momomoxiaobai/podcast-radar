@@ -1,0 +1,37 @@
+{
+  "id": "22-liu-mingyu-nvidia-cosmos3",
+  "number": "22",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "为机器人造一座“黑客帝国”：英伟达刘洺堉谈 Cosmos 3、开源世界模型与“造市场”哲学",
+  "originalTitle": "150. 对英伟达研究副总裁刘洺堉的4小时访谈：功夫、Cosmos 3、开源世界模型、黄仁勋、你不需要击败所有对手",
+  "subtitle": "四合一 MoT 双塔物理基座、“黑客帝国”泛化三支柱与英伟达 Zero-Billion 开源造市场战略",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "刘洺堉（NVIDIA 研究副总裁）",
+    "张小珺"
+  ],
+  "date": "2026-08-12",
+  "durationOrReadTime": "3 小时 36 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Cosmos 3",
+    "世界模型",
+    "Physical AI",
+    "开源生态",
+    "MoT 双塔",
+    "Sim-to-Real",
+    "黄仁勋",
+    "NVIDIA"
+  ],
+  "stats": {
+    "digestChars": 3957,
+    "transcriptChars": 9144,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}
