@@ -1,0 +1,37 @@
+{
+  "id": "78-he-xiaopeng-iron-humanoid",
+  "number": "78",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "告别“AI 缝合怪”：掀翻几十亿旧架构，何小鹏深谈物理 AI、两成胜率的 Iron 与新旗舰 GX",
+  "originalTitle": "143. 对何小鹏的第二次访谈：更大赌注、人形机器人Iron诞生、那场意外、技术剧变下CEO、GX和缝合怪",
+  "subtitle": "停掉小几十亿一代 VLA 豪赌物理 AI 基座、年耗 10 亿+数据刚性成本、300 缩编 60 人重构 Iron“造人”路线、现场剪腿自证与三系贯通旗舰 GX",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "何小鹏",
+    "张小珺"
+  ],
+  "date": "2026-05-28",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "88 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6a170f747460cabdeb56dabb",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "何小鹏",
+    "物理 AI",
+    "人形机器人 Iron",
+    "VLA 2.0",
+    "具身智能",
+    "小鹏 GX",
+    "自动驾驶"
+  ],
+  "stats": {
+    "digestChars": 3809,
+    "transcriptChars": 10474,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

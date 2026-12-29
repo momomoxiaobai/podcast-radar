@@ -1,0 +1,37 @@
+{
+  "id": "76-shen-yujun-ant-robot-fm",
+  "number": "76",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "具身原生的豪赌：蚂蚁灵波沈宇军拆解机器人基础模型重写、6 万小时预训练与百万小时数据关口",
+  "originalTitle": "147. 和蚂蚁灵波沈宇军聊：机器人原生基础模型、大脑和本体的关系、预训练与数据scale up、老师汤晓鸥",
+  "subtitle": "从放弃数字模型魔改、全参数从头训出 6 个物理原生模型，到 20 条数据人机打球、大脑本体交替上升律与中国数据红利",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "沈宇军（蚂蚁灵波科技首席科学家）",
+    "张小珺"
+  ],
+  "date": "2026-07-20",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "113 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6a5f79b3a3fec224d5a128cd",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "蚂蚁灵波",
+    "沈宇军",
+    "具身原生",
+    "世界动作模型",
+    "单向因果 MoE",
+    "真机数据 Scale Up",
+    "大脑与本体"
+  ],
+  "stats": {
+    "digestChars": 3664,
+    "transcriptChars": 10216,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

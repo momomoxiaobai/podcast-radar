@@ -1,0 +1,38 @@
+{
+  "id": "62-anthropic-demystifying-agent-evals",
+  "number": "62",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "别再凭感觉“盲飞”上线：Anthropic AI 智能体评估（Evals）全栈实战指南",
+  "originalTitle": "Demystifying evals for AI agents",
+  "subtitle": "从单轮校验跃迁到多轮环境终态验收：拆解八大组件、三类评分器与四类智能体配方、pass@k/pass^k 分叉、九步路线图与瑞士奶酪六层防线",
+  "show": "Anthropic Engineering",
+  "speakers": [
+    "Mikaela Grace",
+    "Jeremy Hadfield",
+    "Rodrigo Olivares",
+    "Jiri De Jonghe"
+  ],
+  "date": "2026-01-09",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 18 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-2.webp",
+  "tags": [
+    "Agent Evals",
+    "评估框架",
+    "pass@k / pass^k",
+    "LLM-as-Judge",
+    "Claude Code",
+    "瑞士奶酪模型"
+  ],
+  "stats": {
+    "digestChars": 3156,
+    "transcriptChars": 8668,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "73-deepseek-v3-hardware-insights",
+  "number": "73",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "infra-systems",
+  "title": "2,048 张 H800 训出前沿基座：DeepSeek-V3 软硬件协同账本与下一代 AI 芯片路线图",
+  "originalTitle": "Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures",
+  "subtitle": "DeepSeek-AI ISCA ’25 论文深度拆解：从 MLA、FP8 FP22 截断与 4:1 节点限流，到 8 平面 Fat-Tree 降本 41% 与未来芯片六大蓝图",
+  "show": "DeepSeek-AI · ISCA ’25",
+  "speakers": [
+    "DeepSeek-AI",
+    "Yuqing Wang",
+    "Liyue Zhang",
+    "Wenfeng Liang"
+  ],
+  "date": "2025-05-14",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 25 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2505.09343",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-V3",
+    "软硬件协同",
+    "FP8混合精度",
+    "MLA与MoE",
+    "Multi-Plane网络",
+    "Scale-Up互联",
+    "AI芯片架构"
+  ],
+  "stats": {
+    "digestChars": 4003,
+    "transcriptChars": 10118,
+    "svgCount": 4,
+    "figureCount": 6
+  }
+}

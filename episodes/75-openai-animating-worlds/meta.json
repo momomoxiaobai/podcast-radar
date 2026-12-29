@@ -1,0 +1,36 @@
+{
+  "id": "75-openai-animating-worlds",
+  "number": "75",
+  "kind": "blog",
+  "region": "international",
+  "category": "world-models",
+  "title": "OpenAI GPT-Ada：当 AI 用代码与 3D 引擎「编写」可编辑动画世界",
+  "originalTitle": "Animating worlds",
+  "subtitle": "OpenAI Voyager 首秀 GPT-Ada：42 支网格/渲染对照研究、5 组 Python/C++ 跨尺度物理仿真、11 轮对话精修与 72 轨物理同步声效",
+  "show": "OpenAI Official Research Preview",
+  "speakers": [
+    "OpenAI"
+  ],
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 14 分钟阅读",
+  "sourceUrl": "https://openai.com/index/animating-worlds/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "OpenAI Voyager",
+    "GPT-Ada",
+    "3D 动画",
+    "物理仿真",
+    "代码驱动生成",
+    "世界模型",
+    "物理声效"
+  ],
+  "stats": {
+    "digestChars": 3603,
+    "transcriptChars": 7860,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

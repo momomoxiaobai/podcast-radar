@@ -1,0 +1,41 @@
+{
+  "id": "65-anthropic-multi-agent-research",
+  "number": "65",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "多智能体凭什么胜单兵 90.2%：Anthropic Research 架构、提示词与生产工程实战",
+  "originalTitle": "How we built our multi-agent research system",
+  "subtitle": "揭秘 Token 消耗独自解释 BrowseComp 80% 方差的底层规律，全景复盘编排器—执行器架构、八条一线提示词心法、20 题快启评测与彩虹部署、防“传话游戏”落盘工程实战",
+  "show": "Anthropic Engineering",
+  "speakers": [
+    "Jeremy Hadfield",
+    "Barry Zhang",
+    "Kenneth",
+    "Florian Scholz",
+    "Jeremy Fox",
+    "Daniel Ford"
+  ],
+  "date": "2025-06-13",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 16 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.webp",
+  "tags": [
+    "Multi-Agent",
+    "Claude Research",
+    "Orchestrator-Worker",
+    "Prompt Engineering",
+    "LLM-as-Judge",
+    "MCP",
+    "Production Reliability"
+  ],
+  "stats": {
+    "digestChars": 3253,
+    "transcriptChars": 7743,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

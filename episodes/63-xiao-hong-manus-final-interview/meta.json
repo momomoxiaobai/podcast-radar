@@ -1,0 +1,37 @@
+{
+  "id": "63-xiao-hong-manus-final-interview",
+  "number": "63",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "agents-harness",
+  "title": "心与手的奇幻漂流：季逸超复盘 Manus 破 1 亿 ARR、纯血派 Agent 与全球牌桌",
+  "originalTitle": "128. Manus决定出售前最后的访谈：啊，这奇幻的2025年漂流啊…",
+  "subtitle": "从砍掉 AI 浏览器、借 Monica 盈利画布立项云端沙盒，到突破 1 亿美金 ARR 后回应 3 月风暴、捍卫纯血派 Agent 与反塑模型巨头",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "季逸超（Peak）",
+    "张小珺"
+  ],
+  "date": "2026-01-30",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "211 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/695331cb2db086f897b50ea9",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Manus",
+    "通用 Agent",
+    "Context Engineering",
+    "Firecracker 沙盒",
+    "季逸超",
+    "肖弘",
+    "The Bitter Lesson"
+  ],
+  "stats": {
+    "digestChars": 3944,
+    "transcriptChars": 9958,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

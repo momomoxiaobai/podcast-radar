@@ -1,0 +1,35 @@
+{
+  "id": "71-sam-altman-abundant-intelligence",
+  "number": "71",
+  "kind": "blog",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "Sam Altman《丰裕智能》×《三大观察》：建造「每周 1 吉瓦」算力工厂，用 AI 经济学三定律终结「治癌还是教育」的选择题",
+  "originalTitle": "Abundant Intelligence & Three Observations",
+  "subtitle": "从对数缩放、每年 10 倍成本坍塌与超指数价值，到打破 10 GW 算力两难的四层全栈基建工厂、百万虚拟同事与 2035 智力平权",
+  "show": "Sam Altman Personal Blog",
+  "speakers": [
+    "Sam Altman"
+  ],
+  "date": "2025-09-23",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "双篇合读约 12 分钟",
+  "sourceUrl": "https://blog.samaltman.com/abundant-intelligence",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Abundant Intelligence",
+    "AI 经济学三定律",
+    "1 GW/周算力工厂",
+    "算力基础设施",
+    "AI 智能体",
+    "算力预算"
+  ],
+  "stats": {
+    "digestChars": 3292,
+    "transcriptChars": 8306,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

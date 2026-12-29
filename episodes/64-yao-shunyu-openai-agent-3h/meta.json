@@ -1,0 +1,38 @@
+{
+  "id": "64-yao-shunyu-openai-agent-3h",
+  "number": "64",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "agents-harness",
+  "title": "AI 下半场的真正壁垒：OpenAI 姚顺雨复盘 6 年语言 Agent、效用悖论与多元交互生态",
+  "originalTitle": "115. 对OpenAI姚顺雨3小时访谈：6年Agent研究、人与系统、吞噬的边界、既单极又多元的世界",
+  "subtitle": "为什么通用 RL 配方把方法推向奇点后，胜负手转向定义问题、pass^k 可靠性评测、冯·诺依曼记忆层级与非类人新交互",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "姚顺雨（Shunyu Yao）",
+    "张小珺",
+    "广密"
+  ],
+  "date": "2025-09-11",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "152 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/68c29ca12c82c9dccadba127",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "语言智能体",
+    "The Second Half",
+    "ReAct",
+    "pass^k",
+    "长期记忆",
+    "交互创新",
+    "OpenAI"
+  ],
+  "stats": {
+    "digestChars": 4159,
+    "transcriptChars": 9669,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

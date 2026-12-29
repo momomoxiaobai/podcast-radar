@@ -1,0 +1,40 @@
+{
+  "id": "66-lex-cursor-team-ai-coding",
+  "number": "66",
+  "kind": "podcast",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "Cursor 四位创始人的编程宣言：消灭零熵按键，把人类留在驾驶座上",
+  "originalTitle": "Cursor Team: Future of Programming with AI | Lex Fridman Podcast #447",
+  "subtitle": "Lex Fridman #447 深度对谈 Michael Truell、Sualeh Asif、Arvid Lunnemark 与 Aman Sanger：从分叉 VS Code、推测编辑与专职 Apply 模型，到 Merkle 树零源码索引、合成数据三分法与混合工程天才",
+  "show": "Lex Fridman Podcast #447",
+  "speakers": [
+    "Michael Truell",
+    "Sualeh Asif",
+    "Arvid Lunnemark",
+    "Aman Sanger",
+    "Lex Fridman"
+  ],
+  "date": "2024-10-06",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 28 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=oFfVt3S51T4",
+  "youtubeId": "oFfVt3S51T4",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Cursor",
+    "AI 编程",
+    "推测编辑",
+    "Priompt",
+    "影子工作区",
+    "合成数据",
+    "人机协同"
+  ],
+  "stats": {
+    "digestChars": 3682,
+    "transcriptChars": 8778,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

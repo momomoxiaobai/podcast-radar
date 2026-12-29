@@ -1,0 +1,38 @@
+{
+  "id": "74-lex-dylan-patel-deepseek-chips",
+  "number": "74",
+  "kind": "podcast",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "DeepSeek 震撼弹背后的算力真相：芯片三轴、2.2 GW 超级集群与中美 AI 终局",
+  "originalTitle": "DeepSeek, China, OpenAI, NVIDIA, xAI, TSMC, Stargate, and AI Megaclusters",
+  "subtitle": "Lex Fridman #459 五小时硬核对谈 Dylan Patel 与 Nathan Lambert：拆穿 500 万训练神话、H20 推理反讽、台积电三孤岛与 Stargate 真实账本",
+  "show": "Lex Fridman Podcast #459",
+  "speakers": [
+    "Dylan Patel",
+    "Nathan Lambert",
+    "Lex Fridman"
+  ],
+  "date": "2025-02-03",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "5 小时 6 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=_1f-o0nqpEI",
+  "youtubeId": "_1f-o0nqpEI",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "DeepSeek",
+    "AI 算力芯片",
+    "出口管制",
+    "超级集群",
+    "台积电",
+    "推理经济学",
+    "Stargate"
+  ],
+  "stats": {
+    "digestChars": 3366,
+    "transcriptChars": 10066,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

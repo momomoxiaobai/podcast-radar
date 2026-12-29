@@ -1,0 +1,37 @@
+{
+  "id": "69-yang-meng-anker-edge-ai",
+  "number": "69",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "infra-systems",
+  "title": "端侧存算一体与“第三类公司”：阳萌四小时深聊消费电子死与生、10 万亿 Token 与七系跃迁",
+  "originalTitle": "144. 对阳萌的4小时访谈：消费电子死与生、第三类公司、端侧模型、产品方法、游戏模式",
+  "subtitle": "从 Google 工程师到 600 亿市值掌舵人：拆解破局冯·诺伊曼架构的 4M 存算芯片、浅海多品类联邦制、预编排 AI 中台与 7:3 创造者契约",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "阳萌（Steven，安克创新创始人兼 CEO）",
+    "张小珺"
+  ],
+  "date": "2026-06-08",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 38 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6a2543dcb30e1571aea20d0b",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "存算一体芯片",
+    "端侧模型",
+    "第三类公司",
+    "浅海战略",
+    "消费电子",
+    "具身智能",
+    "AI中台"
+  ],
+  "stats": {
+    "digestChars": 3644,
+    "transcriptChars": 10716,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

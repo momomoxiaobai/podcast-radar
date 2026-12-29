@@ -1,0 +1,37 @@
+{
+  "id": "56-lex-dhh-2-agentic-engineering",
+  "number": "56",
+  "kind": "podcast",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "从手雕代码到“英语编程”：DHH 的 16 线程超驱实战、模型实测与可塑操作系统宣言",
+  "originalTitle": "DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux | Lex Fridman Podcast #501",
+  "subtitle": "Lex Fridman #501 深度对谈 Rails 与 Omarchy 创始人 DHH：拆解 11.24 分水岭、TTE 迁 Rust 六模型实测、16 线程多机超驱、45 秒装机狂热与 Linux 桌面逆袭",
+  "show": "Lex Fridman Podcast #501",
+  "speakers": [
+    "David Heinemeier Hansson (DHH)",
+    "Lex Fridman"
+  ],
+  "date": "2026-08-26",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "5 小时 15 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=NYFGCESmikA",
+  "youtubeId": "NYFGCESmikA",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "DHH",
+    "Agentic Engineering",
+    "Omarchy Linux",
+    "Claude Code",
+    "跨模型审查",
+    "Vibe Coding",
+    "可塑操作系统"
+  ],
+  "stats": {
+    "digestChars": 3432,
+    "transcriptChars": 10039,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

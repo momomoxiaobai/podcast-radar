@@ -1,0 +1,37 @@
+{
+  "id": "80-tan-jie-deepmind-robotics",
+  "number": "80",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "光靠真实数据解决不了机器人：DeepMind 谭捷深谈 Gemini Robotics 1.5、跨本体与世界模型",
+  "originalTitle": "121. 对DeepMind谭捷的访谈：机器人、跨本体、世界模型、Gemini Robotics 1.5和Google",
+  "subtitle": "从 2018 年 Sim-to-Real 步态革命到 Gemini Robotics 1.5 的快慢思考与 Motion Transfer，全面拆解四层数据金字塔、世界模型 VLVA 与硅谷集团军作战",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "谭捷（Google DeepMind 机器人团队高级研究科学家、技术负责人）",
+    "张小珺"
+  ],
+  "date": "2025-11-28",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 06 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/121.%20%E5%AF%B9DeepMind%E8%B0%AD%E6%8D%B7%E7%9A%84%E8%AE%BF%E8%B0%88%EF%BC%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%E3%80%81%E8%B7%A8%E6%9C%AC%E4%BD%93%E3%80%81%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E3%80%81Gemini%20Robotics%201.5%E5%92%8CGoogle",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Gemini Robotics 1.5",
+    "世界模型",
+    "跨本体迁移",
+    "合成数据",
+    "VLA",
+    "Sim-to-Real",
+    "Google DeepMind"
+  ],
+  "stats": {
+    "digestChars": 3608,
+    "transcriptChars": 8805,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

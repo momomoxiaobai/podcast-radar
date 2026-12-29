@@ -1,0 +1,36 @@
+{
+  "id": "67-thinking-machines-open-weights",
+  "number": "67",
+  "kind": "blog",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "通往安全开源权重之路：模型源头解耦、Tinker 微调缓冲与分阶段生态防御",
+  "originalTitle": "A Safe Path to Open Weights",
+  "subtitle": "Thinking Machines Lab 开源安全路线图：以 Inkling 三轨红队与破防微调为蓝本，提出预训练数据过滤解耦与 Tinker 托管微调中间层，以证据迭代推进负责任开放",
+  "show": "Thinking Machines Lab",
+  "speakers": [
+    "Thinking Machines Lab"
+  ],
+  "date": "2026-07-31",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 15 分钟阅读",
+  "sourceUrl": "https://thinkingmachines.ai/blog/a-safe-path-to-open-weights/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "开源权重安全",
+    "Inkling",
+    "Tinker 微调 API",
+    "预训练数据过滤",
+    "分阶段发布",
+    "对抗性微调",
+    "Thinking Machines Lab"
+  ],
+  "stats": {
+    "digestChars": 3527,
+    "transcriptChars": 9517,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

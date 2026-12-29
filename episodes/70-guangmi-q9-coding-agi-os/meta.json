@@ -1,0 +1,37 @@
+{
+  "id": "70-guangmi-q9-coding-agi-os",
+  "number": "70",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "infra-systems",
+  "title": "语言即世界，代码即方案：广密深聊 Coding 成 AGI 第二幕、硅谷御三家真相与模型 OS 终局",
+  "originalTitle": "136. 全球大模型季报第9集：和广密聊，Coding是AGI第二幕、硅谷御三家真相、模型正成为新一代OS",
+  "subtitle": "从 Opus 4.5/4.6 奇点推背感、AI 写掉 99% 代码，到 2026 年冲刺千亿 ARR、Harness 工程、硅谷五强战略博弈与 10 万亿模型基金下注",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "李广密（广密，拾象创始人）",
+    "张小珺"
+  ],
+  "date": "2026-04-14",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "1 小时 22 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/69de68cfb977fb2c47f1ee14",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Coding Agent",
+    "硅谷御三家",
+    "模型 OS",
+    "Harness Engineering",
+    "Anthropic",
+    "OpenAI",
+    "AI 投资"
+  ],
+  "stats": {
+    "digestChars": 3917,
+    "transcriptChars": 10132,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

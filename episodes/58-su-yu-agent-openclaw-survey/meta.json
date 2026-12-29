@@ -1,0 +1,37 @@
+{
+  "id": "58-su-yu-agent-openclaw-survey",
+  "number": "58",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "agents-harness",
+  "title": "Agent 的综述：OpenClaw 引爆“ChatGPT 时刻”后，为何持续学习与广义世界模型才是终极战场",
+  "originalTitle": "139. 【Agent的综述】和苏煜聊Agent技术史、OpenClaw Moment、边界的消弭和社会的辐射",
+  "subtitle": "俄亥俄州立大学教授、Neocognition 创始人苏煜 2.2 小时系统拆解 Agent 六十年三代演化、OpenClaw 交互拐点、Coding 打破边界、GUI 存续与受人脑新皮层启发的持续学习",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "苏煜（俄亥俄州立大学计算机系教授、Neocognition 创始人）",
+    "张小珺"
+  ],
+  "date": "2026-05-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 18 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/139.%20%E3%80%90Agent%E7%9A%84%E7%BB%BC%E8%BF%B0%E3%80%91%E5%92%8C%E8%8B%8F%E7%85%9C%E8%81%8AAgent%E6%8A%80%E6%9C%AF%E5%8F%B2%E3%80%81OpenClaw%20Moment%E3%80%81%E8%BE%B9%E7%95%8C%E7%9A%84%E6%B6%88%E5%BC%AD%E5%92%8C%E7%A4%BE%E4%BC%9A%E7%9A%84%E8%BE%90%E5%B0%84",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Language Agent",
+    "OpenClaw",
+    "持续学习",
+    "广义世界模型",
+    "Computer Use",
+    "Neocognition",
+    "Coding 边界消弭"
+  ],
+  "stats": {
+    "digestChars": 3543,
+    "transcriptChars": 9986,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

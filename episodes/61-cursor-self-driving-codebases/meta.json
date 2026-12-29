@@ -1,0 +1,37 @@
+{
+  "id": "61-cursor-self-driving-codebases",
+  "number": "61",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "迈向自动驾驶代码库：Cursor 千级智能体连续编程一周的底层实录",
+  "originalTitle": "Towards Self-Driving Codebases",
+  "subtitle": "从锁争抢崩塌、连续执行者九职过载到递归规划树与零串话执行，揭秘峰值约 1,000 提交/小时与一周 1,000 万次工具调用的 Harness 演进、磁盘 I/O 破局与提示词四法则",
+  "show": "Cursor Research",
+  "speakers": [
+    "Cursor Research",
+    "Cursor Engineering"
+  ],
+  "date": "2026-02-05",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 14 分钟阅读",
+  "sourceUrl": "https://cursor.com/blog/self-driving-codebases",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Agent Harness",
+    "Multi-Agent",
+    "Cursor",
+    "Recursive Planners",
+    "Long-Horizon Coding",
+    "Rust",
+    "Throughput Tradeoffs"
+  ],
+  "stats": {
+    "digestChars": 4022,
+    "transcriptChars": 8318,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

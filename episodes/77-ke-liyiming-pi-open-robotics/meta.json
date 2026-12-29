@@ -1,0 +1,37 @@
+{
+  "id": "77-ke-liyiming-pi-open-robotics",
+  "number": "77",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "不做人形，先造通用大脑：π 研究员柯丽一鸣 4 小时拆解机器人的江湖、开源路线与自我进化",
+  "originalTitle": "146. 对Physical Intelligence柯丽一鸣4小时访谈：Pi的开源模型研究，机器人的江湖、族谱与主角",
+  "subtitle": "从东岸控制与西岸 RL 两大门派合流，到 π0 能力、π0.5 泛化、π0.6* 体验数据强化学习，以及硅谷与中国硬件产业链的深层对照",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "柯丽一鸣（Physical Intelligence / π 研究员）",
+    "张小珺"
+  ],
+  "date": "2026-07-16",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 48 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/146.%20%E5%AF%B9Physical%20Intelligence%E6%9F%AF%E4%B8%BD%E4%B8%80%E9%B8%A34%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88%EF%BC%9APi%E7%9A%84%E5%BC%80%E6%BA%90%E6%A8%A1%E5%9E%8B%E7%A0%94%E7%A9%B6%EF%BC%8C%E6%9C%BA%E5%99%A8%E4%BA%BA%E7%9A%84%E6%B1%9F%E6%B9%96%E3%80%81%E6%97%8F%E8%B0%B1%E4%B8%8E%E4%B8%BB%E8%A7%92",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Physical Intelligence",
+    "π0 / π0.5 / π0.6*",
+    "具身智能",
+    "强化学习",
+    "VLA",
+    "非人形路线",
+    "机器人江湖"
+  ],
+  "stats": {
+    "digestChars": 3610,
+    "transcriptChars": 9237,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

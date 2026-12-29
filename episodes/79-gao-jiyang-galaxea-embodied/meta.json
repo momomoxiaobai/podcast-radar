@@ -1,0 +1,37 @@
+{
+  "id": "79-gao-jiyang-galaxea-embodied",
+  "number": "79",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "world-models",
+  "title": "具身智能容不下浪漫主义：星海图高继扬三小时拆解六边形战局、200 元数据账与许华哲离开",
+  "originalTitle": "132. 对星海图创始人高继扬的3小时访谈：鲶鱼、曾国藩、Waymo与Momenta的两面、一只狼与许华哲的离开",
+  "subtitle": "把头伸进土里死磕整机与供应链、算清 200–250 元/小时真实采集账与 2–3 个月算法传播周期，揭秘百亿估值背后的务实理想主义",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "高继扬（星海图 Galaxea AI 联合创始人兼 CEO）",
+    "张小珺"
+  ],
+  "date": "2026-02-13",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 05 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/132.%20%E5%AF%B9%E6%98%9F%E6%B5%B7%E5%9B%BE%E5%88%9B%E5%A7%8B%E4%BA%BA%E9%AB%98%E7%BB%A7%E6%89%AC%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88%EF%BC%9A%E9%B2%B6%E9%B1%BC%E3%80%81%E6%9B%BE%E5%9B%BD%E8%97%A9%E3%80%81Waymo%E4%B8%8EMomenta%E7%9A%84%E4%B8%A4%E9%9D%A2%E3%80%81%E4%B8%80%E5%8F%AA%E7%8B%BC%E4%B8%8E%E8%AE%B8%E5%8D%8E%E5%93%B2%E7%9A%84%E7%A6%BB%E5%BC%80",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "星海图",
+    "具身智能",
+    "VLA",
+    "真实数据闭环",
+    "轮式双臂机器人",
+    "Bin Picking",
+    "物理世界AI"
+  ],
+  "stats": {
+    "digestChars": 3544,
+    "transcriptChars": 10321,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

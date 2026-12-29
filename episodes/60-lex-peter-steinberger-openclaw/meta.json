@@ -1,0 +1,37 @@
+{
+  "id": "60-lex-peter-steinberger-openclaw",
+  "number": "60",
+  "kind": "podcast",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "从 1 小时原型到 18 万星龙虾风暴：Peter Steinberger 拆解 OpenClaw、智能体工程与 80% 应用消亡",
+  "originalTitle": "OpenClaw: The Viral AI Agent that Broke the Internet – Peter Steinberger | Lex Fridman Podcast #491",
+  "subtitle": "PSPDFKit 与 OpenClaw 创始人 3 小时深度复盘自修改智能体、倒 U 工程曲线、CLI 取代 MCP、五度更名劫持与 Meta/OpenAI 竞逐",
+  "show": "Lex Fridman Podcast #491",
+  "speakers": [
+    "Peter Steinberger",
+    "Lex Fridman"
+  ],
+  "date": "2026-02-12",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 15 分钟",
+  "sourceUrl": "https://lexfridman.com/peter-steinberger-transcript",
+  "youtubeId": "YFjfBk8HI5o",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "OpenClaw",
+    "Peter Steinberger",
+    "Agentic Engineering",
+    "CLI vs MCP",
+    "GPT-5.3 Codex",
+    "Claude Opus 4.6",
+    "个人智能体 OS"
+  ],
+  "stats": {
+    "digestChars": 3859,
+    "transcriptChars": 10132,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "72-lex-sundar-pichai-google",
+  "number": "72",
+  "kind": "podcast",
+  "region": "international",
+  "category": "infra-systems",
+  "title": "桑达尔·皮查伊深谈 Google AI 反攻：480 万亿 Token、Brain 与 DeepMind 合体，以及全栈押注“世界模型”的底层逻辑",
+  "originalTitle": "Sundar Pichai: CEO of Google and Alphabet | Lex Fridman Podcast #471",
+  "subtitle": "从金奈两居室五年等电话、合并 Brain 与 DeepMind、10 年 TPU 与 480 万亿月度 Token，到 AI Mode、Waymo 千万次出行、10% 研发提速、Beam/XR 实机演示与 P(doom) 自调节乐观",
+  "show": "Lex Fridman Podcast #471",
+  "speakers": [
+    "桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO）",
+    "Lex Fridman"
+  ],
+  "date": "2025-06-05",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 12 分钟",
+  "sourceUrl": "https://lexfridman.com/sundar-pichai-transcript",
+  "youtubeId": "9V6tWC4CdFQ",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Sundar Pichai",
+    "Google DeepMind",
+    "Gemini 2.5",
+    "AI Mode 搜索",
+    "TPU 与全栈",
+    "Waymo 自动驾驶",
+    "Google Beam & XR"
+  ],
+  "stats": {
+    "digestChars": 3359,
+    "transcriptChars": 8879,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

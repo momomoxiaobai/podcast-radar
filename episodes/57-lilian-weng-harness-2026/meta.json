@@ -1,0 +1,36 @@
+{
+  "id": "57-lilian-weng-harness-2026",
+  "number": "57",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "Harness 工程与自我改进全景：部署系统为何是通往递归自我改进的近期桥梁",
+  "originalTitle": "Harness Engineering for Self-Improvement",
+  "subtitle": "从操作系统级运行时封装、五级演化谱系（Prompt → 优化器代码）、能力解耦与三柱可观测红线，到迈向完全 RSI 的七道结构性瓶颈",
+  "show": "Lil'Log",
+  "speakers": [
+    "Lilian Weng（翁丽莲）"
+  ],
+  "date": "2026-07-04",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 31 分钟阅读",
+  "sourceUrl": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Harness 工程",
+    "递归自我改进",
+    "上下文工程",
+    "进化搜索",
+    "AHE 可观测性",
+    "DGM",
+    "自动科研"
+  ],
+  "stats": {
+    "digestChars": 3558,
+    "transcriptChars": 10361,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

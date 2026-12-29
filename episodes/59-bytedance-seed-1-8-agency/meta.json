@@ -1,0 +1,36 @@
+{
+  "id": "59-bytedance-seed-1-8-agency",
+  "number": "59",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "agents-harness",
+  "title": "字节 Seed1.8：单模型打通检索、编码与跨端 GUI，把真实世界智能体推向“AI 下半场”",
+  "originalTitle": "Seed1.8 Model Card: Towards Generalized Real-World Agency",
+  "subtitle": "单模型融合感知推理行动、BrowseComp 与跨端 GUI 登顶、32K 长视频超越前代 80K 与 VideoCut 慢放工具全解",
+  "show": "ByteDance Seed Technical Report (arXiv)",
+  "speakers": [
+    "ByteDance Seed 团队"
+  ],
+  "date": "2026-03-21",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 20 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2603.20633",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Seed1.8",
+    "ByteDance Seed",
+    "GUI Agent",
+    "Agentic Search",
+    "VideoCut",
+    "多模态推理",
+    "评测体系"
+  ],
+  "stats": {
+    "digestChars": 3589,
+    "transcriptChars": 8386,
+    "svgCount": 4,
+    "figureCount": 8
+  }
+}
