@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="英伟达定律十万倍能效跃迁与职业目的对任务分化框架">
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="540" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">算力十万倍跃迁与职业重构：英伟达定律 ×「目的 vs 任务」模型</text>
+  <text x="32" y="62" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">加速计算把能效成本压低 10 万倍以弥合技术鸿沟；而岗位命运取决于价值落在「工作目的」还是「单一任务」</text>
+
+  <!-- Left Panel -->
+  <rect x="32" y="84" width="438" height="408" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="84" width="438" height="40" rx="12" fill="#dcfce7"/>
+  <rect x="32" y="112" width="438" height="12" fill="#dcfce7"/>
+  <text x="251" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">一、摩尔定律 vs「英伟达定律」（10 年 100,000×）</text>
+
+  <!-- Chart Area -->
+  <rect x="52" y="138" width="398" height="148" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <!-- Gridlines -->
+  <line x1="94" y1="258" x2="426" y2="258" stroke="#94a3b8" stroke-width="1.3"/>
+  <line x1="94" y1="154" x2="94" y2="258" stroke="#94a3b8" stroke-width="1.3"/>
+  <line x1="94" y1="224" x2="426" y2="224" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="94" y1="190" x2="426" y2="190" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="94" y1="156" x2="426" y2="156" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Y axis labels -->
+  <text x="86" y="261" text-anchor="end" font-size="10.5" fill="#64748b" font-family="-apple-system, sans-serif">1×</text>
+  <text x="86" y="227" text-anchor="end" font-size="10.5" fill="#64748b" font-family="-apple-system, sans-serif">100×</text>
+  <text x="86" y="193" text-anchor="end" font-size="10.5" fill="#64748b" font-family="-apple-system, sans-serif">10k×</text>
+  <text x="86" y="159" text-anchor="end" font-size="10.5" font-weight="700" fill="#15803d" font-family="-apple-system, sans-serif">100k×</text>
+
+  <!-- X axis labels -->
+  <text x="102" y="275" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">第 0 年</text>
+  <text x="260" y="275" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">第 5 年</text>
+  <text x="418" y="275" text-anchor="end" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">第 10 年</text>
+
+  <!-- Moore's Law Curve -->
+  <path d="M 96 256 Q 240 246 416 226" fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <circle cx="416" cy="226" r="4" fill="#64748b"/>
+  <text x="410" y="244" text-anchor="end" font-size="11" font-weight="700" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">摩尔定律：5 年 10× · 10 年 100×</text>
+
+  <!-- NVIDIA Law Curve -->
+  <path d="M 96 256 C 190 248, 285 200, 416 158" fill="none" stroke="#15803d" stroke-width="3.2"/>
+  <circle cx="416" cy="158" r="5" fill="#15803d"/>
+  <rect x="148" y="148" width="212" height="28" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="1.2"/>
+  <text x="254" y="166" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">英伟达定律：加了能量饮料的摩尔定律</text>
+  <text x="355" y="196" text-anchor="middle" font-size="11" fill="#15803d" font-family="PingFang SC, -apple-system, sans-serif">同等任务耗电与成本骤降</text>
+
+  <!-- Hardware Proof: DGX-1 -> DGX Spark -->
+  <rect x="52" y="300" width="398" height="102" rx="10" fill="#f8fafc" stroke="#15803d" stroke-width="1.4"/>
+  <text x="251" y="321" text-anchor="middle" font-size="12" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">九年硬件实证：亲手交付马斯克的两代 1 PFLOPS 超算</text>
+
+  <rect x="66" y="332" width="154" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="143" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">2016 · DGX-1</text>
+  <text x="143" y="370" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">$300,000 · 8 卡机架</text>
+  <text x="143" y="384" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">亲送 OpenAI 旧金山小屋</text>
+
+  <line x1="224" y1="361" x2="274" y2="361" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-g)"/>
+  <text x="251" y="353" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, sans-serif">售价 ÷75</text>
+  <text x="251" y="377" text-anchor="middle" font-size="10" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">同等算力</text>
+
+  <rect x="282" y="332" width="154" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.3"/>
+  <text x="359" y="352" text-anchor="middle" font-size="12.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">2025 · DGX Spark</text>
+  <text x="359" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">$4,000 · 书本大小</text>
+  <text x="359" y="384" text-anchor="middle" font-size="10.5" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">SpaceX 现场交付</text>
+
+  <!-- Closing Digital Divide Box -->
+  <rect x="52" y="416" width="398" height="62" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.3"/>
+  <text x="68" y="439" font-size="12.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">普惠推论：AI 将大幅弥合技术鸿沟</text>
+  <text x="68" y="461" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">无需懂 Python/Fortran，直接说人类语言；不会用就问 AI 怎么用</text>
+
+  <!-- Right Panel: Purpose vs Task -->
+  <rect x="490" y="84" width="438" height="408" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="490" y="84" width="438" height="40" rx="12" fill="#fef3c7"/>
+  <rect x="490" y="112" width="438" height="12" fill="#fef3c7"/>
+  <text x="709" y="109" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">二、就业分水岭：工作目的（Purpose）vs 任务（Task）</text>
+
+  <!-- Tier 1 -->
+  <rect x="510" y="140" width="398" height="108" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+  <rect x="524" y="152" width="104" height="22" rx="11" fill="#15803d"/>
+  <text x="576" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">目的远大于任务</text>
+  <text x="638" y="168" font-size="13.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">效率暴增 → 需求扩大 → 反而扩招</text>
+  <text x="524" y="194" font-size="12" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">典型反转：放射科医生（Hinton 曾预言 5 年内消失）</text>
+  <text x="524" y="215" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 读片只是「任务」，诊断疾病才是「目的」</text>
+  <text x="524" y="234" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• AI 实现 3D/4D 扫描 → 接诊量暴涨 → 医院增收并雇更多医生</text>
+
+  <!-- Tier 2 -->
+  <rect x="510" y="262" width="398" height="98" rx="10" fill="#f0f9ff" stroke="#0369a1" stroke-width="1.5"/>
+  <rect x="524" y="274" width="104" height="22" rx="11" fill="#0369a1"/>
+  <text x="576" y="289" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">核心目的未变</text>
+  <text x="638" y="290" font-size="13.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">任务被接管 → 角色向高阶服务演进</text>
+  <text x="524" y="316" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 律师：查判例写文书只是任务，核心目的是帮助当事人解决诉求</text>
+  <text x="524" y="336" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 专职司机 / CEO：驾驶与审阅材料自动化，安保、体验与决断留存</text>
+
+  <!-- Tier 3 -->
+  <rect x="510" y="374" width="398" height="104" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="524" y="386" width="104" height="22" rx="11" fill="#b45309"/>
+  <text x="576" y="401" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">岗位即单一任务</text>
+  <text x="638" y="402" font-size="13.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">被自动化替代 ＋ 催生全新增量产业</text>
+  <text x="524" y="428" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 若工作只是「切菜」，就会被 Cuisinart 料理机替代</text>
+  <text x="524" y="448" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 新就业爆发：人形机器人制造、维护技师，乃至「机器人服饰」业</text>
+  <text x="524" y="466" font-size="11" fill="#92400e" font-family="PingFang SC, -apple-system, sans-serif">注：未来 6–7 年 AI 工厂自建百兆瓦 SMR 核电站，反向为电网供电</text>
+
+  <!-- Footer -->
+  <text x="480" y="518" text-anchor="middle" font-size="12" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">依据 JRE #2422（00:45:40–01:02:13 &amp; 01:18:06）整理 · 极度丰裕与 UBI 不会同时出现，现实路径将在「目的跃迁」中展开</text>
+</svg>

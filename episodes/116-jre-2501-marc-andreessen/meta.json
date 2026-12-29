@@ -1,0 +1,38 @@
+{
+  "id": "116-jre-2501-marc-andreessen",
+  "number": "116",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "foundation",
+  "title": "化沙为思的炼金术：安德森拆解 AGI 已至、「AI 吸血鬼」千倍杠杆、末日论递归谬误与加州建设困局",
+  "originalTitle": "Joe Rogan Experience #2501 - Marc Andreessen",
+  "subtitle": "从奥斯汀 Flock 监控与加州未实现收益财富税、核电「独立计划」与数据中心马蹄铁联盟，到 GPT-5.5/Claude 4.6 跨越 AGI、二十代理并行编码、潜空间 Netflix 剧本论与中美价值控制层之争",
+  "show": "The Joe Rogan Experience #2501",
+  "speakers": [
+    "Marc Andreessen",
+    "Joe Rogan"
+  ],
+  "date": "2026-05-19",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 20 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=PHQvb10vKyk",
+  "youtubeId": "PHQvb10vKyk",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Marc Andreessen",
+    "AGI",
+    "AI Agents",
+    "AI Doomerism",
+    "US-China AI Race",
+    "Nuclear Energy",
+    "California Policy"
+  ],
+  "stats": {
+    "digestChars": 4035,
+    "transcriptChars": 14531,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

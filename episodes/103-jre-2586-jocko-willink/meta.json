@@ -1,0 +1,42 @@
+{
+  "id": "103-jre-2586-jocko-willink",
+  "number": "103",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "除死亡外，一切失败都是心理性的：Jocko Willink 2.5 小时深谈“掀翻棋盘”心态、战争不可预测律与巴西柔术超能力",
+  "originalTitle": "Joe Rogan Experience #2586 - Jocko Willink",
+  "subtitle": "从 95mg 咖啡因克制与极端钟摆之外的自由坐标、20% 警务训练法则与白宫草坪 UFC 传奇夜，到德浪河谷战略错判、无人机与量子通信战场演进、GLP-1 戒酒浪潮、《小战士之道》与三十四年巴西柔术修行",
+  "show": "The Joe Rogan Experience #2586",
+  "speakers": [
+    "Jocko Willink",
+    "Joe Rogan"
+  ],
+  "date": "2026-11-25",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 31 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
+  "youtubeId": "4XjqOxsqjLk",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Jocko Willink",
+    "Joe Rogan",
+    "心理韧性",
+    "巴西柔术",
+    "现代战争",
+    "自由与治理",
+    "警务改革",
+    "小战士之道"
+  ],
+  "stats": {
+    "digestChars": 3650,
+    "transcriptChars": 12974,
+    "verbatimChars": 175016,
+    "glossaryChars": 2967,
+    "svgCount": 3,
+    "studioPhotoCount": 3,
+    "figureCount": 6
+  }
+}

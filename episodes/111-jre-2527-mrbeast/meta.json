@@ -1,0 +1,39 @@
+{
+  "id": "111-jre-2527-mrbeast",
+  "number": "111",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "MrBeast 的「炸掉月球」法则：从罗马斗兽场终局、500 万粉丝费米悖论到向「大巧克力」宣战",
+  "originalTitle": "Joe Rogan Experience #2527 - MrBeast",
+  "subtitle": "从《野兽游戏》1,200 机位与金字塔百小时、共创千万美元末日丧尸秀，到 AI 克隆牌友、创作者接管好莱坞、90 天 8.5 亿独立观众与西非五村童工骤降 90%",
+  "show": "The Joe Rogan Experience #2527",
+  "speakers": [
+    "MrBeast (Jimmy Donaldson)",
+    "Joe Rogan"
+  ],
+  "date": "2026-07-16",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 49 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=rTKu9wxEFFo",
+  "youtubeId": "rTKu9wxEFFo",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "MrBeast",
+    "Joe Rogan",
+    "野兽游戏",
+    "创作者经济",
+    "第一性原理",
+    "紫牛效应",
+    "道德供应链",
+    "AI与未来"
+  ],
+  "stats": {
+    "digestChars": 4484,
+    "transcriptChars": 14891,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

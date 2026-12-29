@@ -102,6 +102,12 @@ Epic 汇聚全球数字人先驱 **Vladimir Mastilovic** 与 **3Lateral** 团队
 
 ## 第三章 场景图碰撞生成式 AI：两套世界模型、20 年逼近现实与模拟假说
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #467 访谈现场实景截图（Tim Sweeney / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #467 访谈现场实景截图（Tim Sweeney / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[01:55:09](https://www.youtube.com/watch?v=477qF6QNSvc&t=6909s) – [02:20:22](https://www.youtube.com/watch?v=477qF6QNSvc&t=8422s)*
 
 ### 泼冷水给视频 AI：未来十年属于“场景图 × 神经权重”双向闭环
@@ -162,6 +168,12 @@ Epic 汇聚全球数字人先驱 **Vladimir Mastilovic** 与 **3Lateral** 团队
 底层静态格式已基本统一于 **Pixar USD** 与 **glTF**（[02:45:52](https://www.youtube.com/watch?v=477qF6QNSvc&t=9952s)）。今天《堡垒之夜》单次全精度更新已高达 **60GB**，十年后迈向**艾字节（Exabyte）**级大陆式连续世界——你开着一人造的车、带二十人造的装备，穿梭在数千独立创作者实时共维的无缝地貌里——唯一缺失的核心底座，就是元宇宙时代的“JavaScript”。
 
 ## 第五章 发明 Verse 语言与规划 UE6：函数式逻辑、定理证明与推测事务并发
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #467 访谈现场实景截图（Tim Sweeney / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #467 访谈现场实景截图（Tim Sweeney / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[02:52:00](https://www.youtube.com/watch?v=477qF6QNSvc&t=10320s) – [03:28:46](https://www.youtube.com/watch?v=477qF6QNSvc&t=12526s)*
 

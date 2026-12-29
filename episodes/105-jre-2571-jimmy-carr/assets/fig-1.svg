@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#e7e5e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1c1917">从「喜剧道场」到 92 BPM：单口喜剧的科学机制与创作四阶</text>
+  <text x="36" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#57534e">JRE #2571 · Jimmy Carr × Joe Rogan：拆解《On Jokes》教学法、格里高利乐谱隐喻、92 拍节律与「玩耍」本质</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e5e2dc" stroke-width="1.2"/>
+
+  <!-- LEFT PANEL: Teachable Craft & 4 Stages -->
+  <rect x="36" y="102" width="430" height="366" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="36" y="102" width="430" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="36" y="126" width="430" height="12" fill="#f5f3ee"/>
+  <text x="54" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">一、破除天赋神话：喜剧为何可教、如何进阶</text>
+
+  <!-- Gregorian Chant Analogy -->
+  <rect x="54" y="152" width="394" height="84" rx="9" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.1"/>
+  <text x="68" y="173" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">格里高利圣咏寓言（形式化 ≠ 扼杀艺术）</text>
+  <text x="68" y="194" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#78350f">教皇令「记下圣咏」→ 诞生五线乐谱 → 300 年后孕育巴赫</text>
+  <text x="68" y="213" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#78350f">《On Jokes》同构：笑话分类学 + 编排结构 + 舞台演绎</text>
+  <text x="68" y="229" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#b45309">原则：先懂规则再破规则，为没进道场的人放下吊桥</text>
+
+  <!-- Motivation Ladder (Chris Williamson) -->
+  <text x="54" y="260" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#334155">投入三阶（转述 Chris Williamson）</text>
+
+  <rect x="54" y="272" width="118" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="113" y="294" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#475569">1. 自律</text>
+  <text x="113" y="311" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">硬逼自己做</text>
+  <text x="113" y="324" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#94a3b8">撑不过一月两周</text>
+
+  <path d="M 174 301 L 190 301" stroke="#475569" stroke-width="1.5" marker-end="url(#arrow-slate)"/>
+
+  <rect x="194" y="272" width="118" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="253" y="294" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">2. 动力</text>
+  <text x="253" y="311" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#3b82f6">我想要去做</text>
+  <text x="253" y="324" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#60a5fa">靠目标与回馈驱动</text>
+
+  <path d="M 314 301 L 330 301" stroke="#0f766e" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+  <rect x="334" y="272" width="114" height="58" rx="8" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="391" y="294" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">3. 痴迷</text>
+  <text x="391" y="311" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#115e59">我无法不做</text>
+  <text x="391" y="324" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#0d9488">没钱也要干的挚爱</text>
+
+  <!-- 4 Stages of Competence -->
+  <text x="54" y="358" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#334155">能力四阶与「领先 6 个月的同行」社群法则</text>
+
+  <rect x="54" y="370" width="90" height="44" rx="7" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/>
+  <text x="99" y="389" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#be123c">无意识无能</text>
+  <text x="99" y="405" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#881337">不知自己不会</text>
+
+  <path d="M 145 392 L 154 392" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow-slate)"/>
+
+  <rect x="156" y="370" width="90" height="44" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+  <text x="201" y="389" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#c2410c">有意识无能</text>
+  <text x="201" y="405" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#9a3412">登台冷场觉醒</text>
+
+  <path d="M 247 392 L 256 392" stroke="#64748b" stroke-width="1.4" marker-end="url(#arrow-slate)"/>
+
+  <rect x="258" y="370" width="90" height="44" rx="7" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="303" y="389" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">有意识有能</text>
+  <text x="303" y="405" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#1e40af">刻意打磨节拍</text>
+
+  <path d="M 349 392 L 358 392" stroke="#0f766e" stroke-width="1.4" marker-end="url(#arrow-teal)"/>
+
+  <rect x="360" y="370" width="88" height="44" rx="7" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+  <text x="404" y="389" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#047857">无意识有能</text>
+  <text x="404" y="405" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#065f46">步入舞台心流</text>
+
+  <rect x="54" y="424" width="394" height="30" rx="6" fill="#f5f3ee"/>
+  <text x="251" y="443" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#44403c">核心：喜剧无法在真空诞生——你最需要的是领先你 6 个月的同路人</text>
+
+  <!-- RIGHT PANEL: 92 BPM Rhythm & Play -->
+  <rect x="490" y="102" width="434" height="366" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="490" y="102" width="434" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="490" y="126" width="434" height="12" fill="#f5f3ee"/>
+  <text x="508" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">二、92 BPM 节律波、现场共振与「玩耍」哲学</text>
+
+  <!-- 92 BPM Wave Box -->
+  <rect x="508" y="152" width="398" height="118" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="524" y="173" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a">喜剧的天然步行节拍：~92 BPM（每 2.5 秒落一个关键词）</text>
+
+  <!-- Steady rhythm wave -->
+  <path d="M 526 212 Q 544 186, 562 212 T 598 212 T 634 212 T 670 212 T 706 212 T 742 212 T 778 212 T 814 212 T 850 212 T 886 212" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+  <!-- Keyword dots -->
+  <circle cx="544" cy="199" r="3.5" fill="#0f766e"/>
+  <circle cx="616" cy="199" r="3.5" fill="#0f766e"/>
+  <circle cx="688" cy="199" r="3.5" fill="#0f766e"/>
+  <circle cx="760" cy="199" r="3.5" fill="#0f766e"/>
+  <circle cx="832" cy="199" r="3.5" fill="#0f766e"/>
+
+  <text x="524" y="242" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#115e59">● 稳态节拍：前 20 分每分 3–4 大笑，同频后再切问答互动</text>
+  <text x="524" y="260" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#b91c1c">● 失衡警钟：Mitch Hedberg 段子绝佳，因节奏不稳屡屡冷场</text>
+
+  <!-- Two-way performance / Play cards -->
+  <rect x="508" y="284" width="192" height="170" rx="9" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.1"/>
+  <rect x="520" y="294" width="108" height="22" rx="11" fill="#0f766e"/>
+  <text x="574" y="309" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">玩耍即合作上游</text>
+  <text x="520" y="336" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#115e59">人类超能力＝合作</text>
+  <text x="520" y="354" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">1 人入丛林：喂野兽</text>
+  <text x="520" y="370" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">10 人入丛林：顶级掠食者</text>
+  <line x1="520" y1="382" x2="688" y2="382" stroke="#99f6e4" stroke-width="1"/>
+  <text x="520" y="400" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">格雷西柔术：Keep it playful</text>
+  <text x="520" y="416" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">脱口秀互动：允许观众赢一次</text>
+  <text x="520" y="438" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#0f766e">人因停止玩耍而变老</text>
+
+  <rect x="714" y="284" width="192" height="170" rx="9" fill="#fff7ed" stroke="#fdba74" stroke-width="1.1"/>
+  <rect x="726" y="294" width="124" height="22" rx="11" fill="#c2410c"/>
+  <text x="788" y="309" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">抵制「受众俘获」</text>
+  <text x="726" y="336" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#9a3412">艺术家 vs 纯粹娱乐者</text>
+  <text x="726" y="354" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">一味讨好掌声 → 陷入镜屋</text>
+  <text x="726" y="370" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">沦为「自己的翻唱乐队」</text>
+  <line x1="726" y1="382" x2="894" y2="382" stroke="#fed7aa" stroke-width="1"/>
+  <text x="726" y="400" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">写 100 梗仅 5 梗存活</text>
+  <text x="726" y="416" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">“我写段子，观众决定演出”</text>
+  <text x="726" y="438" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#c2410c">现场是规模化的友谊</text>
+
+  <!-- Bottom Synthesis Strip -->
+  <rect x="36" y="484" width="888" height="54" rx="10" fill="#292524"/>
+  <text x="58" y="507" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#fbbf24">核心心智方程</text>
+  <text x="158" y="507" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" fill="#f5f5f4">焦虑 ＝ 失控的思考（Thought without control）   ｜   心流 ＝ 无思的控制（Control without thought）</text>
+  <text x="58" y="527" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#d6d3d1">行动启示：旁观者的反面不是职业选手，而是参与者（Participant）——拒绝用「能不能变现」丈量一切热爱（反资本主义本体论）。</text>
+</svg>

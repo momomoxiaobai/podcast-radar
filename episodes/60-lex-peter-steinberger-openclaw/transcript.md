@@ -62,6 +62,12 @@ Lex 抛出所有创业者都关心的问题 [00:21:45](https://www.youtube.com/w
 
 ## 第二章 五度更名劫持、Moltbook 闹剧与系统级安全防线
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原节目时间轴：[00:27:04](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=1624s) – [01:01:12](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=3672s)*
 
 ### 2.1 从太空龙虾到 5 秒劫持：差点删库的改名惨剧
@@ -99,6 +105,12 @@ Peter 一笑置之：**“我觉得那是艺术——堪称法国佳酿级别的
 
 ## 第三章 智能体工程心法：跨过“智能体陷阱”、灵魂文件与人机共情
 
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原节目时间轴：[01:01:12](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=3672s) – [01:38:52](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=5932s)*
 
 ### 3.1 从 7 个订阅到“智能体工程”：跨越倒 U 型复杂度曲线
@@ -135,6 +147,12 @@ Peter 一笑置之：**“我觉得那是艺术——堪称法国佳酿级别的
 ---
 
 ## 第四章 Opus 4.6 与 GPT-5.3 Codex 之争、硬件真相与“构建者”宣言
+
+<figure>
+  <img src="assets/studio-3.jpg" alt="Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #491 访谈现场实景截图（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 *原节目时间轴：[01:38:52](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=5932s) – [02:09:59](https://www.youtube.com/watch?v=YFjfBk8HI5o&t=7799s)*
 

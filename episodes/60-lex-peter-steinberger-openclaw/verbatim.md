@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #491 · 开场演播室实景（Peter Steinberger / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #491 · 开场演播室实景（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -262,6 +268,12 @@
 
 
 ## Name-change drama
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #491 · 访谈中段现场画面（Peter Steinberger / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #491 · 访谈中段现场画面（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[00:27:04]`: Can we actually rewind a little bit and tell the saga of the name change? First of all, it started out as Wa-Relay.
@@ -1164,6 +1176,12 @@
 
 
 ## Money and happiness
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #491 · 深度对谈演播室实景（Peter Steinberger / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #491 · 深度对谈演播室实景（Peter Steinberger / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[02:13:57]`: But you also showed on the money front, you know, a lot of people in Silicon Valley and the startup world, they think, maybe overthink way too much optimized for money. And you&#8217;ve also shown that it&#8217;s not like you&#8217;re saying no to money. I mean, I&#8217;m sure you take money, but it&#8217;s not&#8230;&#8230; the primary objective of uh, of your life. Can you just speak to that? Your philosophy on money?

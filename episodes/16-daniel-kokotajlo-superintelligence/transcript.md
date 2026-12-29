@@ -115,6 +115,12 @@
 
 ## 三、离开 OpenAI、万级蜂群与 2028 拐点阶梯
 
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast 访谈现场实景截图（Daniel Kokotajlo / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast 访谈现场实景截图（Daniel Kokotajlo / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[52:39](https://www.youtube.com/watch?v=69lmLakvDdE&t=3159s) – [1:23:06](https://www.youtube.com/watch?v=69lmLakvDdE&t=4986s)*
 
 ### 放弃 200 万美元股权的真相：当合理化叙事遇上 7 万亿芯片计划
@@ -192,6 +198,12 @@
 ---
 
 ## 五、美中 AI 三方博弈、Plan A 安全走廊与百场兵棋推演
+
+<figure>
+  <img src="assets/studio-3.jpg" alt="Lex Fridman Podcast 访谈现场实景截图（Daniel Kokotajlo / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast 访谈现场实景截图（Daniel Kokotajlo / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[1:57:33](https://www.youtube.com/watch?v=69lmLakvDdE&t=7053s) – [2:40:25](https://www.youtube.com/watch?v=69lmLakvDdE&t=9625s)*
 

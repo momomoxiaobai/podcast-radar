@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="AI 冲击、算法孤岛与 Z 世代性别战争：社会撕裂飞轮与个人能动性破局">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">AI 冲击、学历错配与算法俘获：Z 世代撕裂飞轮与破局出口</text>
+  <text x="32" y="66" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">从大学专业分化与「红丸/4B」性别对立，到出生率悬崖与「先跑通现金流再全职」的个人突围</text>
+
+  <!-- Node 1: Left Box (Education + AI) -->
+  <rect x="32" y="96" width="276" height="252" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.6"/>
+  <rect x="32" y="96" width="276" height="40" rx="12" fill="#1d4ed8"/>
+  <rect x="32" y="122" width="276" height="14" fill="#1d4ed8"/>
+  <text x="170" y="122" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">① 学历错配 × AI 放大器</text>
+
+  <text x="48" y="160" font-size="12.5" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">女性侧：高学位却押错赛道</text>
+  <text x="48" y="180" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 新学位占比达 60%–65%</text>
+  <text x="48" y="198" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 集中借款读社会学/心理/写作</text>
+  <text x="48" y="216" font-size="11.5" fill="#b91c1c" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 恰撞全球 40% AI 高危替代区</text>
+
+  <line x1="48" y1="234" x2="292" y2="234" stroke="#bfdbfe" stroke-width="1.2"/>
+
+  <text x="48" y="256" font-size="12.5" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">男性侧：退出深造与「躺平」</text>
+  <text x="48" y="276" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 30–40% 因校园左倾拒读大学</text>
+  <text x="48" y="294" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 陷入红丸受害者叙事，归咎 DEI</text>
+  <text x="48" y="312" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 无技能不求职，宅家游戏啃老</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M312 222 L334 222" stroke="#57534e" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="332,216 344,222 332,228" fill="#57534e"/>
+
+  <!-- Node 2: Center Box (Algorithmic Capture) -->
+  <rect x="348" y="96" width="264" height="252" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <rect x="348" y="96" width="264" height="40" rx="12" fill="#b45309"/>
+  <rect x="348" y="122" width="264" height="14" fill="#b45309"/>
+  <text x="480" y="122" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">② 算法回音室与政治俘获</text>
+
+  <rect x="364" y="150" width="232" height="54" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="480" y="172" font-size="12" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">TikTok 3 分钟精准归类</text>
+  <text x="480" y="191" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">彻底屏蔽异见，1% 分歧即被斥为纳粹</text>
+
+  <rect x="364" y="214" width="232" height="54" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="480" y="236" font-size="12" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">校园单声道（最高 300:1）</text>
+  <text x="480" y="255" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">脱离真实商界教授灌输失真世界观</text>
+
+  <rect x="364" y="278" width="232" height="54" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="480" y="300" font-size="12" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">「受害者快感」点赞闭环</text>
+  <text x="480" y="319" font-size="10.8" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">抱怨成快感，谈责任反成「右翼编码」</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M616 222 L638 222" stroke="#57534e" stroke-width="2.4" stroke-linecap="round"/>
+  <polygon points="636,216 648,222 636,228" fill="#57534e"/>
+
+  <!-- Node 3: Right Box (Gender Wars & Demographic Cliff) -->
+  <rect x="652" y="96" width="276" height="252" rx="12" fill="#fff1f2" stroke="#be123c" stroke-width="1.6"/>
+  <rect x="652" y="96" width="276" height="40" rx="12" fill="#be123c"/>
+  <rect x="652" y="122" width="276" height="14" fill="#be123c"/>
+  <text x="790" y="122" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">③ 性别战争与人口悬崖</text>
+
+  <text x="668" y="160" font-size="12.5" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">2016 后的光谱极端撕裂</text>
+  <text x="668" y="180" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• Z 世代女性剧烈左移，男性微右移</text>
+  <text x="668" y="198" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 韩国 4B 运动（不婚/不育/不恋/无性）</text>
+  <text x="668" y="216" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 现实社交萎缩为 Reddit 屏幕孤独</text>
+
+  <line x1="668" y1="234" x2="912" y2="234" stroke="#fecdd3" stroke-width="1.2"/>
+
+  <text x="668" y="256" font-size="12.5" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">养老与宏观经济反噬</text>
+  <text x="668" y="276" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 年轻人无性率创纪录，美生育率新低</text>
+  <text x="668" y="294" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 韩国走向 1:1 抚养比崩塌边缘</text>
+  <text x="668" y="312" font-size="11" fill="#b91c1c" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 美社保 2033 告急，抚养比 5–10:1</text>
+
+  <!-- Downward Exit Arrow -->
+  <path d="M480 352 L480 374" stroke="#15803d" stroke-width="2.6" stroke-linecap="round"/>
+  <polygon points="473,372 480,384 487,372" fill="#15803d"/>
+
+  <!-- Bottom Breakout Box: Agency & Pragmatic Exit -->
+  <rect x="32" y="388" width="896" height="148" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="1.8"/>
+  <rect x="32" y="388" width="896" height="36" rx="12" fill="#15803d"/>
+  <rect x="32" y="410" width="896" height="14" fill="#15803d"/>
+  <text x="52" y="412" font-size="14" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">④ 破局出口：重启个人能动性（Agency）——「世界本来就不公平，然后呢？」</text>
+
+  <!-- Three Exit Pillars -->
+  <rect x="50" y="436" width="276" height="84" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="66" y="458" font-size="12.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">拒绝受害者叙事</text>
+  <text x="66" y="478" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">贝索斯的游艇不是你贫穷的原因；</text>
+  <text x="66" y="496" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">少打游戏少刷情绪，用行动夺回控制权</text>
+
+  <rect x="342" y="436" width="276" height="84" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="358" y="458" font-size="12.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">务实创业：先跑通再全职</text>
+  <text x="358" y="478" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">Caleb 保留科技 PM 工资业余拍片，</text>
+  <text x="358" y="496" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">连续数月副业覆盖原薪才辞职扩成 40 人</text>
+
+  <rect x="634" y="436" width="276" height="84" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="650" y="458" font-size="12.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">AI 时代抗替代护城河</text>
+  <text x="650" y="478" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">善用 YouTube/有声书低成本自学，</text>
+  <text x="650" y="496" font-size="11.2" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">押注实体技工（电工/HVAC）与原创力</text>
+</svg>

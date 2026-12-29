@@ -1,0 +1,38 @@
+{
+  "id": "118-jre-2440-matt-damon-ben-affleck",
+  "number": "118",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "流媒体改写叙事、戳破 AI 算力泡沫与「宽恕」的重量：马特·达蒙与本·阿弗莱克两小时半深谈电影工业与人性真相",
+  "originalTitle": "Joe Rogan Experience #2440 - Matt Damon & Ben Affleck",
+  "subtitle": "从 Netflix 前五分钟法则、1,200 人全员分红实验、GPT-5 算力收益递减与道恩·强森的创伤炼金术，到反对永久取消文化、伟大的代价与长播客复兴",
+  "show": "The Joe Rogan Experience #2440",
+  "speakers": [
+    "Matt Damon",
+    "Ben Affleck",
+    "Joe Rogan"
+  ],
+  "date": "2026-01-16",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 30 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=AVEZBy1uAk8",
+  "youtubeId": "AVEZBy1uAk8",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Matt Damon",
+    "Ben Affleck",
+    "好莱坞电影工业",
+    "AI 现实主义",
+    "人性与宽恕",
+    "长播客媒体"
+  ],
+  "stats": {
+    "digestChars": 3949,
+    "transcriptChars": 18208,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

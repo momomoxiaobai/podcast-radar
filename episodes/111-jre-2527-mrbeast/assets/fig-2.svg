@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="创作者经济跃迁、500万粉丝费米悖论与普通人破局四维公式">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">创作者经济跃迁（2009 → 2026）：四维复利公式与「500 万粉丝费米悖论」</text>
+  <text x="36" y="68" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">昔日「彻底疯子」已成全美青少年头号梦想职业——用统计规律而非暴富神话理解普通人的破局路径</text>
+
+  <!-- Left Panel: Ecosystem Scale 2009 -> 2026 -->
+  <rect x="36" y="92" width="432" height="364" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="56" y="110" width="392" height="34" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="252" y="132" font-size="14" font-weight="700" text-anchor="middle" fill="#1e40af" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">新好莱坞已成事实：2009 → 2026 关键规模坐标</text>
+
+  <!-- Metric Row 1 -->
+  <rect x="56" y="158" width="188" height="82" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="70" y="178" font-size="11.5" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">YouTube 全球月活</text>
+  <text x="70" y="206" font-size="17" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">18 亿 → 30 亿+</text>
+  <text x="70" y="228" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">单日上传量需连看 82 年</text>
+
+  <rect x="260" y="158" width="188" height="82" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="274" y="178" font-size="11.5" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">全球播客节目总量</text>
+  <text x="274" y="206" font-size="17" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">6.9 万 → 460 万</text>
+  <text x="274" y="228" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">17 年间翻涨超 65 倍</text>
+
+  <!-- Metric Row 2 -->
+  <rect x="56" y="252" width="392" height="86" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.1"/>
+  <text x="72" y="274" font-size="12.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">2026 全球创作者职业漏斗（约 4% 迈入全职职业化）</text>
+  <text x="72" y="298" font-size="12" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 2–3 亿人自称创作者 → 800–1,200 万人靠创作全职谋生</text>
+  <text x="72" y="322" font-size="11.5" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 落选也不白费：剪辑叙事技能被大博主秒抢（Jimmy 招 150 岗）</text>
+
+  <!-- Metric Row 3 -->
+  <rect x="56" y="350" width="392" height="90" rx="8" fill="#fefce8" stroke="#fde047" stroke-width="1.1"/>
+  <text x="72" y="372" font-size="12.5" font-weight="700" fill="#854d0e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">创作者接管好莱坞：2026 四连爆印证范式逆转</text>
+  <text x="72" y="396" font-size="11.5" fill="#713f12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 搞笑短视频→惊悚片跃迁：《Obsession》《Backrooms》</text>
+  <text x="72" y="418" font-size="11.5" fill="#713f12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">  《神奇数字马戏团》《铁肺》+ 澳版兄弟档《回应我》接连破圈</text>
+
+  <!-- Right Panel: 4 Ingredients + 5M Sub Fermi Paradox -->
+  <rect x="492" y="92" width="432" height="364" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="512" y="110" width="392" height="34" rx="8" fill="#fff7ed" stroke="#ea580c" stroke-width="1.2"/>
+  <text x="708" y="132" font-size="14" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">普通人的四维复利法则 × 500 万粉丝大过滤器</text>
+
+  <!-- 2x2 Grid for 4 Ingredients -->
+  <rect x="512" y="158" width="188" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="526" y="180" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">1. 极度时间投入</text>
+  <text x="526" y="201" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">10,000 小时硬磨，拉长</text>
+  <text x="526" y="218" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">均需 4–5 年，我熬了 10 年</text>
+
+  <rect x="716" y="158" width="188" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="730" y="180" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">2. 千次高频迭代</text>
+  <text x="730" y="201" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">只听不练没用：先录</text>
+  <text x="730" y="218" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">500–1,000 期模拟演练</text>
+
+  <rect x="512" y="240" width="188" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="526" y="262" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">3. 穷尽公开知识</text>
+  <text x="526" y="283" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">YouTube 免费挂着哈佛</text>
+  <text x="526" y="300" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">课程与顶流无保留经验</text>
+
+  <rect x="716" y="240" width="188" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="730" y="262" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">4. 狂热同频圈子</text>
+  <text x="730" y="283" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">与 5 位拼命且敢说真话</text>
+  <text x="730" y="300" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">的同行结盟，防内耗躺平</text>
+
+  <!-- Fermi Paradox Warning Box -->
+  <rect x="512" y="324" width="392" height="116" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="528" y="346" font-size="12.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">警钟：500 万粉丝「费米悖论（大过滤器）」</text>
+  <text x="528" y="370" font-size="11.5" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 陷落：为钱做内容的博主买房买车后安全感满足，创作烈火熄灭</text>
+  <text x="528" y="394" font-size="11" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 破局：极低个人负债（早期月租 $360 + $2,000 旧车）全额复投</text>
+  <text x="528" y="418" font-size="11.5" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 心法：把唱衰者当「护城河」——他们吓退竞争者，反抬高你胜率</text>
+
+  <!-- Bottom Synthesis Banner -->
+  <rect x="36" y="474" width="888" height="64" rx="10" fill="#1c1917"/>
+  <text x="480" y="500" font-size="14" font-weight="700" text-anchor="middle" fill="#fafaf9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">丰盛心态（Feast, Not Famine）：互联网不是晚八点零和档期，而是「协作者而非对手」的无限游戏</text>
+  <text x="480" y="523" font-size="12" text-anchor="middle" fill="#d6d3d1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">「你不可能一边当自己的老板，一边当一个敷衍的烂员工。」（Brian Simpson） · 无保留分享换回无数个 0.1% 微进化</text>
+</svg>

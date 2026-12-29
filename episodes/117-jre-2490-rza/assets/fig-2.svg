@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="4 月 22 日的 34 年命运闭环与 RZA 的大银幕防线">
+  <defs>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">4 月 22 日的 34 年命运闭环：RZA 的二次人生与银幕保卫战</text>
+  <text x="36" y="68" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">从 1992 年无罪获释「Prince Rakeem 退场、RZA 诞生」，到 2026 年 4 月 22 日《一勺巧克力》35mm 胶片首映与 36 Cinema 独立发行</text>
+  <line x1="36" y1="82" x2="924" y2="82" stroke="#e7e5e4" stroke-width="1.2"/>
+
+  <!-- Timeline Container -->
+  <rect x="36" y="98" width="888" height="224" rx="14" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <text x="56" y="126" font-size="14" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">命运时间轴 · 从史泰登岛偷溜进影院看功夫片，到自建发行厂牌死磕 35mm 胶片</text>
+
+  <!-- Horizontal spine -->
+  <line x1="88" y1="184" x2="872" y2="184" stroke="#d97706" stroke-width="3"/>
+
+  <!-- Node 1: 1992.04.22 -->
+  <circle cx="118" cy="184" r="11" fill="#991b1b" stroke="#fef3c7" stroke-width="3"/>
+  <text x="118" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1992.04.22</text>
+  <rect x="52" y="206" width="136" height="98" rx="9" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="120" y="227" font-size="12.5" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">获释重生之日</text>
+  <text x="120" y="247" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">面临 8 年刑期被判无罪</text>
+  <text x="120" y="264" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">母亲点醒「第二次机会」</text>
+  <text x="120" y="281" font-size="11" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Prince Rakeem 退场</text>
+  <text x="120" y="296" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">RZA 正式诞生</text>
+
+  <!-- Node 2: 1993 -->
+  <circle cx="294" cy="184" r="9" fill="#b45309" stroke="#fef3c7" stroke-width="3"/>
+  <text x="294" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1993</text>
+  <rect x="226" y="206" width="136" height="98" rx="9" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="294" y="227" font-size="12.5" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">白金制作人崛起</text>
+  <text x="294" y="247" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">获释仅一年即逆袭登顶</text>
+  <text x="294" y="264" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Wu-Tang 缔造嘻哈传奇</text>
+  <text x="294" y="281" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">将功夫影院记忆化作</text>
+  <text x="294" y="296" font-size="11" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">《36 房》与音乐美学</text>
+
+  <!-- Node 3: 2012 -->
+  <circle cx="472" cy="184" r="9" fill="#b45309" stroke="#fef3c7" stroke-width="3"/>
+  <text x="472" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2011 – 2012</text>
+  <rect x="404" y="206" width="136" height="98" rx="9" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="472" y="227" font-size="12.5" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">处女作《铁拳》</text>
+  <text x="472" y="247" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">自编自导、昆汀首次监制</text>
+  <text x="472" y="264" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">赴华携罗素·克劳与康李</text>
+  <text x="472" y="281" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">与 Black Keys 共创</text>
+  <text x="472" y="296" font-size="11" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">UFC 经典出场曲</text>
+
+  <!-- Node 4: 2017-2020 -->
+  <circle cx="650" cy="184" r="9" fill="#b45309" stroke="#fef3c7" stroke-width="3"/>
+  <text x="650" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">第 2 &amp; 第 3 部</text>
+  <rect x="582" y="206" width="136" height="98" rx="9" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.2"/>
+  <text x="650" y="227" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">跨类型磨砺导演功</text>
+  <text x="650" y="247" font-size="10.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">《Love Beats Rhymes》</text>
+  <text x="650" y="264" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">《割喉之城》结缘沙米克</text>
+  <text x="650" y="281" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">疫情期力争 200 银幕</text>
+  <text x="650" y="296" font-size="11" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">绝不为流媒体妥协</text>
+
+  <!-- Node 5: 2026.04.22 -->
+  <circle cx="834" cy="184" r="11" fill="#991b1b" stroke="#fef3c7" stroke-width="3"/>
+  <text x="834" y="160" font-size="13" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2026.04.22</text>
+  <rect x="760" y="206" width="146" height="98" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="833" y="227" font-size="12.5" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">《一勺巧克力》首映</text>
+  <text x="833" y="247" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">自编自导 · 昆汀再监制</text>
+  <text x="833" y="264" font-size="11" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Vista 影院 35mm 首映</text>
+  <text x="833" y="281" font-size="11" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">片中主角出狱圈下同日</text>
+  <text x="833" y="296" font-size="11" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">5 月 1 日全美院线公映</text>
+
+  <!-- Curved serendipity arc connecting 1992.04.22 and 2026.04.22 -->
+  <path d="M 124 146 Q 476 112 828 146" fill="none" stroke="#991b1b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="376" y="121" width="200" height="22" rx="11" fill="#991b1b"/>
+  <text x="476" y="136" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">跨越 34 年的「4 月 22 日」宿命共振</text>
+
+  <!-- Bottom 3 Pillars: Defending Cinema -->
+  <!-- Pillar 1 -->
+  <rect x="36" y="340" width="284" height="162" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="36" y="340" width="284" height="34" rx="12" fill="#fef3c7"/>
+  <rect x="36" y="362" width="284" height="12" fill="#fef3c7"/>
+  <text x="54" y="362" font-size="13.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">支柱一 · 发行权自主（36 Cinema）</text>
+  <text x="54" y="394" font-size="12" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 拒绝流媒体压缩至 17–21 天窗口期</text>
+  <text x="54" y="416" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 先签院线协议：保底 30 天独家放映</text>
+  <text x="54" y="438" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 下一部力争拉回 45 天院线黄金期</text>
+  <text x="54" y="460" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 后续再由 Samuel Goldwyn 接洽流媒体</text>
+  <text x="54" y="486" font-size="11.5" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心信念：电视属客厅，电影必属影院</text>
+
+  <!-- Pillar 2 -->
+  <rect x="338" y="340" width="284" height="162" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="338" y="340" width="284" height="34" rx="12" fill="#fee2e2"/>
+  <rect x="338" y="362" width="284" height="12" fill="#fee2e2"/>
+  <text x="356" y="362" font-size="13.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">支柱二 · 光学工艺与「无时间叙事」</text>
+  <text x="356" y="394" font-size="12" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 采用变形宽银幕镜头（Anamorphic）</text>
+  <text x="356" y="416" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 数字拍摄但洗印 35mm 实体胶片拷贝</text>
+  <text x="356" y="438" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 保留 70 年代深邃色泽、颗粒与放映闪烁</text>
+  <text x="356" y="460" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 抽离年代坐标：萨博 900 与未来 AR 并置</text>
+  <text x="356" y="486" font-size="11.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">同行背书：昆汀 × 大卫·芬奇私人看片会</text>
+
+  <!-- Pillar 3 -->
+  <rect x="640" y="340" width="284" height="162" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="640" y="340" width="284" height="34" rx="12" fill="#e0f2fe"/>
+  <rect x="640" y="362" width="284" height="12" fill="#e0f2fe"/>
+  <text x="658" y="362" font-size="13.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">支柱三 · 沉浸式院线与集体共鸣</text>
+  <text x="658" y="394" font-size="12" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• Sphere 球幕 / AMC 270° ScreenX</text>
+  <text x="658" y="416" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 达拉斯 Cosm 60 英尺穹顶观赛重映</text>
+  <text x="658" y="438" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• Vision Pro 独观 vs 影院爆米花群聚</text>
+  <text x="658" y="460" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 纽约呐喊、芝加哥起立、旧金山深度问答</text>
+  <text x="658" y="486" font-size="11.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">地理巧合：老 Alamo 电影学院 = Mothership</text>
+
+  <!-- Footer -->
+  <text x="480" y="534" font-size="12" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">「在 35mm 胶片放映厅里，它给我的感觉纯粹就是一部电影——没有任何其他媒介的杂念，那几乎是一种荣耀。」—— RZA</text>
+</svg>

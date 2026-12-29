@@ -1,0 +1,41 @@
+{
+  "id": "115-jre-2509-caleb-hammer",
+  "number": "115",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "租房才是新美国梦，世界本不公平然后呢？Caleb Hammer 拆解 1.6 万亿美债困局、表演性政策与个人能动性",
+  "originalTitle": "Joe Rogan Experience #2509 - Caleb Hammer",
+  "subtitle": "从「理财界杰瑞·斯普林格」、90% 外卖税与六月应急底线，到加州 240 亿 vs 休斯顿 1/10 预算治理、AI 学历错配、Z 世代性别战争与反裸辞创业铁律",
+  "show": "The Joe Rogan Experience #2509",
+  "speakers": [
+    "Caleb Hammer",
+    "Joe Rogan"
+  ],
+  "date": "2026-06-04",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 15 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=wt2sI8OdmWs",
+  "youtubeId": "wt2sI8OdmWs",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Caleb Hammer",
+    "Joe Rogan",
+    "个人理财",
+    "美债与消费主义",
+    "表演性政策",
+    "AI 就业冲击",
+    "个人能动性"
+  ],
+  "stats": {
+    "digestChars": 3502,
+    "transcriptChars": 14210,
+    "glossaryChars": 2881,
+    "verbatimChars": 162959,
+    "svgCount": 3,
+    "studioPhotoCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="文明的脆弱与制度的胜利：福雷族库鲁病50年潜伏链与博茨瓦纳破局资源诅咒">
+  <defs>
+    <style>
+      .t-sans { font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="46" class="t-sans" font-size="21" font-weight="700" fill="#1c1917">微小偶然与关键抉择：库鲁病 50 年潜伏链 × 博茨瓦纳破局「资源诅咒」</text>
+  <text x="36" y="70" class="t-sans" font-size="13" fill="#57534e">上：一次十万分之一的自发突变如何经葬礼习俗席卷整个部落 ｜ 下：一位大酋长如何亲手改写非洲国家命运</text>
+  <line x1="36" y1="86" x2="924" y2="86" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- TOP PANEL: Kuru 100-year Chain -->
+  <text x="36" y="114" class="t-sans" font-size="14.5" font-weight="700" fill="#881337">一、巴布亚新几内亚福雷族（Fore）库鲁病百年流行病学破案链（1910 – 2009）</text>
+
+  <!-- Timeline Cards (5 steps connected by crisp arrows) -->
+
+  <!-- Step 1 -->
+  <rect x="36" y="132" width="164" height="134" rx="10" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+  <rect x="36" y="132" width="164" height="28" rx="10" fill="#e11d48"/>
+  <rect x="36" y="148" width="164" height="12" fill="#e11d48"/>
+  <text x="118" y="151" class="t-sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">~1910 · 偶发火种</text>
+  <text x="48" y="182" class="t-sans" font-size="12" font-weight="700" fill="#1c1917">克雅氏病自发突变</text>
+  <text x="48" y="202" class="t-sans" font-size="11.5" fill="#57534e">概率仅约十万分之一；</text>
+  <text x="48" y="220" class="t-sans" font-size="11.5" fill="#57534e">常人社会随死者终结，</text>
+  <text x="48" y="238" class="t-sans" font-size="11.5" fill="#57534e">却偏降临在福雷部落。</text>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="204,194 214,200 204,206" fill="#e11d48"/>
+
+  <!-- Step 2 -->
+  <rect x="217" y="132" width="164" height="134" rx="10" fill="#ffffff" stroke="#e11d48" stroke-width="1.5"/>
+  <rect x="217" y="132" width="164" height="28" rx="10" fill="#be123c"/>
+  <rect x="217" y="148" width="164" height="12" fill="#be123c"/>
+  <text x="299" y="151" class="t-sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">1910s–50s · 链式放大</text>
+  <text x="229" y="182" class="t-sans" font-size="12" font-weight="700" fill="#1c1917">内食人葬礼传遍部落</text>
+  <text x="229" y="202" class="t-sans" font-size="11.5" fill="#57534e">女性剖脑、幼童把玩吮</text>
+  <text x="229" y="220" class="t-sans" font-size="11.5" fill="#57534e">指；朊病毒 900°F 烧数</text>
+  <text x="229" y="238" class="t-sans" font-size="11.5" fill="#57534e">小时方灭，烹煮全无效。</text>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="385,194 395,200 385,206" fill="#be123c"/>
+
+  <!-- Step 3 -->
+  <rect x="398" y="132" width="164" height="134" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="398" y="132" width="164" height="28" rx="10" fill="#b45309"/>
+  <rect x="398" y="148" width="164" height="12" fill="#b45309"/>
+  <text x="480" y="151" class="t-sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">1959 · 传播切断</text>
+  <text x="410" y="182" class="t-sans" font-size="12" font-weight="700" fill="#1c1917">最后一次葬礼盛宴</text>
+  <text x="410" y="202" class="t-sans" font-size="11.5" fill="#57534e">澳洲政府介入并严禁食</text>
+  <text x="410" y="220" class="t-sans" font-size="11.5" fill="#57534e">人；1964 戴蒙德抵达时</text>
+  <text x="410" y="238" class="t-sans" font-size="11.5" fill="#57534e">库鲁仍是当地头号死因。</text>
+
+  <!-- Arrow 3->4 -->
+  <polygon points="566,194 576,200 566,206" fill="#b45309"/>
+
+  <!-- Step 4 -->
+  <rect x="579" y="132" width="164" height="134" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="579" y="132" width="164" height="28" rx="10" fill="#0f766e"/>
+  <rect x="579" y="148" width="164" height="12" fill="#0f766e"/>
+  <text x="661" y="151" class="t-sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">1964–67 · NIH 破案</text>
+  <text x="591" y="182" class="t-sans" font-size="12" font-weight="700" fill="#1c1917">羊瘙痒症启发干冰运脑</text>
+  <text x="591" y="202" class="t-sans" font-size="11.5" fill="#57534e">冻存福雷人脑空运至美</text>
+  <text x="591" y="220" class="t-sans" font-size="11.5" fill="#57534e">国 NIH 注入黑猩猩；</text>
+  <text x="591" y="238" class="t-sans" font-size="11.5" fill="#57534e">潜伏整整 3 年后发病。</text>
+
+  <!-- Arrow 4->5 -->
+  <polygon points="747,194 757,200 747,206" fill="#0f766e"/>
+
+  <!-- Step 5 -->
+  <rect x="760" y="132" width="164" height="134" rx="10" fill="#fff1f2" stroke="#881337" stroke-width="1.8"/>
+  <rect x="760" y="132" width="164" height="28" rx="10" fill="#881337"/>
+  <rect x="760" y="148" width="164" height="12" fill="#881337"/>
+  <text x="842" y="151" class="t-sans" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff">2009 · 50 年潜伏终结</text>
+  <text x="772" y="182" class="t-sans" font-size="12" font-weight="700" fill="#881337">最后一例死者辞世</text>
+  <text x="772" y="202" class="t-sans" font-size="11.5" fill="#57534e">倒数第二例在 2005 年，</text>
+  <text x="772" y="220" class="t-sans" font-size="11.5" fill="#57534e">最后一例在 2009 年——</text>
+  <text x="772" y="238" class="t-sans" font-size="11.5" font-weight="700" fill="#881337">1959 感染，潜伏 50 年！</text>
+
+  <!-- Divider -->
+  <line x1="36" y1="292" x2="924" y2="292" stroke="#e7e5e4" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+  <!-- BOTTOM PANEL: Botswana vs Equatorial Guinea -->
+  <text x="36" y="322" class="t-sans" font-size="14.5" font-weight="700" fill="#0f766e">二、同一片非洲大陆的制度分岔：为什么博茨瓦纳成为「唯有塞雷茨·卡马能做成」的典范</text>
+
+  <!-- Left Comparison Card: Equatorial Guinea -->
+  <rect x="36" y="340" width="388" height="196" rx="12" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="52" y="356" width="132" height="24" rx="12" fill="#dc2626"/>
+  <text x="118" y="372" class="t-sans" font-size="11.8" font-weight="700" text-anchor="middle" fill="#ffffff">反面镜鉴 · 资源诅咒</text>
+  <text x="196" y="373" class="t-sans" font-size="14.5" font-weight="700" fill="#991b1b">赤道几内亚（石油陷阱）</text>
+
+  <text x="52" y="406" class="t-sans" font-size="12.2" fill="#1c1917">• <tspan font-weight="700">账面冠军</tspan>：名义上非洲人均收入最高（约 1–2 万美元）</text>
+  <text x="52" y="432" class="t-sans" font-size="12.2" fill="#1c1917">• <tspan font-weight="700">数字魔术</tspan>：戴蒙德辛辣讽喻——总统一人独占巨额石油</text>
+  <text x="64" y="452" class="t-sans" font-size="12" fill="#44403c">收益，绝大多数国民年入仅约 100 美元，拉平即成“首富”</text>
+  <text x="52" y="480" class="t-sans" font-size="12.2" fill="#1c1917">• <tspan font-weight="700">常态困境</tspan>：非洲多数国家沿袭“谁家领地挖出油气/宝石</text>
+  <text x="64" y="500" class="t-sans" font-size="12" fill="#44403c">即归该部落或权贵独享”，极易诱发部族撕裂与独裁腐败</text>
+
+  <!-- VS Badge -->
+  <circle cx="452" cy="438" r="20" fill="#1c1917"/>
+  <text x="452" y="443" class="t-sans" font-size="13" font-weight="700" text-anchor="middle" fill="#faf9f6">VS</text>
+
+  <!-- Right Comparison Card: Botswana / Seretse Khama -->
+  <rect x="480" y="340" width="444" height="196" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="2"/>
+  <rect x="496" y="356" width="136" height="24" rx="12" fill="#0f766e"/>
+  <text x="564" y="372" class="t-sans" font-size="11.8" font-weight="700" text-anchor="middle" fill="#ffffff">伟大领袖 · 制度破局</text>
+  <text x="644" y="373" class="t-sans" font-size="14.5" font-weight="700" fill="#115e59">博茨瓦纳 · 塞雷茨·卡马</text>
+
+  <text x="496" y="405" class="t-sans" font-size="12.2" fill="#1c1917">① <tspan font-weight="700" fill="#0f766e">双重身份桥梁</tspan>：最大部落世袭大酋长 + 全国仅 22 名大学生</text>
+  <text x="514" y="424" class="t-sans" font-size="11.8" fill="#44403c">之一（牛津法学），穿西装、兜揣干蝗虫待客，娶欧洲妻子</text>
+
+  <text x="496" y="450" class="t-sans" font-size="12.2" fill="#1c1917">② <tspan font-weight="700" fill="#0f766e">自废酋长实权</tspan>：唯有最强部落大酋长，才压得住英国遗留的</text>
+  <text x="514" y="469" class="t-sans" font-size="11.8" fill="#44403c">“酋长院”并亲手削去部落世袭寡头权力，奠定现代民主根基</text>
+
+  <text x="496" y="495" class="t-sans" font-size="12.2" fill="#1c1917">③ <tspan font-weight="700" fill="#0f766e">钻石收归全民</tspan>：独立半年后本部落发现钻石（避开戴比尔斯</text>
+  <text x="514" y="514" class="t-sans" font-size="11.8" fill="#44403c">旧约），他立法归 300 万国民共有，仿挪威建长期主权基金</text>
+</svg>

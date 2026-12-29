@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast · 开场演播室实景（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 开场演播室实景（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -324,6 +330,12 @@
 
 
 ## Theory of everything
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast · 访谈中段现场画面（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 访谈中段现场画面（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[01:07:09]`: Does your gut say that there is a theory of everything, so this is even possible to unify, to find this language that unifies general relativity and quantum mechanics?
@@ -702,6 +714,12 @@
 
 
 ## Twin Prime Conjecture
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast · 深度对谈演播室实景（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 深度对谈演播室实景（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[02:17:27]`: But I&#8217;m sure for you, there&#8217;s problems like this. You have made so much progress towards the hardest problems in the history of mathematics. So is there a problem that just haunts you? It sits there in the dark corners, twin prime conjecture, Riemann hypothesis, Goldbach&#8217;s conjecture?

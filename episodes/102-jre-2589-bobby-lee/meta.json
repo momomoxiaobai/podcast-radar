@@ -1,0 +1,41 @@
+{
+  "id": "102-jre-2589-bobby-lee",
+  "number": "102",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "孤独、嫉妒、30 年老段子与加密崩塌：Bobby Lee 与 Joe Rogan 深度对谈喜剧江湖、AI 焦虑与反刍自救",
+  "originalTitle": "Joe Rogan Experience #2589 - Bobby Lee",
+  "subtitle": "从纳豆激酶与大都市孤独流行病、90 年代 Comedy Store 丛林法则与“嫉妒转灵感”心法，到 30 年首部单口专场《Finally》清零重启、AI 破译后量子加密焦虑、全球化外包反思与精神反刍自救",
+  "show": "The Joe Rogan Experience #2589",
+  "speakers": [
+    "Bobby Lee",
+    "Joe Rogan"
+  ],
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "1 小时 47 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+  "youtubeId": "E9SJdZ-Ke_M",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Bobby Lee",
+    "Joe Rogan",
+    "单口喜剧",
+    "孤独与社群",
+    "嫉妒心理学",
+    "反刍思维",
+    "后量子加密",
+    "K 型经济"
+  ],
+  "stats": {
+    "digestChars": 3176,
+    "transcriptChars": 13014,
+    "verbatimChars": 126848,
+    "glossaryChars": 2658,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

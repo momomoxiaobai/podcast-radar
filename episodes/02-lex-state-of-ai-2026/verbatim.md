@@ -7,6 +7,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #490 · 开场演播室实景（Nathan Lambert / Sebastian Raschka / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #490 · 开场演播室实景（Nathan Lambert / Sebastian Raschka / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 ## Introduction
 
@@ -474,6 +480,12 @@
 
 ## Post-training explained: Exciting new research directions in LLMs
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #490 · 访谈中段现场画面（Nathan Lambert / Sebastian Raschka / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #490 · 访谈中段现场画面（Nathan Lambert / Sebastian Raschka / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 **Lex Fridman** [01:37:10](https://www.youtube.com/watch?v=EV7WhVT270Q&t=5830s)：Yeah, there is a sense that we, together as a civilization, each individually have to find that Goldilocks zone. And in the programming context as developers. Now, we’ve had this fascinating conversation that started with pre-training and mid-training. Let’s get to post-training. There’s a lot of fun stuff in post-training. So, what are some of the interesting ideas in post-training?
 
 **Nathan Lambert** [01:37:31](https://www.youtube.com/watch?v=EV7WhVT270Q&t=5851s)：The biggest one from 2025 is learning this reinforcement learning with verifiable rewards, RLVR. You can scale up the training there, which means doing a lot of this kind of iterative generate-grade loop, and that lets the models learn both interesting behaviors on the tool use and software side. This could be searching, running commands on their own and seeing the outputs, and then also that training enables this inference-time scaling very nicely. It just turned out that this paradigm was very nicely linked, where this kind of RL training enables inference-time scaling. But inference-time scaling could have been found in different ways. So, it was kind of this perfect storm where the models change a lot, and the way that they’re trained is a major factor in doing so.
@@ -830,6 +842,12 @@
 
 
 ## Timeline to AGI
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #490 · 深度对谈演播室实景（Nathan Lambert / Sebastian Raschka / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #490 · 深度对谈演播室实景（Nathan Lambert / Sebastian Raschka / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 **Lex Fridman** [02:59:31](https://www.youtube.com/watch?v=EV7WhVT270Q&t=10771s)：Let’s talk about timelines specifically: timelines to AGI or ASI. Is it fair, as a starting point, to say that nobody really agrees on the definitions of AGI and ASI?
 

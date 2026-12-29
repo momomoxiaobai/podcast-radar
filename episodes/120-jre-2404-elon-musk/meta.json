@@ -1,0 +1,38 @@
+{
+  "id": "120-jre-2404-elon-musk",
+  "number": "120",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "world-models",
+  "title": "埃隆·马斯克 3 小时深谈星舰完全复用、无 App 边缘 AI 节点、DOGE 审计与「全民高收入」：命运是讽刺最大化器",
+  "originalTitle": "Joe Rogan Experience #2404 - Elon Musk",
+  "subtitle": "从 3I/ATLAS 与星舰 25 马赫缺瓦试飞、5 年内 OS/App 退场与 Grok 求真铁律，到 DOGE 僵尸支付与社保撞球骗局、AI 救美债、班克斯《文明》与模拟达尔文主义",
+  "show": "The Joe Rogan Experience #2404",
+  "speakers": [
+    "Elon Musk",
+    "Joe Rogan"
+  ],
+  "date": "2025-10-31",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 18 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=O4wBUysNe2k",
+  "youtubeId": "O4wBUysNe2k",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Elon Musk",
+    "Starship",
+    "Edge AI",
+    "Grok",
+    "DOGE",
+    "Universal High Income",
+    "Simulation Theory"
+  ],
+  "stats": {
+    "digestChars": 4550,
+    "transcriptChars": 15139,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

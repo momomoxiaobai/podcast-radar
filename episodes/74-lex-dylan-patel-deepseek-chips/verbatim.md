@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #459 · 开场演播室实景（Dylan Patel / Nathan Lambert / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #459 · 开场演播室实景（Dylan Patel / Nathan Lambert / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -1008,6 +1014,12 @@
 
 
 ## Censorship
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #459 · 访谈中段现场画面（Dylan Patel / Nathan Lambert / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #459 · 访谈中段现场画面（Dylan Patel / Nathan Lambert / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[02:31:58]`: There&#8217;s a general concern that models get censored by the companies that deploy them. So, one case where we&#8217;ve seen that, and maybe censorship is one word, alignment maybe via RLHF or some other way is another word. So we saw that with black Nazi image generation with Gemini. As you mentioned, we also see that with Chinese models refusing to answer what happened in June 4th, 1989, at Tiananmen Square, so how can this be avoided? And maybe can you just in general talk about how this happens, and how can it be avoided.

@@ -1377,7 +1377,7 @@ mark.v-hit.v-current {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 14px;
 }
 .project-card {
@@ -1406,8 +1406,9 @@ mark.v-hit.v-current {
   font-size: 18px;
 }
 .project-card-head strong {
-  font-size: 15px;
+  font-size: 14.5px;
   color: var(--ink);
+  white-space: nowrap;
 }
 .project-tag {
   margin-left: auto;
@@ -1417,6 +1418,8 @@ mark.v-hit.v-current {
   background: var(--accent-soft);
   color: var(--accent);
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 .project-card p {
   margin: 0;

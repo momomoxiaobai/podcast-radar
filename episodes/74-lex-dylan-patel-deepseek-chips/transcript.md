@@ -126,6 +126,12 @@
 
 ## 第四章 文化后门、审查三层管道与强化学习的“第 37 手”
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #459 访谈现场实景截图（Dylan Patel / Nathan Lambert / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #459 访谈现场实景截图（Dylan Patel / Nathan Lambert / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[02:22:55](https://www.youtube.com/watch?v=_1f-o0nqpEI&t=8575s) – [03:14:31](https://www.youtube.com/watch?v=_1f-o0nqpEI&t=11671s)*
 
 ### 开放权重不会回传数据，但可能埋下“文化后门”

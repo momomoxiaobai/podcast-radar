@@ -153,6 +153,12 @@ Coding 之所以拥有极强泛化力，在预训练阶段就有底层物理原�
 
 ## 第四章：1T 入场券与 3:1:1 算力账本——万亿模型排障、无 Deadline 与平权文化
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="张小珺 Jùn｜商业访谈录 访谈现场实景截图（罗福莉（小米大模型负责人、前 DeepSeek 核心研究员） / 张小珺）">
+  <figcaption>图：<strong>张小珺 Jùn｜商业访谈录 访谈现场实景截图（罗福莉（小米大模型负责人、前 DeepSeek 核心研究员） / 张小珺）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[01:40:00](https://www.youtube.com/watch?v=vG1RBqn1sG4&t=6000s) – [02:00:00](https://www.youtube.com/watch?v=vG1RBqn1sG4&t=7200s)*
 
 ### 1T 参数是入场券，GPU 分配黄金比例：研究 : Pretrain : Post-train = 3:1:1

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="人类长寿双模式代谢开关与延寿十五年五大支柱">
+  <!-- Warm cream canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#182230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif">健康与长寿的「双模式开关」及 +15 年寿命五大底层支柱</text>
+  <text x="32" y="66" font-size="13" fill="#526071" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif">辛克莱与罗根的饮食/训练交锋共识：在「促生长」与「促生存」之间动态切换，并牢守五项最朴素的延寿基石</text>
+
+  <!-- Upper Half: Two Modes Side-by-Side -->
+  <!-- Left Mode: Abundance Mode -->
+  <rect x="32" y="88" width="424" height="236" rx="12" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <rect x="32" y="88" width="424" height="38" rx="12" fill="#d97706"/>
+  <rect x="32" y="112" width="424" height="14" fill="#d97706"/>
+  <text x="52" y="113" font-size="14.5" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">丰裕模式 · Abundance Mode（促生长 / 当下活力）</text>
+
+  <text x="52" y="152" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">演化信号：「刚猎获一头猛犸象」</text>
+  <text x="52" y="178" font-size="11.8" fill="#451a03" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 营养输入：高营养密度肉类与足量蛋白（麋鹿肉 + 发酵蔬菜）</text>
+  <text x="52" y="202" font-size="11.8" fill="#451a03" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 身体反应：肌肉合成加速、力量与骨密度提升、组织快速愈合</text>
+  <text x="52" y="226" font-size="11.8" fill="#451a03" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 关键收益：防肌少症与肌肉脂肪浸润，年老跌倒「弹起不骨折」</text>
+  <text x="52" y="250" font-size="11.8" fill="#451a03" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 现实案例：辛克莱 87 岁父亲每周抗阻与平衡训练，体态如 40 岁</text>
+  <rect x="52" y="272" width="384" height="34" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="244" y="294" font-size="12" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心价值：放大当下体能引擎，避免晚年虚弱失能</text>
+
+  <!-- Right Mode: Adversity Mode -->
+  <rect x="504" y="88" width="424" height="236" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+  <rect x="504" y="88" width="424" height="38" rx="12" fill="#0f766e"/>
+  <rect x="504" y="112" width="424" height="14" fill="#0f766e"/>
+  <text x="524" y="113" font-size="14.5" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">逆境模式 · Adversity Mode（促生存 / 抗衰修复）</text>
+
+  <text x="524" y="152" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">演化信号：「缺肉少粮，必须靠根茎奔跑活下来」</text>
+  <text x="524" y="178" font-size="11.8" fill="#134e4a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 毒物兴奋效应（Hormesis）：植物饮食、少食断食、剧烈奔跑</text>
+  <text x="524" y="202" font-size="11.8" fill="#134e4a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 3 天禁食：激活分子伴侣介导自噬（CMA），深清老旧蛋白</text>
+  <text x="524" y="226" font-size="11.8" fill="#134e4a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 氧气极端刺激：高海拔低氧热训 / 高压氧减压 → 促血管新生</text>
+  <text x="524" y="250" font-size="11.8" fill="#134e4a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 分子模拟剂：NMN、白藜芦醇、二甲双胍激活细胞修复通路</text>
+  <rect x="524" y="272" width="384" height="34" rx="8" fill="#ccfbf1" stroke="#14b8a6" stroke-width="1"/>
+  <text x="716" y="294" font-size="12" font-weight="700" text-anchor="middle" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心价值：关闭盲目生长，启动细胞深度大扫除与延寿程序</text>
+
+  <!-- Center Dynamic Switch Badge -->
+  <circle cx="480" cy="206" r="30" fill="#182230" stroke="#faf9f6" stroke-width="4"/>
+  <text x="480" y="202" font-size="11.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">动态</text>
+  <text x="480" y="218" font-size="11.5" font-weight="700" text-anchor="middle" fill="#fbbf24" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">切换</text>
+
+  <!-- Lower Half: 5 Basic Pillars for +15 Years -->
+  <rect x="32" y="346" width="896" height="174" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="52" y="374" font-size="14.5" font-weight="700" fill="#182230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不用黑科技也能多活 15 年：哈佛追踪研究与辛克莱总结的五大基础支柱</text>
+  <text x="646" y="374" font-size="11.5" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">（注：吸烟喝酒仍高寿者仅占 0.01% 基因特例）</text>
+
+  <!-- 5 Pillar Cards -->
+  <!-- Pillar 1 -->
+  <rect x="50" y="392" width="164" height="112" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="132" y="415" font-size="13" font-weight="700" text-anchor="middle" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">01 · 亲密关系 #1</text>
+  <text x="132" y="437" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">哈佛 40 年研究首位</text>
+  <text x="132" y="456" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">可靠且相爱的伴侣</text>
+  <text x="132" y="475" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">远离毒上司/社媒焦虑</text>
+  <text x="132" y="494" font-size="10.8" font-weight="600" text-anchor="middle" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">皮质醇直接加速时钟</text>
+
+  <!-- Pillar 2 -->
+  <rect x="224" y="392" width="164" height="112" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="306" y="415" font-size="13" font-weight="700" text-anchor="middle" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">02 · 绝不吸烟</text>
+  <text x="306" y="437" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">消除持续 DNA 损伤</text>
+  <text x="306" y="456" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">减少表观遗传噪声</text>
+  <text x="306" y="475" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">降低血管与肺部老化</text>
+  <text x="306" y="494" font-size="10.8" font-weight="600" text-anchor="middle" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">最确定的延寿减法</text>
+
+  <!-- Pillar 3 -->
+  <rect x="398" y="392" width="164" height="112" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="480" y="415" font-size="13" font-weight="700" text-anchor="middle" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">03 · 戒酒 / 极少饮酒</text>
+  <text x="480" y="437" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">铁证：常饮缩小脑容积</text>
+  <text x="480" y="456" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">即使两杯亦毁掉深睡</text>
+  <text x="480" y="475" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">辛克莱已戒掉每日小酌</text>
+  <text x="480" y="494" font-size="10.8" font-weight="600" text-anchor="middle" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">「身体会记住每次宿醉」</text>
+
+  <!-- Pillar 4 -->
+  <rect x="572" y="392" width="164" height="112" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.3"/>
+  <text x="654" y="415" font-size="13" font-weight="700" text-anchor="middle" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">04 · 高质深睡</text>
+  <text x="654" y="437" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">类淋巴系统夜间清毒</text>
+  <text x="654" y="456" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">清除脑内错误折叠蛋白</text>
+  <text x="654" y="475" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">睡前调暗灯光、放空工作</text>
+  <text x="654" y="494" font-size="10.8" font-weight="600" text-anchor="middle" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">深度优先于单纯时长</text>
+
+  <!-- Pillar 5 -->
+  <rect x="746" y="392" width="164" height="112" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+  <text x="828" y="415" font-size="13" font-weight="700" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">05 · 规律运动</text>
+  <text x="828" y="437" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">抗阻必选 + 有氧护血管</text>
+  <text x="828" y="456" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">新手循序渐进，拒绝拉爆</text>
+  <text x="828" y="475" font-size="11.2" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">保持全身与脑部微循环</text>
+  <text x="828" y="494" font-size="10.8" font-weight="600" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">每周 3 次即可建立动量</text>
+
+  <!-- Footer -->
+  <text x="480" y="544" font-size="11.5" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">资料来源：The Joe Rogan Experience #2537（David Sinclair，2026-08-07）· 04:59 / 1:00:05–1:19:00 / 2:07:33–2:23:42</text>
+</svg>

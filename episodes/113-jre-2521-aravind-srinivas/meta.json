@@ -1,0 +1,38 @@
+{
+  "id": "113-jre-2521-aravind-srinivas",
+  "number": "113",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "agents-harness",
+  "title": "Perplexity CEO Aravind Srinivas 深谈「好奇心溢价」、主权本地 AI、MIT 考试革命与 AI 伴侣警钟",
+  "originalTitle": "Joe Rogan Experience #2521 - Aravind Srinivas",
+  "subtitle": "从《摩诃婆罗多》梵天武器与凯拉萨神庙、认知算力化后的食利国家陷阱与 MIT 开放 AI 考试，到「家用 AI 冰箱」本地主权栈、ASI 能力×能效递归自改进与广告驱动 AI 伴侣危机",
+  "show": "The Joe Rogan Experience #2521",
+  "speakers": [
+    "Aravind Srinivas",
+    "Joe Rogan"
+  ],
+  "date": "2026-07-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 31 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=fOLu-pWQssQ",
+  "youtubeId": "fOLu-pWQssQ",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Aravind Srinivas",
+    "Perplexity",
+    "Curiosity Premium",
+    "Local AI",
+    "ASI",
+    "MIT 考试实验",
+    "AI 伴侣"
+  ],
+  "stats": {
+    "digestChars": 4152,
+    "transcriptChars": 13658,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

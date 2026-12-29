@@ -38,6 +38,12 @@ Contents
 
 ## Table of Contents
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast · 开场演播室实景（Daniel Kokotajlo / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 开场演播室实景（Daniel Kokotajlo / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 Here are the loose “chapters” in the conversation.
 Click link to jump approximately to that part in the transcript:
 
@@ -818,6 +824,12 @@ Daniel Kokotajlo
 … in some different new future situation. You know, humans change their goals and values all the time, sometimes just by thinking and doing philosophy, you know? So I think that- I hope that sort of gives a sense of how, like, there are multiple problems we need to solve in order to get to the safe outcome, basically.
 
 ## AI taking human jobs
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast · 访谈中段现场画面（Daniel Kokotajlo / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 访谈中段现场画面（Daniel Kokotajlo / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 Lex Fridman
 (01:08:03)
@@ -2008,6 +2020,12 @@ Daniel Kokotajlo
 And they should fear this. Those are real, these are reasonable concerns. I don’t mean to downplay them at all. I think those are things we also have to deal with. But it’s gonna be something that happens after the superintelligence instead of before, for the most part. Now, I mean, there will be some exception professions, right? So, like, mathematicians are already getting hit right now. And software engineers, it’s already transforming things, right? But I think, like, for most people, for most professions there won’t be, like, a significant hit until after superintelligence.
 
 ## A crisis of meaning
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast · 深度对谈演播室实景（Daniel Kokotajlo / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 深度对谈演播室实景（Daniel Kokotajlo / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 Lex Fridman
 (02:40:25)

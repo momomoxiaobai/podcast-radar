@@ -120,6 +120,12 @@
 
 ## 第三章 模型实测、Priompt 提示词渲染与极速推理工程
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #447 访谈现场实景截图（Michael Truell / Sualeh Asif / Arvid Lunnemark）">
+  <figcaption>图：<strong>Lex Fridman Podcast #447 访谈现场实景截图（Michael Truell / Sualeh Asif / Arvid Lunnemark）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[00:36:54](https://www.youtube.com/watch?v=oFfVt3S51T4&t=2214s) – [01:04:51](https://www.youtube.com/watch?v=oFfVt3S51T4&t=3891s)*
 
 ### GPT vs Claude：为什么 Sonnet 胜出，以及 SWE-Bench 污染真相
@@ -211,6 +217,12 @@ Lex 分享几天前 Cursor 一次完美写对文档奇烂的 YouTube 字幕本�
 ---
 
 ## 第五章 OpenAI o1、合成数据三分法与多维缩放定律
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #447 访谈现场实景截图（Michael Truell / Sualeh Asif / Arvid Lunnemark）">
+  <figcaption>图：<strong>Lex Fridman Podcast #447 访谈现场实景截图（Michael Truell / Sualeh Asif / Arvid Lunnemark）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[01:43:31](https://www.youtube.com/watch?v=oFfVt3S51T4&t=6211s) – [02:16:56](https://www.youtube.com/watch?v=oFfVt3S51T4&t=8216s)*
 

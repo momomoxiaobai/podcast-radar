@@ -1,0 +1,39 @@
+{
+  "id": "114-jre-2517-taylor-sheridan",
+  "number": "114",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "泰勒·谢里丹的「反官僚世界观」：从 12 名牛仔管 30 万英亩、四周开机法到「亲手挣来」的人生锚点",
+  "originalTitle": "Joe Rogan Experience #2517 - Taylor Sheridan",
+  "subtitle": "从 ADHD 超级专注、四六牧场极度自治与好莱坞 4 周开机，到法治回旋镖、伊博格碱戒瘾、荒野实干与合著《如何在监狱里活下来》",
+  "show": "The Joe Rogan Experience #2517",
+  "speakers": [
+    "Taylor Sheridan",
+    "Joe Rogan"
+  ],
+  "date": "2026-06-23",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 44 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=uYO2fJ-M_M4",
+  "youtubeId": "uYO2fJ-M_M4",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Taylor Sheridan",
+    "Joe Rogan",
+    "反官僚管理",
+    "四六牧场",
+    "黄石宇宙",
+    "自力更生",
+    "法治与治理",
+    "监狱生存指南"
+  ],
+  "stats": {
+    "digestChars": 4197,
+    "transcriptChars": 14377,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

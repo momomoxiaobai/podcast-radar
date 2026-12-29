@@ -149,6 +149,12 @@
 
 ## 四、Navier-Stokes 爆破、万亿美元湍流工程与大自然如何计算
 
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #503 访谈现场实景截图（Steven Brunton / Alex Kontorovich / Ankur Moitra）">
+  <figcaption>图：<strong>Lex Fridman Podcast #503 访谈现场实景截图（Steven Brunton / Alex Kontorovich / Ankur Moitra）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[1:29:49](https://www.youtube.com/watch?v=ZAzWPE9CItg&t=5389s) – [2:04:39](https://www.youtube.com/watch?v=ZAzWPE9CItg&t=7479s)*
 
 ### 三维涡旋拉伸爆破：从 $\dot{x} = x^2$ 到光滑外力反例

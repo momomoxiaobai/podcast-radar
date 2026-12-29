@@ -202,7 +202,13 @@ function parseMarkdown(md, epId, tabId, assetErrors) {
         const altM = imgHtml[0].match(/alt=["']([^"']*)["']/i);
         imgTag = `<img src="${fixed}" alt="${escHtml(altM ? altM[1] : '')}" loading="lazy">`;
       }
-      const capHtml = capMatch ? `<figcaption>${renderInline(capMatch[1].trim(), ctx)}</figcaption>` : '';
+      const rawCap = capMatch
+        ? capMatch[1]
+            .trim()
+            .replace(/<\/?strong>/gi, '**')
+            .replace(/<\/?em>/gi, '*')
+        : '';
+      const capHtml = rawCap ? `<figcaption>${renderInline(rawCap, ctx)}</figcaption>` : '';
       out.push(`<figure>${imgTag}${capHtml}</figure>`);
       continue;
     }

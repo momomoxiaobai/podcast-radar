@@ -1,0 +1,38 @@
+{
+  "id": "119-jre-2422-jensen-huang",
+  "number": "119",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "infra-systems",
+  "title": "永远离倒闭只有 30 天：黄仁勋 2.5 小时深度拆解能源瓶颈、AI 渐进演化、CUDA 豪赌与第一代美国梦",
+  "originalTitle": "Joe Rogan Experience #2422 - Jensen Huang",
+  "subtitle": "从白宫“Drill, Baby, Drill”与 15 年网络安全联防、破除意识幻觉与“目的 vs 任务”就业法则，到世嘉 500 万救命钱、盲投台积电 RIVA 128、CUDA 市值暴跌与 9 岁肯塔基覆录磁带往事",
+  "show": "The Joe Rogan Experience #2422",
+  "speakers": [
+    "Jensen Huang",
+    "Joe Rogan"
+  ],
+  "date": "2025-12-03",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 28 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=3hptKYix4X8",
+  "youtubeId": "3hptKYix4X8",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Jensen Huang",
+    "NVIDIA",
+    "AI 基础设施",
+    "加速计算与 CUDA",
+    "能源与小型核电",
+    "AI 安全与就业",
+    "创业生存哲学"
+  ],
+  "stats": {
+    "digestChars": 3953,
+    "transcriptChars": 14590,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

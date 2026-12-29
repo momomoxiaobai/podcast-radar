@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="工作替代的洋葱三层与后工具化意义重塑：Nick Bostrom 深度乌托邦框架">
+  <defs>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <!-- Warm cream canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">工作替代的洋葱三层与「后工具化」意义重塑</text>
+  <text x="32" y="66" font-size="12.8" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">Nick Bostrom 深度乌托邦推演（JRE #2525 · 00:04:53–00:45:03 &amp; 02:07:57–02:13:32）：当一切努力都有捷径，意义从何而来？</text>
+  <line x1="32" y1="80" x2="928" y2="80" stroke="#e2ddd5" stroke-width="1.2"/>
+
+  <!-- COLUMN 1: Onion 3 Layers (x=32, w=280) -->
+  <rect x="32" y="98" width="280" height="410" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="32" y="98" width="280" height="40" rx="12" fill="#1e293b"/>
+  <rect x="32" y="124" width="280" height="14" fill="#1e293b"/>
+  <text x="48" y="123" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">一、AI 冲击的「洋葱三层」</text>
+
+  <!-- Layer 1 -->
+  <rect x="46" y="152" width="252" height="96" rx="9" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="56" y="162" width="76" height="22" rx="11" fill="#64748b"/>
+  <text x="94" y="177" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">表层讨论</text>
+  <text x="142" y="177" font-size="12.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">岗位再培训与保险</text>
+  <text x="56" y="202" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 默认人类仍需就业，靠转岗缓冲</text>
+  <text x="56" y="221" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 尚未触及全面自动化的终局现实</text>
+  <text x="56" y="239" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 仅适用于过渡早期的短期视角</text>
+
+  <line x1="172" y1="248" x2="172" y2="266" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+
+  <!-- Layer 2 -->
+  <rect x="46" y="270" width="252" height="104" rx="9" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <rect x="56" y="280" width="76" height="22" rx="11" fill="#1d4ed8"/>
+  <text x="94" y="295" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">中层现实</text>
+  <text x="142" y="295" font-size="12.5" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">全替代与「三 P 例外」</text>
+  <text x="56" y="320" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 机器在脑力与体力全面更强更廉</text>
+  <text x="56" y="339" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 仅剩消费者偏好人类的三类职业：</text>
+  <text x="56" y="360" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">神父 · 性工作者 · 政客（3 Ps）</text>
+
+  <line x1="172" y1="374" x2="172" y2="392" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+
+  <!-- Layer 3 -->
+  <rect x="46" y="396" width="252" height="98" rx="9" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="56" y="406" width="76" height="22" rx="11" fill="#15803d"/>
+  <text x="94" y="421" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">深层解放</text>
+  <text x="142" y="421" font-size="12.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">告别「轻量奴隶制」</text>
+  <text x="56" y="446" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 雇佣劳动＝出卖 1/3 清醒时间换温饱</text>
+  <text x="56" y="465" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 夺回自身时间与注意力，重建尊严</text>
+  <text x="56" y="483" font-size="11" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 学校转型：从工厂流水线→闲暇教育</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="312" y1="303" x2="336" y2="303" stroke="#b45309" stroke-width="2.2" marker-end="url(#arrowAmber)"/>
+
+  <!-- COLUMN 2: Post-Instrumental Condition (x=340, w=280) -->
+  <rect x="340" y="98" width="280" height="410" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="340" y="98" width="280" height="40" rx="12" fill="#b45309"/>
+  <rect x="340" y="124" width="280" height="14" fill="#b45309"/>
+  <text x="356" y="123" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">二、「后工具化」终极冗余</text>
+
+  <!-- Shortcuts Box -->
+  <rect x="354" y="152" width="252" height="150" rx="9" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="366" y="175" font-size="13" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">当一切目标皆有「一键捷径」</text>
+  <text x="366" y="199" font-size="11.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 知识下载（《黑客帝国》式）</text>
+  <text x="378" y="217" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">纳米机器人 20 分钟重连大脑突触，</text>
+  <text x="378" y="233" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">跳过数年苦读直通抽象数学</text>
+  <text x="366" y="255" font-size="11.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. 身心直达（药丸 / 按钮）</text>
+  <text x="378" y="273" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">一粒药复刻健身一小时的生理平静，</text>
+  <text x="378" y="289" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">或直接激活快感与更高尚的愉悦源</text>
+
+  <!-- Paradox Box -->
+  <rect x="354" y="316" width="252" height="178" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.3"/>
+  <text x="366" y="339" font-size="13" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">灵长类本能的三大摩擦</text>
+  <text x="366" y="363" font-size="11.4" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• <tspan font-weight="700">工具性失效</tspan>：不再为 B 而做 A</text>
+  <text x="366" y="385" font-size="11.4" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• <tspan font-weight="700">享乐跑步机</tspan>：演化让我们迅速适应</text>
+  <text x="376" y="402" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">所有恩赐，难获持久幸福</text>
+  <text x="366" y="424" font-size="11.4" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• <tspan font-weight="700">寡淡悖论</tspan>：没有冲突苦难的完美</text>
+  <text x="376" y="441" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">世界初看无味，或堕入「飘浮肉团」</text>
+  <text x="376" y="458" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">式激进享乐主义（Radical Hedonism）</text>
+  <text x="366" y="482" font-size="11.2" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 须重塑文化、生物 substrate 与价值</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="620" y1="303" x2="644" y2="303" stroke="#047857" stroke-width="2.2" marker-end="url(#arrowEmerald)"/>
+
+  <!-- COLUMN 3: Deep Utopia Twin Pillars (x=648, w=280) -->
+  <rect x="648" y="98" width="280" height="410" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="648" y="98" width="280" height="40" rx="12" fill="#047857"/>
+  <rect x="648" y="124" width="280" height="14" fill="#047857"/>
+  <text x="664" y="123" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">三、成熟文明的意义双翼</text>
+
+  <!-- Artificial Purpose -->
+  <rect x="662" y="152" width="252" height="148" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="672" y="162" width="110" height="22" rx="11" fill="#047857"/>
+  <text x="727" y="177" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">翼一 · 人造目的</text>
+  <text x="790" y="177" font-size="11.2" font-weight="700" fill="#065f46" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Artificial Purpose</text>
+  <text x="672" y="203" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• <tspan font-weight="700">高尔夫范式</tspan>：自设「18 洞」目标，</text>
+  <text x="682" y="220" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">且刻意限定只能用球杆、禁手放</text>
+  <text x="672" y="241" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 难度本身创造专注、技艺与声望</text>
+  <text x="672" y="261" font-size="11.5" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 演化为持续 20 年的全社会跨模态</text>
+  <text x="682" y="278" font-size="11.2" font-weight="700" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">协作游戏，重返孩童般的好奇嬉戏</text>
+
+  <!-- Subtle Natural Purpose -->
+  <rect x="662" y="314" width="252" height="180" rx="9" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="672" y="324" width="128" height="22" rx="11" fill="#4338ca"/>
+  <text x="736" y="339" font-size="11" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">翼二 · 微妙自然目的</text>
+  <text x="808" y="339" font-size="11" font-weight="700" fill="#312e81" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">白昼遮蔽之星</text>
+  <text x="672" y="365" font-size="11.4" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">白日不见星，只因紧迫温饱如烈日刺眼；</text>
+  <text x="672" y="382" font-size="11.4" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">当实用危机退场，微光价值星群浮现：</text>
+  <text x="672" y="405" font-size="11.5" fill="#312e81" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">★ <tspan font-weight="700">缅怀先辈</tspan>：致敬先人与文明先贤</text>
+  <text x="672" y="426" font-size="11.5" fill="#312e81" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">★ <tspan font-weight="700">灵性求索</tspan>：卸下洗衣通勤，专注高维</text>
+  <text x="672" y="447" font-size="11.5" fill="#312e81" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">★ <tspan font-weight="700">审美仪式</tspan>：众人以新意共续古老传统</text>
+  <text x="672" y="476" font-size="11.2" font-weight="700" fill="#4338ca" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">坚守复合价值：快乐 + 美 + 友谊 + 勇气</text>
+
+  <!-- Footer -->
+  <text x="480" y="538" font-size="12" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心洞见：技术成熟并非意义的终结，而是剥离生存被迫性后，人类借游戏、好奇与微光价值重新发明「如何活着」</text>
+</svg>

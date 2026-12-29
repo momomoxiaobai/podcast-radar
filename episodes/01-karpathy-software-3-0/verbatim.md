@@ -6,6 +6,12 @@
 
 ## 完整演讲逐字记录
 
+
+<figure>
+  <img src="assets/cover.jpg" alt="Andrej Karpathy 在 Y Combinator AI Startup School 现场主旨演讲">
+  <figcaption>现场实景：<strong>Andrej Karpathy 在 Y Combinator AI Startup School 现场主旨演讲</strong></figcaption>
+</figure>
+
 Andrej Karpathy: Software Is Changing (Again) - transcription by yt-transcribe
 transcription of Andrej Karpathy: Software Is Changing (Again)
 Please welcome former director of AI, Tesla, Andre Carpathie.
@@ -218,6 +224,12 @@ industry and program these computers. This is crazy. So I think this is quite re
 Before we program LLMs, we have to kind of like spend some time to think about what these
 things are. And I especially like to kind of talk about their psychology. So the way I like to think
 about LLMs is that they're kind of like people spirits. They are stochastic simulations of people. And
+
+<figure>
+  <img src="assets/slide-software-map.jpg" alt="现场原版 Slide：Software 1.0 → 2.0 → 3.0 范式演进全景">
+  <figcaption>现场实景：<strong>现场原版 Slide：Software 1.0 → 2.0 → 3.0 范式演进全景</strong></figcaption>
+</figure>
+
 the simulator in this case happens to be an auto-aggressive transformer. So transomers.
 is a neural net.
 It's, and it just kind of like goes on the level of tokens, it goes chunk, chunk, chunk, chunk,
@@ -431,6 +443,12 @@ do this carefully. This is software. Let's be serious here. One more kind of ana
 think through is the Iron Man suit. I think this is, I always love Iron Man. I think it's like so,
 correct in a bunch of ways with respect to technology and how it will play out.
 And what I love about the Iron Man suit is that it's both an augmentation and Tony Stark can drive it
+
+<figure>
+  <img src="assets/slide-llm-os.jpg" alt="现场原版 Slide：LLM 作为新一代操作系统的分层架构">
+  <figcaption>现场实景：<strong>现场原版 Slide：LLM 作为新一代操作系统的分层架构</strong></figcaption>
+</figure>
+
 and it's also an agent. And in some of the movies, the Iron Man suit is quite autonomous and can
 fly around and find Tony and all this kind of stuff. And so this is the autonomy slider is we can be,
 we can build augmentations or we can build agents and we kind of want to do a bit of both. But at this

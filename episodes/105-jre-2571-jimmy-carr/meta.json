@@ -1,0 +1,38 @@
+{
+  "id": "105-jre-2571-jimmy-carr",
+  "number": "105",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "92 BPM、第四次转折与「自我执笔的生物」：Jimmy Carr 与 Joe Rogan 近三小时深谈喜剧科学、AI 造神与现代心智自救",
+  "originalTitle": "Joe Rogan Experience #2571 - Jimmy Carr",
+  "subtitle": "从《On Jokes》格里高利乐谱隐喻、92 BPM 节律与第四次转折，到 Anthropic 毁书门、赫胥黎苹果平板与「能动性＋同理心」终极处方",
+  "show": "The Joe Rogan Experience #2571",
+  "speakers": [
+    "Jimmy Carr",
+    "Joe Rogan"
+  ],
+  "date": "2026-10-28",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 51 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=WdWVlQgkVe4",
+  "youtubeId": "WdWVlQgkVe4",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Jimmy Carr",
+    "Joe Rogan",
+    "On Jokes",
+    "第四次转折",
+    "AI 风险",
+    "模仿欲望",
+    "自我执笔生物"
+  ],
+  "stats": {
+    "digestChars": 3806,
+    "transcriptChars": 15821,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

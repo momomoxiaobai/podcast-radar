@@ -1,0 +1,38 @@
+{
+  "id": "110-jre-2537-david-sinclair",
+  "number": "110",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "衰老不再是单行道：大卫·辛克莱揭秘首例人类逆龄临床试验 ER-100、AI 制药与「双模式」长寿法则",
+  "originalTitle": "Joe Rogan Experience #2537 - David Sinclair",
+  "subtitle": "从全球首例 FDA 批准 OSK 眼部逆龄临床试验、TET 时钟因果铁证与 AI 两个月筛万亿分子，到 GLP-1 失明预警、双模式饮食开关、+15 年五大支柱与 87 岁硬核老爸的血流法则",
+  "show": "The Joe Rogan Experience #2537",
+  "speakers": [
+    "David Sinclair",
+    "Joe Rogan"
+  ],
+  "date": "2026-08-07",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 25 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=hxid7FofhMw",
+  "youtubeId": "hxid7FofhMw",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "David Sinclair",
+    "逆转衰老",
+    "ER-100",
+    "表观遗传重编程",
+    "AI 制药",
+    "长寿科学",
+    "Joe Rogan"
+  ],
+  "stats": {
+    "digestChars": 4560,
+    "transcriptChars": 14949,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

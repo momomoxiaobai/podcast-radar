@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="地球飞船上的五重失衡：从银幕预言到 2026 文明风险图谱">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716c"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#9f1239"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">「地球飞船」上的五重失衡：道格拉斯银幕预言与 2026 现实镜像</text>
+  <text x="32" y="66" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">从巴克敏斯特·富勒的《地球飞船》出发，JRE #2565 串起贫富撕裂、金钱政治、算法极化、核风险与 AI 失控五道裂缝</text>
+
+  <!-- Column headers -->
+  <rect x="32" y="84" width="250" height="30" rx="6" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="157" y="104" font-size="12.5" font-weight="700" text-anchor="middle" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">银幕原型 / 历史锚点</text>
+
+  <rect x="308" y="84" width="330" height="30" rx="6" fill="#fff1f2" stroke="#fecdd3" stroke-width="1"/>
+  <text x="473" y="104" font-size="12.5" font-weight="700" text-anchor="middle" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2026 现实升级与结构病灶</text>
+
+  <rect x="664" y="84" width="264" height="30" rx="6" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+  <text x="796" y="104" font-size="12.5" font-weight="700" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">两人的诊断与破局方向</text>
+
+  <!-- Row 1: Wall Street / Wealth Gap -->
+  <rect x="32" y="126" width="250" height="70" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.3"/>
+  <rect x="32" y="126" width="5" height="70" rx="2" fill="#b45309"/>
+  <text x="48" y="149" font-size="13.5" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">① 《华尔街》戈登·盖柯</text>
+  <text x="48" y="169" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">“贪婪是好的”反派被金融圈当偶像</text>
+  <text x="48" y="186" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">80 年代巨额金钱如今仅成九牛一毛</text>
+
+  <line x1="284" y1="161" x2="304" y2="161" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="308" y="126" width="330" height="70" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.3"/>
+  <text x="322" y="149" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">50/50 财富断层 × 加密货币收割</text>
+  <text x="322" y="169" font-size="11.5" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">50% 持股享复利 vs 50% 靠缩水薪水度日</text>
+  <text x="322" y="186" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">高频毫秒交易、名人发币庞氏拉高出货与变相行贿</text>
+
+  <line x1="640" y1="161" x2="660" y2="161" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="664" y="126" width="264" height="70" rx="10" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.3"/>
+  <text x="678" y="149" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">缩小贫富鸿沟 · 共享地球资源</text>
+  <text x="678" y="169" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">将贫困社区视为“共同体朋友”定向投入</text>
+  <text x="678" y="186" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">警惕贫富极端分化引爆新一轮社会动荡</text>
+
+  <!-- Row 2: Falling Down / Budget & Bureaucracy -->
+  <rect x="32" y="206" width="250" height="70" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.3"/>
+  <rect x="32" y="206" width="5" height="70" rx="2" fill="#b45309"/>
+  <text x="48" y="229" font-size="13.5" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">② 《城市英雄》修路火箭筒</text>
+  <text x="48" y="249" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">好路硬挖只为花光预算保明年经费</text>
+  <text x="48" y="266" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1993 黑色喜剧 30 年后仍字字戳心</text>
+
+  <line x1="284" y1="241" x2="304" y2="241" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="308" y="206" width="330" height="70" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.3"/>
+  <text x="322" y="229" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">预算寻租 × 金钱政治 × 民怨引爆</text>
+  <text x="322" y="249" font-size="11.5" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">政客内幕交易、军工从未过审、240 亿流向 NGO</text>
+  <text x="322" y="266" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">系统性漠视催生“Luigi 刺杀医保高管”式狂怒</text>
+
+  <line x1="640" y1="241" x2="660" y2="241" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="664" y="206" width="264" height="70" rx="10" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.3"/>
+  <text x="678" y="229" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">强制审计 · 回归“公仆”与基层民主</text>
+  <text x="678" y="249" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">逐州追踪善款与 NGO，堵死五角大楼黑洞</text>
+  <text x="678" y="266" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">从镇书记与志愿消防员等基层自下而上重建</text>
+
+  <!-- Row 3: Polarization / Algorithms -->
+  <rect x="32" y="286" width="250" height="70" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.3"/>
+  <rect x="32" y="286" width="5" height="70" rx="2" fill="#1e3a5f"/>
+  <text x="48" y="309" font-size="13.5" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">③ 瓦伦蒂时代的酒会共识</text>
+  <text x="48" y="329" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">30 年前白天激辩、夜晚同赴鸡尾酒会</text>
+  <text x="48" y="346" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">开国宪法原意是理想主义的代议制衡</text>
+
+  <line x1="284" y1="321" x2="304" y2="321" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="308" y="286" width="330" height="70" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.3"/>
+  <text x="322" y="309" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">算法煽动冲突 × 两党部落化 × AI 假视频</text>
+  <text x="322" y="329" font-size="11.5" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">社交平台靠制造敌人留存，权力顶层乐见底层互撕</text>
+  <text x="322" y="346" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">红蓝二元绑架选民，竞选广告全面渗入 AI 深度伪造</text>
+
+  <line x1="640" y1="321" x2="660" y2="321" stroke="#78716c" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+
+  <rect x="664" y="286" width="264" height="70" rx="10" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.3"/>
+  <text x="678" y="309" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">跳出“世袭党派” · 锚定 80% 共识</text>
+  <text x="678" y="329" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不因对方“邪恶”而为己方荒谬政策背书</text>
+  <text x="678" y="346" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">用开放讨论与独立思考打破部落身份牢笼</text>
+
+  <!-- Row 4: China Syndrome / Nuclear & Wars -->
+  <rect x="32" y="366" width="250" height="70" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.3"/>
+  <rect x="32" y="366" width="5" height="70" rx="2" fill="#9f1239"/>
+  <text x="48" y="389" font-size="13.5" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">④ 《中国综合征》与三哩岛</text>
+  <text x="48" y="409" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">上映 12 天爆发三哩岛，剧本 90% 吻合</text>
+  <text x="48" y="426" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">切尔诺贝利核爆让道格拉斯祖籍成死区</text>
+
+  <line x1="284" y1="401" x2="304" y2="401" stroke="#9f1239" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="308" y="366" width="330" height="70" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="322" y="389" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">多点热战 × 光纤无人机 × 核威慑阴影</text>
+  <text x="322" y="409" font-size="11.5" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">乌克兰弃核后遇袭，防干扰光纤无人机重塑战场</text>
+  <text x="322" y="426" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2026 伊朗战争泥潭外溢至利雅得机场，全球冲突频发</text>
+
+  <line x1="640" y1="401" x2="660" y2="401" stroke="#9f1239" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="664" y="366" width="264" height="70" rx="10" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.3"/>
+  <text x="678" y="389" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">无核化倡议 · 维护多边对话平台</text>
+  <text x="678" y="409" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">道格拉斯呼吁美俄谈判弃核、重振联合国</text>
+  <text x="678" y="426" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">将庞大核武与国防预算转向人道与住房</text>
+
+  <!-- Row 5: AI Arms Race -->
+  <rect x="32" y="446" width="250" height="70" rx="10" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.3"/>
+  <rect x="32" y="446" width="5" height="70" rx="2" fill="#7c3aed"/>
+  <text x="48" y="469" font-size="13.5" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">⑤ 曼哈顿计划式 AI 竞赛</text>
+  <text x="48" y="489" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">科技巨头抢建末日地堡、加速奔赴火星</text>
+  <text x="48" y="506" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">宛如“从沉船上抢搬金条”的末世焦虑</text>
+
+  <line x1="284" y1="481" x2="304" y2="481" stroke="#9f1239" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="308" y="446" width="330" height="70" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="322" y="469" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI 兵棋推演 90% 动核 × 大规模失业</text>
+  <text x="322" y="489" font-size="11.5" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">模拟推演中 AI 视核按钮为“最快结案工具”</text>
+  <text x="322" y="506" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">罗根警示：给超智能装护栏如“蚂蚁养人类宠物”</text>
+
+  <line x1="640" y1="481" x2="660" y2="481" stroke="#9f1239" stroke-width="1.5" marker-end="url(#arr-red)"/>
+
+  <rect x="664" y="446" width="264" height="70" rx="10" fill="#fef3c7" stroke="#fde68a" stroke-width="1.3"/>
+  <text x="678" y="469" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">未决终极张力：减速护栏 vs 曼哈顿博士</text>
+  <text x="678" y="489" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">道格拉斯呼吁减速立规，勿重蹈社媒失控</text>
+  <text x="678" y="506" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">罗根半戏谑猜想：或唯理性超智能能分资源</text>
+
+  <!-- Footer -->
+  <text x="480" y="542" font-size="11.5" text-anchor="middle" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">“眼下只有这一颗小小的地球（This is it）。”——迈克尔·道格拉斯引用巴克敏斯特·富勒《地球飞船》（JRE #2565）</text>
+</svg>

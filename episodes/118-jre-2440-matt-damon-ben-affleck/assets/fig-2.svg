@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="AI 泡沫现实主义 vs 人类艺术的活生生创伤炼金术">
+  <defs>
+    <style>
+      .f { font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif; }
+      .title { font-size: 21px; font-weight: 700; fill: #1c1917; }
+      .sub { font-size: 13px; fill: #57534e; }
+      .badge { font-size: 11px; font-weight: 700; }
+      .h2 { font-size: 16px; font-weight: 700; fill: #1c1917; }
+      .h3 { font-size: 13px; font-weight: 700; fill: #292524; }
+      .body { font-size: 12px; fill: #44403c; }
+      .small { font-size: 11px; fill: #57534e; }
+      .quote { font-size: 12.5px; font-weight: 700; fill: #1c1917; }
+    </style>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" class="f title">戳破 AI 取代好莱坞的迷思：算力收益递减 vs 人类演技的「创伤炼金术」</text>
+  <text x="36" y="68" class="f sub">左：Ben Affleck 的 AI 资本与技术现实主义诊断（32:46–37:45）｜右：Matt Damon 复盘道恩·强森《粉碎机》演技闭环（38:19–50:23）</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- LEFT PANEL: AI Reality Check -->
+  <g transform="translate(36, 102)">
+    <rect width="430" height="388" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="20" y="18" width="150" height="22" rx="11" fill="#e0e7ff"/>
+    <text x="95" y="33" text-anchor="middle" class="f badge" fill="#3730a3">BEN 的 AI 现实主义诊断</text>
+    <text x="20" y="64" class="f h2">为什么 AI 是视效工具，而非造梦机器？</text>
+
+    <!-- Mini Plateau Chart -->
+    <rect x="20" y="78" width="390" height="122" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <!-- Axes -->
+    <line x1="56" y1="176" x2="386" y2="176" stroke="#94a3b8" stroke-width="1.2"/>
+    <line x1="56" y1="94" x2="56" y2="176" stroke="#94a3b8" stroke-width="1.2"/>
+    <text x="36" y="102" class="f small">能力</text>
+    <text x="352" y="192" class="f small">算力投入</text>
+    <!-- Hype Curve (dashed red) -->
+    <path d="M 60 172 Q 160 155 245 110 T 376 96" fill="none" stroke="#e11d48" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="266" y="100" class="f small" fill="#be123c" font-weight="700">资本估值话术（指数幻想）</text>
+    <!-- Reality Curve (solid indigo) -->
+    <path d="M 60 172 C 110 132 165 124 230 122 C 295 120 340 119 376 118" fill="none" stroke="#4338ca" stroke-width="2.6"/>
+    <circle cx="176" cy="126" r="4" fill="#4338ca"/>
+    <text x="152" y="146" class="f small" fill="#3730a3" font-weight="700">GPT-4</text>
+    <circle cx="348" cy="118" r="4.5" fill="#4338ca"/>
+    <text x="242" y="142" class="f small" fill="#3730a3" font-weight="700">GPT-5：仅 +25% 表现</text>
+    <text x="242" y="158" class="f small" fill="#64748b">却耗费 4× 电力与数据成本</text>
+
+    <!-- 3 Key Judgments -->
+    <g transform="translate(20, 214)">
+      <rect width="390" height="48" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1"/>
+      <text x="14" y="20" class="f h3" fill="#991b1b">1. 剧本天生“回归均值（Goes to the Mean）”</text>
+      <text x="14" y="38" class="f body">ChatGPT / Claude / Gemini 写不出灵魂，只适合查桥段细节。</text>
+    </g>
+
+    <g transform="translate(20, 270)">
+      <rect width="390" height="48" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1"/>
+      <text x="14" y="20" class="f h3" fill="#92400e">2. 末日恐慌服务于数据中心 Capex 融资</text>
+      <text x="14" y="38" class="f body">“两年消灭人类工作”为估值背书；大量用户实为深夜找夸奖。</text>
+    </g>
+
+    <g transform="translate(20, 326)">
+      <rect width="390" height="48" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1"/>
+      <text x="14" y="20" class="f h3" fill="#166534">3. 真正落点：省钱的视效与“手工溢价”</text>
+      <text x="14" y="38" class="f body">棚拍北极省去冻伤，肖像权由法律与工会管；AI 越泛滥，真人越贵。</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: Human Artistry Alchemy -->
+  <g transform="translate(494, 102)">
+    <rect width="430" height="388" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+    <rect x="20" y="18" width="174" height="22" rx="11" fill="#ccfbf1"/>
+    <text x="107" y="33" text-anchor="middle" class="f badge" fill="#115e59">MATT 的「人类艺术护城河」</text>
+    <text x="20" y="64" class="f h2">道恩·强森《粉碎机》：活生生的创伤炼金术</text>
+
+    <!-- Two Source Traumas -->
+    <rect x="20" y="82" width="186" height="78" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+    <text x="32" y="102" class="f h3" fill="#9a3412">人生记忆 A · 父亲</text>
+    <text x="32" y="122" class="f body">父亲有药物滥用问题，</text>
+    <text x="32" y="140" class="f body">被质问时总会闪躲讨价还价</text>
+
+    <rect x="224" y="82" width="186" height="78" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+    <text x="236" y="102" class="f h3" fill="#9a3412">人生记忆 B · 母亲</text>
+    <text x="236" y="122" class="f body">确诊三期肺癌那一刻，</text>
+    <text x="236" y="140" class="f body">把病床单拉过头顶像个孩子</text>
+
+    <!-- Converging Arrows -->
+    <path d="M 113 160 L 113 176 L 200 176 L 200 192" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+    <path d="M 317 160 L 317 176 L 230 176 L 230 192" fill="none" stroke="#b45309" stroke-width="1.8" marker-end="url(#arrow-amber)"/>
+
+    <!-- Middle Box: Artistic Synthesis -->
+    <rect x="20" y="196" width="390" height="74" rx="10" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+    <text x="34" y="218" class="f h3" fill="#0f766e">演员的记忆提取与现场熔合（非预设表演）</text>
+    <text x="34" y="238" class="f body">吸毒过量住院戏：先本能狡辩闪躲，被挚友戳穿防线后瞬间崩溃，</text>
+    <text x="34" y="256" class="f body">泣不成声地把医院床单拉过头顶——“普通人都在拼命忍住不哭”。</text>
+
+    <!-- Down Arrow -->
+    <line x1="215" y1="270" x2="215" y2="296" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+    <!-- Bottom Box: Empathy Resonance -->
+    <rect x="20" y="300" width="390" height="72" rx="10" fill="#1c1917"/>
+    <text x="34" y="324" class="f h3" fill="#fef3c7">陌生观众的无意识击穿 + 好搭档的「牵引光束」</text>
+    <text x="34" y="344" class="f body" fill="#e7e5e4">路人走进暗房完全不知幕后故事，却瞬间红了眼眶：人类镜像神经</text>
+    <text x="34" y="362" class="f body" fill="#e7e5e4">能瞬间识别真实痛苦；好演员自带牵引光束，把对手拉进同一道浪。</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="36" y="504" width="888" height="38" rx="9" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="480" y="528" text-anchor="middle" class="f quote">“AI 可以学会道恩的脸并让它做任何表情，但源于真实生命创伤的艺术共鸣，没有任何 AI 能做到。” —— Matt Damon</text>
+</svg>

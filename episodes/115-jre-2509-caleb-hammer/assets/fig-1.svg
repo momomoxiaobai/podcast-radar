@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="美国家庭财务的双重现实：1.6 万亿债务陷阱与 Caleb Hammer 四步自救框架">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">美国家庭财务的双重现实：债务深渊 vs 四步自救阶梯</text>
+  <text x="32" y="66" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">JRE #2509 · Caleb Hammer 拆解「人类史上最高可支配收入社会」为何陷入债务与零应急困境</text>
+
+  <!-- Left Panel: Debt & Consumption Traps -->
+  <rect x="32" y="88" width="434" height="398" rx="12" fill="#fff5f5" stroke="#e11d48" stroke-width="1.6"/>
+  <rect x="32" y="88" width="434" height="44" rx="12" fill="#be123c"/>
+  <rect x="32" y="118" width="434" height="14" fill="#be123c"/>
+  <text x="52" y="116" font-size="15" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">A. 消费主义与「千刀万剐」债务陷阱</text>
+
+  <!-- Left Stat Row 1 -->
+  <rect x="48" y="148" width="194" height="74" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="62" y="172" font-size="18" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">$1.6 万亿</text>
+  <text x="62" y="192" font-size="12" font-weight="600" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">全美信用卡债务余额</text>
+  <text x="62" y="210" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">违约率飙升至 7%（近 1/10）</text>
+
+  <rect x="256" y="148" width="194" height="74" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="270" y="172" font-size="18" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">&gt;$1.5 万亿</text>
+  <text x="270" y="192" font-size="12" font-weight="600" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">全美车贷总额超信用卡</text>
+  <text x="270" y="210" font-size="10.2" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">$6–7 万新车 · 20% 利息 · 8 年</text>
+
+  <!-- Left Stat Row 2 -->
+  <rect x="48" y="234" width="194" height="74" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="62" y="258" font-size="18" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">11% 违约率</text>
+  <text x="62" y="278" font-size="12" font-weight="600" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">联邦学贷居各类债务之首</text>
+  <text x="62" y="296" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">拉长至 20–40 年致退休扣社保</text>
+
+  <rect x="256" y="234" width="194" height="74" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="270" y="258" font-size="18" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">40% 零缓冲</text>
+  <text x="270" y="278" font-size="12" font-weight="600" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">拿不出 $400 突发应急金</text>
+  <text x="270" y="296" font-size="10.2" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">18–29 岁 40% 靠家人定期资助</text>
+
+  <!-- Left Bullet Box -->
+  <rect x="48" y="322" width="402" height="148" rx="8" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="64" y="346" font-size="13" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">高频财务失血点（节目审计实录）</text>
+  <text x="64" y="370" font-size="12" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 外卖溢价黑洞：Z 世代 25% 外食靠外卖，溢价高达 90%</text>
+  <text x="64" y="394" font-size="12" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 外食常态化：受访者月均外食 $1,000，视在家做饭为受苦</text>
+  <text x="64" y="418" font-size="12" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 网红跟单投机：30 岁以下 60% 听播客/直播间做投资决策</text>
+  <text x="64" y="442" font-size="12" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 暴富幻觉：日内交易 85% 亏损，土狗币拉高出货成合法传销</text>
+
+  <!-- Center Arrow -->
+  <path d="M474 287 L492 287" stroke="#57534e" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="492,281 504,287 492,293" fill="#57534e"/>
+
+  <!-- Right Panel: 4-Step Pragmatic Turnaround -->
+  <rect x="508" y="88" width="420" height="398" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="1.6"/>
+  <rect x="508" y="88" width="420" height="44" rx="12" fill="#15803d"/>
+  <rect x="508" y="118" width="420" height="14" fill="#15803d"/>
+  <text x="528" y="116" font-size="15" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">B. Caleb Hammer 四步财务自救阶梯</text>
+
+  <!-- Step 1 -->
+  <rect x="524" y="148" width="388" height="72" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+  <circle cx="548" cy="184" r="14" fill="#15803d"/>
+  <text x="548" y="189" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">1</text>
+  <text x="572" y="172" font-size="13.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">先改消费行为，再碰债务工具</text>
+  <text x="572" y="192" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">践行 50/30/20 预算数月并自证自律，否则债务合并</text>
+  <text x="572" y="209" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">只会腾空信用卡额度导致二次刷爆、债务翻倍</text>
+
+  <!-- Step 2 -->
+  <rect x="524" y="230" width="388" height="72" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+  <circle cx="548" cy="266" r="14" fill="#15803d"/>
+  <text x="548" y="271" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">2</text>
+  <text x="572" y="254" font-size="13.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">死守 6 个月生存应急基金红线</text>
+  <text x="572" y="274" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">攒满 3–6 个月基本生活费前：不准进快餐车窗、不准度假</text>
+  <text x="572" y="291" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">应急金如同家中急救箱，抵御裁员、医疗与修车黑天鹅</text>
+
+  <!-- Step 3 -->
+  <rect x="524" y="312" width="388" height="72" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+  <circle cx="548" cy="348" r="14" fill="#15803d"/>
+  <text x="548" y="353" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">3</text>
+  <text x="572" y="336" font-size="13.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">无脑开启指数基金复利机器</text>
+  <text x="572" y="356" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">拿满 401(k) 雇主匹配 + S&amp;P 500 或目标日期退休基金</text>
+  <text x="572" y="373" font-size="10.8" fill="#15803d" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">实测：1990 $21K 薪水月存 5–10% → 40 年成 $2M–5M</text>
+
+  <!-- Step 4 -->
+  <rect x="524" y="394" width="388" height="76" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+  <circle cx="548" cy="432" r="14" fill="#15803d"/>
+  <text x="548" y="437" font-size="13" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">4</text>
+  <text x="572" y="418" font-size="13.5" font-weight="700" fill="#14532d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">打破房车执念，算清「数学即数学」</text>
+  <text x="572" y="438" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">高息时代「租房+差额定投股市」常胜买房，保留跳槽自由</text>
+  <text x="572" y="455" font-size="10.8" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">买车选 2 年折价 50% 二手车（如 $27K 奥迪 e-tron）</text>
+
+  <!-- Footer Banner -->
+  <rect x="32" y="502" width="896" height="40" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="480" y="527" font-size="12.5" font-weight="600" text-anchor="middle" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">底层心法：「每周省下 3 次 $28 外食定投标普 500 就能攒出退休金」——你握在手里的个人能动性远大于借口</text>
+</svg>

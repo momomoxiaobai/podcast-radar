@@ -7,6 +7,12 @@
 
 ## 第 1 节（00:00 起）
 
+<figure>
+  <img src="assets/cover.jpg" alt="WhynotTV Podcast · 开场演播室实景（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>现场实景：<strong>WhynotTV Podcast · 开场演播室实景（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
+
 [00:00:00](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=0s) OpenAI很多这个model release（模型发布），都有我的名字，这个就是因为我在OpenAI的内部，搭了整个post-training RL infra（后训练强化学习基建），所以整个post-training的RL infra，你是最核心的贡献者了，是的，因为我觉得应该打破信息差，信息差是一个，就是如果你在清华生存的话，是一个很有用的东西，但是我觉得，每个人都应该平等的拥有这个信息，哪怕当时有了现在的认知，那还是做不出来，没有我不想发paper（论文），我觉得发paper（论文）完全没有意义。
 
 [00:00:30](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=30s) 幻方当时说要搞一个，AI Lab（AI实验室）就是后面的DeepSeek，对我当时是拿了offer，就是如果你想进工业界，那么读PhD（博士）就是浪费生命，教一个researcher（研究者），如何做好engineering（工程），要远比教一个engineer（工程师），如何做好research（研究），来得难，每一家的infra都有不同程度的bug，然后谁修bug，谁修的bug越多，那谁的模型训的就越好，Hello大家好，本期嘉宾翁家翌，他于2022年加入OpenAI。
@@ -139,6 +145,12 @@
 
 ## 第 5 节（40:00 起）
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="WhynotTV Podcast · 访谈中段现场画面（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>现场实景：<strong>WhynotTV Podcast · 访谈中段现场画面（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
+
 [00:40:00](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=2400s) 19年已经是了，嗯对，就是差不多清华会有百分之，只有20%左右，但我们那届更少，因为covid（新冠），然后只有百分之五去出国，你应该是19年12月申请季对不对，所以你应该是还在等offer的时候，就covid了，然后你应该，比如说拿到offer之后，美国领事馆就关了，对，你还是坚持要出国，是，这个是个很难的选择，因为当时应该是有covid，有疫情，然后，国际政治局势又很动荡，然后你个人的未来，还要和这两个息息相关，对。
 
 [00:40:43](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=2443s) 那种不确定性下，你当时是什么样的状态，我觉得，我当时可能更专注于手头上的事，比如说，在家里写天授（Tianshou），在家里写的这个退学online，写这个Visa（签证）查询系统，这个，我就是只是转移注意力，不要天天去关注一些宏大的国际叙事，而是专注于手头上的事情，这样可能让自己内心更平静一些，好，那我们就聊聊那段时间的两个项目，第一个是天授（Tianshou），第二个是退学online（tuixue.online），我们先聊聊天授吧，天授刚刚其实你已经讲了，天授，你说动机，是因为你觉得当时（强化学习）环境太overfit（过拟合）了。
@@ -268,6 +280,12 @@
 
 
 ## 第 9 节（80:00 起）
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="WhynotTV Podcast · 深度对谈演播室实景（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>现场实景：<strong>WhynotTV Podcast · 深度对谈演播室实景（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
 
 [01:20:00](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=4800s) 引进这个谷歌的先进生产力，来开始迭代，就是谷歌还是非常牛逼的，就是有一张图是这个，这个单位时间的迭代次数以及成功率，然后这个东西是一个这个正比，所以单位时间迭代的越多，你的成功率就线性的往上走，对这个其实也是一个RL的curve，因为RL就是不断trial and error（试错）嘛，对就是，你不断尝试，然后尝试到一定次数，然后你就可以达到你的那个目的，那其实很多生活中的这样case（案例），其实都是RL，所以当时，你们引进的那个先进生产力，是一种哲学理念。
 

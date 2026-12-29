@@ -110,6 +110,12 @@ Lex 接着抛出一个带点哲学狂想的问题（[00:46:00](https://www.youtu
 
 ## 第四章 通往 2030 AGI：双重验真、三重缩放与能源丰裕
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #475 访谈现场实景截图（Demis Hassabis / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #475 访谈现场实景截图（Demis Hassabis / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[00:52:07](https://www.youtube.com/watch?v=-HzgcbRXUK8&t=3127s) – [01:17:55](https://www.youtube.com/watch?v=-HzgcbRXUK8&t=4675s)*
 
 ### 2030 年 50% 概率迎来 AGI：怎样才算真正抵达？

@@ -1,0 +1,38 @@
+{
+  "id": "101-jre-2596-william-shatner",
+  "number": "101",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "95 岁「柯克船长」的宇宙哀悼与生命玩心：从蓝色起源「死亡区」、AI 演化悬崖到重金属专辑",
+  "originalTitle": "Joe Rogan Experience #2596 - William Shatner",
+  "subtitle": "从 90 岁太空舷窗直面「死亡区」的总观效应、阿布拉瓦内尔的联结之爱与父女同克四期绝症，到「生物毛毛虫」vs「宇宙自问之声」、直觉箭术猎棕熊与 95 岁联手 Brian May 玩重金属",
+  "show": "The Joe Rogan Experience #2596",
+  "speakers": [
+    "William Shatner",
+    "Joe Rogan"
+  ],
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 19 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
+  "youtubeId": "pnnw0oOLBJU",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "William Shatner",
+    "Joe Rogan",
+    "总观效应",
+    "太空敬畏",
+    "AI 演化",
+    "生命哲学",
+    "No Time But Now"
+  ],
+  "stats": {
+    "digestChars": 3752,
+    "transcriptChars": 14546,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

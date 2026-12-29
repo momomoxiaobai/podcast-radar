@@ -37,6 +37,12 @@ Contents
 
 ## Table of Contents
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast · 开场演播室实景（Boris Cherny / Katelyn Lesse / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 开场演播室实景（Boris Cherny / Katelyn Lesse / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 Here are the loose “chapters” in the conversation.
 Click link to jump approximately to that part in the transcript:
 
@@ -261,6 +267,12 @@ Lex Fridman
 All right. Now, returning to something you’ve said as part of laying out beautifully the history of computing and programming, you said that you still type with two fingers? So we’re talking one finger on each hand, this kind of thing?
 
 ## Strategies of working with Claude
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast · 访谈中段现场画面（Boris Cherny / Katelyn Lesse / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 访谈中段现场画面（Boris Cherny / Katelyn Lesse / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 Boris Cherny
 (00:18:29)
@@ -1083,6 +1095,12 @@ Boris Cherny
 It turns out that if you take this thing that Claude is asking you, and you ask another Claude instead of asking you and spending your time on it- It’s actually gonna be able to give you a better answer that is safer, that results in less prompt injection, less security issues. It outperforms humans on every eval, every red teaming that we do. That’s an example where Claude can help you focus your attention on something. We talked about projects. That’s, I think, another example where you don’t have to talk to all these Claude separately. It’s all routed through another Claude that will handle this for you. It’s like having a really great personal assistant.
 
 ## Claude vs competition
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast · 深度对谈演播室实景（Boris Cherny / Katelyn Lesse / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 深度对谈演播室实景（Boris Cherny / Katelyn Lesse / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 Lex Fridman
 (01:25:26)

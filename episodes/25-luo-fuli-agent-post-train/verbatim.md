@@ -7,6 +7,12 @@
 
 ## 第 1 部分（开篇）
 
+
+<figure>
+  <img src="assets/cover.jpg" alt="张小珺深度访谈罗福莉现场实景画面">
+  <figcaption>现场实景：<strong>张小珺深度访谈罗福莉现场实景画面</strong></figcaption>
+</figure>
+
 138. 对罗福莉3.5小时访谈：AI范式已然巨变！OpenClaw、Agent范式很吃后训练、卡的分配、组织平权
 
 **原音视频时长：**03:36:36
@@ -616,6 +622,12 @@ clip掉是一种方式，比如说我们也会借鉴KimiQK clip的方式当QK的
 你们在这个1T的模型的训练有失败吗？还是一次就成功了？
 
 看怎么定义失败，就比如说你训到loss直接飘了这种，那应该中途还是发生过那么几次的。
+
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="访谈中段现场实景：聚焦 Agent 与后训练范式跃迁">
+  <figcaption>现场实景：<strong>访谈中段现场实景：聚焦 Agent 与后训练范式跃迁</strong></figcaption>
+</figure>
 
 几次上？几次我现在都不知道几次了，反正两三次总是有的，就loss直接飞了，然后但是他训比如说训了几百步又回来了，那你说这种情况你是应该停下来解决还是应该继续往前训呢？
 

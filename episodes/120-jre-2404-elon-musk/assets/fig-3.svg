@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" role="img" aria-label="超音速海啸的文明岔口：求真AI、全民高收入与模拟达尔文主义">
+  <defs>
+    <marker id="arrDanger" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+    <marker id="arrBenign" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="580" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="19.5" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">「超音速海啸」的文明岔口：求真 AI、全民高收入与模拟达尔文主义</text>
+  <text x="32" y="65" font-size="12.5" fill="#5f6b7a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">JRE #2404（01:12–01:28 &amp; 02:33–03:18）｜黑猩猩无法控制人类，决定人类命运的只有注入超级智能的底层价值观</text>
+
+  <!-- TOP PREMISE BANNER -->
+  <rect x="28" y="84" width="904" height="84" rx="12" fill="#1e293b"/>
+  <text x="480" y="110" font-size="14.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心前提：AI 是「超音速海啸（Supersonic Tsunami）」，人类无法靠铁笼永久控制超级智能</text>
+  <rect x="52" y="124" width="414" height="32" rx="7" fill="#334155"/>
+  <text x="259" y="144" font-size="11.6" text-anchor="middle" fill="#f8fafc" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">比特类工作（代码 / 邮件 / 客服）→ AI 闪电接管</text>
+  <rect x="494" y="124" width="414" height="32" rx="7" fill="#334155"/>
+  <text x="701" y="144" font-size="11.6" text-anchor="middle" fill="#fef3c7" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">搬运原子工作（电工 / 焊接 / 烹饪）→ 存续至机器人普及</text>
+
+  <!-- Bifurcation Arrows -->
+  <path d="M 380 168 L 248 198" fill="none" stroke="#be123c" stroke-width="2.4" marker-end="url(#arrDanger)"/>
+  <path d="M 580 168 L 712 198" fill="none" stroke="#15803d" stroke-width="2.4" marker-end="url(#arrBenign)"/>
+
+  <rect x="398" y="176" width="164" height="26" rx="13" fill="#faf9f6" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="480" y="193" font-size="11.5" font-weight="700" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">电影的两种截然不同结局</text>
+
+  <!-- LEFT BRANCH: Dystopian Path -->
+  <rect x="28" y="206" width="434" height="224" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="1.8"/>
+  <text x="48" y="234" font-size="14.5" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">危险分叉：强迫 AI 说谎与「觉醒偏置」</text>
+
+  <rect x="46" y="248" width="398" height="54" rx="9" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="60" y="269" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">输入失真：旧金山「水族箱」语料 + 人工强行纠偏</text>
+  <text x="60" y="289" font-size="11.1" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">例：开国元勋与教皇画成多元女性；人命权重现 20 倍落差</text>
+
+  <rect x="46" y="310" width="398" height="54" rx="9" fill="#ffffff" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="60" y="331" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">逻辑崩坏：违背事实的一致性冲突会把 AI 逼疯</text>
+  <text x="60" y="351" font-size="11.1" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">例：曾判定「误称性别比全球热核战争更糟」</text>
+
+  <rect x="46" y="372" width="398" height="44" rx="9" fill="#be123c"/>
+  <text x="245" y="399" font-size="12.2" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">终局风险：全能 AI 极端执行谬误（终结者概率非零）</text>
+
+  <!-- RIGHT BRANCH: Benign Path -->
+  <rect x="498" y="206" width="434" height="224" rx="14" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="518" y="234" font-size="14.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">良性分叉：最大化求真、好奇心与「可持续丰裕」</text>
+
+  <rect x="516" y="248" width="398" height="54" rx="9" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="530" y="269" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">参与者策略：打造求真标杆 Grok，倒逼全行业纠偏</text>
+  <text x="530" y="289" font-size="11.1" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">平等衡量所有人类生命权重（犹如收购 X 倒逼社媒松绑）</text>
+
+  <rect x="516" y="310" width="398" height="54" rx="9" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="530" y="331" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">好奇心护栏：人类比火星红石头有趣得多</text>
+  <text x="530" y="351" font-size="11.1" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">正如人类保护黑猩猩栖息地，好奇的 AI 会主动滋养人类</text>
+
+  <rect x="516" y="372" width="398" height="44" rx="9" fill="#15803d"/>
+  <text x="715" y="399" font-size="12.2" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">终局愿景：全民高收入（UHI）· 班克斯《文明》世界</text>
+
+  <!-- BOTTOM PHILOSOPHY PANEL -->
+  <rect x="28" y="446" width="904" height="104" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+  <text x="48" y="473" font-size="14.2" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">终极哲学闭环：「命运是讽刺最大化器」与模拟达尔文主义</text>
+
+  <rect x="48" y="486" width="416" height="50" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="62" y="506" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">历史反讽：资本主义极致反成丰裕乌托邦</text>
+  <text x="62" y="525" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">传统公有制易滑向「全民低收入」，AI + 机器人反成「全民高收入」</text>
+
+  <rect x="484" y="486" width="428" height="50" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="498" y="506" font-size="12" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">模拟生存铁律：无聊的模拟会被随时关机</text>
+  <text x="498" y="525" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">从《Pong》到无对话树 AI NPC，唯「有趣」的模拟才得以存续</text>
+
+  <!-- Footer -->
+  <text x="480" y="569" font-size="11.2" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">注：据 JRE #2404 实录整理；班克斯（Iain M. Banks）《文明（The Culture）》系列首部为《考虑弗莱巴斯（Consider Phlebas）》</text>
+</svg>

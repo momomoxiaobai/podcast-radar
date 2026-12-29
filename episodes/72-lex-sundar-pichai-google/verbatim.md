@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #471 · 开场演播室实景（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #471 · 开场演播室实景（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -298,6 +304,12 @@
 
 
 ## P(doom)
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #471 · 访谈中段现场画面（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #471 · 访谈中段现场画面（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[00:44:34]`: Maybe one more kitchen question. This even further ridiculous concept of p(doom). So the philosophically minded folks in the AI community, think about the probability that AGI and then ASI might destroy all of human civilization. I would say my p(doom) is about 10%. Do you ever think about this kind of long-term threat of ASI and what would your p(doom) be?

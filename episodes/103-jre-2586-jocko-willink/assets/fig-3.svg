@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="巴西柔术现实超能力机制：拍垫重置红利与三大场景迁移">
+  <defs>
+    <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4338ca"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#047857"/>
+    </marker>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">为什么巴西柔术是现实世界的「超能力」？</text>
+  <text x="32" y="62" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">从 1992 年车库启蒙与 Rickson Gracie「劣势从容」评语，看「拍垫重置」机制向儿童教育、警务改革与日常抗压的迁移</text>
+
+  <!-- ==================== LEFT COLUMN: THE TAP ADVANTAGE ==================== -->
+  <rect x="32" y="84" width="380" height="444" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="84" width="380" height="38" rx="12" fill="#fef3c7"/>
+  <rect x="32" y="110" width="380" height="12" fill="#fef3c7"/>
+  <text x="222" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">底层机制：「拍垫认输（The Tap）」的训练红利</text>
+
+  <!-- Striking Limitation Box -->
+  <rect x="50" y="138" width="344" height="114" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="66" y="160" font-size="13" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">纯打击系高强度实战的瓶颈</text>
+  <text x="66" y="184" font-size="12" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 早期 Miletich / Chute Boxe 馆内互殴：未上赛场</text>
+  <text x="78" y="203" font-size="12" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">先打坏下巴与大脑（CTE 慢性脑损伤）</text>
+  <text x="66" y="225" font-size="12" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 骨骼与体重硬上限：小体型极难靠拳脚重创大汉</text>
+
+  <!-- Down Arrow -->
+  <line x1="222" y1="258" x2="222" y2="286" stroke="#047857" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- BJJ / Grappling Engine Box -->
+  <rect x="50" y="292" width="344" height="218" rx="10" fill="#ecfdf5" stroke="#34d399" stroke-width="1.6"/>
+  <text x="66" y="316" font-size="13.5" font-weight="700" fill="#065f46" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">巴西柔术 &amp; 摔跤的独特闭环</text>
+
+  <rect x="66" y="328" width="312" height="50" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="80" y="349" font-size="12" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">① 100% 全力对抗 × 零不可逆脑损</text>
+  <text x="80" y="368" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">被锁断头台或木村锁只需拍垫重置，每天皆可满载实战</text>
+
+  <rect x="66" y="388" width="312" height="50" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="80" y="409" font-size="12" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">② 周二晚上安全复刻「战场高压」</text>
+  <text x="80" y="428" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">战场上输了会死，垫子上被降服只会被队友调侃再战</text>
+
+  <rect x="66" y="448" width="312" height="50" rx="8" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.2"/>
+  <text x="80" y="469" font-size="12" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">③ 现代科学拆解（告别蛮干）</text>
+  <text x="80" y="488" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">慢速刻入神经记忆 → 50%/70% 阻力 → 定点实战</text>
+
+  <!-- Connector Arrow -->
+  <line x1="418" y1="306" x2="452" y2="306" stroke="#4338ca" stroke-width="2.2" marker-end="url(#arr-indigo)"/>
+
+  <!-- ==================== RIGHT COLUMN: THREE REAL-WORLD TRANSFERS ==================== -->
+  <rect x="460" y="84" width="468" height="444" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="460" y="84" width="468" height="38" rx="12" fill="#e0e7ff"/>
+  <rect x="460" y="110" width="468" height="12" fill="#e0e7ff"/>
+  <text x="694" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">三大现实场景迁移：从儿童到警察局与普通人防身</text>
+
+  <!-- Card 1: Kids & Mindset -->
+  <rect x="480" y="138" width="428" height="114" rx="10" fill="#f8fafc" stroke="#818cf8" stroke-width="1.4"/>
+  <rect x="492" y="150" width="114" height="24" rx="12" fill="#4338ca"/>
+  <text x="549" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">场景 1 · 青少年</text>
+  <text x="616" y="167" font-size="13" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">《小战士之道》与「在劣势里从容」</text>
+  <text x="494" y="194" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 学会忍痛、拆解问题与直面高压，让日常堵车等小事微不足道</text>
+  <text x="494" y="216" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• Rickson Gracie 评价 Jocko：「你在劣势位置显得非常从容」</text>
+  <text x="494" y="238" font-size="11" fill="#4338ca" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">（电影 2026-11-25 登陆 Apple TV+，Chris Pratt 饰演 Jake 叔叔）</text>
+
+  <!-- Card 2: Police Reform -->
+  <rect x="480" y="266" width="428" height="114" rx="10" fill="#f8fafc" stroke="#0ea5e9" stroke-width="1.4"/>
+  <rect x="492" y="278" width="114" height="24" rx="12" fill="#0369a1"/>
+  <text x="549" y="294" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">场景 2 · 警务改革</text>
+  <text x="616" y="295" font-size="13" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">反击「削减经费」：20% 训练法则</text>
+  <text x="494" y="322" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 现状痛点：多数警员年训仅 4 小时，且普遍禁用低伤裸绞控制</text>
+  <text x="494" y="344" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• Jocko 方案：5 天班里拿 1 天（20%）带薪专练格斗与降级沟通</text>
+  <text x="494" y="366" font-size="11.5" fill="#0369a1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 目标门槛：全员达柔术紫带，和平制服 99% 徒手冲突对象</text>
+
+  <!-- Card 3: Self-Defense & Women -->
+  <rect x="480" y="394" width="428" height="116" rx="10" fill="#f8fafc" stroke="#10b981" stroke-width="1.4"/>
+  <rect x="492" y="406" width="114" height="24" rx="12" fill="#047857"/>
+  <text x="549" y="422" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">场景 3 · 生存防身</text>
+  <text x="616" y="423" font-size="13" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">打破体型劣势与「12 秒生存窗口」</text>
+  <text x="494" y="450" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 第一原则：遇挑衅或持械先逃跑；一旦被擒或拖地即进入缠斗</text>
+  <text x="494" y="472" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 心理脱敏：被抓瞬间不慌，身体自动切入「周三晚训练本能」</text>
+  <text x="494" y="494" font-size="11.5" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 女性实战：拖住歹徒 12 秒即大幅拉高获救概率（其女 UFC BJJ）</text>
+
+  <!-- Footer -->
+  <text x="32" y="546" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">信源：JRE #2586 · Jocko Willink（[57:10–59:59] &amp; [1:44:02–2:05:40]）｜制图：Podcast Radar</text>
+</svg>

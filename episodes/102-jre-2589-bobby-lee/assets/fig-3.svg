@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <filter id="sh3" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="960" height="540" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="538" rx="13" fill="none" stroke="#e7e5e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1c1917">创作者心智防线：跳出「精神反刍死循环」的四维自救框架</text>
+  <text x="36" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#57534e">当即时代价、网络水军与脑内循环同时袭来，Bobby Lee 与 Joe Rogan 如何守住情绪底盘与创造力</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e5e2dc" stroke-width="1.2"/>
+
+  <!-- LEFT PANEL: Rumination Death Loop -->
+  <rect x="36" y="102" width="388" height="404" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#sh3)"/>
+  <rect x="36" y="102" width="388" height="36" rx="12" fill="#fff1f2"/>
+  <rect x="36" y="126" width="388" height="12" fill="#fff1f2"/>
+  <text x="54" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#9f1239">内耗死循环：反刍思维 × 评论区“复吸”</text>
+
+  <!-- Cycle Nodes (4 boxes in diamond/ring layout) -->
+  <!-- Top Node -->
+  <rect x="115" y="156" width="230" height="56" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="230" y="178" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#881337">① 脑内反刍循环（Rumination）</text>
+  <text x="230" y="198" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#4c0519">反复重播担忧与旧事，“用大脑折磨自己”</text>
+
+  <!-- Right Node -->
+  <rect x="238" y="254" width="168" height="72" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="322" y="276" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#9f1239">② 刷评论“复吸”</text>
+  <text x="322" y="295" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#57534e">心理咨询师定义为</text>
+  <text x="322" y="311" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#57534e">Relapse：连夸奖都有害</text>
+
+  <!-- Bottom Node -->
+  <rect x="115" y="366" width="230" height="60" rx="10" fill="#ffe4e6" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="230" y="389" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#881337">③ 遭遇水军与荒诞谣言</text>
+  <text x="230" y="409" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#4c0519">AI 机器人投毒 / 造谣“虐待宠物”</text>
+
+  <!-- Left Node -->
+  <rect x="54" y="254" width="164" height="72" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="136" y="276" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#9f1239">④ 自尊受损、脱离当下</text>
+  <text x="136" y="295" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#57534e">连读二三十条恶评</text>
+  <text x="136" y="311" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#57534e">上台前彻底陷入失魂</text>
+
+  <!-- Curved Cycle Arrows -->
+  <path d="M 345 190 Q 374 205 362 248" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#arr-rose)"/>
+  <path d="M 358 326 Q 368 360 348 380" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#arr-rose)"/>
+  <path d="M 115 390 Q 82 372 94 332" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#arr-rose)"/>
+  <path d="M 96 254 Q 88 212 112 194" fill="none" stroke="#be123c" stroke-width="1.8" marker-end="url(#arr-rose)"/>
+
+  <!-- Quote inside left bottom -->
+  <rect x="54" y="442" width="352" height="48" rx="8" fill="#faf9f6" stroke="#e7e5e0"/>
+  <text x="230" y="462" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" font-style="italic" fill="#44403c">“你根本没活在当下，你活在另一个虚构的时空里。”</text>
+  <text x="230" y="480" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#78716c">—— Joe Rogan 回应 Bobby Lee 上节目前的深度反刍 [1:29:01]</text>
+
+  <!-- RIGHT PANEL: 4-Pillar Self-Rescue Framework -->
+  <rect x="448" y="102" width="476" height="404" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#sh3)"/>
+  <rect x="448" y="102" width="476" height="36" rx="12" fill="#f0fdfa"/>
+  <rect x="448" y="126" width="476" height="12" fill="#f0fdfa"/>
+  <text x="466" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#115e59">四维破局防线：稳住身体、筛选信息、接纳独特大脑</text>
+
+  <!-- Card 1 -->
+  <rect x="466" y="152" width="440" height="76" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="478" y="164" width="34" height="34" rx="8" fill="#0f766e"/>
+  <text x="495" y="187" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#ffffff">01</text>
+  <text x="524" y="177" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">生理锚点：用身体纪律强制拉回当下</text>
+  <text x="524" y="197" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">高强度运动是最强抗焦虑药（Joe：“停练几天心智就发飘”）；</text>
+  <text x="524" y="215" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">雇私教锁手机练 40 分钟 + 饮食与纳豆激酶养护心血管。</text>
+
+  <!-- Card 2 -->
+  <rect x="466" y="238" width="440" height="76" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="478" y="250" width="34" height="34" rx="8" fill="#0284c7"/>
+  <text x="495" y="273" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#ffffff">02</text>
+  <text x="524" y="263" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">医疗理性：兼顾救命药物与生活方式治本</text>
+  <text x="524" y="283" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">肯定 SSRI（Lexapro）止住折磨性反刍、挽救危机朋友的真实价值；</text>
+  <text x="524" y="301" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">同时拒绝简化成“纯粹化学失衡”，正视孤独与久坐的底层病因。</text>
+
+  <!-- Card 3 -->
+  <rect x="466" y="324" width="440" height="76" rx="9" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="478" y="336" width="34" height="34" rx="8" fill="#d97706"/>
+  <text x="495" y="359" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#ffffff">03</text>
+  <text x="524" y="349" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">信息卫生：评论区断舍离与识破水军投毒</text>
+  <text x="524" y="369" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">效仿 Shane Gillis 卸载社媒 App；区分“有价值的批评”与“恶评</text>
+  <text x="524" y="387" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">连刷”，认清大量恶评来自人生失意者与注意力经济 AI 机器人。</text>
+
+  <!-- Card 4 -->
+  <rect x="466" y="410" width="440" height="80" rx="9" fill="#f0fdfa" stroke="#5eead4"/>
+  <rect x="478" y="422" width="34" height="34" rx="8" fill="#7c3aed"/>
+  <text x="495" y="445" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700" fill="#ffffff">04</text>
+  <text x="524" y="435" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#0f172a">认知接纳：告别单一成功标尺，拥抱真实联结</text>
+  <text x="524" y="455" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">不必都去当“西米谷神经外科医生”，不爱数学不等于笨；在热爱</text>
+  <text x="524" y="473" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" fill="#475569">的领域发挥真实差异，并靠深厚老友与伴侣对冲都市孤独。</text>
+
+  <!-- Footer -->
+  <text x="36" y="525" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#78716c">制图依据：The Joe Rogan Experience #2589（2026-12-01）原声逐字稿 [01:25–02:50]、[36:03–39:25]、[1:25:07–1:36:45]</text>
+  <text x="924" y="525" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#a8a29e">Podcast Radar · Open Artifacts</text>
+</svg>

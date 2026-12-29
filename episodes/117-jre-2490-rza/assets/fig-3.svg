@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="辅助智能与真伪价值光谱：RZA 与 Joe Rogan 的四维对照">
+  <!-- Background -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">「真东西现身之前，替代品都很好」：复制时代的四维价值光谱</text>
+  <text x="36" y="68" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">RZA 提议将 AI 改称「辅助 / 累积智能（Assisted Intelligence）」，并与 Joe Rogan 横跨音乐、钻石、名表与影院激辩「真实性」本质</text>
+  <line x1="36" y1="82" x2="924" y2="82" stroke="#e7e5e4" stroke-width="1.2"/>
+
+  <!-- Top Banner: Renaming AI -->
+  <rect x="36" y="96" width="888" height="48" rx="10" fill="#1c1917"/>
+  <text x="56" y="125" font-size="13" font-weight="700" fill="#fbbf24" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">RZA 的 AI 更名提案：</text>
+  <text x="196" y="125" font-size="12.5" fill="#fafaf9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">弃用廉价感的 Artificial（人造），保留 A 改称 Assisted（辅助）或 Accumulated（累积智能）</text>
+
+  <!-- 2x2 Comparison Matrix -->
+  <!-- Card 1: Music & AI -->
+  <rect x="36" y="160" width="434" height="162" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="36" y="160" width="434" height="34" rx="12" fill="#e0f2fe"/>
+  <rect x="36" y="182" width="434" height="12" fill="#e0f2fe"/>
+  <text x="54" y="182" font-size="14" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">维度一 · 音乐与 AI：12-bit 采样器 vs 黑胶唱针</text>
+  <text x="54" y="214" font-size="12" font-weight="700" fill="#0369a1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">技术复制端（工具价值）</text>
+  <text x="54" y="233" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">嘻哈世代本就用 12/16-bit 采样器数字复刻，靠芯片补帧生成粗粝质感</text>
+  <line x1="54" y1="246" x2="452" y2="246" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="54" y="266" font-size="12" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不可替代之「真」（审美与灵魂）</text>
+  <text x="54" y="285" font-size="12" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">真正想尽兴时仍会放上黑胶唱片，听唱针落下的爆豆声与空间纵深</text>
+  <text x="54" y="306" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">结论：拥抱 AI 辅助创作，但数字模拟永远无法取代现场与实体韵味</text>
+
+  <!-- Card 2: Diamonds -->
+  <rect x="490" y="160" width="434" height="162" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="1.4"/>
+  <rect x="490" y="160" width="434" height="34" rx="12" fill="#dcfce7"/>
+  <rect x="490" y="182" width="434" height="12" fill="#dcfce7"/>
+  <text x="508" y="182" font-size="14" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">维度二 · 钻石：培育「素食钻」vs 11.8 亿年天然钻</text>
+  <text x="508" y="214" font-size="12" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">实验室复刻端（物理同构 &amp; 零血腥）</text>
+  <text x="508" y="233" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">75 克拉碳压培育钻仅 37.5 万美元，肉眼与热导仪均无法区分真伪</text>
+  <line x1="508" y1="246" x2="906" y2="246" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="508" y="266" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不可替代之「真」（时间溢价 vs 伦理悖论）</text>
+  <text x="508" y="285" font-size="12" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">RZA：天然钻贵在历经 11.8 亿年地壳演化的「时间」本身</text>
+  <text x="508" y="306" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Joe 反击：培育钻摆脱「血钻/血钴」压榨——相当于给钻石吃素！</text>
+
+  <!-- Card 3: Luxury Watches -->
+  <rect x="36" y="338" width="434" height="162" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.4"/>
+  <rect x="36" y="338" width="434" height="34" rx="12" fill="#fef3c7"/>
+  <rect x="36" y="360" width="434" height="12" fill="#fef3c7"/>
+  <text x="54" y="360" font-size="14" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">维度三 · 腕表：$1,400 超级高仿 vs $30,000 正品劳力士</text>
+  <text x="54" y="392" font-size="12" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">超级高仿端（3D 扫描 1:1 拆解复刻）</text>
+  <text x="54" y="411" font-size="11.8" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">同款钢材与表镜，表匠须用显微镜查数小时；拳王乌西克戴假表自嘲</text>
+  <line x1="54" y1="424" x2="452" y2="424" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="54" y="444" font-size="12" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不可替代之「真」（原创知识产权与保值溯源）</text>
+  <text x="54" y="463" font-size="11.8" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">RZA 一针见血：高仿偷走百年设计，3 万美元买的是「创意与证书」</text>
+  <text x="54" y="484" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">正品附带序列号可穿越几十年保值增值，精密齿轮如量子计算与人类心脏</text>
+
+  <!-- Card 4: Experience & Presence -->
+  <rect x="490" y="338" width="434" height="162" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.4"/>
+  <rect x="490" y="338" width="434" height="34" rx="12" fill="#fee2e2"/>
+  <rect x="490" y="360" width="434" height="12" fill="#fee2e2"/>
+  <text x="508" y="360" font-size="14" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">维度四 · 体验：虚拟夏威夷 / AR 独观 vs 肉身临场</text>
+  <text x="508" y="392" font-size="12" font-weight="700" fill="#dc2626" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">虚拟模拟端（低门槛全感官逼近）</text>
+  <text x="508" y="411" font-size="12" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">头显可足不出户「置身夏威夷」或站在电影街头，但仍缺气味与同行者</text>
+  <line x1="508" y1="424" x2="906" y2="424" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="508" y="444" font-size="12" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不可替代之「真」（五感共鸣与群体能量）</text>
+  <text x="508" y="463" font-size="11.8" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">能去夏威夷就去夏威夷；能进影院闻爆米花集体欢呼，就在现场</text>
+  <text x="508" y="484" font-size="11.5" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">正如 RZA 调侃人造皮草与生物仿生：科学正在向自然与生命本身致敬</text>
+
+  <!-- Footer Synthesis Bar -->
+  <rect x="36" y="512" width="888" height="32" rx="8" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="480" y="532" font-size="12.5" font-weight="700" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">终极判准：用工具放大效率，但不把工具当成终点——真正稀缺的永远是「时间、原创心智、伦理底线与真实临场」</text>
+</svg>

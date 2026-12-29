@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="DOGE 审计解剖：僵尸支付、社保数据库撞球骗局与美债生死线">
+  <defs>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#be123c"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="19.5" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">DOGE 审计解剖：联邦支付黑洞、「撞球骗局」与美债生死线</text>
+  <text x="32" y="65" font-size="12.5" fill="#5f6b7a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">JRE #2404（02:03–02:32）｜为何修补千亿级浪费只能拉长跑道，而唯有 AI 与机器人能阻止国家破产</text>
+
+  <!-- TOP LEFT: Zombie Payments & DOGE Fix -->
+  <rect x="28" y="86" width="430" height="276" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <rect x="28" y="86" width="430" height="40" rx="14" fill="#f1f5f9"/>
+  <rect x="28" y="114" width="430" height="12" fill="#f1f5f9"/>
+  <text x="46" y="111" font-size="14" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">① 「僵尸支付」与 DOGE 两项极简强制补丁</text>
+
+  <!-- Problem box -->
+  <rect x="46" y="140" width="394" height="86" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="62" y="161" font-size="12.5" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">漏洞现状：年约 1,000–2,000 亿美元无人关停</text>
+  <text x="62" y="181" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 似永不查账自动扣款：审批人离职/去世仍持续拨付</text>
+  <text x="62" y="199" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 付款系统竟允许「国会拨款代码」与「备注栏」留空</text>
+  <text x="62" y="216" font-size="11" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 极少有收款企业或州政府主动抱怨「多拿了钱」</text>
+
+  <line x1="243" y1="226" x2="243" y2="248" stroke="#15803d" stroke-width="1.8" marker-end="url(#arrowGreen)"/>
+
+  <!-- Fix box -->
+  <rect x="46" y="252" width="394" height="94" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.4"/>
+  <text x="62" y="274" font-size="12.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">DOGE 底层修复（已产生持久效应）</text>
+  <text x="62" y="294" font-size="11.4" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">✓ 强制绑定「国会拨款代码（Appropriation Code）」</text>
+  <text x="62" y="313" font-size="11.4" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">✓ 强制填写「支付备注栏（须有责任主体背书）」</text>
+  <text x="62" y="333" font-size="11.5" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 估测每年已拦截约 2,000–3,000 亿美元浪费欺诈</text>
+
+  <!-- TOP RIGHT: SSA Bank Shot Scam -->
+  <rect x="476" y="86" width="456" height="276" rx="14" fill="#ffffff" stroke="#fda4af" stroke-width="1.6"/>
+  <rect x="476" y="86" width="456" height="40" rx="14" fill="#ffe4e6"/>
+  <rect x="476" y="114" width="456" height="12" fill="#ffe4e6"/>
+  <text x="494" y="111" font-size="14" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">② 社保数据库「撞球骗局（Bank Shot）」跨系统套利</text>
+
+  <!-- Source of Truth Node -->
+  <rect x="494" y="144" width="168" height="134" rx="10" fill="#be123c"/>
+  <text x="578" y="169" font-size="13.2" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">SSA 社保数据库</text>
+  <text x="578" y="189" font-size="10.8" text-anchor="middle" fill="#fecdd3" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">全美事实身份证与唯一信源</text>
+  <line x1="510" y1="200" x2="646" y2="200" stroke="#fda4af" stroke-width="1"/>
+  <text x="578" y="220" font-size="11.2" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">约 2,000 万条异常存活记录</text>
+  <text x="578" y="239" font-size="10.8" text-anchor="middle" fill="#ffe4e6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 含 200–300 岁「吸血鬼」</text>
+  <text x="578" y="257" font-size="10.8" text-anchor="middle" fill="#ffe4e6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 甚至出生在 2100 年之后</text>
+
+  <!-- Arrows from SSA to 4 downstream systems -->
+  <path d="M 662 178 C 692 178, 694 158, 722 158" fill="none" stroke="#be123c" stroke-width="1.6" marker-end="url(#arrowRed)"/>
+  <path d="M 662 198 C 692 198, 694 198, 722 198" fill="none" stroke="#be123c" stroke-width="1.6" marker-end="url(#arrowRed)"/>
+  <path d="M 662 218 C 692 218, 694 238, 722 238" fill="none" stroke="#be123c" stroke-width="1.6" marker-end="url(#arrowRed)"/>
+  <path d="M 662 238 C 692 238, 694 276, 722 276" fill="none" stroke="#be123c" stroke-width="1.6" marker-end="url(#arrowRed)"/>
+
+  <text x="692" y="148" font-size="10" font-weight="700" text-anchor="middle" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">返回: 存活</text>
+
+  <!-- 4 Downstream boxes -->
+  <rect x="726" y="142" width="188" height="31" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="820" y="162" font-size="11.5" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">失业保险（UI）虚假申领</text>
+
+  <rect x="726" y="182" width="188" height="31" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="820" y="202" font-size="11.5" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">小企业管理局（SBA）贷款</text>
+
+  <rect x="726" y="222" width="188" height="31" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="820" y="242" font-size="11.5" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">联邦助学贷款虚构账户</text>
+
+  <rect x="726" y="262" width="188" height="31" rx="7" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <text x="820" y="282" font-size="11.5" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">医疗补助等数百支付系统</text>
+
+  <!-- Bank shot insight strip -->
+  <rect x="494" y="302" width="420" height="44" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="508" y="320" font-size="11" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心盲点：本人虽未领社保，只要库内标「存活」下游即放行</text>
+  <text x="508" y="337" font-size="10.8" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">马斯克吐槽：「不需福尔摩斯，给超 114 岁者打个核实电话即可」</text>
+
+  <!-- BOTTOM PANEL: Macro Fiscal Cliff vs AI/Robotics Exit -->
+  <rect x="28" y="380" width="904" height="148" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="48" y="407" font-size="14.2" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">③ 宏观财政终局判断：为何 DOGE 只能拉长跑道，而无法单独化解破产危机？</text>
+
+  <!-- Left Crisis Box -->
+  <rect x="48" y="422" width="380" height="90" rx="10" fill="#fef2f2" stroke="#f87171" stroke-width="1.4"/>
+  <text x="64" y="443" font-size="12.4" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不可逆转的债务与政治约束</text>
+  <text x="64" y="463" font-size="11.3" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 美债利息已超全美军费预算且仍在攀升</text>
+  <text x="64" y="481" font-size="11.3" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 社保官网预测约 2032 年起无法全额发放</text>
+  <text x="64" y="499" font-size="11.1" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 两党皆有利益绑定（80–90% vs 10–20%），难清零</text>
+
+  <!-- Bridge Arrow -->
+  <line x1="436" y1="467" x2="508" y2="467" stroke="#334155" stroke-width="2.4" marker-end="url(#arrowDark)"/>
+  <text x="472" y="454" font-size="11.2" font-weight="700" text-anchor="middle" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">唯一出路</text>
+  <text x="472" y="486" font-size="10.5" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">跑赢债务</text>
+
+  <!-- Right AI/Robotics Box -->
+  <rect x="518" y="422" width="394" height="90" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+  <text x="534" y="443" font-size="12.5" font-weight="700" fill="#065f46" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI + 机器人驱动的真实生产力爆发</text>
+  <text x="534" y="463" font-size="11.3" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 拒绝「茶匙挖沟」与「互付百元刷 GDP」虚假就业</text>
+  <text x="534" y="481" font-size="11.3" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 唯有靠 AI 与机器人成倍抬升真实商品与服务产出</text>
+  <text x="534" y="499" font-size="11.3" font-weight="700" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 让经济增速跑赢债务复利，赢得财政脱险窗口</text>
+
+  <!-- Caption footer -->
+  <text x="480" y="548" font-size="11.2" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">注：据马斯克在 JRE #2404 中的口述机制与估值整理（含米尔顿·弗里德曼「茶匙挖沟」典故及「两位经济学家」笑话）</text>
+</svg>

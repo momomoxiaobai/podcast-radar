@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="美国建设困局、选民真实排序马蹄铁与中美AI机器人错位竞争">
+  <!-- Warm cream canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="40" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">「还能建造吗？」美国治理困局、民调马蹄铁与中美错位竞争</text>
+  <text x="32" y="64" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">串联 3 小时 20 分钟全场的深层主线：从加州建设停滞与财富税出逃，到数据中心能源之争与实体 AI 终局</text>
+  <line x1="32" y1="78" x2="928" y2="78" stroke="#e2ddd5" stroke-width="1.2"/>
+
+  <!-- COLUMN 1: Can America Still Build? -->
+  <rect x="32" y="94" width="290" height="416" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="32" y="94" width="290" height="38" rx="12" fill="#b45309"/>
+  <rect x="32" y="118" width="290" height="14" fill="#b45309"/>
+  <text x="48" y="118" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">A · 美国「建设瘫痪」五重样本</text>
+
+  <rect x="46" y="144" width="262" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="58" y="164" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 治安工具自废武功</text>
+  <text x="58" y="182" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">奥斯汀停 Flock、芝加哥停 ShotSpotter；</text>
+  <text x="58" y="198" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">华盛顿警方造假统计，民众丧失报案意愿</text>
+
+  <rect x="46" y="216" width="262" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="58" y="236" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. 洛杉矶山火重建僵局</text>
+  <text x="58" y="254" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">水库空置消防栓无水；禁低于灾前估价收购，</text>
+  <text x="58" y="270" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">审批瘫痪致整体重建恐耗时 15 年</text>
+
+  <rect x="46" y="288" width="262" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="58" y="308" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 加州 5% 资产税与控制权陷阱</text>
+  <text x="58" y="326" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">按经济权益与投票权取大值征未实现收益，</text>
+  <text x="58" y="342" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">重创超级投票权创始人，硅谷外迁成洪流</text>
+
+  <rect x="46" y="360" width="262" height="62" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="58" y="380" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">4. 芯片制造与能源审批锁死</text>
+  <text x="58" y="398" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">NEPA 环保法规把芯片厂赶往台湾；</text>
+  <text x="58" y="414" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">德州太阳能装机超加州只因「允许建造」</text>
+
+  <rect x="46" y="432" width="262" height="64" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1.2"/>
+  <text x="58" y="452" font-size="12.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">5. 尼克松「独立计划」千座核电归零</text>
+  <text x="58" y="470" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">NRC 40 年不批新堆；三里岛零死亡却引发</text>
+  <text x="58" y="486" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">恐慌，德国弃核后反被迫重烧煤炭</text>
+
+  <!-- COLUMN 2: David Shor Poll & Horseshoe Theory -->
+  <rect x="336" y="94" width="288" height="416" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="336" y="94" width="288" height="38" rx="12" fill="#1e293b"/>
+  <rect x="336" y="118" width="288" height="14" fill="#1e293b"/>
+  <text x="352" y="118" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">B · 选民真实排序与政治马蹄铁</text>
+
+  <text x="352" y="156" font-size="12.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">David Shor 39 项选民关切排序（节选）</text>
+
+  <!-- Mini horizontal bar chart -->
+  <text x="352" y="180" font-size="11.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">#1 生活成本</text>
+  <rect x="448" y="169" width="156" height="14" rx="4" fill="#1d4ed8"/>
+
+  <text x="352" y="202" font-size="11.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">#2 经济状况</text>
+  <rect x="448" y="191" width="144" height="14" rx="4" fill="#2563eb"/>
+
+  <text x="352" y="224" font-size="11.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">#3 政治腐败</text>
+  <rect x="448" y="213" width="132" height="14" rx="4" fill="#3b82f6"/>
+
+  <text x="352" y="246" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">前十高频：通胀 · 医疗 · 税收 · 移民/治安</text>
+  <line x1="352" y1="258" x2="608" y2="258" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <text x="352" y="280" font-size="11.8" font-weight="700" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">#29 人工智能</text>
+  <rect x="448" y="269" width="54" height="14" rx="4" fill="#059669"/>
+  <text x="508" y="280" font-size="10.8" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">29 / 39</text>
+
+  <text x="352" y="304" font-size="11.2" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI 之下：种族 · 控枪 · 气候 · 堕胎</text>
+  <text x="352" y="324" font-size="11.2" fill="#94a3b8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">#39 垫底：LGBT（觉醒议题集体退潮）</text>
+
+  <!-- Horseshoe Theory box -->
+  <rect x="352" y="344" width="256" height="152" rx="9" fill="#f8fafc" stroke="#475569" stroke-width="1.3"/>
+  <text x="364" y="366" font-size="12.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">反 AI / 反数据中心「马蹄铁合拢」</text>
+  <rect x="362" y="378" width="110" height="44" rx="7" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.1"/>
+  <text x="417" y="397" font-size="11.2" font-weight="700" text-anchor="middle" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">左翼 · 桑德斯</text>
+  <text x="417" y="414" font-size="10.2" text-anchor="middle" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">反核电 / 反大科技</text>
+
+  <rect x="488" y="378" width="110" height="44" rx="7" fill="#fff1f2" stroke="#e11d48" stroke-width="1.1"/>
+  <text x="543" y="397" font-size="11.2" font-weight="700" text-anchor="middle" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">右翼 · 卡尔森</text>
+  <text x="543" y="414" font-size="10.2" text-anchor="middle" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">质疑补贴与抢饭碗</text>
+
+  <text x="480" y="404" font-size="13" font-weight="700" text-anchor="middle" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">⇄</text>
+
+  <text x="364" y="446" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">破局原则：数据中心须自带能源（如配套</text>
+  <text x="364" y="464" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">微型核反应堆），消除居民电价上涨与</text>
+  <text x="364" y="482" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">“耗尽水资源”等不实谣言</text>
+
+  <!-- COLUMN 3: Universal Basic Superpowers & US-China Race -->
+  <rect x="638" y="94" width="290" height="416" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="638" y="94" width="290" height="38" rx="12" fill="#047857"/>
+  <rect x="638" y="118" width="290" height="14" fill="#047857"/>
+  <text x="654" y="118" font-size="14" font-weight="700" fill="#faf9f6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">C · 全民超能力与中美实体竞赛</text>
+
+  <rect x="652" y="144" width="262" height="114" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="664" y="166" font-size="12.5" font-weight="700" fill="#047857" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">全民基础超能力（10 亿人已接入）</text>
+  <text x="664" y="186" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 凌晨 4 点的 Dr. GPT 贴身诊疗陪护</text>
+  <text x="664" y="204" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 200 美元全基因组 + 血检健康仪表盘</text>
+  <text x="664" y="222" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 双摄像头多模态 AI 巴西柔术实战教练</text>
+  <text x="664" y="240" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• AI 审计医保账单，秒抓虚假临终关怀欺诈</text>
+
+  <rect x="652" y="270" width="262" height="106" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="664" y="292" font-size="12.5" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">人口萎缩下的唯一解法：实体 AI</text>
+  <text x="664" y="312" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 全球老龄化 + 少子化 → 劳动力三路径：</text>
+  <text x="674" y="330" font-size="11.2" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">生育（不足）/ 移民（争议）/ AI 机器人</text>
+  <text x="664" y="348" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 马斯克停产 Model S/X 扩产 Optimus：</text>
+  <text x="674" y="366" font-size="11.2" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">纯视觉 FSD 导航 + Grok 对话界面</text>
+
+  <rect x="652" y="388" width="262" height="108" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.3"/>
+  <text x="664" y="410" font-size="12.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">中美战略错位：谁掌控「控制层」</text>
+  <text x="664" y="430" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• AI 软件模型：美国仅领先 6–12 个月</text>
+  <text x="664" y="448" font-size="11.2" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 机器人制造：美国大幅落后于中国</text>
+  <text x="664" y="468" font-size="10.8" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">终局赌注：AI 将成为医疗/教育/政治控制层，</text>
+  <text x="664" y="485" font-size="10.8" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">胜出者将定义未来世界的默认价值观</text>
+
+  <!-- Footer -->
+  <text x="480" y="542" font-size="12" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">历史经验：看人做什么而非听人说什么——民调喧嚣之下，十亿普通人已用行动拥抱 AI 带来的物质丰裕</text>
+</svg>

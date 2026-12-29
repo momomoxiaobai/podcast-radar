@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c2410c"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="960" height="540" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="538" rx="13" fill="none" stroke="#e7e5e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1c1917">嫉妒双岔路与喜剧人「30 年老果树陷阱」</text>
+  <text x="36" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#57534e">JRE #2589 · Bobby Lee × Joe Rogan：从 Comedy Store 丛林心理，到单口专场《Finally》后的清零重启</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e5e2dc" stroke-width="1.2"/>
+
+  <!-- LEFT PANEL: Psychology of Jealousy -->
+  <rect x="36" y="102" width="430" height="404" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="36" y="102" width="430" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="36" y="126" width="430" height="12" fill="#f5f3ee"/>
+  <text x="54" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">一、同行爆发时的心理分岔（Joe Rogan 拆解）</text>
+
+  <!-- Trigger Box -->
+  <rect x="56" y="152" width="390" height="52" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="251" y="174" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700" fill="#92400e">触发事件：同行拿到你渴望的成功</text>
+  <text x="251" y="194" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" fill="#78350f">如 Bobby 拿下 MADtv、Ken Jeong 爆红、同行连卖两晚体育馆</text>
+
+  <!-- Split Arrows -->
+  <path d="M 165 204 L 165 232" stroke="#c2410c" stroke-width="1.8" marker-end="url(#arrow-red)"/>
+  <path d="M 337 204 L 337 232" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+
+  <!-- Left Sub-column: Toxic Jealousy -->
+  <rect x="56" y="238" width="186" height="248" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.2"/>
+  <rect x="68" y="248" width="102" height="22" rx="11" fill="#ea580c"/>
+  <text x="119" y="263" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">有毒嫉妒闭环</text>
+
+  <text x="68" y="292" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#9a3412">1. 嫉妒触发情绪痛苦</text>
+  <text x="68" y="310" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">把“感觉糟”归因于对方</text>
+
+  <text x="68" y="338" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#9a3412">2. 建构最恶意稻草人</text>
+  <text x="68" y="356" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">无限放大对方人格瑕疵</text>
+  <text x="68" y="373" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">或扭曲其政治/言论立场</text>
+
+  <text x="68" y="401" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#9a3412">3. 合理化背后中伤</text>
+  <text x="68" y="419" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">抱臂冷眼、网暴喷人</text>
+  <text x="68" y="436" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">实为用恨意掩盖无力感</text>
+
+  <rect x="68" y="450" width="162" height="24" rx="5" fill="#ffedd5"/>
+  <text x="149" y="466" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#c2410c">结局：消耗自我，零产出</text>
+
+  <!-- Right Sub-column: Creative Fuel -->
+  <rect x="260" y="238" width="186" height="248" rx="10" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.2"/>
+  <rect x="272" y="248" width="116" height="22" rx="11" fill="#0f766e"/>
+  <text x="330" y="263" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">创作燃料转化</text>
+
+  <text x="272" y="292" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#115e59">1. 诚实承认嫉妒正常</text>
+  <text x="272" y="310" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">否认毫无意义，直接接纳</text>
+
+  <text x="272" y="338" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#115e59">2. 切换视角：我证明给你看</text>
+  <text x="272" y="356" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">把不甘转化为行动力与灵感</text>
+  <text x="272" y="373" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">自己动手造出代表作</text>
+
+  <text x="272" y="401" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#115e59">3. 影史与喜剧经典印证</text>
+  <text x="272" y="419" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">《弹弓刃》·《心灵捕手》</text>
+  <text x="272" y="436" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#57534e">《瓶装火箭》·《摇摆者》</text>
+
+  <rect x="272" y="450" width="162" height="24" rx="5" fill="#ccfbf1"/>
+  <text x="353" y="466" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#0f766e">结局：倒逼突破，自成一派</text>
+
+  <!-- RIGHT PANEL: Comedy Cycle & The 30-Year Fruit Tree Trap -->
+  <rect x="490" y="102" width="434" height="404" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="490" y="102" width="434" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="490" y="126" width="434" height="12" fill="#f5f3ee"/>
+  <text x="508" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">二、单口喜剧周期与「老果树陷阱」破局</text>
+
+  <!-- Timeline Section -->
+  <text x="510" y="160" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#475569">行业兴衰四阶段（波士顿 &amp; 洛杉矶 Comedy Store）</text>
+
+  <!-- Timeline horizontal line -->
+  <line x1="528" y1="192" x2="890" y2="192" stroke="#cbd5e1" stroke-width="2.5"/>
+
+  <!-- Node 1 -->
+  <circle cx="545" cy="192" r="7" fill="#d97706"/>
+  <text x="545" y="178" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">1980s</text>
+  <text x="545" y="213" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">黄金繁荣</text>
+  <text x="545" y="229" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">波士顿 3 厅同开</text>
+  <text x="545" y="243" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">Kinison 巅峰</text>
+
+  <!-- Node 2 -->
+  <circle cx="652" cy="192" r="7" fill="#dc2626"/>
+  <text x="652" y="178" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">1990s</text>
+  <text x="652" y="213" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">过度饱和寒冬</text>
+  <text x="652" y="229" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">MTV/VH1 泛滥</text>
+  <text x="652" y="243" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">周六凑不齐 5 人</text>
+
+  <!-- Node 3 -->
+  <circle cx="762" cy="192" r="7" fill="#0284c7"/>
+  <text x="762" y="178" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">2000s</text>
+  <text x="762" y="213" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">直连粉丝复苏</text>
+  <text x="762" y="229" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">MySpace / 邮件池</text>
+  <text x="762" y="243" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">草根口碑售罄</text>
+
+  <!-- Node 4 -->
+  <circle cx="868" cy="192" r="7" fill="#7c3aed"/>
+  <text x="868" y="178" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#6d28d9">2026</text>
+  <text x="868" y="213" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#1e293b">播客与流媒体</text>
+  <text x="868" y="229" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">即时全网反馈</text>
+  <text x="868" y="243" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">水军与评论战</text>
+
+  <line x1="510" y1="262" x2="904" y2="262" stroke="#e5e2dc" stroke-width="1"/>
+
+  <!-- The 30-Year Fruit Tree Trap -->
+  <text x="510" y="286" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#475569">舒适区陷阱 vs 清零重启法（Bobby 首专《Finally》之后）</text>
+
+  <!-- Trap Box -->
+  <rect x="510" y="298" width="394" height="72" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="524" y="319" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#991b1b">陷阱：「30 年老果树」与地方头条效应</text>
+  <text x="524" y="339" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#44403c">靠一套百试百灵的老段子（如《泰坦尼克号》梗）就能轻松赚钱，</text>
+  <text x="524" y="357" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.8" fill="#44403c">一旦录完专场被迫归零，重新面对“冷场残酷感”便极度恐慌。</text>
+
+  <!-- Down Arrow -->
+  <path d="M 707 370 L 707 394" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow-dark)"/>
+
+  <!-- Reset Playbook -->
+  <rect x="510" y="400" width="394" height="86" rx="8" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2"/>
+  <text x="524" y="421" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0c4a6e">Joe Rogan 给出的清零重启三步法</text>
+
+  <!-- 3 Mini Steps -->
+  <rect x="524" y="432" width="114" height="42" rx="6" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="581" y="449" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">① 彻底停演 1 月</text>
+  <text x="581" y="465" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#475569">不接巡演，戒掉旧活</text>
+
+  <rect x="650" y="432" width="114" height="42" rx="6" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="707" y="449" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">② 静坐种下种子</text>
+  <text x="707" y="465" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#475569">埋头写粗糙新点子</text>
+
+  <rect x="776" y="432" width="114" height="42" rx="6" fill="#ffffff" stroke="#bae6fd"/>
+  <text x="833" y="449" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">③ 5–10 分钟浇水</text>
+  <text x="833" y="465" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#475569">小场高频打磨长果实</text>
+
+  <!-- Footer -->
+  <text x="36" y="525" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#78716c">制图依据：The Joe Rogan Experience #2589（2026-12-01）原声逐字稿 [20:45–35:45] &amp; [1:30:07–1:32:00]</text>
+  <text x="924" y="525" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#a8a29e">Podcast Radar · Open Artifacts</text>
+</svg>

@@ -123,6 +123,12 @@
 
 ## 第四章：艰难的泛化与“用 L4 解决 L3”——通用 Agent、长文本智商与多模态难题
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="张小珺 Jùn｜商业访谈录 访谈现场实景截图（杨植麟 / 张小珺）">
+  <figcaption>图：<strong>张小珺 Jùn｜商业访谈录 访谈现场实景截图（杨植麟 / 张小珺）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[40:00](https://www.youtube.com/watch?v=ouG6jrkECrc&t=2400s) – [53:07](https://www.youtube.com/watch?v=ouG6jrkECrc&t=3187s)*
 
 **张小珺（主持）：** 你如何准确定义 Agent？现在 Agent 最大的短板在哪里？

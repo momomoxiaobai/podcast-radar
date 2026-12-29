@@ -63,6 +63,12 @@
 
 ## 二、清华与 Mila：打破信息差、误入 RL 与 16K 图形学
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>图：<strong>WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[16:19](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=979s) – [40:43](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=2443s)*
 
 ### 开源全部清华课程作业：“比捐新系楼还有用”
@@ -112,6 +118,12 @@
 
 ## 三、代码慈善与自定义 Reward：天授、退学网与人生结算分数
 
+<figure>
+  <img src="assets/studio-2.jpg" alt="WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>图：<strong>WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[40:43](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=2443s) – [56:33](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=3393s)*
 
 ### 推倒几十万行 RLlib：两周手撸天授与“一致性（Consistency）”原则
@@ -156,6 +168,12 @@
 **翁家翌：** **我只这样要求自己，绝不要求别人**，我的标准并不放之四海而皆准。更重要的是，**你不是自己评价标准的奴隶——一旦发现被它推着走或不合适了，随时可以改**。比如我已经很长时间没有维护新的开源项目了，但我毫不焦虑，因为当下的影响力载体已经换了形态。
 
 ## 四、CMU 找工、Schulman 终面与“卖铲子”的最高生态位
+
+<figure>
+  <img src="assets/studio-3.jpg" alt="WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）">
+  <figcaption>图：<strong>WhynotTV Podcast 访谈现场实景截图（翁家翌（OpenAI 研究工程师、天授 Tianshou 作者） / WhynotTV 主持）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[56:33](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=3393s) – [1:13:00](https://www.youtube.com/watch?v=I0DrcsDf3Os&t=4380s)*
 

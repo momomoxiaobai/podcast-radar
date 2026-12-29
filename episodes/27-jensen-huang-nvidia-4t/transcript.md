@@ -148,6 +148,12 @@ MoE 兴起倒逼我们把互连从 NVLink 8 扩至 **NVLink 72**，让 4 万亿�
 
 ## 第四章：中国“建造者生态”、全开源战略与台积电三十年无合同信任
 
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast 访谈现场实景截图（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast 访谈现场实景截图（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[01:01:33](https://www.youtube.com/watch?v=vif8NQcjVf0&t=3693s) – [01:15:02](https://www.youtube.com/watch?v=vif8NQcjVf0&t=4502s)*
 
 ### 解码中国科技崛起：50% 研究者、“建造者国度”与天然开源文化

@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #447 · 开场演播室实景（Michael Truell / Sualeh Asif / Arvid Lunnemark）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #447 · 开场演播室实景（Michael Truell / Sualeh Asif / Arvid Lunnemark）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -242,6 +248,12 @@
 
 
 ## ML details
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #447 · 访谈中段现场画面（Michael Truell / Sualeh Asif / Arvid Lunnemark）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #447 · 访谈中段现场画面（Michael Truell / Sualeh Asif / Arvid Lunnemark）</strong></figcaption>
+</figure>
+
 
 
 **Lex** `[00:31:20]`: I&#8217;m really feeling the AGI with this editor. It feels like there&#8217;s a lot of machine learning going on underneath. Tell me about some of the ML stuff that makes it all work?
@@ -630,6 +642,12 @@
 
 
 ## Scaling challenges
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #447 · 深度对谈演播室实景（Michael Truell / Sualeh Asif / Arvid Lunnemark）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #447 · 深度对谈演播室实景（Michael Truell / Sualeh Asif / Arvid Lunnemark）</strong></figcaption>
+</figure>
+
 
 
 **Lex** `[01:29:20]`: Okay. Is there some interesting challenges to&#8230; You guys are pretty new startup to scaling, to so many people and-

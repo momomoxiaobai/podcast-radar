@@ -7,6 +7,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #452 · 开场演播室实景（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #452 · 开场演播室实景（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））</strong></figcaption>
+</figure>
+
+
 
 ## Introduction
 
@@ -519,6 +525,12 @@
 
 ## Hiring a great team
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #452 · 访谈中段现场画面（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #452 · 访谈中段现场画面（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））</strong></figcaption>
+</figure>
+
+
 **Lex Fridman** [01:38:25](https://www.youtube.com/watch?v=ugvHCXCOmm4&t=5905s)：You said talent density beats talent mass, so can you explain that? Can you expand on that?
 
 **Dario Amodei** [01:38:25](https://www.youtube.com/watch?v=ugvHCXCOmm4&t=5905s)：Yeah.
@@ -1000,6 +1012,12 @@
 
 
 ## Is Claude getting dumber?
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #452 · 深度对谈演播室实景（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #452 · 深度对谈演播室实景（Dario Amodei（Anthropic 联合创始人兼 CEO） / Amanda Askell（Anthropic 对齐微调与性格训练负责人） / Chris Olah（Anthropic 联合创始人、机械可解释性奠基人））</strong></figcaption>
+</figure>
+
 
 **Lex Fridman** [03:29:55](https://www.youtube.com/watch?v=ugvHCXCOmm4&t=12595s)：Let me ask you about the feeling of intelligence. So Dario said that any one model of Claude is not getting dumber, but-
 

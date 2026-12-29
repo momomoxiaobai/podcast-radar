@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <marker id="arrow-up" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#e7e5e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1c1917">「自我执笔生物」的现代心智罗盘：思考四阶与五条自救法则</text>
+  <text x="36" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#57534e">JRE #2571 · Tim Urban 思维阶梯、吉拉尔模仿欲望、战略性无知，以及收官金句「能动性 ＋ 同理心」</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e5e2dc" stroke-width="1.2"/>
+
+  <!-- LEFT PANEL: Tim Urban's Thinking Ladder -->
+  <rect x="36" y="102" width="420" height="434" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="36" y="102" width="420" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="36" y="126" width="420" height="12" fill="#f5f3ee"/>
+  <text x="54" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">一、超越左右站队：思考的四重阶梯（Tim Urban）</text>
+
+  <!-- Vertical Axis Label -->
+  <line x1="62" y1="430" x2="62" y2="164" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow-up)"/>
+  <text x="54" y="176" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" fill="#0f766e">高</text>
+  <text x="54" y="295" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">思</text>
+  <text x="54" y="311" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">辨</text>
+  <text x="54" y="327" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">阶</text>
+  <text x="54" y="343" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#64748b">层</text>
+  <text x="54" y="432" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" fill="#be123c">低</text>
+
+  <!-- Tier 1: Scientist -->
+  <rect x="78" y="154" width="358" height="62" rx="9" fill="#ecfdf5" stroke="#34d399" stroke-width="1.2"/>
+  <rect x="90" y="164" width="92" height="22" rx="11" fill="#047857"/>
+  <text x="136" y="179" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">科学家思维</text>
+  <text x="192" y="179" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#065f46">新证据即刻改变观点</text>
+  <text x="90" y="204" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">不情绪化，把「想法」与「自我」剥离，坦然纠错进化</text>
+
+  <!-- Tier 2: Sports Fan -->
+  <rect x="78" y="226" width="358" height="62" rx="9" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.2"/>
+  <rect x="90" y="236" width="92" height="22" rx="11" fill="#1d4ed8"/>
+  <text x="136" y="251" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">体育迷思维</text>
+  <text x="192" y="251" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">爱主队，更爱比赛规则</text>
+  <text x="90" y="276" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">有情感偏向，但若自家球队作弊舞弊，仍会大喊「这太扯」</text>
+
+  <!-- Tier 3: Lawyer -->
+  <rect x="78" y="298" width="358" height="62" rx="9" fill="#fff7ed" stroke="#fb923c" stroke-width="1.2"/>
+  <rect x="90" y="308" width="92" height="22" rx="11" fill="#c2410c"/>
+  <text x="136" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">律师思维</text>
+  <text x="192" y="323" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#9a3412">未必真信，但誓死站队</text>
+  <text x="90" y="348" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">先定结论再找论据，为了阵营输赢无条件辩护（辩论心态）</text>
+
+  <!-- Tier 4: Zealot -->
+  <rect x="78" y="370" width="358" height="62" rx="9" fill="#fff1f2" stroke="#fb7185" stroke-width="1.2"/>
+  <rect x="90" y="380" width="92" height="22" rx="11" fill="#be123c"/>
+  <text x="136" y="395" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">狂热信徒</text>
+  <text x="192" y="395" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#881337">深信不疑，免疫一切反证</text>
+  <text x="90" y="420" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">成为「单数据点人类」，把改变主意污名为虚伪，拒绝商议</text>
+
+  <!-- Footer Note inside Left Panel -->
+  <rect x="54" y="446" width="382" height="74" rx="8" fill="#292524"/>
+  <text x="70" y="467" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#fbbf24">JRE 式对话心法：商议（Deliberation）而非辩论（Debate）</text>
+  <text x="70" y="487" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#f5f5f4">● Joe：「你的想法不是你自己，你是面对现实证据时的回应方式」</text>
+  <text x="70" y="505" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#d6d3d1">● Jimmy：「政治没有解法只有权衡（Sowell）；提问本质是尊重」</text>
+
+  <!-- RIGHT PANEL: 5 Rules for Self-Authored Creatures -->
+  <rect x="476" y="102" width="448" height="434" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="476" y="102" width="448" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="476" y="126" width="448" height="12" fill="#f5f3ee"/>
+  <text x="494" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">二、人类史上第一代「自我执笔生物」的五条自救法则</text>
+
+  <!-- Context Banner -->
+  <rect x="494" y="150" width="412" height="46" rx="8" fill="#faf5ff" stroke="#d8b4fe" stroke-width="1"/>
+  <text x="508" y="169" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" font-weight="700" fill="#6b21a8">为何这代人格外沉重？百年前信仰、婚姻、职业皆由出生社群给好剧本；</text>
+  <text x="508" y="186" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.2" fill="#581c87">今天我们第一次被迫独自回答「我是谁、信什么、要什么、如何生活」。</text>
+
+  <!-- Rule 1 -->
+  <rect x="494" y="206" width="412" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="514" cy="231" r="11" fill="#0f766e"/>
+  <text x="514" y="235" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+  <text x="534" y="226" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">战略性无知（Strategic Ignorance）</text>
+  <text x="534" y="244" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#475569">信息免费时代注意力即一切：像古希腊那样修品格，主动挑选不在乎的事</text>
+
+  <!-- Rule 2 -->
+  <rect x="494" y="264" width="412" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="514" cy="289" r="11" fill="#0284c7"/>
+  <text x="514" y="293" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+  <text x="534" y="284" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">识破「模仿欲望」（René Girard）</text>
+  <text x="534" y="302" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#475569">分清内在价值与工具光环（卡西欧 vs 劳力士），向内求自尊而非外包掌声</text>
+
+  <!-- Rule 3 -->
+  <rect x="494" y="322" width="412" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="514" cy="347" r="11" fill="#d97706"/>
+  <text x="514" y="351" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+  <text x="534" y="342" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">拥抱无聊与寂静（反过度刺激）</text>
+  <text x="534" y="360" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#475569">无聊是被低估的宁静——你苦苦寻找的答案，正藏在你拼命逃避的寂静里</text>
+
+  <!-- Rule 4 -->
+  <rect x="494" y="380" width="412" height="50" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="514" cy="405" r="11" fill="#7c3aed"/>
+  <text x="514" y="409" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+  <text x="534" y="400" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="700" fill="#0f172a">把时间切细：给明天的自己送礼物</text>
+  <text x="534" y="418" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#475569">拒借明日快乐（酒精/廉价多巴胺），找一辆「开发潜能的载具」投入专注</text>
+
+  <!-- Rule 5: Highlight Grand Finale -->
+  <rect x="494" y="440" width="412" height="80" rx="9" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.5"/>
+  <circle cx="516" cy="468" r="12" fill="#0f766e"/>
+  <text x="516" y="472" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">5</text>
+  <text x="536" y="464" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#0f766e">终极解药：能动性（Agency）＋ 同理心（Empathy）</text>
+  <text x="536" y="484" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#115e59">别把结构性危机私有化为「个人失败」；怀抱慈悲，同时赋予力量：</text>
+  <text x="536" y="505" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.6" font-weight="700" fill="#064e3b">“你能对他人说的最温柔的话，就是——我相信你能扛过去。”</text>
+</svg>

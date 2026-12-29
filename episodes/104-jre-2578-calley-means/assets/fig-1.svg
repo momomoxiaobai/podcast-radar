@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="华盛顿政策审批的隐形漏斗：游说网络、双重身份与白宫决策机制">
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">华盛顿政策审批的「隐形漏斗」：游说网络与双轨博弈机制</text>
+  <text x="32" y="66" font-size="13" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">据 Calley Means 亲历拆解：美国政治运转仅靠两种动力——特殊利益金钱（常规闭门管道）与公众羞耻感（唯一破壁通道）</text>
+
+  <!-- Column Labels -->
+  <rect x="32" y="86" width="224" height="30" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="144" y="106" font-size="13" font-weight="700" text-anchor="middle" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">① 特殊利益集团资金输入</text>
+
+  <rect x="292" y="86" width="340" height="30" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>
+  <text x="462" y="106" font-size="13" font-weight="700" text-anchor="middle" fill="#b45309" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">② 华盛顿三大隐形枢纽与旋转门</text>
+
+  <rect x="668" y="86" width="260" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="798" y="106" font-size="13" font-weight="700" text-anchor="middle" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">③ 政策审批的双轨结局</text>
+
+  <!-- Left Column: 4 Special Interest Boxes -->
+  <rect x="32" y="130" width="224" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="32" y="130" width="5" height="74" rx="2" fill="#b91c1c"/>
+  <text x="48" y="154" font-size="13.5" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">大型制药与疫苗产业</text>
+  <text x="48" y="174" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Pfizer · Eli Lilly · Merck · PhRMA</text>
+  <text x="48" y="192" font-size="10.8" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">目标：免责壁垒、审批放行、免复核</text>
+
+  <rect x="32" y="216" width="224" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="32" y="216" width="5" height="74" rx="2" fill="#b91c1c"/>
+  <text x="48" y="240" font-size="13.5" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">农化、农药与种业集团</text>
+  <text x="48" y="260" font-size="11.5" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Bayer · CropLife · 大豆产业游说组</text>
+  <text x="48" y="278" font-size="11" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">目标：封杀草甘膦研究、获取法律免责</text>
+
+  <rect x="32" y="302" width="224" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="32" y="302" width="5" height="74" rx="2" fill="#b91c1c"/>
+  <text x="48" y="326" font-size="13.5" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">超加工食品与糖业巨头</text>
+  <text x="48" y="346" font-size="11.5" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Pepsi · Coca-Cola · Mondelez</text>
+  <text x="48" y="364" font-size="10.8" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">目标：阻截食品定义、校餐与糖请愿</text>
+
+  <rect x="32" y="388" width="224" height="74" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="32" y="388" width="5" height="74" rx="2" fill="#b91c1c"/>
+  <text x="48" y="412" font-size="13.5" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">烟草、电子烟与卡痛灰产</text>
+  <text x="48" y="432" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">R.J. Reynolds · Philip Morris · 7-OH</text>
+  <text x="48" y="450" font-size="10.8" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">目标：松绑水果味电子烟、20×放宽卡痛</text>
+
+  <!-- Arrows Left -> Center -->
+  <path d="M 256 167 L 288 182" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-end="url(#arrow-red)"/>
+  <path d="M 256 253 L 288 262" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-end="url(#arrow-red)"/>
+  <path d="M 256 339 L 288 335" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-end="url(#arrow-red)"/>
+  <path d="M 256 425 L 288 410" stroke="#b91c1c" stroke-width="1.6" fill="none" marker-end="url(#arrow-red)"/>
+
+  <!-- Center Column: 3 Capture Hubs -->
+  <rect x="292" y="130" width="340" height="102" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="308" y="153" font-size="14" font-weight="700" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">枢纽 A：超级游说所与亲属关联网络</text>
+  <text x="308" y="175" font-size="11.4" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• Ballard Partners：2026 公开营收 $9,800 万（历史</text>
+  <text x="318" y="193" font-size="11.4" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">新高），经暗钱导流实际资金撬动或达 10 倍</text>
+  <text x="308" y="213" font-size="11.4" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• Continental Strategies / Checkmate 营收直线飙升</text>
+
+  <rect x="292" y="244" width="340" height="104" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="308" y="267" font-size="14" font-weight="700" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">枢纽 B：集权幕僚体系与双重身份民调师</text>
+  <text x="308" y="289" font-size="11.4" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 幕僚长办公室（Susie Wiles 等）统揽全部政策放行</text>
+  <text x="308" y="309" font-size="11.4" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 首席民调师 Tony Fabrizio 在外同时收受百事、辉瑞</text>
+  <text x="318" y="327" font-size="11.4" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">付费，却以“民调与中期筹款”否决内阁政策</text>
+
+  <rect x="292" y="360" width="340" height="102" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="308" y="383" font-size="14" font-weight="700" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">枢纽 C：旋转门与「黄金降落伞」激励</text>
+  <text x="308" y="405" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• HHS 共事 20 人中 19 人离任即投身被监管行业</text>
+  <text x="308" y="425" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 退役将军约 90% 转任军工承包商；药企 CEO 常驻</text>
+  <text x="318" y="443" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">华盛顿频请白宫中层幕僚晚宴（如 The Ned 俱乐部）</text>
+
+  <!-- Arrows Center -> Right Top -->
+  <path d="M 632 182 L 664 202" stroke="#b45309" stroke-width="1.7" fill="none" marker-end="url(#arrow-amber)"/>
+  <path d="M 632 296 L 664 252" stroke="#b45309" stroke-width="1.7" fill="none" marker-end="url(#arrow-amber)"/>
+  <path d="M 632 411 L 664 300" stroke="#b45309" stroke-width="1.7" fill="none" marker-end="url(#arrow-amber)"/>
+
+  <!-- Right Top: Blocked / Captured Track -->
+  <rect x="668" y="130" width="260" height="196" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="684" y="154" font-size="14" font-weight="700" fill="#991b1b" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">轨道 1：常规闭门审批（被劫持）</text>
+  <text x="684" y="176" font-size="11.5" font-weight="700" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">核心借口：“我们需要中期选举筹款”</text>
+  <text x="684" y="198" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">× 绕过 RFK Jr. 签发草甘膦免责</text>
+  <text x="684" y="218" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">× 搁置超加工食品定义与校餐改革</text>
+  <text x="684" y="238" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">× 叫停 David Kessler 糖类安全请愿</text>
+  <text x="684" y="258" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">× 解雇坚守底线的 FDA 局长 Makary</text>
+  <text x="684" y="278" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">× 松绑水果味电子烟 &amp; 20× 放宽卡痛</text>
+  <text x="684" y="306" font-size="11" fill="#7f1d1d" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">跨党派共性：民主党幕僚同样转投游说所</text>
+
+  <!-- Right Bottom: Public Shame Breakthrough Track -->
+  <rect x="668" y="340" width="260" height="162" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="684" y="364" font-size="13.5" font-weight="700" fill="#115e59" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">轨道 2：公众羞耻破壁（唯一出口）</text>
+  <text x="684" y="386" font-size="11.5" font-weight="700" fill="#0f766e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">外部民意曝光 + 总统直达指令</text>
+  <text x="684" y="408" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">✓ Rogan 致电特朗普打通迷幻药审批</text>
+  <text x="684" y="428" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">✓ 30 州将汽水移出 SNAP 食品券</text>
+  <text x="684" y="448" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">✓ 新版膳食指南 &amp; 清除人工合成色素</text>
+  <text x="684" y="468" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">✓ 特朗普亲自解禁疫苗安全调查</text>
+  <text x="684" y="490" font-size="11" fill="#115e59" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">局限：多数议题无法直达总统案头</text>
+
+  <!-- Bottom External Pressure Arrow -->
+  <rect x="32" y="476" width="600" height="44" rx="8" fill="#ecfdf5" stroke="#34d399" stroke-width="1.3"/>
+  <text x="50" y="503" font-size="12.5" font-weight="700" fill="#065f46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">破壁反制力量：选民联盟（MAHA） + 独立媒体公开曝光 + 总统直达 = 迫使系统让步</text>
+  <path d="M 632 498 L 664 476" stroke="#0f766e" stroke-width="1.8" fill="none" marker-end="url(#arrow-teal)"/>
+
+  <!-- Footer -->
+  <text x="480" y="544" font-size="11.5" text-anchor="middle" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">信息来源：The Joe Rogan Experience #2578（Calley Means，2026-11-06）· 实录时间戳 00:58–17:32 / 1:02:13–1:05:25 / 1:25:07–1:28:58</text>
+</svg>

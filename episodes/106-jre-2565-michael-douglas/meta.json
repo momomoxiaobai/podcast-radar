@@ -1,0 +1,38 @@
+{
+  "id": "106-jre-2565-michael-douglas",
+  "number": "106",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "82 岁迈克尔·道格拉斯 2 小时人生长谈：两代好莱坞 80 年、《飞越疯人院》豪赌、反核初心与跳出「80/20」部落陷阱",
+  "originalTitle": "Joe Rogan Experience #2565 - Michael Douglas",
+  "subtitle": "从《城市英雄》《华尔街》的 2026 现实镜像、三哩岛顿悟与伊朗泥潭，到强生城堡早产、44 公斤意大利皮箱、邪教逃生与重塑好莱坞女性反派史",
+  "show": "The Joe Rogan Experience #2565",
+  "speakers": [
+    "Michael Douglas",
+    "Joe Rogan"
+  ],
+  "date": "2026-10-14",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 10 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=_nng7TZUwpc",
+  "youtubeId": "_nng7TZUwpc",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Michael Douglas",
+    "Joe Rogan",
+    "好莱坞制片",
+    "飞越疯人院",
+    "反核与AI风险",
+    "80/20共识",
+    "人生智慧"
+  ],
+  "stats": {
+    "digestChars": 4330,
+    "transcriptChars": 16404,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -129,6 +129,8 @@
     if (els.navCountLife) els.navCountLife.textContent = String(lifeCount);
     if (els.heroCountAi) els.heroCountAi.textContent = `(${aiCount})`;
     if (els.heroCountLife) els.heroCountLife.textContent = `(${lifeCount})`;
+    const aboutTag = document.getElementById('aboutTotalTag');
+    if (aboutTag) aboutTag.textContent = `本站 · ${INDEX.length} 篇`;
     document.querySelectorAll('.top-nav-btn[data-section], .hero-switch-btn[data-section]').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.section === activeSection);
     });

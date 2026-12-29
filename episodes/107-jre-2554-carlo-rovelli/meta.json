@@ -1,0 +1,39 @@
+{
+  "id": "107-jre-2554-carlo-rovelli",
+  "number": "107",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "绝对客观是一场错觉：卡洛·罗威利长谈关系性现实、非均匀时间、核与 AI 危机及无知的智慧",
+  "originalTitle": "Joe Rogan Experience #2554 - Carlo Rovelli",
+  "subtitle": "从关系性量子力学、头老于脚与「身如刀，神如割」，到 Claude 共解物理题、12,000 枚核弹危机、黑洞变白洞未来捷径与文明和平化出路",
+  "show": "The Joe Rogan Experience #2554",
+  "speakers": [
+    "Carlo Rovelli",
+    "Joe Rogan"
+  ],
+  "date": "2026-09-15",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 32 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=0MXllsmXWus",
+  "youtubeId": "0MXllsmXWus",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Carlo Rovelli",
+    "关系性量子力学",
+    "圈量子引力",
+    "时间的本质",
+    "白洞",
+    "AI与核安全",
+    "无知的智慧",
+    "万物平等"
+  ],
+  "stats": {
+    "digestChars": 3371,
+    "transcriptChars": 13639,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

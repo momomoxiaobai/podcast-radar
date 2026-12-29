@@ -144,6 +144,12 @@
 
 ## 第四章 “海底潜泳”与组织合体：Google 反攻幕后与 AI Mode 重构搜索
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #471 访谈现场实景截图（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #471 访谈现场实景截图（桑达尔·皮查伊（Sundar Pichai，Google 与 Alphabet CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[00:51:24](https://www.youtube.com/watch?v=9V6tWC4CdFQ&t=3084s) – [01:15:23](https://www.youtube.com/watch?v=9V6tWC4CdFQ&t=4523s)*
 
 ### 满屏辞职呼声下的定力：“执教巴萨皇马”与“海底潜泳”

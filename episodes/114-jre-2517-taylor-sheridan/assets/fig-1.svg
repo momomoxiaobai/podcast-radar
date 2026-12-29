@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="泰勒·谢里丹的反官僚运作模型：从四六牧场到四周开机法则">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#1f2937" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">泰勒·谢里丹的反官僚运作模型：从四六牧场到四周开机法则</text>
+  <text x="36" y="68" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">去掉中层管理剧场、坚持内部晋升与极端自治，用同一套哲学同时运转 30 万英亩牧场与多部爆款剧集</text>
+
+  <!-- Left Panel: Hollywood 12 weeks vs 4 weeks -->
+  <rect x="36" y="92" width="432" height="362" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="56" y="110" width="392" height="36" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="252" y="133" font-size="14" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">好莱坞制片对比：12 周官僚筹备 vs 4 周极简开工</text>
+
+  <!-- Row 1 -->
+  <rect x="56" y="162" width="178" height="70" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="68" y="182" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">传统电视网做法</text>
+  <text x="68" y="202" font-size="12.5" font-weight="700" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">反复召开「基调会议」</text>
+  <text x="68" y="220" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">一群人围坐空谈剧本氛围</text>
+
+  <line x1="238" y1="197" x2="260" y2="197" stroke="#c2410c" stroke-width="2"/>
+  <polygon points="266,197 258,192 258,202" fill="#c2410c"/>
+
+  <rect x="270" y="162" width="178" height="70" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.3"/>
+  <text x="282" y="182" font-size="11" font-weight="600" fill="#c2410c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">谢里丹极简作坊</text>
+  <text x="282" y="202" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">取消一切基调会议</text>
+  <text x="282" y="220" font-size="11" fill="#7c2d12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">「直接把剧本读了就行」</text>
+
+  <!-- Row 2 -->
+  <rect x="56" y="244" width="178" height="70" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="68" y="264" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">中层管理刷存在感</text>
+  <text x="68" y="284" font-size="12.5" font-weight="700" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">道具展示逐项审批</text>
+  <text x="68" y="302" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">连用哪只打火机都要报批</text>
+
+  <line x1="238" y1="279" x2="260" y2="279" stroke="#c2410c" stroke-width="2"/>
+  <polygon points="266,279 258,274 258,284" fill="#c2410c"/>
+
+  <rect x="270" y="244" width="178" height="70" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.3"/>
+  <text x="282" y="264" font-size="11" font-weight="600" fill="#c2410c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">单一决策跨剧复用</text>
+  <text x="282" y="284" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">直接拍板消除摩擦</text>
+  <text x="282" y="302" font-size="11" fill="#7c2d12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">全系通用同款 Bic 打火机</text>
+
+  <!-- Row 3 -->
+  <rect x="56" y="326" width="178" height="70" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="68" y="346" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">临时拼凑外包班底</text>
+  <text x="68" y="366" font-size="12.5" font-weight="700" fill="#44403c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">开拍混乱频频返工</text>
+  <text x="68" y="384" font-size="11" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">动辄耗费 12 周筹备磨合</text>
+
+  <line x1="238" y1="361" x2="260" y2="361" stroke="#c2410c" stroke-width="2"/>
+  <polygon points="266,361 258,356 258,366" fill="#c2410c"/>
+
+  <rect x="270" y="326" width="178" height="70" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.3"/>
+  <text x="282" y="346" font-size="11" font-weight="600" fill="#c2410c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">《猎凶风河谷》原班底</text>
+  <text x="282" y="366" font-size="12.5" font-weight="700" fill="#9a3412" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">体系内部梯队晋升</text>
+  <text x="282" y="384" font-size="11" fill="#7c2d12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">PA→副导 / 摄影→导演</text>
+
+  <!-- Left Bottom Pill -->
+  <rect x="56" y="410" width="392" height="30" rx="6" fill="#9a3412"/>
+  <text x="252" y="429" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">筹备周期压缩 67%（12 周 → 4 周）· 连续产出零哑弹</text>
+
+  <!-- Right Panel: Four Sixes Ranch -->
+  <rect x="492" y="92" width="432" height="362" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="512" y="110" width="392" height="36" rx="8" fill="#f0fdf4" stroke="#166534" stroke-width="1.2"/>
+  <text x="708" y="133" font-size="14" font-weight="700" text-anchor="middle" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">四六牧场（6666 Ranch）极度自治管理映射</text>
+
+  <!-- KPI Cards -->
+  <rect x="512" y="162" width="122" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="573" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">300,000</text>
+  <text x="573" y="220" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">总面积（英亩）</text>
+
+  <rect x="647" y="162" width="122" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="708" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">12 名</text>
+  <text x="708" y="220" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">全职核心牛仔</text>
+
+  <rect x="782" y="162" width="122" height="72" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="843" y="196" font-size="19" font-weight="700" text-anchor="middle" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">3.5–5 万</text>
+  <text x="843" y="220" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">人均管辖英亩</text>
+
+  <!-- Operating Details Box -->
+  <rect x="512" y="248" width="392" height="148" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="530" y="274" font-size="13.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">营地制网格拆分与「零周会」契约</text>
+  <text x="530" y="300" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 网格拆分：南营 / 北营，单块牧场 7 千至 1.4 万英亩</text>
+  <text x="530" y="326" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 极度放权：「一周后再见，自己搞定」，绝不搞周会</text>
+  <text x="530" y="352" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 科班牛仔：普遍持牧场管理学位（Texas Tech / TCU / A&amp;M）</text>
+  <text x="530" y="378" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 专业后勤：驻场大动物兽医 + 每周驱车 90 英里进城补给</text>
+
+  <!-- Right Bottom Pill -->
+  <rect x="512" y="410" width="392" height="30" rx="6" fill="#166534"/>
+  <text x="708" y="429" font-size="12.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">月薪 3,000 美元仍心满意足 · 亲手完成即是最高奖赏</text>
+
+  <!-- Bottom Synthesis Banner -->
+  <rect x="36" y="474" width="888" height="64" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="480" y="500" font-size="14" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">底层创作引擎：ADHD 超级专注（千人机场连写 12 小时）× 剔除一切表演型中间层</text>
+  <text x="480" y="523" font-size="12" text-anchor="middle" fill="#78350f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">同一套核心班底横跨：《猎凶风河谷》→《黄石》→《金斯敦市长》→《1883》→《1923》→《母狮》→《石油天王》</text>
+</svg>

@@ -39,6 +39,12 @@ Contents
 
 ## Table of Contents
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #503 · 开场演播室实景（Steven Brunton / Alex Kontorovich / Ankur Moitra）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #503 · 开场演播室实景（Steven Brunton / Alex Kontorovich / Ankur Moitra）</strong></figcaption>
+</figure>
+
+
 Here are the loose “chapters” in the conversation.
 Click link to jump approximately to that part in the transcript:
 
@@ -689,6 +695,12 @@ Ankur Moitra
 Sure.
 
 ## Riemann hypothesis
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #503 · 访谈中段现场画面（Steven Brunton / Alex Kontorovich / Ankur Moitra）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #503 · 访谈中段现场画面（Steven Brunton / Alex Kontorovich / Ankur Moitra）</strong></figcaption>
+</figure>
+
 
 Lex Fridman
 (01:05:56)
@@ -1715,6 +1727,12 @@ Alex Kontorovich
 There’s no reason that Newton’s laws can be written in physics that Newton himself can describe the mathematics of, and, you know, invent calculus for the purpose of being able to say what inverse square propagation results in elliptical orbits, you know, solve the two-body problem, yada, yada. So the fact that the universe speaks mathematics is completely mysterious. There’s no a priori reason that we… We don’t have a right to know anything that we know.
 
 ## Is math invented or discovered?
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #503 · 深度对谈演播室实景（Steven Brunton / Alex Kontorovich / Ankur Moitra）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #503 · 深度对谈演播室实景（Steven Brunton / Alex Kontorovich / Ankur Moitra）</strong></figcaption>
+</figure>
+
 
 Lex Fridman
 (02:33:09)

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="极端钟摆的幻觉与掀翻棋盘心态：Jocko 的自由坐标与反脆弱成长模型">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Title & Subtitle -->
+  <text x="32" y="38" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">极端钟摆之外的自由坐标，与面对逆境的两种人格分岔</text>
+  <text x="32" y="62" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Jocko Willink 拆解政治极化错觉（左图）与个体挫折应对机制：「掀翻棋盘」vs「除死亡外皆可重来」（右图）</text>
+
+  <!-- ==================== LEFT PANEL: POLITICAL GEOMETRY ==================== -->
+  <rect x="32" y="84" width="440" height="444" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="32" y="84" width="440" height="38" rx="12" fill="#eef2ff"/>
+  <rect x="32" y="110" width="440" height="12" fill="#eef2ff"/>
+  <text x="252" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">一、社会坐标的重构：两极共享「全面控制」基因</text>
+
+  <!-- Wrong 1D Illusion Box -->
+  <rect x="52" y="136" width="400" height="82" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.3"/>
+  <text x="68" y="158" font-size="12.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">常见错觉：把两极当成唯一彼此对立的一维钟摆</text>
+  <rect x="68" y="170" width="106" height="34" rx="7" fill="#ffffff" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="121" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">极左 / 共产极权</text>
+  <line x1="180" y1="187" x2="320" y2="187" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="5,4" marker-start="url(#arr-red)" marker-end="url(#arr-red)"/>
+  <text x="250" y="180" text-anchor="middle" font-size="11" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">算法放大反弹</text>
+  <rect x="328" y="170" width="108" height="34" rx="7" fill="#ffffff" stroke="#f43f5e" stroke-width="1.2"/>
+  <text x="382" y="191" text-anchor="middle" font-size="12" font-weight="700" fill="#9f1239" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">极右 / 法西斯</text>
+
+  <!-- True 2D / Vertical Axis -->
+  <rect x="52" y="232" width="400" height="278" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="68" y="254" font-size="12.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Jocko 的真实坐标系：控制程度才是核心纵轴</text>
+
+  <!-- Top Shared Control Cluster -->
+  <rect x="76" y="268" width="352" height="72" rx="10" fill="#fef2f2" stroke="#ef4444" stroke-width="1.4"/>
+  <text x="252" y="289" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">顶端共性：全面控制（Total Control）</text>
+  <rect x="92" y="299" width="144" height="30" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.1"/>
+  <text x="164" y="318" text-anchor="middle" font-size="11.5" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">共产极权 · 强力没收</text>
+  <text x="252" y="318" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">≈</text>
+  <rect x="268" y="299" width="144" height="30" rx="6" fill="#ffffff" stroke="#fca5a5" stroke-width="1.1"/>
+  <text x="340" y="318" text-anchor="middle" font-size="11.5" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">种族法西斯 · 暴力独裁</text>
+
+  <!-- Vertical Contrast Arrow -->
+  <line x1="252" y1="346" x2="252" y2="394" stroke="#1d4ed8" stroke-width="2.2" marker-start="url(#arr-blue)" marker-end="url(#arr-blue)"/>
+  <rect x="172" y="358" width="160" height="24" rx="12" fill="#dbeafe"/>
+  <text x="252" y="374" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">真正的对立面在这里</text>
+
+  <!-- Bottom True Opposite: Individual Freedom -->
+  <rect x="76" y="400" width="352" height="94" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="252" y="424" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">底端锚点：个体自由与最小有限政府</text>
+  <text x="252" y="446" text-anchor="middle" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不伤害他人前提下拥有自主权（含犯错的自由）</text>
+  <text x="252" y="466" text-anchor="middle" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">政府职责：修好基建 · 法律保护 · 拆分失控垄断</text>
+  <text x="252" y="485" text-anchor="middle" font-size="11" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">「厌恶极左或极右，都不该倒向另一端，而应回到自由」</text>
+
+  <!-- ==================== RIGHT PANEL: ADVERSITY BIFURCATION ==================== -->
+  <rect x="492" y="84" width="436" height="444" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="492" y="84" width="436" height="38" rx="12" fill="#ecfdf5"/>
+  <rect x="492" y="110" width="436" height="12" fill="#ecfdf5"/>
+  <text x="710" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">二、个体挫折的分岔路：「掀翻棋盘」vs 逆境重整</text>
+
+  <!-- Trigger Box -->
+  <rect x="528" y="136" width="364" height="58" rx="10" fill="#fefce8" stroke="#eab308" stroke-width="1.5"/>
+  <text x="710" y="159" text-anchor="middle" font-size="13.5" font-weight="700" fill="#854d0e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">遭遇真实挫折与不公（人生本不公平）</text>
+  <text x="710" y="180" text-anchor="middle" font-size="11.5" fill="#713f12" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">15 岁失恋 · 市场淘汰 · 事业亏损 · 手牌劣势</text>
+
+  <!-- Branch Arrows -->
+  <path d="M 620 194 L 604 224" stroke="#b91c1c" stroke-width="2" fill="none" marker-end="url(#arr-red)"/>
+  <path d="M 800 194 L 816 224" stroke="#15803d" stroke-width="2" fill="none" marker-end="url(#arr-green)"/>
+
+  <!-- Path A: Flip the Chessboard -->
+  <rect x="510" y="232" width="192" height="278" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.4"/>
+  <text x="606" y="256" text-anchor="middle" font-size="13.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">路径 A：掀翻棋盘</text>
+  <text x="606" y="274" text-anchor="middle" font-size="11" fill="#9f1239" font-family="-apple-system, BlinkMacSystemFont, sans-serif">Flipping the Chessboard</text>
+
+  <rect x="524" y="288" width="164" height="50" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="606" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 情绪病理化逃避</text>
+  <text x="606" y="328" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">把正常痛苦贴成失能标签</text>
+
+  <rect x="524" y="350" width="164" height="50" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="606" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. 宣布规则愚蠢</text>
+  <text x="606" y="390" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">要求结果绝对平等而非努力</text>
+
+  <rect x="524" y="412" width="164" height="50" rx="8" fill="#ffffff" stroke="#fecdd3" stroke-width="1.2"/>
+  <text x="606" y="433" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 呼唤「烧毁一切」</text>
+  <text x="606" y="452" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">在同温层抱团宣泄，停滞原地</text>
+
+  <text x="606" y="492" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">门槛极低 · 长期脆弱</text>
+
+  <!-- Path B: Good / Regroup & Adapt -->
+  <rect x="718" y="232" width="192" height="278" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="814" y="256" text-anchor="middle" font-size="13.5" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">路径 B：逆境重整</text>
+  <text x="814" y="274" text-anchor="middle" font-size="10.5" fill="#15803d" font-family="-apple-system, BlinkMacSystemFont, sans-serif">“Good” &amp; Extreme Ownership</text>
+
+  <rect x="732" y="288" width="164" height="50" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="814" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 认领责任不躲避</text>
+  <text x="814" y="328" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">自问：我哪里弱？做错了什么</text>
+
+  <rect x="732" y="350" width="164" height="50" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="814" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. 研读复盘再上场</text>
+  <text x="814" y="390" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">打磨真实价值，而非空谈口号</text>
+
+  <rect x="732" y="412" width="164" height="50" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="814" y="433" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 除死亡外皆心理性</text>
+  <text x="814" y="452" text-anchor="middle" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">只要还活着，就能调整后再战</text>
+
+  <text x="814" y="492" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">前期最苦 · 韧性复利</text>
+
+  <!-- Footer -->
+  <text x="32" y="546" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">信源：JRE #2586 · Jocko Willink（[24:28–36:35]）｜制图：Podcast Radar</text>
+</svg>

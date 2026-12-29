@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="fig1-title fig1-desc">
+  <title id="fig1-title">人类冲动控制、创伤解耦四步法与「放手方向盘」悖论</title>
+  <desc id="fig1-desc">基于 JRE #2553 Andrew Huberman 访谈构建的神经控制双轴模型、四步创伤疗愈路径与戒瘾交托悖论。</desc>
+  <defs>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#be123c"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="14" y="14" width="932" height="532" rx="10" fill="none" stroke="#e5e0d5" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="480" y="50" text-anchor="middle" font-size="21" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">人脑双向控制张力、创伤四步解耦与「放手方向盘」悖论</text>
+  <text x="480" y="74" text-anchor="middle" font-size="12.5" fill="#64748b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">Andrew Huberman · JRE #2553 核心神经机制框架（知识本身不能保护我们，行动训练与谦卑交托缺一不可）</text>
+
+  <!-- LEFT PANEL: Top-Down vs Bottom-Up Tension -->
+  <rect x="34" y="96" width="430" height="422" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="34" y="96" width="430" height="36" rx="12" fill="#f1efe9"/>
+  <rect x="34" y="120" width="430" height="12" fill="#f1efe9"/>
+  <text x="54" y="120" font-size="14" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">一、前额叶 vs. 下丘脑：贯穿终身的动态拉锯</text>
+
+  <!-- Top-Down Box -->
+  <rect x="54" y="148" width="390" height="92" rx="10" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5"/>
+  <circle cx="74" cy="171" r="6" fill="#0f766e"/>
+  <text x="88" y="176" font-size="14" font-weight="700" fill="#0f766e" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">自上而下抑制（Top-Down · 前额叶皮层）</text>
+  <text x="68" y="199" font-size="12" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">• 核心功能：策略规划、冲动刹车、阻止越界与自毁行为</text>
+  <text x="68" y="218" font-size="12" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">• 强化途径：冷水浴/高强度训练/桑拿（高肾上腺素下保持冷静）</text>
+  <text x="68" y="234" font-size="11.5" fill="#0f766e" font-weight="600" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">  + 充足睡眠（前额叶在线，大幅降低自伤与失控风险）</text>
+
+  <!-- Tension Arrows -->
+  <line x1="170" y1="244" x2="170" y2="278" stroke="#0f766e" stroke-width="2" marker-end="url(#arrow-teal)"/>
+  <text x="180" y="266" font-size="11.5" font-weight="600" fill="#0f766e" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">主动刹车与驯化</text>
+  <line x1="330" y1="280" x2="330" y2="246" stroke="#be123c" stroke-width="2" marker-end="url(#arrow-crimson)"/>
+  <text x="340" y="266" font-size="11.5" font-weight="600" fill="#be123c" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">原始驱动冲击</text>
+
+  <!-- Bottom-Up Box -->
+  <rect x="54" y="284" width="390" height="92" rx="10" fill="#fff1f2" stroke="#be123c" stroke-width="1.5"/>
+  <circle cx="74" cy="307" r="6" fill="#be123c"/>
+  <text x="88" y="312" font-size="14" font-weight="700" fill="#be123c" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">自下而上驱动（Bottom-Up · 下丘脑/杏仁核/基底节）</text>
+  <text x="68" y="335" font-size="12" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">• 原始回路：「七宗罪」式本能驱力（愤怒、贪欲、成瘾、强迫）</text>
+  <text x="68" y="354" font-size="12" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">• 失控诱因：器质病变（如奥斯汀塔楼案肿瘤）、长期红线过载、</text>
+  <text x="68" y="370" font-size="11.5" fill="#9f1239" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">  极度睡眠剥夺、强多巴胺药物滥用（纯医学知识无法免疫！）</text>
+
+  <!-- Surrender Paradox Callout -->
+  <rect x="54" y="392" width="390" height="110" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="70" y="416" font-size="13.5" font-weight="700" fill="#b45309" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">★ 尾声反转：「放手方向盘」的神经科学悖论</text>
+  <text x="70" y="438" font-size="12" fill="#451a03" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">当重度成瘾者靠「纯前额叶意志力」死死拉扯却屡战屡败时，</text>
+  <text x="70" y="457" font-size="12" fill="#451a03" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">在 12 步法中将控制权交托给「更高力量」（上帝/自然），</text>
+  <text x="70" y="476" font-size="12" fill="#451a03" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">成功率竟反常飙升——犹如松开方向盘，车反而稳在车道内。</text>
+  <text x="70" y="494" font-size="11.5" font-weight="600" fill="#b45309" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">→ 跳出「过度自我中心」死锁，是目前脑科学尚未完全解释之谜</text>
+
+  <!-- RIGHT PANEL: 4-Step Trauma & Grief Framework -->
+  <rect x="486" y="96" width="440" height="422" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <rect x="486" y="96" width="440" height="36" rx="12" fill="#f1efe9"/>
+  <rect x="486" y="120" width="440" height="12" fill="#f1efe9"/>
+  <text x="506" y="120" font-size="14" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">二、休伯曼创伤与哀伤疗愈四步法（无论是否借力致幻剂）</text>
+
+  <!-- Step 1 -->
+  <rect x="506" y="148" width="400" height="68" rx="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.3"/>
+  <rect x="518" y="160" width="28" height="28" rx="14" fill="#334155"/>
+  <text x="532" y="179" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" font-family="'PingFang SC', sans-serif">1</text>
+  <text x="558" y="174" font-size="13.5" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">主动意愿（Willingness to Address）</text>
+  <text x="558" y="196" font-size="11.8" fill="#475569" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">停止逃避，产生真正面对创伤记忆与缺失体验的内在意愿</text>
+
+  <line x1="706" y1="216" x2="706" y2="233" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+
+  <!-- Step 2 -->
+  <rect x="506" y="236" width="400" height="76" rx="9" fill="#fff1f2" stroke="#e11d48" stroke-width="1.4"/>
+  <rect x="518" y="248" width="28" height="28" rx="14" fill="#e11d48"/>
+  <text x="532" y="267" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" font-family="'PingFang SC', sans-serif">2</text>
+  <text x="558" y="262" font-size="13.5" font-weight="700" fill="#9f1239" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">安全环境中完整感受痛苦（Feel in Safety）</text>
+  <text x="558" y="282" font-size="11.8" fill="#475569" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">MDMA 等辅助疗法核心发力区（同时拉高血清素与多巴胺）</text>
+  <text x="558" y="301" font-size="11.5" font-weight="600" fill="#be123c" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">⚠ 时代陷阱：千禧一代常止步于「感受情绪」，反而陷入痛苦漩涡</text>
+
+  <line x1="706" y1="312" x2="706" y2="329" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+
+  <!-- Step 3 -->
+  <rect x="506" y="332" width="400" height="76" rx="9" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <rect x="518" y="344" width="28" height="28" rx="14" fill="#2563eb"/>
+  <text x="532" y="363" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" font-family="'PingFang SC', sans-serif">3</text>
+  <text x="558" y="358" font-size="13.5" font-weight="700" fill="#1d4ed8" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">平静重述与情绪解耦（Uncouple Emotion）</text>
+  <text x="558" y="378" font-size="11.8" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">无法删除记忆本身；关键是在平静状态下调取外显记忆，</text>
+  <text x="558" y="397" font-size="11.8" font-weight="600" fill="#1d4ed8" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">将「事件记忆」与「剧烈情绪电荷」彻底剥离</text>
+
+  <line x1="706" y1="408" x2="706" y2="425" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow-slate)"/>
+
+  <!-- Step 4 -->
+  <rect x="506" y="428" width="400" height="74" rx="9" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="518" y="440" width="28" height="28" rx="14" fill="#059669"/>
+  <text x="532" y="459" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff" font-family="'PingFang SC', sans-serif">4</text>
+  <text x="558" y="454" font-size="13.5" font-weight="700" fill="#047857" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">将失落炼金为善意（Transmute into Goodness）</text>
+  <text x="558" y="474" font-size="11.8" fill="#334155" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">哀伤本质上是爱的延续：种树、帮扶丧亲者或投身公共科普，</text>
+  <text x="558" y="492" font-size="11.5" font-weight="600" fill="#047857" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">注：不可跳过前 3 步直接强行「正能量化」</text>
+
+  <!-- Footer -->
+  <text x="480" y="538" text-anchor="middle" font-size="11.5" fill="#64748b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">来源整理：The Joe Rogan Experience #2553（Andrew Huberman, 2026-09-14）· 00:19:29 / 00:24:59 / 00:42:44 / 02:34:14</text>
+</svg>

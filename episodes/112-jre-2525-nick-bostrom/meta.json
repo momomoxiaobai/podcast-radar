@@ -1,0 +1,39 @@
+{
+  "id": "112-jre-2525-nick-bostrom",
+  "number": "112",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "safety-ai4s",
+  "title": "「带截止日期的哲学」：尼克·博斯特罗姆拆解后工作困境、戴森球意识、Anthropic Mythos 禁令与超级智能急流分岔",
+  "originalTitle": "Joe Rogan Experience #2525 - Nick Bostrom",
+  "subtitle": "从雇佣劳动「轻量奴隶制」与后工具化一键捷径、衰老的斯德哥尔摩综合征与「大教堂清洁间」意识观，到 1–4 年短时间线、反对 AI 长期暂停的四大硬约束、驾驶舱斗殴隐喻与「白昼遮蔽之星」",
+  "show": "The Joe Rogan Experience #2525",
+  "speakers": [
+    "Nick Bostrom",
+    "Joe Rogan"
+  ],
+  "date": "2026-07-14",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 15 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=8qTZLqY-cnI",
+  "youtubeId": "8qTZLqY-cnI",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Nick Bostrom",
+    "Superintelligence",
+    "Deep Utopia",
+    "AI Safety",
+    "AI Governance",
+    "Anthropic Mythos",
+    "Longevity",
+    "Consciousness"
+  ],
+  "stats": {
+    "digestChars": 4409,
+    "transcriptChars": 14960,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

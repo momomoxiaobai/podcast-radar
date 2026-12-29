@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="2026 长寿干预四层全景图：从日常协议、老药新用到临床重编程与再生医学">
+  <!-- Warm cream canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#182230" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif">2026 长寿医学四层全景图：从今日可落地协议到临床逆龄与肢体再生</text>
+  <text x="32" y="66" font-size="13" fill="#526071" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Helvetica Neue, sans-serif">按「证据成熟度 × 介入强度」梳理对谈全部核心方案，同时标注双方直言不讳的副作用警示与现实瓶颈</text>
+
+  <!-- Four Vertical Tier Columns -->
+  <!-- Column 1: Tier 1 Lifestyle & Physical Modalities -->
+  <rect x="32" y="88" width="214" height="430" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+  <rect x="32" y="88" width="214" height="46" rx="12" fill="#0f766e"/>
+  <rect x="32" y="120" width="214" height="14" fill="#0f766e"/>
+  <text x="139" y="110" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">第一层 · 今日可落地</text>
+  <text x="139" y="127" font-size="11" text-anchor="middle" fill="#ccfbf1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">生活方式与物理干预</text>
+
+  <text x="46" y="158" font-size="12" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 红光 / 近红外光疗</text>
+  <text x="54" y="176" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">激活眼部高密度线粒体</text>
+  <text x="54" y="192" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">罗根坚持 1 年摆脱老花镜</text>
+
+  <text x="46" y="218" font-size="12" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 低氧热训与高压氧</text>
+  <text x="54" y="236" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">14,000 英尺低氧 / 60×90 分</text>
+  <text x="54" y="252" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">减压期促生新微血管</text>
+
+  <text x="46" y="278" font-size="12" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 3 日禁食 &amp; 外源酮</text>
+  <text x="54" y="296" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">启动 CMA 蛋白深度自噬</text>
+  <text x="54" y="312" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Ketone-IQ 提升专注与表达</text>
+
+  <text x="46" y="338" font-size="12" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 可穿戴实时反馈</text>
+  <text x="54" y="356" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Oura（睡眠）+ Ultrahuman</text>
+  <text x="54" y="372" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">+ CGM 血糖贴重塑饮食</text>
+
+  <text x="46" y="398" font-size="12" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 护眼与日常微循环</text>
+  <text x="54" y="416" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">叶黄素/虾青素、户外紫光</text>
+  <text x="54" y="432" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">少盯近屏、每周 3 次抗阻</text>
+
+  <rect x="44" y="454" width="190" height="50" rx="8" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="139" y="475" font-size="11.2" font-weight="700" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">风险极低 · 立即建立正反馈</text>
+  <text x="139" y="493" font-size="10.8" text-anchor="middle" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">先改善当下体感，再收获长寿</text>
+
+  <!-- Column 2: Tier 2 Repurposed Drugs (Caution!) -->
+  <rect x="260" y="88" width="214" height="430" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <rect x="260" y="88" width="214" height="46" rx="12" fill="#d97706"/>
+  <rect x="260" y="120" width="214" height="14" fill="#d97706"/>
+  <text x="367" y="110" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">第二层 · 老药新用</text>
+  <text x="367" y="127" font-size="11" text-anchor="middle" fill="#fef3c7" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">处方药跨界（须医生监控）</text>
+
+  <text x="274" y="158" font-size="12" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• PDE5 抑制剂（他达拉非）</text>
+  <text x="282" y="176" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">辛克莱日服 7mg：护发/血流</text>
+  <text x="282" y="192" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">新研究阻 MDSC 与肿瘤胆固醇</text>
+
+  <text x="274" y="218" font-size="12" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• GLP-1（司美格鲁肽等）</text>
+  <text x="282" y="236" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">利：建断食「动量」，停药延续</text>
+  <text x="282" y="252" font-size="11" font-weight="600" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">弊：NAION 突发眼卒中翻倍</text>
+
+  <text x="274" y="278" font-size="12" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• DHT 抑制剂（度他雄胺）</text>
+  <text x="282" y="296" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">防脱发、抑制前列腺增生</text>
+  <text x="282" y="312" font-size="11" font-weight="600" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">警示：个体可致重度抑郁</text>
+
+  <text x="274" y="338" font-size="12" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 阿莫达非尼 / 补充剂</text>
+  <text x="282" y="356" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">差旅提神但易干扰深睡</text>
+  <text x="282" y="372" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">NMN / 白藜芦醇 / 二甲双胍</text>
+
+  <text x="274" y="398" font-size="12" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 脑血管微循环三件套</text>
+  <text x="282" y="416" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">血管性痴呆居全球痴呆第二</text>
+  <text x="282" y="432" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">运动 + PDE5 抑制剂 + NMN</text>
+
+  <rect x="272" y="454" width="190" height="50" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="367" y="475" font-size="11.2" font-weight="700" text-anchor="middle" fill="#b45309" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">警惕网红利益捆绑宣传</text>
+  <text x="367" y="493" font-size="10.8" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">个体反应迥异，须遵医嘱实测</text>
+
+  <!-- Column 3: Tier 3 Active Clinical & Preclinical Pipeline (2026) -->
+  <rect x="488" y="88" width="214" height="430" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+  <rect x="488" y="88" width="214" height="46" rx="12" fill="#1d4ed8"/>
+  <rect x="488" y="120" width="214" height="14" fill="#1d4ed8"/>
+  <text x="595" y="110" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">第三层 · 2026 前沿管线</text>
+  <text x="595" y="127" font-size="11" text-anchor="middle" fill="#dbeafe" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">临床一期与 AI 药物发现</text>
+
+  <text x="502" y="158" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• ER-100 眼部临床试验</text>
+  <text x="510" y="176" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">全球首个人体逆龄临床试验</text>
+  <text x="510" y="192" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">青光眼首例给药，进展顺利</text>
+
+  <text x="502" y="218" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 3 组分化学逆龄饮品</text>
+  <text x="510" y="236" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">小鼠 4 周逆转体能与记忆</text>
+  <text x="510" y="252" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">正同步测试早衰症与外用面霜</text>
+
+  <text x="502" y="278" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• AI 单分子虚拟对接</text>
+  <text x="510" y="296" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1 万亿分子 2 个月筛出 200 个</text>
+  <text x="510" y="312" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">19 岁实习生 2 周用 AI 找铁证</text>
+
+  <text x="502" y="338" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 非致幻神经重塑药 JRT</text>
+  <text x="510" y="356" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">UC Davis 置换 LSD 两个原子</text>
+  <text x="510" y="372" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">抗抑郁 100× 氯胺酮，无幻觉</text>
+
+  <text x="502" y="398" font-size="12" font-weight="700" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 实验室生发与关节修复</text>
+  <text x="510" y="416" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">小鼠背上培育出人类黑发</text>
+  <text x="510" y="432" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">中国团队用 OSK 再生小鼠关节</text>
+
+  <rect x="500" y="454" width="190" height="50" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+  <text x="595" y="475" font-size="11.2" font-weight="700" text-anchor="middle" fill="#1d4ed8" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">现实瓶颈：审批周期与资金</text>
+  <text x="595" y="493" font-size="10.8" text-anchor="middle" fill="#1e40af" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">哈佛联邦拨款中断，转靠公益</text>
+
+  <!-- Column 4: Tier 4 10-20 Year Horizon -->
+  <rect x="716" y="88" width="212" height="430" rx="12" fill="#ffffff" stroke="#6d28d9" stroke-width="1.6"/>
+  <rect x="716" y="88" width="212" height="46" rx="12" fill="#6d28d9"/>
+  <rect x="716" y="120" width="212" height="14" fill="#6d28d9"/>
+  <text x="822" y="110" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">第四层 · 10–20 年远景</text>
+  <text x="822" y="127" font-size="11" text-anchor="middle" fill="#ede9fe" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">全身重启与器官再生</text>
+
+  <text x="730" y="158" font-size="12" font-weight="700" fill="#6d28d9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 逆转阿尔茨海默病</text>
+  <text x="738" y="176" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">年轻小鼠恢复已遗忘记忆</text>
+  <text x="738" y="192" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">记忆仍在，仅需重获读取权</text>
+
+  <text x="730" y="218" font-size="12" font-weight="700" fill="#6d28d9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 肢体再生（「死侍」潜能）</text>
+  <text x="738" y="236" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2 个因子诱导幼鼠断指再生</text>
+  <text x="738" y="252" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">人类仍保留蝾螈再生代码</text>
+
+  <text x="730" y="278" font-size="12" font-weight="700" fill="#6d28d9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 全身重编程与百岁壮年</text>
+  <text x="738" y="296" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">多重职业、多段人生规划</text>
+  <text x="738" y="312" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">外貌不再暴露真实生理年龄</text>
+
+  <text x="730" y="338" font-size="12" font-weight="700" fill="#6d28d9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 十亿美元级资本竞速</text>
+  <text x="738" y="356" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Life Biosciences 领跑临床</text>
+  <text x="738" y="372" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Altos / Retro / NewLimit 追赶</text>
+
+  <text x="730" y="398" font-size="12" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 伦理与安全双刃剑</text>
+  <text x="738" y="416" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">体育基因兴奋剂 / 超级士兵</text>
+  <text x="738" y="432" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI 降低药物与生物武器门槛</text>
+
+  <rect x="728" y="454" width="188" height="50" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="822" y="475" font-size="11.2" font-weight="700" text-anchor="middle" fill="#6d28d9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">已造出滑翔机，正迈向协和客机</text>
+  <text x="822" y="493" font-size="10.8" text-anchor="middle" fill="#5b21b6" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">「治愈衰老比世界和平更容易」</text>
+
+  <!-- Footer -->
+  <text x="480" y="544" font-size="11.5" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">资料来源：The Joe Rogan Experience #2537（David Sinclair，2026-08-07）· 全片核心方案与风险评估汇总</text>
+</svg>

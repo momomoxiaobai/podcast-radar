@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #467 · 开场演播室实景（Tim Sweeney / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #467 · 开场演播室实景（Tim Sweeney / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -364,6 +370,12 @@
 
 
 ## Dynamic lighting
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #467 · 访谈中段现场画面（Tim Sweeney / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #467 · 访谈中段现场画面（Tim Sweeney / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[01:12:35]`: What about lighting? Is there other interesting-
@@ -746,6 +758,12 @@
 
 
 ## Game economies
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #467 · 深度对谈演播室实景（Tim Sweeney / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #467 · 深度对谈演播室实景（Tim Sweeney / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Tim Sweeney** `[02:42:18]`: Yeah, I think so. You don&#8217;t need an alternate currency system. Unfortunately, a bunch of ideas have been conflated because people are trying to hype up different things. But this idea of large-scale multiplayer social gaming, that notion of the metaverse, there&#8217;s 600 to 800 million people playing that kind of game every month. So you know that&#8217;s real and that&#8217;s happening and it&#8217;s very much underway. VR has a much smaller audience. I don&#8217;t think you need VR to have anything like this. VR is hardware that may or may not enhance the experience for some usage cases. For some it will probably be better and for some it will probably be worse, but certainly there&#8217;s not any set of Battle Royale players flocking to VR.

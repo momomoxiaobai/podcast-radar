@@ -1,0 +1,37 @@
+{
+  "id": "117-jre-2490-rza",
+  "number": "117",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "「一勺巧克力改变整杯牛奶」：RZA 谈少林气功、4 月 22 日重生、刚果血钴与 AI 时代的真实价值",
+  "originalTitle": "Joe Rogan Experience #2490 - RZA",
+  "subtitle": "从少林「先流汗再吃饭」与「七思而后行」，到 1992 年无罪获释重生、新片《一勺巧克力》35mm 胶片坚守，以及「辅助智能」与真伪价值的终极追问",
+  "show": "The Joe Rogan Experience #2490",
+  "speakers": [
+    "RZA",
+    "Joe Rogan"
+  ],
+  "date": "2026-04-28",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 52 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=D_ZGWj_38uA",
+  "youtubeId": "D_ZGWj_38uA",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "RZA",
+    "Wu-Tang Clan",
+    "武术哲学",
+    "电影工业",
+    "人工智能",
+    "真实性"
+  ],
+  "stats": {
+    "digestChars": 3806,
+    "transcriptChars": 12598,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

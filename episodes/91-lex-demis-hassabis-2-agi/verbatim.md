@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #475 · 开场演播室实景（Demis Hassabis / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #475 · 开场演播室实景（Demis Hassabis / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -366,6 +372,12 @@
 
 
 ## Scaling laws
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #475 · 访谈中段现场画面（Demis Hassabis / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #475 · 访谈中段现场画面（Demis Hassabis / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[01:03:01]`: Do you think the scaling laws are holding strong on the pre-training/post-training test time compute? Do you on the flip side of that, anticipate AI progress hitting a wall?

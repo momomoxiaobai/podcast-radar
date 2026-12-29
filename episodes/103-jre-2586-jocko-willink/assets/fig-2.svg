@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="战争不可预测律与战场代际演进：Jocko Willink 拆解战略傲慢与无人机时代">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">战争的不可预测律与战场跃迁：从德浪河谷到无人机对决</text>
+  <text x="32" y="62" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">前海豹突击队指挥官拆解战略决策中的「镜像投射傲慢」，以及 FPV 与量子通信重塑的现代战争形态</text>
+
+  <!-- ==================== TOP BAND: UNPREDICTABILITY LADDER ==================== -->
+  <rect x="32" y="82" width="896" height="106" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="50" y="106" font-size="13.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">一、不确定性指数放大：为什么纸面推演永远算不准战争结果？</text>
+
+  <!-- Step 1 -->
+  <rect x="50" y="118" width="256" height="56" rx="9" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="64" y="139" font-size="12.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">① 职业 MMA 格斗（规则封闭）</text>
+  <text x="64" y="160" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">纸面碾压的 Gable Steveson 12 秒爆冷</text>
+
+  <line x1="312" y1="146" x2="344" y2="146" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Step 2 -->
+  <rect x="350" y="118" width="256" height="56" rx="9" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.3"/>
+  <text x="364" y="139" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">② 街头酒吧混战（变量失控）</text>
+  <text x="364" y="160" font-size="11.5" fill="#78350f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">暗藏刀具、突发帮手与一拳意外</text>
+
+  <line x1="612" y1="146" x2="644" y2="146" stroke="#b45309" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Step 3 -->
+  <rect x="650" y="118" width="260" height="56" rx="9" fill="#fef2f2" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="664" y="139" font-size="12.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">③ 国家间战争（黑箱系统）</text>
+  <text x="664" y="160" font-size="11.5" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">异质文化、政权/民众边界、基层军官士气</text>
+
+  <!-- ==================== MIDDLE BAND: STRATEGIC COMPARISON ==================== -->
+  <!-- Left Card: Bounded Strike -->
+  <rect x="32" y="204" width="436" height="170" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <rect x="32" y="204" width="436" height="36" rx="12" fill="#e0f2fe"/>
+  <rect x="32" y="228" width="436" height="12" fill="#e0f2fe"/>
+  <text x="52" y="227" font-size="13.5" font-weight="700" fill="#0369a1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">模型 A：有限奇袭（Midnight Hammer 逻辑）</text>
+
+  <text x="52" y="264" font-size="12.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心特征：结果不依赖对手如何反应</text>
+  <text x="52" y="288" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 如同 1990 年代有限空袭：精准投弹、达成目标即撤离</text>
+  <text x="52" y="310" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 行动本身即闭环，不押注对方必然崩溃或举手投降</text>
+  <text x="52" y="332" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 对比警示：委内瑞拉闪电更迭的成功无法直接复制到</text>
+  <text x="64" y="352" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">社会结构与承受阈值截然不同的伊朗</text>
+
+  <!-- Right Card: Sustained War Trap -->
+  <rect x="492" y="204" width="436" height="170" rx="12" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <rect x="492" y="204" width="436" height="36" rx="12" fill="#ffe4e6"/>
+  <rect x="492" y="228" width="436" height="12" fill="#ffe4e6"/>
+  <text x="512" y="227" font-size="13.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">模型 B：持续消耗战与「镜像投射傲慢」</text>
+
+  <text x="512" y="264" font-size="12.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">致命错判：拿美式思维预判异质文化意志何时会断</text>
+  <text x="512" y="288" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 历史殷鉴：1965 越战德浪河谷美军 150 换 1,500，以为</text>
+  <text x="524" y="308" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">10:1 杀伤比能让对手投降——结果美国社会先撑不住</text>
+  <text x="512" y="330" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 现实演进：滑向「现代经济围城战」，推高原油物价、</text>
+  <text x="524" y="350" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">违背反战承诺并剧烈反噬 2026 中期选举</text>
+
+  <!-- ==================== BOTTOM BAND: TECH EVOLUTION ==================== -->
+  <rect x="32" y="390" width="896" height="138" rx="12" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.5"/>
+  <text x="50" y="416" font-size="13.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">二、战争技术形态的三代演进：从肉身承受冲击波，走向无人机与量子加密对抗</text>
+
+  <!-- Stage 1 -->
+  <rect x="50" y="430" width="254" height="82" rx="9" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3"/>
+  <text x="64" y="451" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">代际 1 · 近战爆破与隐伤</text>
+  <text x="64" y="472" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">Kill House 爆破与 Carl Gustav</text>
+  <text x="64" y="492" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">火箭筒冲击波累积 TBI 脑损伤</text>
+
+  <line x1="310" y1="471" x2="342" y2="471" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- Stage 2 -->
+  <rect x="348" y="430" width="260" height="82" rx="9" fill="#ffffff" stroke="#99f6e4" stroke-width="1.3"/>
+  <text x="362" y="451" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">代际 2 · 乌克兰 FPV 猎杀</text>
+  <text x="362" y="472" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">头盔实拍与高速竞速无人机载弹</text>
+  <text x="362" y="492" font-size="11.5" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">叠加视觉锁定，步兵暴露即致命</text>
+
+  <line x1="614" y1="471" x2="646" y2="471" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- Stage 3 -->
+  <rect x="652" y="430" width="258" height="82" rx="9" fill="#ffffff" stroke="#0f766e" stroke-width="1.6"/>
+  <text x="666" y="451" font-size="12.5" font-weight="700" fill="#134e4a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">代际 3 · 无人机 vs 无人机</text>
+  <text x="666" y="472" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">无人僚机 + NASA Quantum Link</text>
+  <text x="666" y="492" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">光子抗破解链路（仍需地面占控）</text>
+
+  <!-- Footer -->
+  <text x="32" y="546" font-size="11" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">信源：JRE #2586 · Jocko Willink（[1:15:09–1:31:50]）｜制图：Podcast Radar</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" role="img" aria-label="白宫亲历五大政策阻击战全景：从草甘膦免责到超加工食品定义">
+  <rect x="0" y="0" width="960" height="580" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">白宫亲历五大政策阻击战全景：公共健康如何败给游说机器</text>
+  <text x="32" y="65" font-size="13" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Calley Means 以五起亲身经历的具体案例，还原民意压倒性支持的健康政策如何在华盛顿被拦截、反转或架空</text>
+
+  <!-- Table Header Bar -->
+  <rect x="32" y="84" width="896" height="34" rx="7" fill="#1e293b"/>
+  <text x="48" y="106" font-size="12.5" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">核心议题与时间戳</text>
+  <text x="220" y="106" font-size="12.5" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">公共健康现状与民意基础</text>
+  <text x="512" y="106" font-size="12.5" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">游说干预与内部反转过程</text>
+  <text x="774" y="106" font-size="12.5" font-weight="700" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">最终结果与代价</text>
+
+  <!-- Row 1: Glyphosate -->
+  <rect x="32" y="126" width="896" height="80" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="32" y="126" width="5" height="80" rx="2" fill="#b91c1c"/>
+  <text x="48" y="152" font-size="13.5" font-weight="700" fill="#991b1b" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">1. 草甘膦法律免责</text>
+  <text x="48" y="172" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">21:48–45:31 · 1:04:18</text>
+  <text x="48" y="191" font-size="10.5" fill="#b91c1c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">继疫苗后第二款免诉产品</text>
+
+  <text x="220" y="148" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 美占全球 4% 人口却消耗 20% 农药</text>
+  <text x="220" y="168" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 92% 共和党选民支持监管农药</text>
+  <text x="220" y="188" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 艾奥瓦/肯塔基癌症率居全球最前列</text>
+
+  <text x="512" y="148" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 以“元素磷国防”强推行政令且不容讨论</text>
+  <text x="512" y="168" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 拜耳律所背景律师进驻 DOJ 绕开 RFK Jr.</text>
+  <text x="512" y="188" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• NSC 官员 Knupp 离任即任大豆游说 CEO</text>
+
+  <rect x="764" y="138" width="152" height="56" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="840" y="159" font-size="12" font-weight="700" text-anchor="middle" fill="#991b1b" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">最高法院受理并免责</text>
+  <text x="840" y="179" font-size="10.5" text-anchor="middle" fill="#7f1d1d" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">特朗普闻讯震惊称不知情</text>
+
+  <!-- Row 2: Flavored Vapes -->
+  <rect x="32" y="214" width="896" height="78" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="32" y="214" width="5" height="78" rx="2" fill="#c2410c"/>
+  <text x="48" y="240" font-size="13.5" font-weight="700" fill="#9a3412" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">2. 水果味电子烟松绑</text>
+  <text x="48" y="260" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">1:29:42–1:36:23</text>
+  <text x="48" y="279" font-size="10.5" fill="#c2410c" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">西翼医疗头号优先事项</text>
+
+  <text x="220" y="236" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 高中生估算吸食率高达约 50%</text>
+  <text x="220" y="256" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 70% 青少年直言因水果味才会吸食</text>
+  <text x="220" y="276" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 国会法律要求须先证对儿童无害</text>
+
+  <text x="512" y="236" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 烟草巨头大举转向电子烟并重金游说</text>
+  <text x="512" y="256" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• James Blair 称此为“中期选举核心议题”</text>
+  <text x="512" y="276" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 频密施压 FDA 局长 Makary 放开审批</text>
+
+  <rect x="764" y="226" width="152" height="54" rx="6" fill="#fff7ed" stroke="#fdba74" stroke-width="1"/>
+  <text x="840" y="247" font-size="12" font-weight="700" text-anchor="middle" fill="#9a3412" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Makary 坚守遭解雇</text>
+  <text x="840" y="267" font-size="10.5" text-anchor="middle" fill="#7c2d12" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Overton 松绑遭心脏协会诉</text>
+
+  <!-- Row 3: Moderna & Pfizer Vaccines -->
+  <rect x="32" y="300" width="896" height="80" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="32" y="300" width="5" height="80" rx="2" fill="#b45309"/>
+  <text x="48" y="326" font-size="13.5" font-weight="700" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">3. mRNA 疫苗审批</text>
+  <text x="48" y="346" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">1:36:26–1:44:05 · 2:05:48</text>
+  <text x="48" y="365" font-size="10.5" fill="#b45309" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Moderna 流感 &amp; Pfizer 新冠</text>
+
+  <text x="220" y="322" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• Moderna 试验用过时对照、降幅仅 0.8%</text>
+  <text x="220" y="342" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 临床试验组现死亡与显著副作用</text>
+  <text x="220" y="362" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• Makary / Prasad 要求 Pfizer 补做研究</text>
+
+  <text x="512" y="322" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 药企按“三家游说所”套路猛攻白宫</text>
+  <text x="512" y="342" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 前默沙东高管 Kaslow 组会重审放行</text>
+  <text x="512" y="362" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 首席民调师 Fabrizio 官网挂牌服务辉瑞</text>
+
+  <rect x="764" y="312" width="152" height="56" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="840" y="333" font-size="12" font-weight="700" text-anchor="middle" fill="#92400e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">流感疫苗强行获批</text>
+  <text x="840" y="353" font-size="10.5" text-anchor="middle" fill="#78350f" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">辉瑞安全复核要求被取消</text>
+
+  <!-- Row 4: Kratom 7-OH -->
+  <rect x="32" y="388" width="896" height="74" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="32" y="388" width="5" height="74" rx="2" fill="#7c3aed"/>
+  <text x="48" y="413" font-size="13.5" font-weight="700" fill="#5b21b6" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">4. 7-OH 卡痛阿片</text>
+  <text x="48" y="433" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">1:44:07–1:54:34</text>
+  <text x="48" y="451" font-size="10.5" fill="#7c3aed" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">俗称“加油站海洛因”</text>
+
+  <text x="220" y="410" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 约 $30 亿法律灰区阿片产业，致瘾致死</text>
+  <text x="220" y="430" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 令戒毒者复吸，重创蓝领选民州</text>
+  <text x="220" y="450" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• FDA/DEA 初定 7-OH 浓度上限 0.05%</text>
+
+  <text x="512" y="410" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 电子烟店与灰产商发动持续密集游说</text>
+  <text x="512" y="430" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 西翼高层接连开会要求放宽安全门槛</text>
+  <text x="512" y="450" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• Calley 认为特朗普本人可能并不知情</text>
+
+  <rect x="764" y="399" width="152" height="52" rx="6" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="840" y="420" font-size="12" font-weight="700" text-anchor="middle" fill="#5b21b6" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">容忍上限放宽 20 倍</text>
+  <text x="840" y="440" font-size="10.5" text-anchor="middle" fill="#4c1d95" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">连灌两三瓶即可致幻上头</text>
+
+  <!-- Row 5: UPF / School Lunch / Kessler Sugar Petition -->
+  <rect x="32" y="470" width="896" height="82" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="32" y="470" width="5" height="82" rx="2" fill="#0f766e"/>
+  <text x="48" y="495" font-size="13.5" font-weight="700" fill="#115e59" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">5. 食品定义与校餐</text>
+  <text x="48" y="515" font-size="11" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">1:54:36–1:58:10 · 2:12:04</text>
+  <text x="48" y="534" font-size="10.5" fill="#0f766e" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">压垮 Calley 的最后一根稻草</text>
+
+  <text x="220" y="492" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 美儿童 70% 饮食为超加工食品（西 10%）</text>
+  <text x="220" y="512" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 学校头号早餐为甜甜圈且无蛋白要求</text>
+  <text x="220" y="532" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 哈佛/AMA/AAP 及 Kessler 罕见跨党支持</text>
+
+  <text x="512" y="492" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 幕僚长直白拒糖请愿：“要糖业钱打中选”</text>
+  <text x="512" y="512" font-size="12" fill="#1c2430" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 奥利奥游说代表爆粗威胁致电白宫高层</text>
+  <text x="512" y="532" font-size="12" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">• 无监管条款的 1/4 页定义仍遭无限拖延</text>
+
+  <rect x="764" y="482" width="152" height="58" rx="6" fill="#f0fdfa" stroke="#5eead4" stroke-width="1"/>
+  <text x="840" y="503" font-size="12" font-weight="700" text-anchor="middle" fill="#115e59" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">Calley 毅然辞职发声</text>
+  <text x="840" y="523" font-size="10.5" text-anchor="middle" fill="#134e4a" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">当日垃圾食品巨头股价涨 8%</text>
+
+  <!-- Footer -->
+  <text x="480" y="569" font-size="11.5" text-anchor="middle" fill="#5a6577" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">注：以上五项案例均据 Calley Means 在 JRE #2578（2026-11-06）中的实录证词与现场调取文件整理</text>
+</svg>

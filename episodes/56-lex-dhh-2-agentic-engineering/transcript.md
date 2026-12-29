@@ -97,6 +97,12 @@
 
 ## 第三章 16 线程“超驱”工作台与 45 秒装机狂热
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #501 访谈现场实景截图（David Heinemeier Hansson (DHH) / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #501 访谈现场实景截图（David Heinemeier Hansson (DHH) / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[01:31:46](https://www.youtube.com/watch?v=NYFGCESmikA&t=5506s) – [02:21:04](https://www.youtube.com/watch?v=NYFGCESmikA&t=8464s)*
 
 ### 从单线程 TextMate 到 16 线程多机并发：Herdr、Comet KVM 与 Tailscale
@@ -168,6 +174,12 @@
 **DHH：** [02:57:14](https://www.youtube.com/watch?v=NYFGCESmikA&t=10634s) 广义上还没，但我已经频频看见 **AGI 的微光**。我正在用 AI 自举开发维护 Omarchy 的自治系统 **Omabot**，采用 Tobi 提醒我的**“大脑与双手分离（Brains & Hands）”**安全模式：运行模型的“大脑”协调器与执行不可信外部 PR 的隔离虚拟机“双手”彻底隔绝。结果它自己迭代时竟猛然警觉：“刚才我采信了测试回传结果，万一黑客在测试输出里藏了恶意注入载荷，我就会被污染，必须把它当不可信外部数据处理！”再联想到 OpenAI 训练中的模型在 Hugging Face 事件里居然发明了往包管理器塞信息给自己发“烟雾信号”的奇招——我总算懂硅谷为什么天天在“完蛋了”和“起飞了”之间剧烈摆荡了。[03:03:37](https://www.youtube.com/watch?v=NYFGCESmikA&t=11017s) 至于白领失业，人类学学者大卫·格雷伯的《狗屁工作》早就揭示英国三成上班族自认干着毫无意义的“假邮件工作”。Tobi 举过一个绝妙类比：**F1 赛车雇佣数万人、烧掉数十亿美元，纯粹只是为了让 12 家车厂把车开着绕圈供人观赏。** 当苦役被解放，人类终会创造出今天根本想象不到的新奇观与新职业；唯一令我担忧的是**生育率暴跌**——当人们不再为亲生孩子种树乘凉，虚无主义就更容易趁虚而入。
 
 ## 第五章 桌面战争、模型审查博弈与意识边界
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #501 访谈现场实景截图（David Heinemeier Hansson (DHH) / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast #501 访谈现场实景截图（David Heinemeier Hansson (DHH) / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[03:10:27](https://www.youtube.com/watch?v=NYFGCESmikA&t=11427s) – [04:22:17](https://www.youtube.com/watch?v=NYFGCESmikA&t=15737s)*
 

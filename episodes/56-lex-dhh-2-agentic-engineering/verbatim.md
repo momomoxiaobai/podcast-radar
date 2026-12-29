@@ -9,6 +9,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast #501 · 开场演播室实景（David Heinemeier Hansson (DHH) / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #501 · 开场演播室实景（David Heinemeier Hansson (DHH) / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 
 ## Table of Contents
@@ -248,6 +254,12 @@
 
 
 ## Vibe coding vs agentic engineering
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast #501 · 访谈中段现场画面（David Heinemeier Hansson (DHH) / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #501 · 访谈中段现场画面（David Heinemeier Hansson (DHH) / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[00:47:05]`: So I hope to see projects like Omarchy, several of them that, like, really show agent first.
@@ -1266,6 +1278,12 @@
 
 
 ## AI video generation and filmmaking
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast #501 · 深度对谈演播室实景（David Heinemeier Hansson (DHH) / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast #501 · 深度对谈演播室实景（David Heinemeier Hansson (DHH) / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 
 **Lex Fridman** `[02:50:57]`: I&#8217;ve been generating a lot of video recently with Higgsfield, and so they became a sponsor. Created a racing video. Wanted to get your opinion on it.

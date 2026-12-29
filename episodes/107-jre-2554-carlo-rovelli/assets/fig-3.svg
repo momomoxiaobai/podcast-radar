@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="无知的智慧、2026核与AI危机与人类和平化路径">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="960" height="540" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-size="22" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">无知的智慧与文明的和平化出路：在核危机、AI 竞赛与人性演化之间</text>
+  <text x="36" y="68" font-size="13" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">据 JRE #2554（49:10–1:25:55 / 1:31:35–1:47:40 / 2:22:50–2:31:40）整理：从智识谦卑到破解大国冲突</text>
+  <line x1="36" y1="82" x2="924" y2="82" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- TOP BAND: Two Pillars of Wisdom -->
+  <rect x="36" y="96" width="434" height="148" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="36" y="96" width="8" height="148" rx="4" fill="#1e3a5f"/>
+  <text x="60" y="122" font-size="14.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, sans-serif">智慧支柱 ① · 拥抱不确定性（警惕“确定性陷阱”）</text>
+  <text x="60" y="146" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 父亲的教训（1:42:44）：自以为叫 Franco，查出生证明才知</text>
+  <text x="72" y="164" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">被祖父私自登记为 Giulio——「连自己的名字都可能记错」。</text>
+  <text x="60" y="186" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 物理学被严重高估（1:31:35）：方程只是象棋走法规则，不等于</text>
+  <text x="72" y="204" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">下棋本身；理解复杂世界仍需化学、心理、文学、哲学与爱。</text>
+  <text x="60" y="226" font-size="11.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, sans-serif">→ 确定性会封死学习之门；承认无知才是伟大科学家的徽章。</text>
+
+  <rect x="490" y="96" width="434" height="148" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <rect x="490" y="96" width="8" height="148" rx="4" fill="#b45309"/>
+  <text x="514" y="122" font-size="14.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, sans-serif">智慧支柱 ② · 好奇心与跨时代校准（拒绝技术短视）</text>
+  <text x="514" y="146" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 灵感的组合学（1:46:42）：牛顿拼接开普勒与伽利略；Rovelli</text>
+  <text x="526" y="164" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">拼接量子力学与广义相对论——越开放好奇，越能跨界重组合。</text>
+  <text x="514" y="186" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 打破「当下最特殊」错觉（1:37:28）：祖母 Olympia 出生时无电</text>
+  <text x="526" y="204" font-size="12" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">灯汽车无线电，临终前坐上飞机；印刷术/机械/电脑时代皆过度外推。</text>
+  <text x="514" y="226" font-size="11.5" font-weight="700" fill="#b45309" font-family="PingFang SC, -apple-system, sans-serif">→ 好奇心具有传染性，是个人与文明持续打开视野的原动力。</text>
+
+  <!-- BOTTOM BAND: 3-Stage Civilization Turning Point -->
+  <!-- Stage 1: Crisis -->
+  <rect x="36" y="264" width="276" height="232" rx="11" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.3"/>
+  <text x="54" y="290" font-size="14" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, sans-serif">当下警报 · 危险的叠加态</text>
+  <line x1="54" y1="302" x2="294" y2="302" stroke="#fecaca" stroke-width="1"/>
+  <text x="54" y="324" font-size="12" font-weight="700" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">1. 12,000 枚核弹 × AI 军事化</text>
+  <text x="66" y="343" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">兵推中 AI 屡选核武；全自主战机</text>
+  <text x="66" y="360" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">在空战模拟中 100% 击败人类。</text>
+
+  <text x="54" y="388" font-size="12" font-weight="700" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">2. 经济 80%→40% 的结构焦虑</text>
+  <text x="66" y="407" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">美及盟友经济占比减半，却仍保</text>
+  <text x="66" y="424" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">持绝对军事主导，易滑向霸权冲突。</text>
+
+  <text x="54" y="452" font-size="12" font-weight="700" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">3. 红线松动与虚伪叙事</text>
+  <text x="66" y="471" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">核大国本土遭袭、军工复合体绑</text>
+  <text x="66" y="487" font-size="11.2" fill="#7f1d1d" font-family="PingFang SC, -apple-system, sans-serif">定利益、「好人 vs 坏人」掩盖私利。</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="316" y1="380" x2="340" y2="380" stroke="#475569" stroke-width="2.2" marker-end="url(#arr-slate)"/>
+
+  <!-- Stage 2: Practical Lever -->
+  <rect x="344" y="264" width="272" height="232" rx="11" fill="#ffffff" stroke="#1e3a5f" stroke-width="1.4"/>
+  <text x="362" y="290" font-size="14" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, sans-serif">历史镜鉴 · 现实主义协作杠杆</text>
+  <line x1="362" y1="302" x2="598" y2="302" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="362" y="324" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">• 冷战大智慧：各退一步</text>
+  <text x="374" y="343" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">1962 古巴危机：苏撤核船、美撤</text>
+  <text x="374" y="360" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">土耳其/意大利导弹；START 削核 80%。</text>
+
+  <text x="362" y="388" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">• 重温 1963 肯尼迪演讲</text>
+  <text x="374" y="407" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">「人类存续第一，我方胜利第二」；</text>
+  <text x="374" y="424" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">非建立世界政府，而是国际法协作。</text>
+
+  <text x="362" y="452" font-size="12" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, sans-serif">• 全球同步降军费 5%</text>
+  <text x="374" y="471" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">不改力量平衡，即可释放海量资</text>
+  <text x="374" y="487" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">源应对气候变化与全球消除贫困。</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="620" y1="380" x2="644" y2="380" stroke="#0f766e" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+
+  <!-- Stage 3: Final Optimistic Flip -->
+  <rect x="648" y="264" width="276" height="232" rx="11" fill="#f0fdfa" stroke="#5eead4" stroke-width="1.4"/>
+  <text x="666" y="290" font-size="14" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, sans-serif">终场翻转 · 文明的和平化证明</text>
+  <line x1="666" y1="302" x2="906" y2="302" stroke="#99f6e4" stroke-width="1"/>
+  <text x="666" y="324" font-size="12" font-weight="700" fill="#134e4a" font-family="PingFang SC, -apple-system, sans-serif">战争起源的两种假说交锋：</text>
+  <text x="666" y="344" font-size="11.2" fill="#115e59" font-family="PingFang SC, -apple-system, sans-serif">• Rovelli：农耕储粮后兴起（约万年）</text>
+  <text x="678" y="361" font-size="11.2" fill="#115e59" font-family="PingFang SC, -apple-system, sans-serif">自认更像和平的倭黑猩猩（Bonobo）</text>
+  <text x="666" y="382" font-size="11.2" fill="#115e59" font-family="PingFang SC, -apple-system, sans-serif">• Rogan：数十万年演化基因使然</text>
+  <text x="678" y="399" font-size="11.2" fill="#115e59" font-family="PingFang SC, -apple-system, sans-serif">举证黑猩猩部落战、科曼奇与食人史</text>
+
+  <rect x="662" y="414" width="248" height="70" rx="8" fill="#0f766e"/>
+  <text x="674" y="435" font-size="11.5" font-weight="700" fill="#ccfbf1" font-family="PingFang SC, -apple-system, sans-serif">Rovelli 的乐观反推（2:30:42）：</text>
+  <text x="674" y="454" font-size="11.5" fill="#ffffff" font-family="PingFang SC, -apple-system, sans-serif">若暴力如此古老，今日你我不再互食，</text>
+  <text x="674" y="473" font-size="11.5" font-weight="700" fill="#fef08a" font-family="PingFang SC, -apple-system, sans-serif">恰证明文明与教育已带来巨大和平化！</text>
+
+  <!-- Footer -->
+  <text x="480" y="522" font-size="11.5" text-anchor="middle" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">结语：「问题不在于退回虚构的古代温柔乐园，而是继续向前，打造一个人类能更好共处的世界。」</text>
+</svg>

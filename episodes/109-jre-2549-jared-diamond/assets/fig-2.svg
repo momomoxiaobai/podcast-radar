@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="人类文字的起源、断层与演化：独立发明、观念传播与认知效率谱">
+  <defs>
+    <style>
+      .t-sans { font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', 'Microsoft YaHei', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="46" class="t-sans" font-size="21" font-weight="700" fill="#1c1917">人类文字的三条命运线：独立发明、观念传播与青铜时代失忆</text>
+  <text x="36" y="70" class="t-sans" font-size="13" fill="#57534e">从公元前 3400 年楔形文字，到世宗大王一人造字、再到新几内亚孩童十年内自发创造克里奥尔语法</text>
+  <line x1="36" y1="86" x2="924" y2="86" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- Column 1: Independent Inventions -->
+  <rect x="36" y="106" width="280" height="242" rx="12" fill="#fffbeb" stroke="#b45309" stroke-width="1.6"/>
+  <rect x="36" y="106" width="280" height="36" rx="12" fill="#b45309"/>
+  <rect x="36" y="130" width="280" height="12" fill="#b45309"/>
+  <text x="176" y="129" class="t-sans" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">① 三大独立发明（无接触自生）</text>
+
+  <text x="52" y="168" class="t-sans" font-size="13" font-weight="700" fill="#92400e">美索不达米亚 · 楔形文字</text>
+  <text x="52" y="187" class="t-sans" font-size="12" fill="#44403c">约 3400 BC，芦苇笔刻泥板，最早记</text>
+  <text x="52" y="204" class="t-sans" font-size="12" fill="#44403c">阿卡德语，亦跨语系用于书写赫梯语</text>
+
+  <line x1="52" y1="216" x2="300" y2="216" stroke="#fde68a" stroke-width="1"/>
+  <text x="52" y="236" class="t-sans" font-size="13" font-weight="700" fill="#92400e">中国 · 汉字系统</text>
+  <text x="52" y="255" class="t-sans" font-size="12" fill="#44403c">最早确证约 1300 BC，结构与新月沃</text>
+  <text x="52" y="272" class="t-sans" font-size="12" fill="#44403c">地截然不同，大概率为独立原生发明</text>
+
+  <line x1="52" y1="284" x2="300" y2="284" stroke="#fde68a" stroke-width="1"/>
+  <text x="52" y="304" class="t-sans" font-size="13" font-weight="700" fill="#92400e">中美洲 · 墨西哥 / 玛雅文字</text>
+  <text x="52" y="323" class="t-sans" font-size="12" fill="#44403c">约 900–700 BC 与旧世界完全隔绝；</text>
+  <text x="52" y="340" class="t-sans" font-size="12" fill="#44403c">兰达主教焚毁玛雅典籍，仅存四本</text>
+
+  <!-- Column 2: Idea Diffusion -->
+  <rect x="340" y="106" width="280" height="242" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/>
+  <rect x="340" y="106" width="280" height="36" rx="12" fill="#0f766e"/>
+  <rect x="340" y="130" width="280" height="12" fill="#0f766e"/>
+  <text x="480" y="129" class="t-sans" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">② 观念传播（借概念、自造符号）</text>
+
+  <text x="356" y="168" class="t-sans" font-size="13" font-weight="700" fill="#115e59">古埃及 · 象形文字（~3000 BC）</text>
+  <text x="356" y="187" class="t-sans" font-size="12" fill="#44403c">与楔形文字零雷同，却仅晚数百年“骤</text>
+  <text x="356" y="204" class="t-sans" font-size="12" fill="#44403c">然成型”，疑受新月沃地“文字观念”启发</text>
+
+  <line x1="356" y1="216" x2="604" y2="216" stroke="#99f6e4" stroke-width="1"/>
+  <text x="356" y="236" class="t-sans" font-size="13" font-weight="700" fill="#115e59">切罗基族 · 塞阔亚音节表</text>
+  <text x="356" y="255" class="t-sans" font-size="12" fill="#44403c">见白人纸上写字生发灵感，耗时 10 年</text>
+  <text x="356" y="272" class="t-sans" font-size="12" fill="#44403c">造出 80 音节符号，跨足球场传讯服众</text>
+
+  <line x1="356" y1="284" x2="604" y2="284" stroke="#99f6e4" stroke-width="1"/>
+  <text x="356" y="304" class="t-sans" font-size="13" font-weight="700" fill="#115e59">复活节岛 · 朗格朗格木板</text>
+  <text x="356" y="323" class="t-sans" font-size="12" fill="#44403c">1722 年荷兰人首访未见文字；疑受</text>
+  <text x="356" y="340" class="t-sans" font-size="12" fill="#44403c">1770 年西班牙人书契启发而独立创制</text>
+
+  <!-- Column 3: Collapse & Lost Scripts -->
+  <rect x="644" y="106" width="280" height="242" rx="12" fill="#fff1f2" stroke="#9f1239" stroke-width="1.6"/>
+  <rect x="644" y="106" width="280" height="36" rx="12" fill="#9f1239"/>
+  <rect x="644" y="130" width="280" height="12" fill="#9f1239"/>
+  <text x="784" y="129" class="t-sans" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff">③ 文明断层与未解哑谜</text>
+
+  <text x="660" y="168" class="t-sans" font-size="13" font-weight="700" fill="#881337">希腊 · 青铜时代崩溃与失忆</text>
+  <text x="660" y="187" class="t-sans" font-size="12" fill="#44403c">迈锡尼线形文字 B 彻底消亡、全境文</text>
+  <text x="660" y="204" class="t-sans" font-size="12" fill="#44403c">盲数百年；800 BC 借腓尼基首创元音</text>
+
+  <line x1="660" y1="216" x2="908" y2="216" stroke="#fecdd3" stroke-width="1"/>
+  <text x="660" y="236" class="t-sans" font-size="13" font-weight="700" fill="#881337">印度河 · 哈拉帕文明断代</text>
+  <text x="660" y="255" class="t-sans" font-size="12" fill="#44403c">3000–2000 BC 印章仅三四字未能破</text>
+  <text x="660" y="272" class="t-sans" font-size="12" fill="#44403c">译；失落两千年，至亚历山大后重启</text>
+
+  <line x1="660" y1="284" x2="908" y2="284" stroke="#fecdd3" stroke-width="1"/>
+  <text x="660" y="304" class="t-sans" font-size="13" font-weight="700" fill="#881337">伊特鲁里亚与线形文字 A</text>
+  <text x="660" y="323" class="t-sans" font-size="12" fill="#44403c">伊特鲁里亚文能读音却不知义（连六</text>
+  <text x="660" y="340" class="t-sans" font-size="12" fill="#44403c">面骰子 1–6 对应顺序仍未完全确认）</text>
+
+  <!-- Bottom Section: Cognitive Efficiency & Creole Miracle -->
+  <text x="36" y="382" class="t-sans" font-size="15" font-weight="700" fill="#1c1917">文字与语言的认知效率两极：从「四重迷宫」到「孩童十年造语法」</text>
+
+  <!-- Bottom Card A -->
+  <rect x="36" y="398" width="280" height="138" rx="10" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.4"/>
+  <text x="52" y="424" class="t-sans" font-size="13.5" font-weight="700" fill="#9f1239">全球最复杂 · 日语四套文字</text>
+  <text x="52" y="446" class="t-sans" font-size="12" fill="#44403c">两套音节假名 + 汉字 + 罗马字并存。</text>
+  <text x="52" y="466" class="t-sans" font-size="12" fill="#44403c">因音节不容双辅音并列，戴蒙德的姓</text>
+  <text x="52" y="486" class="t-sans" font-size="12" fill="#44403c">Diamond 被拆写为 <tspan font-weight="700" fill="#1c1917">Daiamondo</tspan>。</text>
+  <text x="52" y="514" class="t-sans" font-size="11.5" fill="#78716c">特征：历史层积极重，学习门槛最高</text>
+
+  <!-- Bottom Card B -->
+  <rect x="340" y="398" width="280" height="138" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="356" y="424" class="t-sans" font-size="13.5" font-weight="700" fill="#0f766e">全球最高效 · 韩文（Hangul）</text>
+  <text x="356" y="446" class="t-sans" font-size="12" fill="#44403c">约 1430 年代世宗大王痛感汉字不贴合</text>
+  <text x="356" y="466" class="t-sans" font-size="12" fill="#44403c">韩语发音，以一己之力将字母拼装进</text>
+  <text x="356" y="486" class="t-sans" font-size="12" fill="#44403c"><tspan font-weight="700" fill="#1c1917">音节方块</tspan>，让韩国人按音节成块速读。</text>
+  <text x="356" y="514" class="t-sans" font-size="11.5" fill="#0f766e">特征：顶层设计典范，阅读速度冠绝全球</text>
+
+  <!-- Bottom Card C -->
+  <rect x="644" y="398" width="280" height="138" rx="10" fill="#ffffff" stroke="#4338ca" stroke-width="1.6"/>
+  <text x="660" y="424" class="t-sans" font-size="13.5" font-weight="700" fill="#4338ca">自下而上奇迹 · 克里奥尔语</text>
+  <text x="660" y="446" class="t-sans" font-size="12" fill="#44403c">种植园成人洋泾浜只够谈椰子与甘蔗；</text>
+  <text x="660" y="466" class="t-sans" font-size="12" fill="#44403c">下一代孩童仅用 <tspan font-weight="700" fill="#1c1917">10 年</tspan> 自发造出介词、</text>
+  <text x="660" y="486" class="t-sans" font-size="12" fill="#44403c">复数与将来时，可讲<tspan font-weight="700" fill="#1c1917">热力学第二定律</tspan>。</text>
+  <text x="660" y="514" class="t-sans" font-size="11.5" fill="#4338ca">例证：巴新托克皮辛语 &amp; 1890s 夏威夷报载</text>
+</svg>

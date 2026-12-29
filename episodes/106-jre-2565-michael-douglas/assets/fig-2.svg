@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="跳出 80/20 部落陷阱：迈克尔·道格拉斯与乔·罗根的跨阵营共识与分歧光谱">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">跳出「80/20」部落陷阱：老派好莱坞民主党人 × 乔·罗根的对话光谱</text>
+  <text x="32" y="66" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">两小时十分钟的坦诚交锋印证：摘下红蓝标签后，绝大多数关乎公义、战争与腐败的底层判断高度重合</text>
+
+  <!-- Left Panel: Michael Douglas -->
+  <rect x="32" y="88" width="276" height="422" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+  <rect x="32" y="88" width="276" height="48" rx="14" fill="#1e3a5f"/>
+  <rect x="32" y="120" width="276" height="16" fill="#1e3a5f"/>
+  <text x="170" y="114" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">迈克尔·道格拉斯的立场</text>
+  <text x="170" y="131" font-size="10.8" text-anchor="middle" fill="#bfdbfe" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">82 岁 · 世袭民主党 · 反核与多边主义者</text>
+
+  <!-- Left Cards -->
+  <rect x="46" y="150" width="248" height="76" rx="9" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="58" y="170" font-size="12.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">坚决拒绝持枪 · 堵死控枪漏洞</text>
+  <text x="58" y="190" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3.6 亿人配 4–5 亿支枪，凶杀率远超他国</text>
+  <text x="58" y="207" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">亲历 5 岁幼子误拿父亲手枪，反对民用军械</text>
+
+  <rect x="46" y="236" width="248" height="76" rx="9" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="58" y="256" font-size="12.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">坚定援乌 · 推动美俄彻底弃核</text>
+  <text x="58" y="276" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">亲赴基辅见泽连斯基，称普京是美共同敌人</text>
+  <text x="58" y="293" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">愿倾余生助推无核协议者拿诺贝尔和平奖</text>
+
+  <rect x="46" y="322" width="248" height="76" rx="9" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="58" y="342" font-size="12.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">最大腐败在军工 · AI 必须减速</text>
+  <text x="58" y="362" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">NGO 腐败远不及军工复合体规模惊人</text>
+  <text x="58" y="379" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">主张趁早设 AI 护栏，避免社媒失控重演</text>
+
+  <rect x="46" y="408" width="248" height="86" rx="9" fill="#ffffff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="58" y="428" font-size="12.5" font-weight="700" fill="#1e3a5f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">喜剧应获奥斯卡尊重 · 珍视观众</text>
+  <text x="58" y="448" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">不解奥斯卡为何长期忽视极难演好的喜剧</text>
+  <text x="58" y="465" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">力挺试映机制与联合国多边对话框架</text>
+  <text x="58" y="482" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">高龄转向：家庭血脉高于一切事业野心</text>
+
+  <!-- Center Panel: 80% Shared Consensus -->
+  <rect x="326" y="88" width="308" height="422" rx="14" fill="#f0fdfa" stroke="#2dd4bf" stroke-width="2.2"/>
+  <rect x="326" y="88" width="308" height="48" rx="14" fill="#0f766e"/>
+  <rect x="326" y="120" width="308" height="16" fill="#0f766e"/>
+  <text x="480" y="114" font-size="15.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">★ 80% 跨阵营深度共识带</text>
+  <text x="480" y="131" font-size="10.8" text-anchor="middle" fill="#ccfbf1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">“绝大多数议题上人们意见一致，只是被二元对立绑架”</text>
+
+  <!-- Center Consensus Items -->
+  <rect x="342" y="150" width="276" height="58" rx="9" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="356" y="170" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 痛批 2026 伊朗战争是一场危险泥潭</text>
+  <text x="356" y="191" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">背离“不再开战”承诺，冲突外溢且无体面退路</text>
+
+  <rect x="342" y="216" width="276" height="58" rx="9" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="356" y="236" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. 反对金钱政治、政客内幕交易与权力寻租</text>
+  <text x="356" y="257" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">痛批五角大楼从未过审、两党体制垄断选民选择</text>
+
+  <rect x="342" y="282" width="276" height="58" rx="9" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="356" y="302" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 支持致幻剂与伊博格碱合法医疗化</text>
+  <text x="356" y="323" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">对 PTSD、脑外伤与毒瘾疗效显著，但青少年严禁</text>
+
+  <rect x="342" y="348" width="276" height="58" rx="9" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="356" y="368" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">4. 警惕蒙面无证军事化执法越界</text>
+  <text x="356" y="389" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">支持驱逐暴力罪犯，但反对蒙面无编号开危险先例</text>
+
+  <rect x="342" y="414" width="276" height="80" rx="9" fill="#ffffff" stroke="#5eead4" stroke-width="1.2"/>
+  <text x="356" y="434" font-size="12.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">5. 贫富鸿沟与社区荒废必须直面</text>
+  <text x="356" y="454" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">警惕社交算法煽动互撕、AI 军演 90% 动核</text>
+  <text x="356" y="472" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">相信好人远多于坏人，从家庭与地方社区重建信任</text>
+
+  <!-- Right Panel: Joe Rogan -->
+  <rect x="652" y="88" width="276" height="422" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.6"/>
+  <rect x="652" y="88" width="276" height="48" rx="14" fill="#92400e"/>
+  <rect x="652" y="120" width="276" height="16" fill="#92400e"/>
+  <text x="790" y="114" font-size="15" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">乔·罗根的立场</text>
+  <text x="790" y="131" font-size="10.8" text-anchor="middle" fill="#fef3c7" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">前桑德斯支持者 · 独立怀疑论 · 喜剧人</text>
+
+  <!-- Right Cards -->
+  <rect x="666" y="150" width="248" height="76" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="678" y="170" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">支持负责任拥枪 · 应对失序自卫</text>
+  <text x="678" y="190" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">枪应锁保险柜，骚乱失序时保护家人底线</text>
+  <text x="678" y="207" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">以挚友 Phil Hartman 遇害说明凶器非根源</text>
+
+  <rect x="666" y="236" width="248" height="76" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="678" y="256" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">痛批开放边境与 NGO 慈善生意</text>
+  <text x="678" y="276" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">反对四年涌入千万人、无初选与疫苗强制</text>
+  <text x="678" y="293" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">加州 240 亿流浪汉拨款与山火善款拒审计</text>
+
+  <rect x="666" y="322" width="248" height="76" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="678" y="342" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核裁军属乌托邦 · AI 护栏难奏效</text>
+  <text x="678" y="362" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核大国彼此不信任，普京绝不会主动弃核</text>
+  <text x="678" y="379" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI 一旦自主觉醒，人类护栏如蚂蚁训人</text>
+
+  <rect x="666" y="408" width="248" height="86" rx="9" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="678" y="428" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">喜剧就该当“不被尊重的草根”</text>
+  <text x="678" y="448" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">奖项和掌声太多会稀释喜剧的锋利与冒犯</text>
+  <text x="678" y="465" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">肯定特朗普推动 FDA 加速伊博格碱审批</text>
+  <text x="678" y="482" font-size="11" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">对人性保持乐观：当下仍是信息最好时代</text>
+
+  <!-- Footer -->
+  <text x="480" y="540" font-size="11.5" text-anchor="middle" fill="#78716c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">在高度极化时代保持文明分歧的样本：双方在控枪、外交与 AI 护栏各执己见，却在反战、反腐与基层社区重建上握手言和</text>
+</svg>

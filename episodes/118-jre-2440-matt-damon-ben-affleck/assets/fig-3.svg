@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="从强者的反差、伟大的代价到宽恕与长对话复兴">
+  <defs>
+    <style>
+      .f { font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif; }
+      .title { font-size: 21px; font-weight: 700; fill: #1c1917; }
+      .sub { font-size: 13px; fill: #57534e; }
+      .tag { font-size: 11px; font-weight: 700; letter-spacing: 0.4px; }
+      .h2 { font-size: 15.5px; font-weight: 700; fill: #1c1917; }
+      .body { font-size: 12px; fill: #292524; }
+      .muted { font-size: 11.5px; fill: #57534e; }
+      .foot { font-size: 12px; font-weight: 700; fill: #292524; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" class="f title">走出银幕之后的清醒坐标：真强者、伟大的代价、人性宽恕与长对话回归</text>
+  <text x="36" y="68" class="f sub">两位相识近半世纪的老友在后半场对谈中提炼出的四条反共识人生观察（01:07:35 – 02:23:59）</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e7e5e4" stroke-width="1.5"/>
+
+  <!-- Card 1 (Top Left): Real Tough Guys -->
+  <g transform="translate(36, 102)">
+    <rect width="432" height="186" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="186" rx="3" fill="#0369a1"/>
+    <rect x="22" y="18" width="130" height="22" rx="11" fill="#e0f2fe"/>
+    <text x="87" y="33" text-anchor="middle" class="f tag" fill="#075985">01 · 强者的反差法则</text>
+    <text x="22" y="62" class="f h2">外露的狠劲多半源于不安全感</text>
+    <text x="22" y="86" class="f body">• 三角洲部队（史上不足 900 人）：最松弛平静，</text>
+    <text x="32" y="104" class="f body">核心标准不是块头，而是枪战中“解决问题”</text>
+    <text x="22" y="128" class="f body">• 双冠王亨利·塞胡多：穿卡其裤戴眼镜如文员，</text>
+    <text x="32" y="146" class="f body">却能轻松击溃任何挑衅者——真强者无需证明</text>
+    <text x="22" y="170" class="f muted">波士顿采风启示：真实狠人从不按电影刻板印象出场</text>
+  </g>
+
+  <!-- Card 2 (Top Right): Price of Greatness -->
+  <g transform="translate(492, 102)">
+    <rect width="432" height="186" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="186" rx="3" fill="#b45309"/>
+    <rect x="22" y="18" width="130" height="22" rx="11" fill="#fef3c7"/>
+    <text x="87" y="33" text-anchor="middle" class="f tag" fill="#92400e">02 · 伟大的双刃剑</text>
+    <text x="22" y="62" class="f h2">点燃陌生人的燃料，却常灼伤身边人</text>
+    <text x="22" y="86" class="f body">• 乔丹、乔恩·琼斯等巅峰人物普遍背负执念与痛苦，</text>
+    <text x="32" y="104" class="f body">为极致专注付出毁坏亲密关系的沉重代价</text>
+    <text x="22" y="128" class="f body">• UFC 传奇马特·休斯丢掉金腰带后在铁笼内坦言：</text>
+    <text x="32" y="146" class="f body">“说实话，我竟然感到如释重负（a relief）”</text>
+    <text x="22" y="170" class="f muted">职业窗口对比：顶级格斗巅峰约 9 年 vs 电影可做到 100 岁</text>
+  </g>
+
+  <!-- Card 3 (Bottom Left): Cancel Culture & Grace -->
+  <g transform="translate(36, 308)">
+    <rect width="432" height="186" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="186" rx="3" fill="#be123c"/>
+    <rect x="22" y="18" width="146" height="22" rx="11" fill="#ffe4e6"/>
+    <text x="95" y="33" text-anchor="middle" class="f tag" fill="#9f1239">03 · 对抗取消与呼唤恩典</text>
+    <text x="22" y="62" class="f h2">没有宽恕的世界，会扼杀认错的可能</text>
+    <text x="22" y="86" class="f body">• 坐 18 个月牢还能宣告“债已还清”；线上“取消”</text>
+    <text x="32" y="104" class="f body">却是终生流放，让人永远被钉在最糟的一刻</text>
+    <text x="22" y="128" class="f body">• Matt 反问键盘道德判官：“你考了满分、放下铅笔，</text>
+    <text x="32" y="146" class="f body">把‘做人’彻底通关了吗？”扔石头即不及格</text>
+    <text x="22" y="170" class="f muted">Ben：我最敢把孩子托付的人，往往是正视过错并改过自新者</text>
+  </g>
+
+  <!-- Card 4 (Bottom Right): Attention Dumbbell & Midlife Freedom -->
+  <g transform="translate(492, 308)">
+    <rect width="432" height="186" rx="12" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="186" rx="3" fill="#0f766e"/>
+    <rect x="22" y="18" width="154" height="22" rx="11" fill="#ccfbf1"/>
+    <text x="99" y="33" text-anchor="middle" class="f tag" fill="#115e59">04 · 长播客悖论与中年自由</text>
+    <text x="22" y="62" class="f h2">广告缩至 6 秒，人心却饥渴 2.5 小时真话</text>
+    <text x="22" y="86" class="f body">• 电视新闻由 FCC“赔钱公器”沦为愤怒收视生意，</text>
+    <text x="32" y="104" class="f body">5 分钟套话通告失效，长对话成天然“防忽悠仪”</text>
+    <text x="22" y="128" class="f body">• 话术只能撑 60 秒，聊上两小时就会暴露真实底色</text>
+    <text x="32" y="146" class="f body">（问政客“喜不喜欢做饭”就能看出算计）</text>
+    <text x="22" y="170" class="f muted">中年松弛感：其实没人真那么在乎你，大家都在忙着操心自己</text>
+  </g>
+
+  <!-- Footer -->
+  <rect x="36" y="510" width="888" height="36" rx="9" fill="#f5f5f4" stroke="#e7e5e4" stroke-width="1"/>
+  <text x="480" y="533" text-anchor="middle" class="f foot">全篇底色：谦逊（承认自己可能错了）× 恩典（给予他人尊严与纠错空间）× 热爱（如陪 13 岁儿子重看斯科塞斯的纯粹欢喜）</text>
+</svg>

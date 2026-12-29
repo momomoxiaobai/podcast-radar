@@ -1,0 +1,41 @@
+{
+  "id": "108-jre-2553-andrew-huberman",
+  "number": "108",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "知识本身并不能保护我们：休伯曼历时八年写完《人体操作手册》后的神经科学自省、多肽革命与交托悖论",
+  "originalTitle": "Joe Rogan Experience #2553 - Andrew Huberman",
+  "subtitle": "从里克·鲁宾三度推倒重写的八年书稿、创伤四步解耦与晨高夜低皮质醇总纲，到张复伦清醒开颅脑机接口、体内多肽第三品类、AI 打破白大褂垄断与“放手方向盘”的信仰悖论",
+  "show": "The Joe Rogan Experience #2553",
+  "speakers": [
+    "Andrew Huberman",
+    "Joe Rogan"
+  ],
+  "date": "2026-09-14",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 40 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=KIY0np5KDfE",
+  "youtubeId": "KIY0np5KDfE",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Andrew Huberman",
+    "Joe Rogan",
+    "神经科学",
+    "神经可塑性",
+    "皮质醇节律",
+    "创伤疗愈",
+    "多肽革命",
+    "脑机接口",
+    "AI 医疗",
+    "认知摩擦"
+  ],
+  "stats": {
+    "digestChars": 4393,
+    "transcriptChars": 15226,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="表演性政策与结果导向治理：游民安置、高校学贷与税基竞争三组对照实验">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">「表演性政策」vs「结果导向治理」：三组美国公共政策对照实验</text>
+  <text x="32" y="66" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">Caleb Hammer 的核心标尺：政客靠选前「听起来道德的承诺」胜选，却从未对真实结果（Outcomes）负责</text>
+
+  <!-- Column Headers -->
+  <rect x="32" y="88" width="150" height="38" rx="8" fill="#292524"/>
+  <text x="107" y="112" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">公共治理领域</text>
+
+  <rect x="194" y="88" width="360" height="38" rx="8" fill="#b45309"/>
+  <text x="374" y="112" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">表演性政策（听起来很美 · 激励错配）</text>
+
+  <rect x="566" y="88" width="362" height="38" rx="8" fill="#0f766e"/>
+  <text x="747" y="112" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果导向模式（尊重人性 · 追踪实效）</text>
+
+  <!-- Row 1: Homelessness -->
+  <rect x="32" y="138" width="150" height="110" rx="10" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.2"/>
+  <text x="107" y="176" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">01 · 游民治理</text>
+  <text x="107" y="198" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">加州 / 洛杉矶</text>
+  <text x="107" y="216" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">vs 休斯顿模式</text>
+
+  <rect x="194" y="138" width="360" height="110" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="210" y="162" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">加州 $240 亿黑洞 + 「住房优先」教条</text>
+  <text x="210" y="184" font-size="11" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 碎片化 NGO 网络（高管年薪 $70 万），激励严重错配</text>
+  <text x="210" y="204" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 审批与工会推高单套安置房成本至 $100 万以上</text>
+  <text x="210" y="226" font-size="11.5" font-weight="700" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：巨资查无去向、安置房遭吸毒焚毁，游民反而增多</text>
+
+  <rect x="566" y="138" width="362" height="110" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="582" y="162" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">休斯顿单一市属机构 + 「先戒毒后住房」</text>
+  <text x="582" y="184" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 由单一市属组织集中管理，直接接受选民与市议会问责</text>
+  <text x="582" y="204" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 建造成本可控（仅数十万美元/套），先戒瘾康复再配房</text>
+  <text x="582" y="226" font-size="11.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：仅用洛杉矶约 10% 人均预算，实质压低游民规模</text>
+
+  <!-- Row 2: Higher Education -->
+  <rect x="32" y="260" width="150" height="110" rx="10" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.2"/>
+  <text x="107" y="298" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">02 · 教育与学贷</text>
+  <text x="107" y="320" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">无限学贷膨胀</text>
+  <text x="107" y="338" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">vs 实用技能路径</text>
+
+  <rect x="194" y="260" width="360" height="110" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="210" y="284" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">无上限助学贷款 + 校园「纯升学化」</text>
+  <text x="210" y="306" font-size="10.8" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 借贷上限提高即同步涨价（哈佛含食宿 $8.6–9.5 万/年）</text>
+  <text x="210" y="326" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 资金流向行政膨胀与校园漂流河；高中砍光汽修与家政课</text>
+  <text x="210" y="348" font-size="11.5" font-weight="700" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：18 岁签巨债读低 ROI 水专业，11% 联邦学贷违约</text>
+
+  <rect x="566" y="260" width="362" height="110" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="582" y="284" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">控制负债 + 蓝领学徒制与抗 AI 赛道</text>
+  <text x="582" y="306" font-size="10.8" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 优先社区大学压本金，走 10 年标准期（或 RAP 1% 防违约）</text>
+  <text x="582" y="326" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 转向电工/木工/暖通 HVAC 实体技工或高壁垒原创创意</text>
+  <text x="582" y="348" font-size="11.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：职业学徒转正留任率高达 90%，抵御 AI 替代潮</text>
+
+  <!-- Row 3: Tax, Regulation & Talent -->
+  <rect x="32" y="382" width="150" height="110" rx="10" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.2"/>
+  <text x="107" y="420" font-size="14.5" font-weight="700" text-anchor="middle" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">03 · 税基与财政</text>
+  <text x="107" y="442" font-size="11.5" text-anchor="middle" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">富人税 / 高福利</text>
+  <text x="107" y="460" font-size="11.5" text-anchor="middle" fill="#0f766e" font-weight="600" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">vs 强审计与人才留存</text>
+
+  <rect x="194" y="382" width="360" height="110" rx="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="210" y="406" font-size="12.5" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">仇富式加税 + 支出失控 + 刚性劳工管制</text>
+  <text x="210" y="428" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 加州高铁砸 $140–160 亿难通车；五角大楼多年未过审计</text>
+  <text x="210" y="448" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 富豪税/租金管制吓跑资本，西雅图企业外逃至贝尔维尤</text>
+  <text x="210" y="470" font-size="10.6" font-weight="700" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：加州失业率第 48、洛杉矶赤字 $10 亿、英 GDP 掉队</text>
+
+  <rect x="566" y="382" width="362" height="110" rx="10" fill="#f0fdfa" stroke="#14b8a6" stroke-width="1.2"/>
+  <text x="582" y="406" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">先查账止漏 + 保住高技能税基与抚养比</text>
+  <text x="582" y="428" font-size="11.5" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 国债利息已成联邦增速最快项，国防与福利必须强制审计</text>
+  <text x="582" y="448" font-size="11" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 选择性高技能移民对冲抚养比从 60:1 滑向 5–10:1</text>
+  <text x="582" y="470" font-size="11.5" font-weight="700" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">结果：避免 2033 社保削减 25% 危机与欧洲式人才外流螺旋</text>
+
+  <!-- Footer -->
+  <rect x="32" y="506" width="896" height="38" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="480" y="530" font-size="12.5" font-weight="600" text-anchor="middle" fill="#292524" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">注：两位对谈者均认可社会安全网的必要性，但强调「兜底脆弱家庭」与「纵容错误激励」之间必须划清边界</text>
+</svg>

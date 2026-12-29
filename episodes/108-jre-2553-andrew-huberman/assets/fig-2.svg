@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="fig2-title fig2-desc">
+  <title id="fig2-title">成人神经可塑性双闸门与晨间皮质醇节律架构</title>
+  <desc id="fig2-desc">展示成人大脑需依靠专注、挫败感错误信号与睡眠完成神经重塑，以及晨间高皮质醇如何缓冲日间压力并换取深度睡眠。</desc>
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr2-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="14" y="14" width="932" height="532" rx="10" fill="none" stroke="#e5e0d5" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="480" y="48" text-anchor="middle" font-size="21" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">成人大脑重塑机制：挫败感闸门与「晨高夜低」皮质醇节律</text>
+  <text x="480" y="71" text-anchor="middle" font-size="12.5" fill="#64748b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">Merzenich / Kilgard / Recanzone 神经可塑性定律 × 休伯曼新书《Protocols》全书一句话核心架构</text>
+
+  <!-- UPPER PANEL: Adult Neuroplasticity Pipeline -->
+  <rect x="34" y="88" width="892" height="178" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <text x="54" y="114" font-size="14" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">一、25 岁后大脑如何真正改变？（被动经历 ≠ 学习，注意焦点与错误摩擦才是开关）</text>
+
+  <!-- Node 1 -->
+  <rect x="54" y="130" width="184" height="114" rx="9" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.4"/>
+  <text x="146" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8" font-family="'PingFang SC', sans-serif">① 主动聚焦（Attention）</text>
+  <text x="66" y="174" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">盲文转鼓+声音同步实验：</text>
+  <text x="66" y="192" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">感官输入完全一致，</text>
+  <text x="66" y="210" font-size="11.5" font-weight="600" fill="#1d4ed8" font-family="'PingFang SC', sans-serif">关注触觉→手指皮层扩张</text>
+  <text x="66" y="228" font-size="11.5" font-weight="600" fill="#1d4ed8" font-family="'PingFang SC', sans-serif">关注声音→听觉皮层扩张</text>
+
+  <line x1="238" y1="187" x2="262" y2="187" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+  <!-- Node 2 -->
+  <rect x="266" y="130" width="194" height="114" rx="9" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4"/>
+  <text x="363" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#c2410c" font-family="'PingFang SC', sans-serif">② 真实试错与烦躁感</text>
+  <text x="278" y="174" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">反复尝试却受挫时的烦躁，</text>
+  <text x="278" y="192" font-size="11.5" font-weight="600" fill="#c2410c" font-family="'PingFang SC', sans-serif">正是第一道可塑性闸门开启</text>
+  <text x="278" y="210" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">释放肾上腺素/乙酰胆碱/多巴胺</text>
+  <text x="278" y="228" font-size="11" fill="#9a3412" font-family="'PingFang SC', sans-serif">（普萘洛尔阻断肾上腺素→难记忆）</text>
+
+  <line x1="460" y1="187" x2="484" y2="187" stroke="#475569" stroke-width="1.8" marker-end="url(#arr2)"/>
+
+  <!-- Node 3 -->
+  <rect x="488" y="130" width="186" height="114" rx="9" fill="#fdf4ff" stroke="#a21caf" stroke-width="1.4"/>
+  <text x="581" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#86198f" font-family="'PingFang SC', sans-serif">③ 神经元「化学打标」</text>
+  <text x="500" y="174" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">神经调质鸡尾酒为受挫期间</text>
+  <text x="500" y="192" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">放电的突触贴上化学标记：</text>
+  <text x="500" y="212" font-size="11.8" font-weight="700" fill="#86198f" font-family="'PingFang SC', sans-serif">「今晚入睡后，优先改写</text>
+  <text x="500" y="229" font-size="11.8" font-weight="700" fill="#86198f" font-family="'PingFang SC', sans-serif">  这组神经回路！」</text>
+
+  <line x1="674" y1="187" x2="698" y2="187" stroke="#0f766e" stroke-width="1.8" marker-end="url(#arr2-teal)"/>
+
+  <!-- Node 4 -->
+  <rect x="702" y="130" width="204" height="114" rx="9" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5"/>
+  <text x="804" y="152" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e" font-family="'PingFang SC', sans-serif">④ 深度睡眠完成重连</text>
+  <text x="714" y="174" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">物理结构改写实际发生在夜间</text>
+  <text x="714" y="192" font-size="11.5" fill="#334155" font-family="'PingFang SC', sans-serif">数日后回到同类任务表现跃迁</text>
+  <text x="714" y="212" font-size="11.2" font-weight="600" fill="#be123c" font-family="'PingFang SC', sans-serif">⚠ 手机同室＝暗中窃取创造算力</text>
+  <text x="714" y="229" font-size="11.2" font-weight="600" fill="#be123c" font-family="'PingFang SC', sans-serif">⚠ 每 90 秒看屏＝驯化分心时钟</text>
+
+  <!-- LOWER PANEL: Cortisol 24h Curve Chart -->
+  <rect x="34" y="282" width="892" height="236" rx="12" fill="#ffffff" stroke="#d6d0c4" stroke-width="1.4"/>
+  <text x="54" y="308" font-size="14" font-weight="700" fill="#1e293b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">二、全书一句话总结：「让晨间皮质醇冲高、夜间皮质醇归低，你的人生体验会好上一百倍」</text>
+
+  <!-- Legend -->
+  <line x1="590" y1="328" x2="622" y2="328" stroke="#0f766e" stroke-width="3"/>
+  <text x="630" y="332" font-size="11.8" font-weight="600" fill="#0f766e" font-family="'PingFang SC', sans-serif">健康节律（抗压缓冲）</text>
+  <line x1="766" y1="328" x2="798" y2="328" stroke="#e11d48" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="806" y="332" font-size="11.8" font-weight="600" fill="#be123c" font-family="'PingFang SC', sans-serif">失调节律（慢性耗竭）</text>
+
+  <!-- Chart Axes -->
+  <line x1="94" y1="472" x2="884" y2="472" stroke="#94a3b8" stroke-width="1.4"/>
+  <line x1="94" y1="336" x2="94" y2="472" stroke="#94a3b8" stroke-width="1.4"/>
+
+  <!-- Horizontal Gridlines -->
+  <line x1="94" y1="364" x2="884" y2="364" stroke="#f1f5f9" stroke-width="1"/>
+  <line x1="94" y1="418" x2="884" y2="418" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Y Axis Labels -->
+  <text x="84" y="348" text-anchor="end" font-size="11" fill="#64748b" font-family="'PingFang SC', sans-serif">高水平</text>
+  <text x="84" y="422" text-anchor="end" font-size="11" fill="#64748b" font-family="'PingFang SC', sans-serif">中位</text>
+  <text x="84" y="472" text-anchor="end" font-size="11" fill="#64748b" font-family="'PingFang SC', sans-serif">低谷</text>
+
+  <!-- X Axis Time Labels -->
+  <text x="120" y="492" text-anchor="middle" font-size="11.5" fill="#475569" font-family="'PingFang SC', sans-serif">06:30 醒来</text>
+  <text x="245" y="492" text-anchor="middle" font-size="11.5" fill="#0f766e" font-weight="700" font-family="'PingFang SC', sans-serif">07:30 黄金首小时</text>
+  <text x="465" y="492" text-anchor="middle" font-size="11.5" fill="#475569" font-family="'PingFang SC', sans-serif">13:30 突发日间压力事件</text>
+  <text x="680" y="492" text-anchor="middle" font-size="11.5" fill="#475569" font-family="'PingFang SC', sans-serif">19:00 傍晚</text>
+  <text x="845" y="492" text-anchor="middle" font-size="11.5" fill="#475569" font-family="'PingFang SC', sans-serif">23:00 睡眠窗口</text>
+
+  <!-- Stress Event Highlight Band -->
+  <rect x="438" y="338" width="54" height="134" fill="#fef3c7" opacity="0.55"/>
+  <text x="465" y="352" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b45309" font-family="'PingFang SC', sans-serif">压力冲击</text>
+
+  <!-- Healthy Curve (Teal solid): Sharp morning peak, brief daytime blip, deep night trough -->
+  <path d="M 110 432 C 145 425, 175 352, 225 350 C 275 348, 310 412, 370 426 C 415 436, 440 436, 456 410 C 468 394, 480 436, 515 444 C 600 458, 720 462, 865 466" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Dysregulated Curve (Crimson dashed): Flat sluggish morning, huge prolonged daytime & night elevation -->
+  <path d="M 110 448 C 170 444, 240 432, 330 426 C 395 422, 435 420, 462 372 C 488 354, 540 364, 620 374 C 710 384, 785 388, 865 394" fill="none" stroke="#e11d48" stroke-width="2.6" stroke-dasharray="7 4" stroke-linecap="round"/>
+
+  <!-- Annotations on chart -->
+  <!-- Morning Stack Callout (positioned cleanly above descending teal curve) -->
+  <line x1="230" y1="349" x2="254" y2="349" stroke="#0f766e" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <rect x="254" y="324" width="178" height="50" rx="7" fill="#ecfdf5" stroke="#0f766e" stroke-width="1"/>
+  <text x="264" y="343" font-size="11" font-weight="700" fill="#0f766e" font-family="'PingFang SC', sans-serif">晨间四联触发（男女适用）：</text>
+  <text x="264" y="362" font-size="10.8" fill="#334155" font-family="'PingFang SC', sans-serif">自然光+30秒冷水+咖啡因+运动</text>
+
+  <!-- Daytime Blunted Callout -->
+  <text x="506" y="432" font-size="11" font-weight="600" fill="#0f766e" font-family="'PingFang SC', sans-serif">✓ 脉冲短暂、迅速回落</text>
+  <text x="530" y="356" font-size="11" font-weight="600" fill="#be123c" font-family="'PingFang SC', sans-serif">× 剧烈飙升且持续至深夜（失眠/焦虑）</text>
+
+  <!-- Night Trough Callout -->
+  <text x="858" y="454" text-anchor="end" font-size="11" font-weight="600" fill="#0f766e" font-family="'PingFang SC', sans-serif">✓ 易于入睡、巩固突触重塑</text>
+
+  <!-- Footer -->
+  <text x="480" y="538" text-anchor="middle" font-size="11.5" fill="#64748b" font-family="'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif">来源整理：The Joe Rogan Experience #2553（Andrew Huberman, 2026-09-14）· 01:16:25 / 01:30:16 / 01:33:05 / 02:27:24</text>
+</svg>

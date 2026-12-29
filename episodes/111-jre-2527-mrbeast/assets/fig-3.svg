@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="MrBeast 重构现实供应链：Feastables 西非童工破局与美国食物救援">
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#1c1917" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">用十亿粉丝撬动现实供应链：Feastables 西非童工破局 × 美国食物救援</text>
+  <text x="36" y="68" font-size="13" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">把「不可行」做成可审计的数据样板——针对西非 150–180 万可可童工与美国 40% 食物浪费的系统级解法</text>
+
+  <!-- Left Panel: Feastables West Africa Ethical Cacao -->
+  <rect x="36" y="92" width="496" height="364" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="56" y="110" width="456" height="34" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <text x="284" y="132" font-size="13.5" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">Feastables 西非五村试点（科特迪瓦 / 加纳）：四步闭环</text>
+
+  <!-- Status Quo strip -->
+  <rect x="56" y="156" width="456" height="48" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="1"/>
+  <text x="70" y="176" font-size="11.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">行业黑箱现状：西非 150–180 万非法童工，约 45–46% 农场涉童工</text>
+  <text x="70" y="195" font-size="11" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">大厂经由「合作社」统购压价，农民赤贫被迫用童工，市面竟无无童工溢价渠道</text>
+
+  <!-- 4 Steps -->
+  <rect x="56" y="216" width="220" height="68" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="70" y="238" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">① 100% 体面生活参考价</text>
+  <text x="70" y="258" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">承诺全额支付 LIRP 溢价，</text>
+  <text x="70" y="274" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">从贫困根源消除童工诱因</text>
+
+  <rect x="292" y="216" width="220" height="68" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="306" y="238" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">② Fairtrade 民主合作社</text>
+  <text x="306" y="258" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">引入公平贸易审核民主选举，</text>
+  <text x="306" y="274" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">防止中间人截留农民溢价</text>
+
+  <rect x="56" y="294" width="220" height="68" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="70" y="316" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">③ 逐户审计 × 两轮复查</text>
+  <text x="70" y="336" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">以高价换取进村审计权，敲遍</text>
+  <text x="70" y="352" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">每户核验，连续 2 轮才算结案</text>
+
+  <rect x="292" y="294" width="220" height="68" rx="8" fill="#fafaf9" stroke="#d6d3d1" stroke-width="1.1"/>
+  <text x="306" y="316" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">④ 原地修建配套学校</text>
+  <text x="306" y="336" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">许多村子原本压根没学校——</text>
+  <text x="306" y="352" font-size="11" fill="#57534e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">让孩子读书才能截断代际贫困</text>
+
+  <!-- Result Bar Left -->
+  <rect x="56" y="376" width="456" height="64" rx="8" fill="#166534"/>
+  <text x="284" y="401" font-size="13.5" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">7 个月首轮核验：5 村约 1 万人，童工 550 → 50 人（-90%）</text>
+  <text x="284" y="424" font-size="11" text-anchor="middle" fill="#dcfce7" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">受 Tony's Chocolonely 启发 · 拒绝夸口零童工，以铁证倒逼大厂转型</text>
+
+  <!-- Right Panel: Sharing Excess Food Rescue -->
+  <rect x="552" y="92" width="372" height="364" rx="12" fill="#ffffff" stroke="#e7e5e4" stroke-width="1.4"/>
+  <rect x="572" y="110" width="332" height="34" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="738" y="132" font-size="13.5" font-weight="700" text-anchor="middle" fill="#065f46" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">美国食物救援：Sharing Excess 枢纽</text>
+
+  <!-- Paradox Box -->
+  <rect x="572" y="158" width="332" height="74" rx="8" fill="#fff1f2" stroke="#fda4af" stroke-width="1"/>
+  <text x="738" y="185" font-size="22" font-weight="700" text-anchor="middle" fill="#be123c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">40% 食物遭丢弃</text>
+  <text x="738" y="210" font-size="11.5" text-anchor="middle" fill="#881337" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">商超与餐厅为免临期风险，距保质期一周即整批报废</text>
+
+  <!-- Solution Flow -->
+  <rect x="572" y="246" width="332" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="588" y="270" font-size="12.5" font-weight="700" fill="#0f172a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">零增量成本的敏捷物流解法</text>
+  <text x="588" y="294" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 合作 501(c)(3) 非营利组织 Sharing Excess</text>
+  <text x="588" y="316" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 在纽约等地建微型集散枢纽，数日内极速转运</text>
+  <text x="588" y="338" font-size="11.5" fill="#334155" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">• 商超无需多花一分钱：别丢垃圾桶，装上救援车</text>
+
+  <!-- KPI Cards Right -->
+  <rect x="572" y="376" width="158" height="64" rx="8" fill="#065f46"/>
+  <text x="651" y="403" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">4,000 万+</text>
+  <text x="651" y="425" font-size="11" text-anchor="middle" fill="#d1fae5" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">累计派发全美餐食</text>
+
+  <rect x="746" y="376" width="158" height="64" rx="8" fill="#047857"/>
+  <text x="825" y="403" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">1,000 万磅</text>
+  <text x="825" y="425" font-size="10.5" text-anchor="middle" fill="#d1fae5" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">新仓年转运（约 700 万餐）</text>
+
+  <!-- Bottom Synthesis Banner -->
+  <rect x="36" y="474" width="888" height="64" rx="10" fill="#1c1917"/>
+  <text x="480" y="500" font-size="14" font-weight="700" text-anchor="middle" fill="#fafaf9" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">「如果我明天不再在乎这件事，那 150 万西非可可童工的处境未来五到十年都不会有任何改变。」</text>
+  <text x="480" y="523" font-size="12" text-anchor="middle" fill="#d6d3d1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Noto Sans SC', sans-serif">MrBeast 的社会杠杆策略：先亲手做出可复制的硬数据样板 → 再用全球超 10 亿粉丝麦克风倒逼旧巨头无法装睡</text>
+</svg>

@@ -7,6 +7,12 @@
 
 ## Host of the Lex Fridman Podcast.
 
+<figure>
+  <img src="assets/cover.jpg" alt="Lex Fridman Podcast · 开场演播室实景（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 开场演播室实景（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 
 ## Introduction
 
@@ -241,6 +247,12 @@
 
 
 ## Memory
+
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast · 访谈中段现场画面（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 访谈中段现场画面（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 **Jensen Huang** [00:41:06](https://www.youtube.com/watch?v=vif8NQcjVf0&t=2466s)：And then of course, then I make trips out to them and make sure that, “Hey, listen, I want you to know this quarter, this coming year, this next year, these things are going to happen.” And if you look at the CEOs of the DRAM industry—the number one DRAM in the world was DDR memory for CPUs in data centers. About three years ago, I was able to convince several of the CEOs that even though at the time HBM memory was used quite scarcely, and barely by supercomputers, that this was going to be a mainstream memory for data centers in the future. At first it sounded ridiculous, but several of the CEOs believed me and decided to invest in building HBM memories.
 
@@ -489,6 +501,12 @@
 
 
 ## Will NVIDIA be worth $10 trillion?
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast · 深度对谈演播室实景（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）">
+  <figcaption>现场实景：<strong>Lex Fridman Podcast · 深度对谈演播室实景（Jensen Huang（黄仁勋，NVIDIA 创始人兼 CEO） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 **Jensen Huang** [01:24:45](https://www.youtube.com/watch?v=vif8NQcjVf0&t=5085s)：I think that NVIDIA’s growth is extremely likely, and in my mind, inevitable. And let me explain why. We’re the largest computer company in history. That alone should beg the question, why? And the reason of course… Two reasons. First, two foundational technical reasons. The first reason is that computing went from being a retrieval-based, file retrieval system. Almost everything is a file… We pre-write something, we pre-record something. You know, we draw something, we put it on the web, we put it in a file. And we use a recommender system, some smart filter, to figure out what to retrieve for you. And so we were a pre-recording, human pre-recording, and file retrieving system. That’s what a computer is, largely.
 

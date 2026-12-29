@@ -103,6 +103,12 @@
 
 ## 第三章 Lean 形式化与 2,200 万道代数方程
 
+<figure>
+  <img src="assets/studio-1.jpg" alt="Lex Fridman Podcast 访谈现场实景截图（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast 访谈现场实景截图（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）</strong></figcaption>
+</figure>
+
+
 *原视频时间轴：[01:20:01](https://www.youtube.com/watch?v=HUkBz-cdB-k&t=4801s) – [01:42:45](https://www.youtube.com/watch?v=HUkBz-cdB-k&t=6165s)*
 
 ### 向“极度挑剔的同事”交代证明：Lean、Mathlib 与 3 周缩至 2 天
@@ -157,6 +163,12 @@ Lex 问能否引入类 Elo 评分或按 GitHub 行数考评，陶哲轩立刻警
 为何今天连让 AI 从数据重现旧物理定律都步履维艰（即便复现也难排除训练语料污染）？症结在于缺乏**“失败负空间”训练数据**——物理学没有一百万个平行宇宙，数学期刊则因面子只发胜果，把那些“看起来挺靠谱、试完才发现要修改假设”的试错历程全藏了起来。我常开玩笑：**“AI 必须去读研究生，去上课、做作业、进答疑室犯错并听导师纠偏。”**（[02:03:35](https://www.youtube.com/watch?v=HUkBz-cdB-k&t=7415s)）
 
 ## 第五章 佩雷尔曼、孪生素数、考拉兹与 P=NP
+
+<figure>
+  <img src="assets/studio-2.jpg" alt="Lex Fridman Podcast 访谈现场实景截图（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）">
+  <figcaption>图：<strong>Lex Fridman Podcast 访谈现场实景截图（陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主） / Lex Fridman）</strong></figcaption>
+</figure>
+
 
 *原视频时间轴：[02:04:47](https://www.youtube.com/watch?v=HUkBz-cdB-k&t=7487s) – [02:43:43](https://www.youtube.com/watch?v=HUkBz-cdB-k&t=9823s)*
 

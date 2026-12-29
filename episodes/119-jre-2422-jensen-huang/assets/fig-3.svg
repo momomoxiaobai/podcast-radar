@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="离倒闭只有30天：英伟达33年四次生死豪赌与黄仁勋底层心理引擎">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="540" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="38" font-size="20" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">「离倒闭只有 30 天」：英伟达 33 年四次生死豪赌与心理底座</text>
+  <text x="32" y="62" font-size="13" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, 'Hiragino Sans GB', 'Noto Sans SC', sans-serif">从 1995 年濒临蒸发到引领 AI 纪元：两次从零造市（3D 游戏 → AI）的背后，是一套以「脆弱与警觉」为核心的操作系统</text>
+
+  <!-- 4 Milestone Cards -->
+  <!-- Card 1: 1995 Sega -->
+  <rect x="32" y="88" width="210" height="258" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="1.6"/>
+  <rect x="32" y="88" width="210" height="36" rx="12" fill="#fef3c7"/>
+  <rect x="32" y="112" width="210" height="12" fill="#fef3c7"/>
+  <text x="137" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, sans-serif">1995 · 世嘉 500 万救命钱</text>
+  <rect x="46" y="136" width="182" height="26" rx="6" fill="#ffe4e6"/>
+  <text x="137" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, sans-serif">绝境：三大架构全错、濒临倒闭</text>
+  <text x="46" y="184" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 正向纹理/曲面/无 Z-buffer</text>
+  <text x="46" y="206" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 近百家硅谷竞品中沦为倒数</text>
+  <text x="46" y="228" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 33 岁赴日向入交昭一郎坦白</text>
+  <text x="46" y="250" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 主动撤约换来 500 万投资</text>
+  <text x="46" y="272" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• $200 买 3 本 SGI 教材重启</text>
+  <rect x="46" y="292" width="182" height="40" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+  <text x="137" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, sans-serif">破局动作</text>
+  <text x="137" y="325" text-anchor="middle" font-size="10.5" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">砍掉通用性，押注单一游戏赛道</text>
+
+  <line x1="244" y1="106" x2="257" y2="106" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+
+  <!-- Card 2: 1997 RIVA 128 -->
+  <rect x="260" y="88" width="210" height="258" rx="12" fill="#ffffff" stroke="#15803d" stroke-width="1.6"/>
+  <rect x="260" y="88" width="210" height="36" rx="12" fill="#dcfce7"/>
+  <rect x="260" y="112" width="210" height="12" fill="#dcfce7"/>
+  <text x="365" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">1997 · 盲投台积电 RIVA 128</text>
+  <rect x="274" y="136" width="182" height="26" rx="6" fill="#ffe4e6"/>
+  <text x="365" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, sans-serif">绝境：仅剩 100 万、无钱二流片</text>
+  <text x="274" y="184" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 按传统流片回测排期必死无疑</text>
+  <text x="274" y="206" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 50 万买倒闭厂 IKOS 仿真器</text>
+  <text x="274" y="228" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 先在虚拟芯片跑通全部软件</text>
+  <text x="274" y="250" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 致电张忠谋：免回测直接量产</text>
+  <text x="274" y="272" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 创最快 0 到 10 亿美元纪录</text>
+  <rect x="274" y="292" width="182" height="40" rx="7" fill="#f0fdf4" stroke="#86efac" stroke-width="1"/>
+  <text x="365" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#166534" font-family="PingFang SC, -apple-system, sans-serif">深远影响</text>
+  <text x="365" y="325" text-anchor="middle" font-size="10.5" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">改写全球半导体先仿真后流片范式</text>
+
+  <line x1="472" y1="106" x2="485" y2="106" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+
+  <!-- Card 3: 2006 CUDA -->
+  <rect x="488" y="88" width="210" height="258" rx="12" fill="#ffffff" stroke="#0369a1" stroke-width="1.6"/>
+  <rect x="488" y="88" width="210" height="36" rx="12" fill="#e0f2fe"/>
+  <rect x="488" y="112" width="210" height="12" fill="#e0f2fe"/>
+  <text x="593" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#075985" font-family="PingFang SC, -apple-system, sans-serif">2006 · CUDA 孤勇豪赌</text>
+  <rect x="502" y="136" width="182" height="26" rx="6" fill="#ffe4e6"/>
+  <text x="593" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, sans-serif">绝境：成本翻倍、市值跌去八成</text>
+  <text x="502" y="184" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 强行将并行计算塞进 GPU</text>
+  <text x="502" y="206" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 发布现场鸦雀无声无人问津</text>
+  <text x="502" y="228" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 市值 120 亿砸至 20–30 亿</text>
+  <text x="502" y="250" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 凭第一性原理信念死扛不退</text>
+  <text x="502" y="272" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 同步推进着色器与实时光追</text>
+  <rect x="502" y="292" width="182" height="40" rx="7" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1"/>
+  <text x="593" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#075985" font-family="PingFang SC, -apple-system, sans-serif">历史回报</text>
+  <text x="593" y="325" text-anchor="middle" font-size="10.5" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">为 6 年后的深度学习革命铺好跑道</text>
+
+  <line x1="700" y1="106" x2="713" y2="106" stroke="#475569" stroke-width="1.8" marker-end="url(#arr-slate)"/>
+
+  <!-- Card 4: 2012-2016 AI Singularity -->
+  <rect x="716" y="88" width="212" height="258" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <rect x="716" y="88" width="212" height="36" rx="12" fill="#ede9fe"/>
+  <rect x="716" y="112" width="212" height="12" fill="#ede9fe"/>
+  <text x="822" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6" font-family="PingFang SC, -apple-system, sans-serif">2012–16 · 捕捉 AI 闪光</text>
+  <rect x="730" y="136" width="184" height="26" rx="6" fill="#ffe4e6"/>
+  <text x="822" y="153" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, sans-serif">绝境：数十亿造 DGX-1 零订单</text>
+  <text x="730" y="184" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 两张 GTX 580 跑出 AlexNet</text>
+  <text x="730" y="206" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 悟透「通用函数逼近器」本质</text>
+  <text x="730" y="228" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 8 卡 NVLink 造 30 万 DGX-1</text>
+  <text x="730" y="250" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• GTC 发布冷场，唯马斯克问津</text>
+  <text x="730" y="272" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">• 亲手送进旧金山 OpenAI 小屋</text>
+  <rect x="730" y="292" width="184" height="40" rx="7" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1"/>
+  <text x="822" y="309" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6" font-family="PingFang SC, -apple-system, sans-serif">首次接触</text>
+  <text x="822" y="325" text-anchor="middle" font-size="10.5" fill="#475569" font-family="PingFang SC, -apple-system, sans-serif">如瓦肯人看见曲速引擎，全押 AI</text>
+
+  <!-- Bottom Psychology & Leadership Engine -->
+  <rect x="32" y="366" width="896" height="126" rx="12" fill="#f8fafc" stroke="#334155" stroke-width="1.5"/>
+  <text x="50" y="392" font-size="13.5" font-weight="700" fill="#1e293b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">穿越 33 年的底层操作系统：全球任期最长科技 CEO 的四条心法</text>
+
+  <rect x="50" y="406" width="204" height="72" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="152" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#be123c" font-family="PingFang SC, -apple-system, sans-serif">恐惧大于野心</text>
+  <text x="152" y="446" text-anchor="middle" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">「不想失败」远胜「想要成功」</text>
+  <text x="152" y="464" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">至今每早醒来仍感离倒闭 30 天</text>
+
+  <rect x="268" y="406" width="204" height="72" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="370" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d" font-family="PingFang SC, -apple-system, sans-serif">主动示弱才能转型</text>
+  <text x="370" y="446" text-anchor="middle" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">不装全知天才，4 万人才敢纠错</text>
+  <text x="370" y="464" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">「永远正确的人不可能 pivot」</text>
+
+  <rect x="486" y="406" width="204" height="72" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="588" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1" font-family="PingFang SC, -apple-system, sans-serif">全球最宽信号雷达</text>
+  <text x="588" y="446" text-anchor="middle" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">凌晨 4 点起、无休、日读数千邮件</text>
+  <text x="588" y="464" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">纯科技公司横跨农业/医疗/能源</text>
+
+  <rect x="704" y="406" width="206" height="72" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="807" y="426" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e" font-family="PingFang SC, -apple-system, sans-serif">痛苦是旅程的勋章</text>
+  <text x="807" y="446" text-anchor="middle" font-size="11" fill="#334155" font-family="PingFang SC, -apple-system, sans-serif">9 岁刷厕所与覆录磁带的移民底色</text>
+  <text x="807" y="464" text-anchor="middle" font-size="10.5" fill="#64748b" font-family="PingFang SC, -apple-system, sans-serif">历经羞辱与孤立，方知骄傲与感恩</text>
+
+  <!-- Footer -->
+  <text x="480" y="518" text-anchor="middle" font-size="12" fill="#64748b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">依据 JRE #2422（01:10:40–02:27:55）整理 · 「你无法预测海浪，只能冲好眼前的浪」——持续用第一性原理重估每一天</text>
+</svg>

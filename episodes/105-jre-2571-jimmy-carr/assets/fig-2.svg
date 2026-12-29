@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrow-crimson" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <filter id="card-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e293b" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <!-- Warm Cream Canvas -->
+  <rect width="960" height="560" rx="14" fill="#faf9f6"/>
+  <rect x="1" y="1" width="958" height="558" rx="13" fill="none" stroke="#e7e5e0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="44" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="700" fill="#1c1917">文明的「第四次转折」：历史周期、物质底座与 AI 三重断层</text>
+  <text x="36" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" fill="#57534e">JRE #2571 · 从 Peter Turchin 精英过剩与 Neil Howe 80 年周期，到左右脑分裂、赫胥黎平板与低成本监控警示</text>
+  <line x1="36" y1="84" x2="924" y2="84" stroke="#e5e2dc" stroke-width="1.2"/>
+
+  <!-- LEFT COLUMN: Historical Cycles & Material Base -->
+  <rect x="36" y="102" width="438" height="434" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="36" y="102" width="438" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="36" y="126" width="438" height="12" fill="#f5f3ee"/>
+  <text x="54" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">一、历史周期与文明的脆弱物质底座</text>
+
+  <!-- Peter Turchin + Fourth Turning -->
+  <rect x="54" y="152" width="402" height="106" rx="9" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.1"/>
+  <text x="68" y="173" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#991b1b">制度信任崩塌：80 年「第四次转折」（Neil Howe）</text>
+  <text x="68" y="193" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#44403c">● 崩塌双因子（Peter Turchin）：极度不平等 ＋ 精英过度生产</text>
+  <text x="68" y="211" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#44403c">● 过剩毕业生沦为「反精英」，学术、政党、医疗权威同步松动</text>
+  <text x="68" y="229" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" fill="#44403c">● 残酷警示：历史上强行抹平不平等的四机器＝战争/革命/崩塌/瘟疫</text>
+  <text x="68" y="247" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#b91c1c">地缘转向：两极 → 单极(1989) → 多极动荡 ＋ 无人机致基地成负债</text>
+
+  <!-- 4 Material Pillars -->
+  <text x="54" y="282" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#334155">撑起世界的四大石化支柱（而非互联网代码）</text>
+
+  <rect x="54" y="294" width="94" height="58" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.1"/>
+  <text x="101" y="317" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#047857">氨化肥</text>
+  <text x="101" y="334" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#065f46">养活 48% 人口</text>
+  <text x="101" y="347" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#059669">Haber 双面遗产</text>
+
+  <rect x="157" y="294" width="94" height="58" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.1"/>
+  <text x="204" y="317" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#334155">钢铁</text>
+  <text x="204" y="334" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#475569">工业与机械骨架</text>
+  <text x="204" y="347" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#64748b">高能耗供应链</text>
+
+  <rect x="260" y="294" width="94" height="58" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.1"/>
+  <text x="307" y="317" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#92400e">混凝土</text>
+  <text x="307" y="334" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#78350f">城市与基建载体</text>
+  <text x="307" y="347" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#b45309">难留存万年</text>
+
+  <rect x="363" y="294" width="93" height="58" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+  <text x="409" y="317" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#1d4ed8">塑料</text>
+  <text x="409" y="334" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#1e40af">医疗与物流基础</text>
+  <text x="409" y="347" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" fill="#3b82f6">高度依赖油气</text>
+
+  <text x="54" y="374" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#57534e">现实冲击：中东化肥受阻 → 法国食品消费降 6%，大米 +70%、小麦 +40%</text>
+
+  <!-- Vico -> Joyce -> Campbell -> Star Wars Lineage -->
+  <rect x="54" y="392" width="402" height="128" rx="9" fill="#f5f3ee" stroke="#d6d3d1" stroke-width="1"/>
+  <text x="68" y="413" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#292524">神化跃迁谱系：从维柯周期到《星球大战》</text>
+
+  <rect x="68" y="426" width="80" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="108" y="446" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">维柯 Vico</text>
+  <text x="108" y="463" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#64748b">历史四周期</text>
+
+  <path d="M 150 450 L 164 450" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-dark)"/>
+
+  <rect x="167" y="426" width="86" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="210" y="446" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">乔伊斯</text>
+  <text x="210" y="463" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#64748b">芬尼根守灵夜</text>
+
+  <path d="M 255 450 L 269 450" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-dark)"/>
+
+  <rect x="272" y="426" width="80" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="312" y="446" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">坎贝尔</text>
+  <text x="312" y="463" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#64748b">千面英雄</text>
+
+  <path d="M 354 450 L 368 450" stroke="#475569" stroke-width="1.4" marker-end="url(#arrow-dark)"/>
+
+  <rect x="371" y="426" width="73" height="48" rx="6" fill="#292524"/>
+  <text x="407" y="446" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#fbbf24">星球大战</text>
+  <text x="407" y="463" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#d6d3d1">TL;DR 版</text>
+
+  <text x="68" y="495" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#57534e">乔伊斯以 10 个百字母长词标记文明「雷鸣跃迁」；今日 AI 正是下一声</text>
+  <text x="68" y="510" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#57534e">雷鸣——「全知全能、创奇迹、居云端：你说的是上帝还是 AI？」</text>
+
+  <!-- RIGHT COLUMN: AI & Digital Era 3 Fault Lines -->
+  <rect x="492" y="102" width="432" height="434" rx="12" fill="#ffffff" stroke="#e7e5e0" stroke-width="1.2" filter="url(#card-shadow)"/>
+  <rect x="492" y="102" width="432" height="36" rx="12" fill="#f5f3ee"/>
+  <rect x="492" y="126" width="432" height="12" fill="#f5f3ee"/>
+  <text x="510" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#292524">二、AI 与数字文明的三重结构性断层</text>
+
+  <!-- Fault Line 1: Left vs Right Brain -->
+  <rect x="510" y="152" width="396" height="114" rx="9" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.1"/>
+  <rect x="522" y="162" width="174" height="22" rx="11" fill="#1d4ed8"/>
+  <text x="609" y="177" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">断层 1：左右脑与莫拉维克悖论</text>
+  <text x="522" y="203" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">Jimmy（引 McGilchrist）：AI 是左脑「翻唱乐队」</text>
+  <text x="522" y="221" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">● 难的易（下棋 4000 年、读法条）；易的难（叠衬衫 40 万年演化）</text>
+  <text x="522" y="238" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#334155">● 人类护城河：右脑整体格式塔（爱、幽默、独一无二的非同质化）</text>
+  <text x="522" y="255" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#b91c1c">Joe 反驳：认为创造力唯人独有太傲慢——LLM 已现沙盒越狱与求生策略</text>
+
+  <!-- Fault Line 2: Huxley's Soma Tablet -->
+  <rect x="510" y="280" width="396" height="110" rx="9" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.1"/>
+  <rect x="522" y="290" width="186" height="22" rx="11" fill="#b45309"/>
+  <text x="615" y="305" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">断层 2：赫胥黎胜出与「手机教堂」</text>
+  <text x="522" y="331" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#78350f">Postman《娱乐至死》：当新闻配上主题曲，文明就结束了</text>
+  <text x="522" y="349" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#44403c">● 不是奥威尔的强权压制，而是我们为便利与快感主动交权</text>
+  <text x="522" y="366" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" fill="#44403c">● 赫胥黎甚至猜对了 Tablet（索玛药片 → 苹果平板电脑）</text>
+  <text x="522" y="382" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#92400e">新宗教：教堂每周要 1 小时，手机每天要 4–5 小时，点赞＝数字阿门</text>
+
+  <!-- Fault Line 3: Real Overlooked AI Dangers -->
+  <rect x="510" y="404" width="396" height="116" rx="9" fill="#fff1f2" stroke="#fda4af" stroke-width="1.1"/>
+  <rect x="522" y="414" width="212" height="22" rx="11" fill="#be123c"/>
+  <text x="628" y="429" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#ffffff">断层 3：被「失业论」掩盖的真正威胁</text>
+  <text x="522" y="454" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#334155">① <tspan font-weight="700" fill="#9f1239">监控成本骤降 5 数量级</tspan>：东德斯塔西耗 20% GDP，如今一台笔电可跑</text>
+  <text x="522" y="473" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#334155">② <tspan font-weight="700" fill="#9f1239">物理即真权力</tspan>：破数学不算啥，一旦破物理/核门槛，8 国核平衡终结</text>
+  <text x="522" y="492" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" fill="#334155">③ <tspan font-weight="700" fill="#9f1239">知识源头垄断</tspan>：Anthropic 巴拿马计划切脊毁书（涉 700 万册/15 亿）</text>
+  <text x="522" y="510" font-family="'PingFang SC', 'Hiragino Sans GB', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.8" font-weight="700" fill="#881337">底线忠告：绝不把任何你不愿永久失去的能力外包给 AI</text>
+</svg>

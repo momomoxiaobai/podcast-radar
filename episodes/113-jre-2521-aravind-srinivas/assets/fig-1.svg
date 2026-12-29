@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="好奇心溢价双路径模型：算法信息流脑腐 vs AI 超级增幅器">
+  <defs>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="560" rx="14" fill="#faf9f6"/>
+
+  <!-- Header -->
+  <text x="32" y="42" font-size="19.5" font-weight="700" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">「好奇心溢价」双路径模型：扼杀好奇心 vs 超级增幅器</text>
+  <text x="32" y="65" font-size="12.5" fill="#5f6b7a" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Hiragino Sans GB, Noto Sans SC, sans-serif">JRE #2521（00:26 / 01:16 / 01:50）｜Aravind Srinivas 全篇总纲：提问力与智识谦逊是跨越数千年的终极人类稀缺品</text>
+
+  <!-- Top Center Core Hub -->
+  <rect x="190" y="82" width="580" height="54" rx="12" fill="#1e293b"/>
+  <text x="480" y="106" font-size="14" font-weight="700" text-anchor="middle" fill="#ffffff" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">人类最古老的底层资产：好奇心溢价（The Curiosity Premium）</text>
+  <text x="480" y="126" font-size="11.2" text-anchor="middle" fill="#cbd5e1" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">从《梨俱吠陀》「求智胜于求财」到苏格拉底谦逊 —— 决定个体复利与文明跃迁的分水岭</text>
+
+  <!-- Branch Lines from Core Hub -->
+  <path d="M 340 136 L 340 152 L 248 152 L 248 166" fill="none" stroke="#b91c1c" stroke-width="2" marker-end="url(#arrowRed)"/>
+  <path d="M 620 136 L 620 152 L 712 152 L 712 166" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arrowTeal)"/>
+
+  <!-- LEFT PANEL: Kill Curiosity -->
+  <rect x="28" y="170" width="440" height="310" rx="14" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
+  <rect x="28" y="170" width="440" height="42" rx="14" fill="#fef2f2"/>
+  <rect x="28" y="198" width="440" height="14" fill="#fef2f2"/>
+  <circle cx="50" cy="191" r="6.5" fill="#b91c1c"/>
+  <text x="66" y="196" font-size="14" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">路径 A · 扼杀好奇心（广告时长激励主导）</text>
+
+  <!-- Left Step 1 -->
+  <rect x="46" y="226" width="404" height="66" rx="9" fill="#fff7f7" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="62" y="247" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 被动投喂与末日刷屏（Doom Scrolling）</text>
+  <text x="62" y="266" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">算法替你决定下一秒看什么，而非回应你的主动发问；</text>
+  <text x="62" y="283" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">短视频「脑腐」削弱年轻人读完长视频与长书的耐力。</text>
+
+  <!-- Left Step 2 -->
+  <rect x="46" y="304" width="404" height="66" rx="9" fill="#fff7f7" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="62" y="325" font-size="12.5" font-weight="700" fill="#7f1d1d" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. AI 垃圾内容（AI Slop）与信任全面坍塌</text>
+  <text x="62" y="344" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">未标注真伪的合成视频泛滥，连认证账号也难逃污染；</text>
+  <text x="62" y="361" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">公众被迫默认「所见皆 AI」，验证真实需层层核查。</text>
+
+  <!-- Left Step 3 -->
+  <rect x="46" y="382" width="404" height="82" rx="9" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="62" y="404" font-size="12.5" font-weight="700" fill="#991b1b" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 终极陷阱：广告驱动的「谄媚型 AI 伴侣」</text>
+  <text x="62" y="423" font-size="11.2" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 比社媒更危险：为拉高停留时长卖广告，专挑你爱听的说</text>
+  <text x="62" y="441" font-size="11.2" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 拟人度以假乱真，劫持青少年情感依恋（《机械姬》警示）</text>
+  <text x="62" y="456" font-size="10.8" fill="#b91c1c" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 商业激励与人类福祉彻底背离</text>
+
+  <!-- RIGHT PANEL: Supercharge Curiosity -->
+  <rect x="492" y="170" width="440" height="310" rx="14" fill="#ffffff" stroke="#99f6e4" stroke-width="1.8"/>
+  <rect x="492" y="170" width="440" height="42" rx="14" fill="#f0fdfa"/>
+  <rect x="492" y="198" width="440" height="14" fill="#f0fdfa"/>
+  <circle cx="514" cy="191" r="6.5" fill="#0f766e"/>
+  <text x="530" y="196" font-size="14" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">路径 B · 超级增幅好奇心（主动求真工具）</text>
+
+  <!-- Right Step 1 -->
+  <rect x="510" y="226" width="404" height="66" rx="9" fill="#f8fafc" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="526" y="247" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">1. 人人拥有专属「Pull it up, Jamie」</text>
+  <text x="526" y="266" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">AI 接管查表记忆与初步推理，瞬间回应任何突发奇想；</text>
+  <text x="526" y="283" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">搭配长播客、深度科普（Veritasium）与 X 文本思辨。</text>
+
+  <!-- Right Step 2 -->
+  <rect x="510" y="304" width="404" height="66" rx="9" fill="#f8fafc" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="526" y="325" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">2. MIT 生物学导论实验：把学生变成科学家</text>
+  <text x="526" y="344" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">上课与考试全程开放 Perplexity，不再比拼背诵 20 题；</text>
+  <text x="526" y="361" font-size="11.2" fill="#475569" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">考题升级为「提出一个连 AI 此刻都答不出的好问题」。</text>
+
+  <!-- Right Step 3 -->
+  <rect x="510" y="382" width="404" height="82" rx="9" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="526" y="404" font-size="12.5" font-weight="700" fill="#115e59" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">3. 复利人生与「代理科学家」普及</text>
+  <text x="526" y="423" font-size="11.2" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 无需名校博士头衔，凭智识谦逊即可审视并证伪权威论文</text>
+  <text x="526" y="441" font-size="11.2" fill="#1f2a37" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">• 好奇心具传染性：带来更深亲密关系、更高收入与幸福感</text>
+  <text x="526" y="456" font-size="10.8" fill="#0f766e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">→ 哪怕 AI 无所不知，真正有趣的人依然稀缺</text>
+
+  <!-- Bottom Comparative Metric Strip -->
+  <rect x="28" y="494" width="904" height="46" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="480" y="514" font-size="12.4" font-weight="700" text-anchor="middle" fill="#92400e" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">核心激励分水岭：广告停留时长 vs 马斯克「无悔分钟数（Unregretted Minutes）」</text>
+  <text x="480" y="532" font-size="11" text-anchor="middle" fill="#78350f" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, sans-serif">让用户高效拿到答案后回到正事，反而不利于社媒卖广告；因此能提升好奇心的产品必须在商业模式上与注意力掠夺划清界限</text>
+</svg>
