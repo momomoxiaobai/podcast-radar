@@ -417,9 +417,12 @@ function main() {
     const hasVerbatim = fs.existsSync(verbatimPath);
     const verbatimMd = hasVerbatim ? fs.readFileSync(verbatimPath, 'utf8') : '';
 
-    // Ensure updatedAt (upload/record date) is always populated
+    // Ensure updatedAt (upload/record date) and top-level section ('ai' | 'life') are always populated
     if (!meta.updatedAt) {
       meta.updatedAt = '2026-12-29';
+    }
+    if (!meta.section) {
+      meta.section = meta.category === 'human-future' ? 'life' : 'ai';
     }
 
     // Compute accurate char & asset counts

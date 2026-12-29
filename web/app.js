@@ -3,19 +3,42 @@
   const cache = new Map();
   const verbatimCache = new Map();
 
-  const CATEGORIES = [
-    { id: 'all', label: '全部赛道' },
+  const AI_CATEGORIES = [
+    { id: 'all', label: '全部 AI 赛道' },
     { id: 'foundation', label: '🏗️ 基座模型与 Scaling' },
     { id: 'rl-reasoning', label: '🧠 RL 后训练与推理' },
     { id: 'agents-harness', label: '🤖 Agent 与 Harness' },
     { id: 'infra-systems', label: '⚡ Infra 与算力系统' },
     { id: 'world-models', label: '🌍 世界模型与具身' },
     { id: 'safety-ai4s', label: '🛡️ 安全对齐与 AI4S' },
+  ];
+  const CATEGORIES = [
+    ...AI_CATEGORIES,
     { id: 'human-future', label: '💡 认知与未来启发' },
   ];
   const CAT_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 
+  const SECTION_META = {
+    ai: {
+      eyebrow: 'OPEN ARTIFACTS 4-TAB · AI & FRONTIER TECH RADAR (2026)',
+      title: 'Podcast Radar · AI 与前沿科技精编库',
+      desc: '聚焦 Anthropic、OpenAI、Google DeepMind / Gemini、Thinking Machines、NVIDIA、AMI Labs、DeepSeek、智谱 GLM、Kimi、Qwen、MiniMax、ByteDance Seed 与 Cursor 等一线前沿动态，按发布日期从新到旧排列。每篇提供 <strong>四 Tab 结构（精华摘要 · 精编文稿/全文 · 完整逐字稿/原文 · 人物与术语）</strong>、实景截图 / 原版 Slides 与原创结构化 SVG 信息图。',
+      searchPlaceholder: '搜索 AI 标题、嘉宾、机构、模型、术语...',
+    },
+    life: {
+      eyebrow: 'LIFE · WISDOM · INSPIRATION · 非纯科技思考板块',
+      title: '生活·人生·启发 · 跨周期认知与思考库',
+      desc: '跳出纯技术参数，聚焦普通人的长期成长、职业演进、心理福祉、亲密关系、商业史观与做出伟大工作的方法论。每篇同样配备 <strong>四 Tab 结构（精华摘要 · 精编全文 · 100% 完整逐字稿/原文 · 人物与术语）</strong> 与原创结构化信息图。',
+      searchPlaceholder: '搜索人生、职场、心理、作者、关键词...',
+    },
+  };
+
+  function getEpSection(ep) {
+    return ep.section || (ep.category === 'human-future' ? 'life' : 'ai');
+  }
+
   const state = {
+    section: 'ai',
     filter: 'all',
     category: 'all',
     sortBy: 'date',
@@ -28,7 +51,18 @@
 
   const els = {
     libraryView: document.getElementById('libraryView'),
+    aboutView: document.getElementById('aboutView'),
     readerView: document.getElementById('readerView'),
+    topSectionNav: document.getElementById('topSectionNav'),
+    navCountAi: document.getElementById('navCountAi'),
+    navCountLife: document.getElementById('navCountLife'),
+    heroSectionSwitch: document.getElementById('heroSectionSwitch'),
+    heroCountAi: document.getElementById('heroCountAi'),
+    heroCountLife: document.getElementById('heroCountLife'),
+    heroCard: document.getElementById('heroCard'),
+    heroEyebrow: document.getElementById('heroEyebrow'),
+    heroTitle: document.getElementById('heroTitle'),
+    heroDesc: document.getElementById('heroDesc'),
     heroStats: document.getElementById('heroStats'),
     filterPills: document.getElementById('filterPills'),
     categoryPills: document.getElementById('categoryPills'),
@@ -88,18 +122,44 @@
     return n >= 10000 ? (n / 10000).toFixed(1) + ' 万字' : n.toLocaleString('zh-CN') + ' 字';
   }
 
+  function updateSectionNavUI(activeSection) {
+    const aiCount = INDEX.filter((e) => getEpSection(e) === 'ai').length;
+    const lifeCount = INDEX.filter((e) => getEpSection(e) === 'life').length;
+    if (els.navCountAi) els.navCountAi.textContent = String(aiCount);
+    if (els.navCountLife) els.navCountLife.textContent = String(lifeCount);
+    if (els.heroCountAi) els.heroCountAi.textContent = `(${aiCount})`;
+    if (els.heroCountLife) els.heroCountLife.textContent = `(${lifeCount})`;
+    document.querySelectorAll('.top-nav-btn[data-section], .hero-switch-btn[data-section]').forEach((btn) => {
+      btn.classList.toggle('active', btn.dataset.section === activeSection);
+    });
+  }
+
+  function getSectionEpisodes(sec = state.section) {
+    return INDEX.filter((e) => getEpSection(e) === sec);
+  }
+
   function renderHeroStats() {
-    const podcasts = INDEX.filter((e) => e.kind === 'podcast').length;
-    const blogs = INDEX.filter((e) => e.kind === 'blog').length;
-    const totalChars = INDEX.reduce(
+    const sec = state.section === 'life' ? 'life' : 'ai';
+    const meta = SECTION_META[sec];
+    const pool = getSectionEpisodes(sec);
+    if (els.heroCard) els.heroCard.classList.toggle('is-life', sec === 'life');
+    if (els.heroEyebrow) els.heroEyebrow.textContent = meta.eyebrow;
+    if (els.heroTitle) els.heroTitle.textContent = meta.title;
+    if (els.heroDesc) els.heroDesc.innerHTML = meta.desc;
+    if (els.searchInput) els.searchInput.placeholder = meta.searchPlaceholder;
+
+    const podcasts = pool.filter((e) => e.kind === 'podcast').length;
+    const blogs = pool.filter((e) => e.kind === 'blog').length;
+    const totalChars = pool.reduce(
       (s, e) => s + (e.stats?.digestChars || 0) + (e.stats?.transcriptChars || 0) + (e.stats?.glossaryChars || 0),
       0
     );
-    const totalSvgs = INDEX.reduce((s, e) => s + (e.stats?.svgCount || 0), 0);
-    const verbatimCount = INDEX.filter((e) => e.stats?.hasVerbatim).length;
+    const totalSvgs = pool.reduce((s, e) => s + (e.stats?.svgCount || 0), 0);
+    const verbatimCount = pool.filter((e) => e.stats?.hasVerbatim).length;
+    const secUnit = sec === 'life' ? '篇生活与启发精编' : '篇 AI 前沿精编';
     els.heroStats.innerHTML = `
-      <span class="stat-chip"><strong>${INDEX.length}</strong> 篇前沿精编（按日期倒序）</span>
-      <span class="stat-chip">🎙️ <strong>${podcasts}</strong> 篇播客演讲 · 📝 <strong>${blogs}</strong> 篇技术博客</span>
+      <span class="stat-chip"><strong>${pool.length}</strong> ${secUnit}（全库共 ${INDEX.length} 篇）</span>
+      <span class="stat-chip">🎙️ <strong>${podcasts}</strong> 篇播客访谈 · 📝 <strong>${blogs}</strong> 篇博客长文</span>
       <span class="stat-chip">📜 <strong>${verbatimCount}</strong> 篇含完整逐字稿/原文</span>
       <span class="stat-chip">🎨 <strong>${totalSvgs}</strong> 张原创 SVG 信息图</span>
       <span class="stat-chip">📖 精编内容约 <strong>${(totalChars / 10000).toFixed(1)} 万字</strong></span>
@@ -107,12 +167,19 @@
   }
 
   function renderCategoryPills() {
-    const counts = { all: INDEX.length };
-    for (const e of INDEX) {
+    if (state.section === 'life') {
+      els.categoryPills.style.display = 'none';
+      els.categoryPills.innerHTML = '';
+      return;
+    }
+    els.categoryPills.style.display = '';
+    const pool = getSectionEpisodes('ai');
+    const counts = { all: pool.length };
+    for (const e of pool) {
       const c = e.category || 'foundation';
       counts[c] = (counts[c] || 0) + 1;
     }
-    els.categoryPills.innerHTML = CATEGORIES.map((c) => {
+    els.categoryPills.innerHTML = AI_CATEGORIES.map((c) => {
       const n = counts[c.id] || 0;
       const active = state.category === c.id ? 'active' : '';
       return `<button class="cat-pill ${active}" data-cat="${c.id}">${esc(c.label)} <span style="opacity:.65">(${n})</span></button>`;
@@ -120,13 +187,14 @@
   }
 
   function renderLibrary() {
+    const sec = state.section === 'life' ? 'life' : 'ai';
     const q = state.query.trim().toLowerCase();
-    const list = INDEX.filter((ep) => {
+    const list = getSectionEpisodes(sec).filter((ep) => {
       if (state.filter === 'podcast' && ep.kind !== 'podcast') return false;
       if (state.filter === 'blog' && ep.kind !== 'blog') return false;
       if (state.filter === 'international' && ep.region !== 'international') return false;
       if (state.filter === 'domestic' && ep.region !== 'domestic') return false;
-      if (state.category !== 'all' && (ep.category || 'foundation') !== state.category) return false;
+      if (sec === 'ai' && state.category !== 'all' && (ep.category || 'foundation') !== state.category) return false;
       if (!q) return true;
       const hay = [
         ep.title,
@@ -320,11 +388,12 @@
       `;
     }).join('');
 
-    const idx = INDEX.findIndex((x) => x.id === ep.id);
+    const secList = getSectionEpisodes(getEpSection(ep));
+    const idx = secList.findIndex((x) => x.id === ep.id);
     els.prevEpBtn.disabled = idx <= 0;
-    els.nextEpBtn.disabled = idx < 0 || idx >= INDEX.length - 1;
-    els.prevEpBtn.onclick = () => idx > 0 && navigate(INDEX[idx - 1].id, 'digest');
-    els.nextEpBtn.onclick = () => idx < INDEX.length - 1 && navigate(INDEX[idx + 1].id, 'digest');
+    els.nextEpBtn.disabled = idx < 0 || idx >= secList.length - 1;
+    els.prevEpBtn.onclick = () => idx > 0 && navigate(secList[idx - 1].id, 'digest');
+    els.nextEpBtn.onclick = () => idx >= 0 && idx < secList.length - 1 && navigate(secList[idx + 1].id, 'digest');
   }
 
   function setupScrollSpy() {
@@ -458,6 +527,7 @@
     state.tab = ['digest', 'transcript', 'verbatim', 'glossary'].includes(tabId) ? tabId : 'digest';
 
     els.libraryView.style.display = 'none';
+    if (els.aboutView) els.aboutView.style.display = 'none';
     els.readerView.style.display = 'flex';
     els.topSep.style.display = '';
     els.topDocTitle.style.display = '';
@@ -475,6 +545,9 @@
     try {
       const epData = await loadEpisode(epId);
       const ep = epData.meta;
+      const epSec = getEpSection(ep);
+      state.section = epSec;
+      updateSectionNavUI(epSec);
       if (state.tab === 'verbatim' && !ep.stats?.hasVerbatim) {
         state.tab = 'transcript';
       }
@@ -556,10 +629,21 @@
     }
   }
 
-  function showLibrary() {
+  function showLibrary(sec = null) {
+    if (sec === 'ai' || sec === 'life') {
+      if (state.section !== sec) {
+        state.category = 'all';
+      }
+      state.section = sec;
+    } else if (state.section === 'about') {
+      state.section = 'ai';
+    }
     state.epId = null;
-    document.title = 'Podcast Radar · 前沿大模型播客与技术博客精编库';
+    document.title = state.section === 'life'
+      ? '生活·人生·启发 · Podcast Radar'
+      : 'Podcast Radar · AI 与前沿科技精编库';
     els.libraryView.style.display = '';
+    if (els.aboutView) els.aboutView.style.display = 'none';
     els.readerView.style.display = 'none';
     els.topSep.style.display = 'none';
     els.topDocTitle.style.display = 'none';
@@ -569,11 +653,43 @@
     els.rawMdLink.style.display = 'none';
     els.mobileSidebarBtn.style.display = 'none';
     els.sidebar.classList.remove('open');
+    updateSectionNavUI(state.section);
+    renderHeroStats();
+    renderCategoryPills();
+    renderLibrary();
     window.scrollTo({ top: 0 });
   }
 
+  function showAbout() {
+    state.epId = null;
+    state.section = 'about';
+    document.title = 'About Me · LiangYJ (@momomoxiaobai) · Podcast Radar';
+    els.libraryView.style.display = 'none';
+    if (els.aboutView) els.aboutView.style.display = '';
+    els.readerView.style.display = 'none';
+    els.topSep.style.display = 'none';
+    els.topDocTitle.style.display = 'none';
+    els.scaleDownBtn.style.display = 'none';
+    els.scaleLabel.style.display = 'none';
+    els.scaleUpBtn.style.display = 'none';
+    els.rawMdLink.style.display = 'none';
+    els.mobileSidebarBtn.style.display = 'none';
+    els.sidebar.classList.remove('open');
+    updateSectionNavUI('about');
+    window.scrollTo({ top: 0 });
+  }
+
+  function navigateSection(sec) {
+    const hash = sec === 'life' ? '#/life' : sec === 'about' ? '#/about' : '#/ai';
+    if (location.hash !== hash) {
+      location.hash = hash;
+    } else {
+      handleRoute();
+    }
+  }
+
   function navigate(epId, tab = 'digest', anchor = null) {
-    const hash = epId ? `#/${epId}/${tab}${anchor ? '/' + anchor : ''}` : '#/';
+    const hash = epId ? `#/${epId}/${tab}${anchor ? '/' + anchor : ''}` : (state.section === 'life' ? '#/life' : '#/ai');
     if (location.hash !== hash) {
       location.hash = hash;
     } else {
@@ -583,8 +699,16 @@
 
   function handleRoute() {
     const raw = (location.hash || '').replace(/^#\/?/, '');
-    if (!raw) {
-      showLibrary();
+    if (!raw || raw === 'ai') {
+      showLibrary('ai');
+      return;
+    }
+    if (raw === 'life') {
+      showLibrary('life');
+      return;
+    }
+    if (raw === 'about') {
+      showAbout();
       return;
     }
     const parts = raw.split('/').filter(Boolean);
@@ -593,14 +717,20 @@
     const anchor = parts[2] || null;
     const exists = INDEX.some((e) => e.id === epId);
     if (!exists) {
-      showLibrary();
+      showLibrary('ai');
       return;
     }
     renderReader(epId, tab, anchor);
   }
 
   // Event bindings
-  els.libraryBtn.addEventListener('click', () => navigate(null));
+  els.libraryBtn.addEventListener('click', () => navigateSection(state.section === 'life' ? 'life' : 'ai'));
+  document.addEventListener('click', (ev) => {
+    const secBtn = ev.target.closest('[data-section]');
+    if (secBtn) {
+      navigateSection(secBtn.dataset.section);
+    }
+  });
   els.themeToggle.addEventListener('click', () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
     applyTheme();
@@ -682,8 +812,6 @@
 
   applyTheme();
   applyScale();
-  renderHeroStats();
-  renderCategoryPills();
-  renderLibrary();
+  updateSectionNavUI(state.section);
   handleRoute();
 })();

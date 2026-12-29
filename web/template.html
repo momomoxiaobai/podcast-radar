@@ -15,12 +15,25 @@
       <button id="mobileSidebarBtn" class="icon-btn mobile-menu-btn" title="切换目录" style="display:none">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
-      <button id="libraryBtn" class="topbar-brand" title="返回全部精选列表">
+      <button id="libraryBtn" class="topbar-brand" title="返回 Podcast Radar 首页">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
-        <span>Library</span>
+        <span class="hide-xs">Library</span>
       </button>
-      <span id="topSep" class="topbar-sep" style="display:none">/</span>
-      <span id="topDocTitle" class="topbar-doc-title" style="display:none"></span>
+      <nav id="topSectionNav" class="top-section-nav" aria-label="板块切换">
+        <button type="button" class="top-nav-btn active" data-section="ai">
+          <span>🤖 AI 前沿</span>
+          <span class="top-nav-count" id="navCountAi"></span>
+        </button>
+        <button type="button" class="top-nav-btn" data-section="life">
+          <span>🌱 生活·人生·启发</span>
+          <span class="top-nav-count" id="navCountLife"></span>
+        </button>
+        <button type="button" class="top-nav-btn" data-section="about">
+          <span>👤 About Me</span>
+        </button>
+      </nav>
+      <span id="topSep" class="topbar-sep hide-sm" style="display:none">/</span>
+      <span id="topDocTitle" class="topbar-doc-title hide-sm" style="display:none"></span>
     </div>
     <div class="topbar-right">
       <button id="scaleDownBtn" class="icon-btn hide-sm" title="缩小字号" style="display:none">A-</button>
@@ -33,19 +46,29 @@
       <button id="themeToggle" class="icon-btn bordered" title="切换浅色 / 深色模式">
         <svg id="themeIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
-      <a class="icon-btn bordered" href="https://github.com/momomoxiaobai/podcast-radar" target="_blank" rel="noopener" title="GitHub 仓库">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
-        <span class="hide-sm">GitHub</span>
+      <a class="icon-btn bordered gh-profile-btn" href="https://github.com/momomoxiaobai" target="_blank" rel="noopener" title="访问 LiangYJ (@momomoxiaobai) 的 GitHub 主页">
+        <img class="topbar-avatar" src="https://avatars.githubusercontent.com/u/47300579?v=4" alt="momomoxiaobai" width="16" height="16">
+        <span class="hide-sm">@momomoxiaobai</span>
+      </a>
+      <a class="icon-btn bordered hide-sm" href="https://github.com/momomoxiaobai/podcast-radar" target="_blank" rel="noopener" title="查看 podcast-radar GitHub 仓库">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        <span>Repo</span>
       </a>
     </div>
   </header>
 
-  <!-- View 1: Library Catalog -->
+  <!-- View 1: Library Catalog (AI 前沿 / 生活·人生·启发) -->
   <main id="libraryView" class="library-view">
-    <section class="hero">
-      <div class="hero-eyebrow">OPEN ARTIFACTS 4-TAB · FRONTIER LLM RADAR (2026)</div>
-      <h1>Podcast Radar · 前沿大模型播客与技术博客精编库</h1>
-      <p class="hero-desc">
+    <section id="heroCard" class="hero">
+      <div class="hero-top-row">
+        <div id="heroEyebrow" class="hero-eyebrow">OPEN ARTIFACTS 4-TAB · AI & FRONTIER TECH RADAR (2026)</div>
+        <div class="hero-section-switch" id="heroSectionSwitch">
+          <button type="button" class="hero-switch-btn active" data-section="ai">🤖 AI 前沿 <span id="heroCountAi"></span></button>
+          <button type="button" class="hero-switch-btn" data-section="life">🌱 生活·人生·启发 <span id="heroCountLife"></span></button>
+        </div>
+      </div>
+      <h1 id="heroTitle">Podcast Radar · AI 与前沿科技精编库</h1>
+      <p id="heroDesc" class="hero-desc">
         聚焦 Anthropic、OpenAI、Google DeepMind / Gemini、Thinking Machines、NVIDIA、AMI Labs、DeepSeek、智谱 GLM、Kimi 与 Qwen 等一线前沿动态，按发布日期从新到旧排列。每篇提供 <strong>四 Tab 结构（精华摘要 · 精编文稿/全文 · 完整逐字稿/原文 · 人物与术语）</strong>、实景截图 / 原版 Slides 与原创结构化 SVG 信息图。
       </p>
       <div class="hero-stats" id="heroStats"></div>
@@ -56,9 +79,9 @@
         <div class="filter-pills" id="filterPills">
           <button class="filter-pill active" data-filter="all">全部精选</button>
           <button class="filter-pill" data-filter="podcast">🎙️ 播客与演讲</button>
-          <button class="filter-pill" data-filter="blog">📝 技术博客</button>
-          <button class="filter-pill" data-filter="international">🌍 海外前沿</button>
-          <button class="filter-pill" data-filter="domestic">🌏 国内前沿</button>
+          <button class="filter-pill" data-filter="blog">📝 博客与长文</button>
+          <button class="filter-pill" data-filter="international">🌍 海外</button>
+          <button class="filter-pill" data-filter="domestic">🌏 国内</button>
         </div>
         <div class="search-controls">
           <select id="sortSelect" class="sort-select" aria-label="排序方式">
@@ -75,6 +98,88 @@
     </div>
 
     <div id="cardsGrid" class="cards-grid"></div>
+  </main>
+
+  <!-- View 3: About Me -->
+  <main id="aboutView" class="about-view" style="display:none">
+    <section class="about-hero">
+      <img class="about-avatar" src="https://avatars.githubusercontent.com/u/47300579?v=4" alt="LiangYJ (@momomoxiaobai)">
+      <div class="about-intro">
+        <div class="hero-eyebrow">ABOUT ME · CURATOR & BUILDER</div>
+        <h1>LiangYJ <span class="about-handle">@momomoxiaobai</span></h1>
+        <p class="about-meta">📍 Beijing · 大模型 / AI 工程与前沿技术观察者 · 播客与深度长文精读库维护者</p>
+        <p class="about-bio">
+          欢迎来到 <strong>Podcast Radar</strong>！这里是我长期维护的一座私人知识雷达与公开阅读站：一边紧盯全球最前沿的大模型、强化学习、Agent、Infra 与世界模型一手访谈和技术报告，一边沉淀超越技术周期的<strong>生活、人生、职场与认知启发</strong>。希望每一篇带原创信息图、实景截图与 100% 完整逐字稿的精编内容，都能帮你省下筛选噪声的时间，直接触达真正有复利价值的思想。
+        </p>
+        <div class="about-actions">
+          <a class="about-btn primary" href="https://github.com/momomoxiaobai" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            访问我的 GitHub 主页 ↗
+          </a>
+          <a class="about-btn" href="https://github.com/momomoxiaobai/podcast-radar" target="_blank" rel="noopener">
+            ⭐ 查看 Podcast Radar 仓库 ↗
+          </a>
+          <button type="button" class="about-btn" data-section="ai">🤖 逛 AI 前沿</button>
+          <button type="button" class="about-btn" data-section="life">🌱 逛生活·人生·启发</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>我的公开项目 · Projects</h2>
+      <div class="projects-grid">
+        <a class="project-card" href="https://momomoxiaobai.github.io/podcast-radar/" target="_blank" rel="noopener">
+          <div class="project-card-head">
+            <span class="project-icon">🎙️</span>
+            <strong>Podcast Radar</strong>
+            <span class="project-tag">本站 · 100 篇</span>
+          </div>
+          <p>仿 Open Artifacts 四 Tab（精华摘要 / 精编文稿 / 完整逐字稿 / 人物与术语）前沿 AI 与人生启发知识库，内置原创结构化 SVG 信息图与时间戳播放器。</p>
+        </a>
+        <a class="project-card" href="https://momomoxiaobai.github.io/paper-radar/" target="_blank" rel="noopener">
+          <div class="project-card-head">
+            <span class="project-icon">📄</span>
+            <strong>Paper Radar</strong>
+            <span class="project-tag">姐妹站 · 论文日报</span>
+          </div>
+          <p>Daily LLM, Agent, Reinforcement Learning, and Multimodal research paper notes —— 紧跟前沿大模型与智能体学术论文的日常精读雷达。</p>
+        </a>
+        <a class="project-card" href="https://momomoxiaobai.github.io/bored-mini-games/" target="_blank" rel="noopener">
+          <div class="project-card-head">
+            <span class="project-icon">🎮</span>
+            <strong>Bored Mini Games</strong>
+            <span class="project-tag">无聊开发小游戏</span>
+          </div>
+          <p>纯浏览器零依赖经典单机小游戏合集（含 3D WebGL2 运输船团队竞技），工作之余打开即玩的轻松解压角落。</p>
+        </a>
+        <a class="project-card" href="https://github.com/momomoxiaobai/LiangYJ.github.io" target="_blank" rel="noopener">
+          <div class="project-card-head">
+            <span class="project-icon">✍️</span>
+            <strong>LiangYJ.github.io</strong>
+            <span class="project-tag">Blog 2.0</span>
+          </div>
+          <p>个人技术与思考博客归档，记录工程实践、学习笔记与阶段性复盘。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2>本站编辑标准 · How It Works</h2>
+      <div class="principles-grid">
+        <div class="principle-card">
+          <h3>两大板块 · 双重视野</h3>
+          <p><strong>🤖 AI 前沿</strong> 聚焦基座、RL、Agent、Infra、世界模型与安全/AI4S 六大硬核赛道；<strong>🌱 生活·人生·启发</strong> 精选普通人成长、职场演进、心理福祉与跨周期思考。</p>
+        </div>
+        <div class="principle-card">
+          <h3>四 Tab 互补 · 零删减逐字稿</h3>
+          <p>先用 3 分钟扫 <code>精华摘要</code>，再按需细读 <code>精编文稿</code>，遇到关键原话一键切换 <code>100% 完整逐字稿/原文</code> 并支持站内关键词高亮跳转，随时速查 <code>人物与术语</code>。</p>
+        </div>
+        <div class="principle-card">
+          <h3>一手信源 · 视觉化思考</h3>
+          <p>全部内容严格锚定公开一手原稿、官方技术报告与校读实录，杜绝脑补编造；每篇配有 3–4 张统一暖白画布的定制结构化 SVG 信息图，把复杂框架一图看清。</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- View 2: Open Artifacts 4-Tab Document Reader -->
