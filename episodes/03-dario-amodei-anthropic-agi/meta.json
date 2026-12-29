@@ -1,0 +1,36 @@
+{
+  "id": "03-dario-amodei-anthropic-agi",
+  "number": "03",
+  "kind": "podcast",
+  "region": "international",
+  "title": "2026–2027 强 AI 窗口期与“被压缩的 21 世纪”：Dario Amodei 与 Anthropic 核心团队五小时深谈",
+  "originalTitle": "Dario Amodei: Anthropic CEO on Claude, AGI & the Future of AI & Humanity",
+  "subtitle": "从千亿美元算力集群与 RL 接力、RSP 安全分级，到亚里士多德性格训练与神经网络单义性显微镜，Anthropic 铁三角罕见亮出全盘路线图",
+  "show": "Lex Fridman Podcast #452",
+  "speakers": [
+    "Dario Amodei（Anthropic 联合创始人兼 CEO）",
+    "Amanda Askell（Anthropic 对齐微调与性格训练负责人）",
+    "Chris Olah（Anthropic 联合创始人、机械可解释性奠基人）",
+    "Lex Fridman（主持）"
+  ],
+  "date": "2024-11-11",
+  "durationOrReadTime": "5 小时 15 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=ugvHCXCOmm4",
+  "youtubeId": "ugvHCXCOmm4",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Scaling Laws",
+    "AGI 时间表",
+    "AI 安全与 RSP",
+    "机械可解释性",
+    "宪法 AI",
+    "Claude"
+  ],
+  "stats": {
+    "digestChars": 3563,
+    "transcriptChars": 8480,
+    "svgCount": 3,
+    "figureCount": 5
+  }
+}

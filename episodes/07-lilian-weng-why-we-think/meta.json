@@ -1,0 +1,34 @@
+{
+  "id": "07-lilian-weng-why-we-think",
+  "number": "07",
+  "kind": "blog",
+  "region": "international",
+  "title": "我们为何需要思考：测试时算力、推理强化学习与思维链忠实度全景",
+  "originalTitle": "Why We Think",
+  "subtitle": "打破每 token 固定算力枷锁：从并串行权衡、RLVR 顿悟时刻到直接惩罚 CoT 催生隐蔽作弊的安全困境",
+  "show": "Lil'Log",
+  "speakers": [
+    "Lilian Weng（翁丽莲）",
+    "John Schulman（审校与直接修改）"
+  ],
+  "date": "2025-05-01",
+  "durationOrReadTime": "约 40 分钟阅读",
+  "sourceUrl": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/parallel-vs-sequential.png",
+  "tags": [
+    "Test-Time Compute",
+    "Chain-of-Thought",
+    "RLVR",
+    "DeepSeek-R1",
+    "CoT Faithfulness",
+    "Latent Reasoning"
+  ],
+  "stats": {
+    "digestChars": 4016,
+    "transcriptChars": 10303,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

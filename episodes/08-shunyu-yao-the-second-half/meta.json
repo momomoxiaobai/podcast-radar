@@ -1,0 +1,33 @@
+{
+  "id": "08-shunyu-yao-the-second-half",
+  "number": "08",
+  "kind": "blog",
+  "region": "international",
+  "title": "AI 进入下半场：当通用 RL 配方把「解题」工业化，评测与定义问题成为胜负手",
+  "originalTitle": "The Second Half",
+  "subtitle": "为什么 RL 首次跨领域泛化倒置了算法、环境与先验的权重，以及破解「效用悖论」必须打破的自动单轮与 i.i.d. 两大评测前提",
+  "show": "Shunyu Yao Personal Blog",
+  "speakers": [
+    "Shunyu Yao（姚顺雨）"
+  ],
+  "date": "2025-04-10",
+  "durationOrReadTime": "约 12 分钟阅读",
+  "sourceUrl": "https://ysymyth.github.io/The-Second-Half/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/first-half-scale.png",
+  "tags": [
+    "Reinforcement Learning",
+    "Evaluation",
+    "Reasoning Agents",
+    "Utility Problem",
+    "tau-bench",
+    "ReAct"
+  ],
+  "stats": {
+    "digestChars": 3100,
+    "transcriptChars": 8257,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

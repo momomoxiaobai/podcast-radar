@@ -1,0 +1,482 @@
+(() => {
+  const INDEX = JSON.parse(document.getElementById('boot-index').textContent || '[]');
+  const cache = new Map();
+
+  const state = {
+    filter: 'all',
+    query: '',
+    epId: null,
+    tab: 'digest',
+    scale: Number(localStorage.getItem('pr_scale') || '1'),
+    theme: localStorage.getItem('pr_theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
+  };
+
+  const els = {
+    libraryView: document.getElementById('libraryView'),
+    readerView: document.getElementById('readerView'),
+    heroStats: document.getElementById('heroStats'),
+    filterPills: document.getElementById('filterPills'),
+    searchInput: document.getElementById('searchInput'),
+    cardsGrid: document.getElementById('cardsGrid'),
+    libraryBtn: document.getElementById('libraryBtn'),
+    mobileSidebarBtn: document.getElementById('mobileSidebarBtn'),
+    sidebar: document.getElementById('sidebar'),
+    sidebarBadge: document.getElementById('sidebarBadge'),
+    topSep: document.getElementById('topSep'),
+    topDocTitle: document.getElementById('topDocTitle'),
+    scaleDownBtn: document.getElementById('scaleDownBtn'),
+    scaleLabel: document.getElementById('scaleLabel'),
+    scaleUpBtn: document.getElementById('scaleUpBtn'),
+    rawMdLink: document.getElementById('rawMdLink'),
+    themeToggle: document.getElementById('themeToggle'),
+    tabsNav: document.getElementById('tabsNav'),
+    videoMount: document.getElementById('videoMount'),
+    docContent: document.getElementById('docContent'),
+    docStage: document.getElementById('docStage'),
+    prevEpBtn: document.getElementById('prevEpBtn'),
+    nextEpBtn: document.getElementById('nextEpBtn'),
+    lightbox: document.getElementById('lightbox'),
+    lightboxImg: document.getElementById('lightboxImg'),
+    lightboxCap: document.getElementById('lightboxCap'),
+  };
+
+  let scrollObserver = null;
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute('data-theme', state.theme);
+    localStorage.setItem('pr_theme', state.theme);
+  }
+
+  function applyScale() {
+    state.scale = Math.max(0.85, Math.min(1.25, +state.scale.toFixed(2)));
+    document.documentElement.style.setProperty('--reader-scale', String(state.scale));
+    els.scaleLabel.textContent = Math.round(state.scale * 100) + '%';
+    localStorage.setItem('pr_scale', String(state.scale));
+  }
+
+  function formatChars(n) {
+    if (!n) return '';
+    return n >= 10000 ? (n / 10000).toFixed(1) + ' 万字' : n.toLocaleString('zh-CN') + ' 字';
+  }
+
+  function renderHeroStats() {
+    const podcasts = INDEX.filter((e) => e.kind === 'podcast').length;
+    const blogs = INDEX.filter((e) => e.kind === 'blog').length;
+    const totalChars = INDEX.reduce((s, e) => s + (e.stats?.digestChars || 0) + (e.stats?.transcriptChars || 0) + (e.stats?.glossaryChars || 0), 0);
+    const totalSvgs = INDEX.reduce((s, e) => s + (e.stats?.svgCount || 0), 0);
+    els.heroStats.innerHTML = `
+      <span class="stat-chip"><strong>${INDEX.length}</strong> 篇前沿精编</span>
+      <span class="stat-chip">🎙️ <strong>${podcasts}</strong> 篇播客与演讲 · 📝 <strong>${blogs}</strong> 篇技术博客</span>
+      <span class="stat-chip">🎨 <strong>${totalSvgs}</strong> 张原创 SVG 信息图</span>
+      <span class="stat-chip">📖 总计约 <strong>${(totalChars / 10000).toFixed(1)} 万字</strong> 中文精编内容</span>
+    `;
+  }
+
+  function renderLibrary() {
+    const q = state.query.trim().toLowerCase();
+    const list = INDEX.filter((ep) => {
+      if (state.filter === 'podcast' && ep.kind !== 'podcast') return false;
+      if (state.filter === 'blog' && ep.kind !== 'blog') return false;
+      if (state.filter === 'international' && ep.region !== 'international') return false;
+      if (state.filter === 'domestic' && ep.region !== 'domestic') return false;
+      if (!q) return true;
+      const hay = [
+        ep.title,
+        ep.originalTitle,
+        ep.subtitle,
+        ep.show,
+        ...(ep.speakers || []),
+        ...(ep.tags || []),
+      ].join(' ').toLowerCase();
+      return hay.includes(q);
+    });
+
+    if (!list.length) {
+      els.cardsGrid.innerHTML = `<div class="empty-state">没有匹配的条目，换个关键词或筛选条件试试。</div>`;
+      return;
+    }
+
+    els.cardsGrid.innerHTML = list.map((ep) => {
+      const kindBadge = ep.kind === 'podcast'
+        ? `<span class="badge badge-podcast">🎙️ 播客 / 演讲</span>`
+        : `<span class="badge badge-blog">📝 技术博客</span>`;
+      const regionBadge = ep.region === 'domestic'
+        ? `<span class="badge badge-region">🌏 国内</span>`
+        : `<span class="badge badge-region">🌍 海外</span>`;
+      const transcriptLabel = ep.kind === 'podcast' ? '精编文稿' : '精编全文';
+      const coverSrc = `./episodes/${ep.id}/${ep.cover}`;
+      const isSvg = coverSrc.endsWith('.svg');
+      const totalC = (ep.stats?.digestChars || 0) + (ep.stats?.transcriptChars || 0);
+      return `
+        <article class="ep-card" data-ep="${esc(ep.id)}">
+          <div class="ep-card-cover">
+            <img src="${esc(coverSrc)}" alt="${esc(ep.title)}" loading="lazy" class="${isSvg ? 'is-svg' : ''}">
+            <span class="ep-card-num">#${esc(ep.number)}</span>
+          </div>
+          <div class="ep-card-body">
+            <div class="ep-card-badges">
+              ${kindBadge}
+              ${regionBadge}
+              <span class="badge badge-region">${esc(ep.date)}</span>
+            </div>
+            <h2 class="ep-card-title">${esc(ep.title)}</h2>
+            <div class="ep-card-show">${esc(ep.show)} · ${esc((ep.speakers || []).slice(0, 2).join(' / '))}</div>
+            <p class="ep-card-sub">${esc(ep.subtitle)}</p>
+            <div class="ep-card-footer">
+              <span>${formatChars(totalC)} · ${ep.stats?.svgCount || 3} 图</span>
+              <div class="ep-card-actions">
+                <button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="digest">精华摘要</button>
+                <button class="mini-tab-btn" data-open-ep="${esc(ep.id)}" data-open-tab="transcript">${transcriptLabel}</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  async function loadEpisode(id) {
+    if (cache.has(id)) return cache.get(id);
+    const res = await fetch(`./data/${id}.json`);
+    if (!res.ok) throw new Error('Failed to load episode ' + id);
+    const data = await res.json();
+    cache.set(id, data);
+    return data;
+  }
+
+  function renderVideoMount(ep, startSec = null) {
+    if (!ep.youtubeId) {
+      els.videoMount.innerHTML = '';
+      return;
+    }
+    const ytBase = `https://www.youtube.com/watch?v=${ep.youtubeId}`;
+    const biliLink = ep.bilibiliUrl
+      ? `<a href="${esc(ep.bilibiliUrl)}" target="_blank" rel="noopener">B站原片 ↗</a>`
+      : '';
+    const coverSrc = `./episodes/${ep.id}/${ep.cover}`;
+
+    if (startSec !== null) {
+      els.videoMount.innerHTML = `
+        <div class="video-box">
+          <div class="video-frame-wrap">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/${esc(ep.youtubeId)}?start=${Math.max(0, Math.floor(startSec))}&autoplay=1&rel=0"
+              title="${esc(ep.originalTitle)}"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen></iframe>
+          </div>
+          <div class="video-bar">
+            <span>▶ 正在定位至 <strong>${formatSec(startSec)}</strong> · 点击正文任意时间戳均可直接跳转</span>
+            <div class="video-bar-links">
+              <a href="${ytBase}&t=${Math.max(0, Math.floor(startSec))}s" target="_blank" rel="noopener">YouTube 原片 ↗</a>
+              ${biliLink}
+            </div>
+          </div>
+        </div>
+      `;
+      return;
+    }
+
+    els.videoMount.innerHTML = `
+      <div class="video-box">
+        <div class="video-frame-wrap">
+          <div class="video-poster" id="ytPosterBtn" title="点击加载嵌入式 YouTube 播放器">
+            <img src="${esc(coverSrc)}" alt="${esc(ep.originalTitle)}">
+            <span class="play-pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              播放原视频（${esc(ep.durationOrReadTime)}）
+            </span>
+          </div>
+        </div>
+        <div class="video-bar">
+          <span>原视频嵌入式播放器 · 点击文中任意时间戳可定位播放</span>
+          <div class="video-bar-links">
+            <a href="${ytBase}" target="_blank" rel="noopener">YouTube 打开 ↗</a>
+            ${biliLink}
+          </div>
+        </div>
+      </div>
+    `;
+    const poster = document.getElementById('ytPosterBtn');
+    if (poster) {
+      poster.addEventListener('click', () => renderVideoMount(ep, 0));
+    }
+  }
+
+  function formatSec(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    const pad = (x) => String(x).padStart(2, '0');
+    return h > 0 ? `${pad(h)}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+  }
+
+  function renderSidebar(epData) {
+    const ep = epData.meta;
+    const transcriptLabel = ep.kind === 'podcast' ? '精编文稿' : '精编全文';
+    const tabs = [
+      { id: 'digest', label: '精华摘要', outline: epData.tabs.digest.outline },
+      { id: 'transcript', label: transcriptLabel, outline: epData.tabs.transcript.outline },
+      { id: 'glossary', label: '人物与术语', outline: epData.tabs.glossary.outline },
+    ];
+
+    els.sidebarBadge.textContent = ep.kind === 'podcast' ? '🎙️ 播客' : '📝 博客';
+    els.tabsNav.innerHTML = tabs.map((t) => {
+      const isActive = t.id === state.tab;
+      const items = (t.outline || []).map((h) => `
+        <li class="outline-item level-${h.level}">
+          <a href="#/${esc(ep.id)}/${esc(t.id)}/${esc(h.id)}" data-jump-id="${esc(h.id)}" title="${esc(h.text)}">${esc(h.text)}</a>
+        </li>
+      `).join('');
+      return `
+        <div class="tab-group ${isActive ? 'active' : ''}">
+          <button class="tab-item ${isActive ? 'active' : ''}" data-switch-tab="${esc(t.id)}">
+            <svg class="tab-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 6 15 12 9 18"/></svg>
+            <span>${esc(t.label)}</span>
+          </button>
+          <ul class="outline-list">${items}</ul>
+        </div>
+      `;
+    }).join('');
+
+    const idx = INDEX.findIndex((x) => x.id === ep.id);
+    els.prevEpBtn.disabled = idx <= 0;
+    els.nextEpBtn.disabled = idx < 0 || idx >= INDEX.length - 1;
+    els.prevEpBtn.onclick = () => idx > 0 && navigate(INDEX[idx - 1].id, 'digest');
+    els.nextEpBtn.onclick = () => idx < INDEX.length - 1 && navigate(INDEX[idx + 1].id, 'digest');
+  }
+
+  function setupScrollSpy() {
+    if (scrollObserver) scrollObserver.disconnect();
+    const headings = Array.from(els.docContent.querySelectorAll('h1[id], h2[id], h3[id]'));
+    if (!headings.length) return;
+    const links = new Map();
+    els.tabsNav.querySelectorAll('.tab-group.active a[data-jump-id]').forEach((a) => {
+      links.set(a.dataset.jumpId, a);
+    });
+
+    scrollObserver = new IntersectionObserver((entries) => {
+      const visible = entries.filter((e) => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (!visible.length) return;
+      const id = visible[0].target.id;
+      links.forEach((a) => a.classList.remove('active'));
+      const active = links.get(id);
+      if (active) active.classList.add('active');
+    }, { rootMargin: '-60px 0px -70% 0px', threshold: 0.05 });
+
+    headings.forEach((h) => scrollObserver.observe(h));
+  }
+
+  async function renderReader(epId, tabId, anchorId = null) {
+    state.epId = epId;
+    state.tab = ['digest', 'transcript', 'glossary'].includes(tabId) ? tabId : 'digest';
+
+    els.libraryView.style.display = 'none';
+    els.readerView.style.display = 'flex';
+    els.topSep.style.display = '';
+    els.topDocTitle.style.display = '';
+    els.scaleDownBtn.style.display = '';
+    els.scaleLabel.style.display = '';
+    els.scaleUpBtn.style.display = '';
+    els.rawMdLink.style.display = '';
+    els.mobileSidebarBtn.style.display = '';
+
+    els.docContent.innerHTML = `<p style="color:var(--ink-muted)">正在载入精编文档...</p>`;
+
+    try {
+      const epData = await loadEpisode(epId);
+      const ep = epData.meta;
+      document.title = `${ep.title} · Podcast Radar`;
+      els.topDocTitle.textContent = ep.title;
+      els.rawMdLink.href = `https://github.com/momomoxiaobai/podcast-radar/blob/main/episodes/${ep.id}/${state.tab}.md`;
+
+      renderSidebar(epData);
+
+      const tabPayload = epData.tabs[state.tab];
+      els.docContent.innerHTML = tabPayload.html;
+
+      // Place YouTube player right below the H1 title (matching Open Artifacts Docs layout)
+      els.videoMount.innerHTML = '';
+      if (state.tab !== 'glossary' && ep.youtubeId) {
+        const h1 = els.docContent.querySelector('h1');
+        if (h1) {
+          h1.insertAdjacentElement('afterend', els.videoMount);
+        }
+        renderVideoMount(ep, null);
+      } else {
+        els.docContent.parentElement.insertBefore(els.videoMount, els.docContent);
+      }
+
+      // Wire interactive mention chips
+      els.docContent.querySelectorAll('[data-tab]').forEach((btn) => {
+        btn.addEventListener('click', (ev) => {
+          ev.preventDefault();
+          navigate(ep.id, btn.dataset.tab);
+        });
+      });
+
+      // Wire timestamp links to seek the embedded YouTube player
+      els.docContent.querySelectorAll('a.ts-link[data-yt-sec]').forEach((a) => {
+        a.addEventListener('click', (ev) => {
+          if (ev.metaKey || ev.ctrlKey || ev.shiftKey) return;
+          if (ep.youtubeId && a.dataset.ytId === ep.youtubeId) {
+            ev.preventDefault();
+            const sec = Number(a.dataset.ytSec || '0');
+            renderVideoMount(ep, sec);
+            els.videoMount.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // Wire internal chapter anchors (#ch-1 etc.)
+      els.docContent.querySelectorAll('a[href^="#"]').forEach((a) => {
+        const href = a.getAttribute('href');
+        if (href.startsWith('#/')) return;
+        a.addEventListener('click', (ev) => {
+          const targetId = href.slice(1);
+          const target = document.getElementById(targetId);
+          if (target) {
+            ev.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // Wire image/SVG lightbox zoom
+      els.docContent.querySelectorAll('figure img').forEach((img) => {
+        img.addEventListener('click', () => {
+          const fig = img.closest('figure');
+          const cap = fig?.querySelector('figcaption')?.textContent || img.alt || '';
+          els.lightboxImg.src = img.src;
+          els.lightboxImg.alt = img.alt || '';
+          els.lightboxCap.textContent = cap;
+          els.lightbox.classList.add('open');
+        });
+      });
+
+      setupScrollSpy();
+
+      if (anchorId) {
+        const el = document.getElementById(anchorId);
+        if (el) {
+          requestAnimationFrame(() => el.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+        }
+      } else {
+        window.scrollTo({ top: 0 });
+      }
+    } catch (err) {
+      els.docContent.innerHTML = `<div class="empty-state">加载失败：${esc(err.message)}</div>`;
+    }
+  }
+
+  function showLibrary() {
+    state.epId = null;
+    document.title = 'Podcast Radar · 前沿大模型播客与技术博客精编库';
+    els.libraryView.style.display = '';
+    els.readerView.style.display = 'none';
+    els.topSep.style.display = 'none';
+    els.topDocTitle.style.display = 'none';
+    els.scaleDownBtn.style.display = 'none';
+    els.scaleLabel.style.display = 'none';
+    els.scaleUpBtn.style.display = 'none';
+    els.rawMdLink.style.display = 'none';
+    els.mobileSidebarBtn.style.display = 'none';
+    els.sidebar.classList.remove('open');
+    window.scrollTo({ top: 0 });
+  }
+
+  function navigate(epId, tab = 'digest', anchor = null) {
+    const hash = epId ? `#/${epId}/${tab}${anchor ? '/' + anchor : ''}` : '#/';
+    if (location.hash !== hash) {
+      location.hash = hash;
+    } else {
+      handleRoute();
+    }
+  }
+
+  function handleRoute() {
+    const raw = (location.hash || '').replace(/^#\/?/, '');
+    if (!raw) {
+      showLibrary();
+      return;
+    }
+    const parts = raw.split('/').filter(Boolean);
+    const epId = parts[0];
+    const tab = parts[1] || 'digest';
+    const anchor = parts[2] || null;
+    const exists = INDEX.some((e) => e.id === epId);
+    if (!exists) {
+      showLibrary();
+      return;
+    }
+    renderReader(epId, tab, anchor);
+  }
+
+  // Event bindings
+  els.libraryBtn.addEventListener('click', () => navigate(null));
+  els.themeToggle.addEventListener('click', () => {
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+    applyTheme();
+  });
+  els.scaleDownBtn.addEventListener('click', () => { state.scale -= 0.05; applyScale(); });
+  els.scaleUpBtn.addEventListener('click', () => { state.scale += 0.05; applyScale(); });
+  els.mobileSidebarBtn.addEventListener('click', () => els.sidebar.classList.toggle('open'));
+
+  els.filterPills.addEventListener('click', (ev) => {
+    const btn = ev.target.closest('.filter-pill');
+    if (!btn) return;
+    state.filter = btn.dataset.filter;
+    els.filterPills.querySelectorAll('.filter-pill').forEach((p) => p.classList.toggle('active', p === btn));
+    renderLibrary();
+  });
+
+  els.searchInput.addEventListener('input', (ev) => {
+    state.query = ev.target.value;
+    renderLibrary();
+  });
+
+  els.cardsGrid.addEventListener('click', (ev) => {
+    const tabBtn = ev.target.closest('[data-open-ep]');
+    if (tabBtn) {
+      ev.stopPropagation();
+      navigate(tabBtn.dataset.openEp, tabBtn.dataset.openTab);
+      return;
+    }
+    const card = ev.target.closest('.ep-card');
+    if (card) navigate(card.dataset.ep, 'digest');
+  });
+
+  els.tabsNav.addEventListener('click', (ev) => {
+    const tabBtn = ev.target.closest('[data-switch-tab]');
+    if (tabBtn) {
+      els.sidebar.classList.remove('open');
+      navigate(state.epId, tabBtn.dataset.switchTab);
+      return;
+    }
+    const jump = ev.target.closest('a[data-jump-id]');
+    if (jump) {
+      ev.preventDefault();
+      els.sidebar.classList.remove('open');
+      const target = document.getElementById(jump.dataset.jumpId);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  els.lightbox.addEventListener('click', () => els.lightbox.classList.remove('open'));
+  document.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape') els.lightbox.classList.remove('open');
+  });
+
+  window.addEventListener('hashchange', handleRoute);
+
+  applyTheme();
+  applyScale();
+  renderHeroStats();
+  renderLibrary();
+  handleRoute();
+})();

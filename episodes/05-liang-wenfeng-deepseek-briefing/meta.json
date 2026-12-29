@@ -1,0 +1,36 @@
+{
+  "id": "05-liang-wenfeng-deepseek-briefing",
+  "number": "05",
+  "kind": "podcast",
+  "region": "domestic",
+  "title": "梁文锋四小时闭门实录：开源不是让利，克制才是通往 AGI 胜率最高的打法",
+  "originalTitle": "DeepSeek 梁文锋四小时投资者交流会完整实录",
+  "subtitle": "10 个月回本定价、AGI 五级阶梯、TileLang 瓦解 CUDA 与团队稳定唯一底线",
+  "show": "DeepSeek 投资者闭门交流会录音实录",
+  "speakers": [
+    "梁文锋（DeepSeek 深度求索创始人）",
+    "与会投资人"
+  ],
+  "date": "2026-05-20",
+  "durationOrReadTime": "3 小时 44 分钟",
+  "sourceUrl": "https://github.com/KnightQuals/deepseek-investor-meeting",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek",
+    "梁文锋",
+    "AGI 路线图",
+    "持续学习",
+    "开源商业化",
+    "国产芯片",
+    "TileLang",
+    "组织管理"
+  ],
+  "stats": {
+    "digestChars": 3745,
+    "transcriptChars": 9770,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

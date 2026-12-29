@@ -1,0 +1,34 @@
+{
+  "id": "04-yang-zhilin-kimi-k2-agentic",
+  "number": "04",
+  "kind": "podcast",
+  "region": "domestic",
+  "title": "走出“缸中之脑”：杨植麟复盘 Kimi K2、通用 Agent 泛化与无限攀登",
+  "originalTitle": "113. 和杨植麟时隔 1 年的对话：K2、Agentic LLM、缸中之脑和“站在无限的开端”",
+  "subtitle": "从纯长思考走向多轮环境交互，以 MuonClip 穿透数据墙，并“用 L4 解决 L3”的泛化瓶颈",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "杨植麟",
+    "张小珺"
+  ],
+  "date": "2025-08-27",
+  "durationOrReadTime": "100 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=ouG6jrkECrc",
+  "youtubeId": "ouG6jrkECrc",
+  "bilibiliUrl": "https://www.bilibili.com/video/BV1hFe1zSEXp/",
+  "cover": "assets/opening.jpg",
+  "tags": [
+    "Kimi K2",
+    "Agentic LLM",
+    "Test-Time Scaling",
+    "Muon",
+    "泛化",
+    "RL 管理"
+  ],
+  "stats": {
+    "digestChars": 3549,
+    "transcriptChars": 10865,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

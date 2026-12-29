@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Podcast Radar · 前沿大模型播客与技术博客精编库</title>
+  <meta name="description" content="仿 Open Artifacts 三 Tab（精华摘要 / 精编文稿 / 人物与术语）精选前沿大模型播客与技术博客知识库，含实景截图、原版 Slides 与原创 SVG 信息图。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231d5fa8'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23fff' stroke-width='2.4'/><circle cx='16' cy='16' r='3' fill='%23fff'/></svg>">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Top Bar (Open Artifacts Frame) -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="mobileSidebarBtn" class="icon-btn mobile-menu-btn" title="切换目录" style="display:none">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <button id="libraryBtn" class="topbar-brand" title="返回全部精选列表">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>Library</span>
+      </button>
+      <span id="topSep" class="topbar-sep" style="display:none">/</span>
+      <span id="topDocTitle" class="topbar-doc-title" style="display:none"></span>
+    </div>
+    <div class="topbar-right">
+      <button id="scaleDownBtn" class="icon-btn hide-sm" title="缩小字号" style="display:none">A-</button>
+      <span id="scaleLabel" class="icon-btn hide-sm" style="display:none;cursor:default">100%</span>
+      <button id="scaleUpBtn" class="icon-btn hide-sm" title="放大字号" style="display:none">A+</button>
+      <a id="rawMdLink" class="icon-btn bordered hide-sm" target="_blank" rel="noopener" style="display:none" title="在 GitHub 查看当前 Tab Markdown 源码">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span>Markdown</span>
+      </a>
+      <button id="themeToggle" class="icon-btn bordered" title="切换浅色 / 深色模式">
+        <svg id="themeIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a class="icon-btn bordered" href="https://github.com/momomoxiaobai/podcast-radar" target="_blank" rel="noopener" title="GitHub 仓库">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.38 7.86 10.9.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        <span class="hide-sm">GitHub</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- View 1: Library Catalog -->
+  <main id="libraryView" class="library-view">
+    <section class="hero">
+      <div class="hero-eyebrow">OPEN ARTIFACTS STYLE · FRONTIER LLM DIGESTS</div>
+      <h1>Podcast Radar · 前沿大模型播客与技术博客精编库</h1>
+      <p class="hero-desc">
+        面向最前沿大模型演进的高密度中文精编知识库。每篇严格采用 Open Artifacts <strong>三 Tab 结构（精华摘要 · 精编文稿/精编全文 · 人物与术语）</strong>，保留真实视频截图、原版演讲 Slides 与官方图表，并为每篇定制原创结构化 SVG 信息图，支持时间戳直跳原片与 Markdown 源码浏览。
+      </p>
+      <div class="hero-stats" id="heroStats"></div>
+    </section>
+
+    <div class="filter-bar">
+      <div class="filter-pills" id="filterPills">
+        <button class="filter-pill active" data-filter="all">全部精选</button>
+        <button class="filter-pill" data-filter="podcast">🎙️ 播客与演讲</button>
+        <button class="filter-pill" data-filter="blog">📝 技术博客</button>
+        <button class="filter-pill" data-filter="international">🌍 海外前沿</button>
+        <button class="filter-pill" data-filter="domestic">🌏 国内前沿</button>
+      </div>
+      <div class="search-box">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input id="searchInput" type="search" placeholder="搜索标题、嘉宾、模型、术语..." autocomplete="off">
+      </div>
+    </div>
+
+    <div id="cardsGrid" class="cards-grid"></div>
+  </main>
+
+  <!-- View 2: Open Artifacts 3-Tab Document Reader -->
+  <div id="readerView" class="reader-layout" style="display:none">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-header-left">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
+          <span>Tabs</span>
+        </div>
+        <span id="sidebarBadge" style="font-size:11px;font-weight:500"></span>
+      </div>
+      <nav id="tabsNav" class="tabs-nav"></nav>
+      <div class="sidebar-footer">
+        <button id="prevEpBtn" class="ep-nav-btn">← 上一篇</button>
+        <button id="nextEpBtn" class="ep-nav-btn">下一篇 →</button>
+      </div>
+    </aside>
+
+    <main id="docStage" class="doc-stage">
+      <article class="doc-column">
+        <div id="videoMount"></div>
+        <div id="docContent" class="prose"></div>
+      </article>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal for SVGs, Slides & Charts -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCap" class="lightbox-cap"></div>
+  </div>
+
+  <script id="boot-index" type="application/json">__EPISODES_INDEX__</script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "id": "10-qwen3-hybrid-thinking",
+  "number": "10",
+  "kind": "blog",
+  "region": "domestic",
+  "title": "Qwen3 开源混合思考架构：用一个模型统合深度推理与极速直答",
+  "originalTitle": "Qwen3: Think Deeper, Act Faster",
+  "subtitle": "8 款 Apache 2.0 开源全谱系、128 选 8 稀疏 MoE、36T 三阶段预训练、四阶段 RL 加强到弱蒸馏与单模型 Thinking Budget 控制",
+  "show": "Qwen Official Blog",
+  "speakers": [
+    "阿里巴巴通义千问团队（Qwen Team）"
+  ],
+  "date": "2025-04-29",
+  "durationOrReadTime": "约 15 分钟阅读",
+  "sourceUrl": "https://qwenlm.github.io/blog/qwen3/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/qwen3-banner.png",
+  "tags": [
+    "Qwen3",
+    "Hybrid Thinking",
+    "Thinking Budget",
+    "Sparse MoE",
+    "Post-training RL",
+    "MCP"
+  ],
+  "stats": {
+    "digestChars": 3031,
+    "transcriptChars": 6785,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}

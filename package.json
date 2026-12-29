@@ -1,0 +1,14 @@
+{
+  "name": "podcast-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Frontier LLM podcasts & technical blogs curated in Open Artifacts 3-tab format (精华摘要 / 精编文稿 / 人物与术语) with slides, charts, and bespoke SVG diagrams.",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "serve": "node scripts/build-site.mjs && python3 -m http.server 4173 --directory dist"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

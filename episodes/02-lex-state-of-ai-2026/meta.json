@@ -1,0 +1,36 @@
+{
+  "id": "02-lex-state-of-ai-2026",
+  "number": "02",
+  "kind": "podcast",
+  "region": "international",
+  "title": "2026 大模型全景判断：Scaling 未死、RLVR 接棒，中美开闭源进入轮流领跑期",
+  "originalTitle": "State of AI in 2026: LLMs, Coding, Scaling Laws, China, Agents, GPUs, AGI",
+  "subtitle": "Lex Fridman #490 深度对谈 Nathan Lambert 与 Sebastian Raschka：从 DeepSeek 时刻到 Claude Code、从三轴训练到千兆瓦算力，拆解 2026 年 AI 的技术重心与竞争格局",
+  "show": "Lex Fridman Podcast #490",
+  "speakers": [
+    "Nathan Lambert",
+    "Sebastian Raschka",
+    "Lex Fridman"
+  ],
+  "date": "2026-01-31",
+  "durationOrReadTime": "4 小时 25 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=EV7WhVT270Q",
+  "youtubeId": "EV7WhVT270Q",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "2026 AI 全景",
+    "Scaling Laws",
+    "RLVR",
+    "开源大模型",
+    "Coding Agent",
+    "中美竞争",
+    "GPU 算力"
+  ],
+  "stats": {
+    "digestChars": 3534,
+    "transcriptChars": 8647,
+    "svgCount": 3,
+    "figureCount": 7
+  }
+}
