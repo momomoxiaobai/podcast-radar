@@ -1,0 +1,35 @@
+{
+  "id": "49-karpathy-animals-vs-ghosts",
+  "number": "49",
+  "kind": "blog",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "我们在召唤幽灵，而非制造动物：Karpathy 评 Sutton「苦涩的教训」与大模型路线之争",
+  "originalTitle": "Animals vs Ghosts",
+  "subtitle": "为什么说「预训练是我们粗糙的进化」、幽灵与动物或许如飞机之于飞鸟，以及跳出刷榜开发的六大探索方向与五条硬核附录",
+  "show": "Andrej Karpathy Blog",
+  "speakers": [
+    "Andrej Karpathy"
+  ],
+  "date": "2025-10-01",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 8 分钟阅读",
+  "sourceUrl": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Bitter Lesson",
+    "Animals vs Ghosts",
+    "Pretraining",
+    "Reinforcement Learning",
+    "Continual Learning",
+    "Intrinsic Motivation"
+  ],
+  "stats": {
+    "digestChars": 3816,
+    "transcriptChars": 7640,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

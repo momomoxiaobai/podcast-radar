@@ -1,0 +1,37 @@
+{
+  "id": "40-zhang-peng-zhipu-ipo",
+  "number": "40",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "水泥般的开路人：智谱 CEO 张鹏上市前夜长谈，拆解全球大模型第一股的六年长跑",
+  "originalTitle": "129. 全球大模型第一股的上市访谈，和智谱CEO张鹏聊：敢问路在何方？",
+  "subtitle": "从清华首家成果转化与 1/14 成本训出 GLM-130B，到 60% 企业客户广义 MaaS、SLIME 强化学习与 AGI 五阶长跑",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "张鹏",
+    "张小珺"
+  ],
+  "date": "2026-01-08",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "147 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/695f008dc1e012a7abf0be09",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "智谱 AI",
+    "张鹏",
+    "大模型 IPO",
+    "GLM",
+    "MaaS",
+    "强化学习",
+    "AGI 路线图"
+  ],
+  "stats": {
+    "digestChars": 3486,
+    "transcriptChars": 10528,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

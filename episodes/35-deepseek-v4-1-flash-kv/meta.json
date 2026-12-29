@@ -1,0 +1,36 @@
+{
+  "id": "35-deepseek-v4-1-flash-kv",
+  "number": "35",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "DeepSeek-V4.1-Flash：把 KV 缓存压缩推向极限，8B/16B 轻量激活多线反超闭源旗舰",
+  "originalTitle": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+  "subtitle": "CED 砍半预填充至 8B、CSA2 + FP4 把全局 KV 压至 890 B/token（较 V1 降 437×）、SWA 有界重放将 SSD 持久化压缩至 1/8，45T 预训练与百万沙盒 RL 多线反超闭源旗舰",
+  "show": "DeepSeek-AI Technical Report",
+  "speakers": [
+    "DeepSeek-AI"
+  ],
+  "date": "2026-09-17",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 22 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2609.19969",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-V4.1-Flash",
+    "KV Cache Compression",
+    "CED",
+    "CSA2",
+    "FP4 KV Cache",
+    "SWA Bounded Replay",
+    "DSec"
+  ],
+  "stats": {
+    "digestChars": 3948,
+    "transcriptChars": 12483,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

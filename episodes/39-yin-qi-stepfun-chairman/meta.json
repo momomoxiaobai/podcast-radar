@@ -1,0 +1,37 @@
+{
+  "id": "39-yin-qi-stepfun-chairman",
+  "number": "39",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "大脑只有一个，终端定胜负：印奇出任阶跃星辰董事长复盘 150 亿淘汰赛与战略取舍",
+  "originalTitle": "131. 印奇出任阶跃星辰董事长的访谈：聪明人的诱惑、取舍、超长链路残酷淘汰赛、阶跃函数和超多元方程",
+  "subtitle": "从 AI 1.0 旷视到双掌阶跃星辰与千里科技：排除纯 2B 与纯软件 2C、以“基模+全模态+VLA”贯通车与创新终端，以及从“把把都上”到“双弹簧拉扯”的十五年反思",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "印奇（阶跃星辰董事长、千里科技董事长）",
+    "张小珺"
+  ],
+  "date": "2026-01-26",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 1 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/6976bdf0ef1cf272a76fa9f3",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "阶跃星辰",
+    "印奇",
+    "千里科技",
+    "基础模型",
+    "AI 终端",
+    "VLA",
+    "战略取舍"
+  ],
+  "stats": {
+    "digestChars": 4010,
+    "transcriptChars": 10091,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

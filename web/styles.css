@@ -394,6 +394,64 @@ mark.v-hit.v-current {
   font-weight: 500;
 }
 
+.search-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 1 460px;
+  justify-content: flex-end;
+}
+
+.sort-select {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--ink-body);
+  font-size: 12.5px;
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+  flex-shrink: 0;
+}
+.sort-select:focus {
+  border-color: var(--accent);
+}
+
+.ep-card-dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--ink-faint);
+  font-family: var(--font-mono);
+  margin: 0 0 8px;
+}
+.ep-card-dates .date-updated {
+  color: var(--accent);
+  font-weight: 500;
+}
+.dot-sep {
+  opacity: 0.45;
+}
+
+.article-dateline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--ink-muted);
+  margin: -10px 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.article-dateline strong {
+  color: var(--ink-body);
+  font-weight: 600;
+}
+
 .search-box {
   position: relative;
   min-width: 240px;

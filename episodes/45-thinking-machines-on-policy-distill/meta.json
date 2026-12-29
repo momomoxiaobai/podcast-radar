@@ -1,0 +1,37 @@
+{
+  "id": "45-thinking-machines-on-policy-distill",
+  "number": "45",
+  "kind": "blog",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "在线蒸馏：以 1/10 至 1/30 算力复现推理，从单题泛化到破解持续学习遗忘",
+  "originalTitle": "On-Policy Distillation",
+  "subtitle": "Thinking Machines Lab 以逐 token 反向 KL 结合学生自采样与教师密集打分，在数学推理、内部助手定制与反遗忘上给出全新后训练配方",
+  "show": "Thinking Machines Lab · Connectionism",
+  "speakers": [
+    "Kevin Lu",
+    "Thinking Machines Lab"
+  ],
+  "date": "2025-10-27",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 20 分钟阅读",
+  "sourceUrl": "https://thinkingmachines.ai/blog/on-policy-distillation/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "On-Policy Distillation",
+    "Reverse KL",
+    "Reinforcement Learning",
+    "Continual Learning",
+    "Tinker",
+    "Dense Rewards",
+    "Post-Training"
+  ],
+  "stats": {
+    "digestChars": 4190,
+    "transcriptChars": 8647,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

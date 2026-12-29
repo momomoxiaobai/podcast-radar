@@ -18,6 +18,7 @@
     "Anthropic Engineering"
   ],
   "date": "2026-11-25",
+  "updatedAt": "2026-12-29",
   "durationOrReadTime": "约 18 分钟阅读",
   "sourceUrl": "https://www.anthropic.com/research/migrating-api-to-rust",
   "youtubeId": null,

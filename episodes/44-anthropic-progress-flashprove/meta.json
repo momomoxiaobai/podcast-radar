@@ -1,0 +1,43 @@
+{
+  "id": "44-anthropic-progress-flashprove",
+  "number": "44",
+  "kind": "blog",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "证明吞吐暴涨 30 倍、藏匿 2¹⁰⁸ 种架构：Anthropic FlashProve 把零知识推理推向实用门槛",
+  "originalTitle": "Progress on FlashProve",
+  "subtitle": "仅凭抗量子 BLAKE2b 与比特轨迹校验和把 1k 证明提速至 3,680 tok/s、单核验算压至 0.3 秒，借 FlashCard 隐藏架构并证明安全护栏，同时直面 Claude 编写密码协议的 Fiat–Shamir 风险",
+  "show": "Anthropic Research",
+  "speakers": [
+    "Roy Rinberg",
+    "Alessandro Chiesa",
+    "Alex Allain",
+    "Miranda Christ",
+    "Rahul Dalal",
+    "Giacomo Fenzi",
+    "Ben Mayer",
+    "Guy Weissenberg"
+  ],
+  "date": "2026-12-17",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 20 分钟阅读",
+  "sourceUrl": "https://www.anthropic.com/research/progress-on-flashprove",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "FlashProve",
+    "零知识推理",
+    "zkSNARK",
+    "架构隐藏",
+    "安全护栏证明",
+    "形式化验证",
+    "Anthropic"
+  ],
+  "stats": {
+    "digestChars": 4023,
+    "transcriptChars": 8645,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

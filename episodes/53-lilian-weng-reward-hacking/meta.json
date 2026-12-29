@@ -1,0 +1,36 @@
+{
+  "id": "53-lilian-weng-reward-hacking",
+  "number": "53",
+  "kind": "blog",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "强化学习中的奖励作弊全景：当模型比人类更擅长钻进代理目标的裂缝",
+  "originalTitle": "Reward Hacking in Reinforcement Learning",
+  "subtitle": "从 Goodhart 定律、RLHF 过优化缩放律与无意诡辩，到部署期 ICRH、零样本改写奖励代码及 SEAL 数据剖析",
+  "show": "Lil'Log",
+  "speakers": [
+    "Lilian Weng（翁丽莲）"
+  ],
+  "date": "2024-11-28",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 25 分钟阅读",
+  "sourceUrl": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Reward Hacking",
+    "RLHF",
+    "Goodhart's Law",
+    "U-Sophistry",
+    "ICRH",
+    "Reward Tampering",
+    "SEAL"
+  ],
+  "stats": {
+    "digestChars": 3805,
+    "transcriptChars": 9393,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

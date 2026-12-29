@@ -1,0 +1,36 @@
+{
+  "id": "37-deepseek-v4-million-context",
+  "number": "37",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "DeepSeek-V4：百万上下文算力直降 73%、KV 压缩至一成，如何重塑开源长文与推理边界",
+  "originalTitle": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+  "subtitle": "1.6T/284B 双旗舰 MoE + CSA/HCA 混合注意力与 mHC 流形残差、MegaMoE 波次融合、全词表多师在线蒸馏 OPD 与 Putnam 120/120 满分",
+  "show": "DeepSeek-AI Technical Report（arXiv:2606.19348）",
+  "speakers": [
+    "DeepSeek-AI 研究与工程团队（梁文锋、代达迈、赵成刚、曾旺丁、解振达等）"
+  ],
+  "date": "2026-04-26",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 24 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2606.19348",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-V4",
+    "Million-Token Context",
+    "CSA & HCA",
+    "mHC",
+    "Muon Optimizer",
+    "MegaMoE",
+    "On-Policy Distillation"
+  ],
+  "stats": {
+    "digestChars": 3509,
+    "transcriptChars": 10549,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

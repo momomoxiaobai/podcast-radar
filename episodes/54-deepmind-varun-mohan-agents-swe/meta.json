@@ -1,0 +1,36 @@
+{
+  "id": "54-deepmind-varun-mohan-agents-swe",
+  "number": "54",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "多模型动态编排与可验证代码库：Google Antigravity 如何用智能体重塑软件工程",
+  "originalTitle": "How agents are reshaping software engineering",
+  "subtitle": "Google Antigravity 负责人 Varun Mohan 拆解 Gemini 4 动态编排、/swarm 隔离并行、可验证代码库与十万 Googler 实战",
+  "show": "Google Blog · Google DeepMind",
+  "speakers": [
+    "Varun Mohan"
+  ],
+  "date": "2026-11-30",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 12 分钟阅读",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Google Antigravity",
+    "Varun Mohan",
+    "Gemini 4",
+    "Orchestrator",
+    "/swarm",
+    "可验证代码库",
+    "Agent Harness"
+  ],
+  "stats": {
+    "digestChars": 3768,
+    "transcriptChars": 7152,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

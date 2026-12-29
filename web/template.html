@@ -60,9 +60,15 @@
           <button class="filter-pill" data-filter="international">🌍 海外前沿</button>
           <button class="filter-pill" data-filter="domestic">🌏 国内前沿</button>
         </div>
-        <div class="search-box">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-          <input id="searchInput" type="search" placeholder="搜索标题、嘉宾、机构、模型、术语..." autocomplete="off">
+        <div class="search-controls">
+          <select id="sortSelect" class="sort-select" aria-label="排序方式">
+            <option value="date">按原发布倒序</option>
+            <option value="updatedAt">按收录更新倒序</option>
+          </select>
+          <div class="search-box">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="searchInput" type="search" placeholder="搜索标题、嘉宾、机构、模型、术语..." autocomplete="off">
+          </div>
         </div>
       </div>
       <div class="category-bar" id="categoryPills"></div>

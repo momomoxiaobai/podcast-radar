@@ -1,0 +1,36 @@
+{
+  "id": "51-deepseek-r1-reasoning-rl",
+  "number": "51",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "rl-reasoning",
+  "title": "DeepSeek-R1：仅靠纯强化学习唤醒长思维链，29.4 万美元如何改写推理模型格局",
+  "originalTitle": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "subtitle": "零 SFT 纯 RL 催生 R1-Zero“顿悟时刻”、GRPO 无 Critic 训练、四阶段 800K 对齐与 1.5B–70B 蒸馏完胜小模型纯 RL",
+  "show": "DeepSeek-AI（arXiv:2501.12948 技术报告）",
+  "speakers": [
+    "DeepSeek-AI（王培艺、郭达雅、宋俊晓、苟志斌、邵智宏、梁文锋等）"
+  ],
+  "date": "2025-01-22",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 24 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2501.12948",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-R1",
+    "GRPO",
+    "强化学习推理",
+    "Aha Moment",
+    "知识蒸馏",
+    "MIT 开源",
+    "测试时缩放"
+  ],
+  "stats": {
+    "digestChars": 3462,
+    "transcriptChars": 9084,
+    "svgCount": 4,
+    "figureCount": 7
+  }
+}

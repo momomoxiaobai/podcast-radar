@@ -11,12 +11,14 @@
     { id: 'infra-systems', label: '⚡ Infra 与算力系统' },
     { id: 'world-models', label: '🌍 世界模型与具身' },
     { id: 'safety-ai4s', label: '🛡️ 安全对齐与 AI4S' },
+    { id: 'human-future', label: '💡 认知与未来启发' },
   ];
   const CAT_LABEL = Object.fromEntries(CATEGORIES.map((c) => [c.id, c.label]));
 
   const state = {
     filter: 'all',
     category: 'all',
+    sortBy: 'date',
     query: '',
     epId: null,
     tab: 'digest',
@@ -30,6 +32,7 @@
     heroStats: document.getElementById('heroStats'),
     filterPills: document.getElementById('filterPills'),
     categoryPills: document.getElementById('categoryPills'),
+    sortSelect: document.getElementById('sortSelect'),
     searchInput: document.getElementById('searchInput'),
     cardsGrid: document.getElementById('cardsGrid'),
     libraryBtn: document.getElementById('libraryBtn'),
@@ -137,6 +140,15 @@
       return hay.includes(q);
     });
 
+    list.sort((a, b) => {
+      if (state.sortBy === 'updatedAt') {
+        return (b.updatedAt || b.date || '').localeCompare(a.updatedAt || a.date || '')
+          || (Number(b.number) || 0) - (Number(a.number) || 0);
+      }
+      return (b.date || '').localeCompare(a.date || '')
+        || (Number(b.number) || 0) - (Number(a.number) || 0);
+    });
+
     if (!list.length) {
       els.cardsGrid.innerHTML = `<div class="empty-state">没有匹配的条目，换个关键词或筛选条件试试。</div>`;
       return;
@@ -167,10 +179,14 @@
               ${kindBadge}
               ${regionBadge}
               ${catBadge}
-              <span class="badge badge-region">${esc(ep.date)}</span>
             </div>
             <h2 class="ep-card-title">${esc(ep.title)}</h2>
             <div class="ep-card-show">${esc(ep.show)} · ${esc((ep.speakers || []).slice(0, 2).join(' / '))}</div>
+            <div class="ep-card-dates">
+              <span>原发布 ${esc(ep.date)}</span>
+              <span class="dot-sep">·</span>
+              <span class="date-updated">更新 ${esc(ep.updatedAt || ep.date)}</span>
+            </div>
             <p class="ep-card-sub">${esc(ep.subtitle)}</p>
             <div class="ep-card-footer">
               <span>${formatChars(totalC)} · ${ep.stats?.svgCount || 3} 图</span>
@@ -483,12 +499,31 @@
 
       els.docContent.innerHTML = tabPayload.html;
 
-      // Place YouTube player right below the H1 title (matching Open Artifacts Docs layout)
+      // Insert editorial dateline (原发布时间 + 收录更新时间 + 赛道) right below H1
+      const h1 = els.docContent.querySelector('h1');
+      let anchorAfterH1 = h1;
+      if (h1) {
+        const catFull = CAT_LABEL[ep.category] || '';
+        const regionTxt = ep.region === 'domestic' ? '🌏 国内' : '🌍 海外';
+        const dateline = document.createElement('div');
+        dateline.className = 'article-dateline';
+        dateline.innerHTML = `
+          <span><strong>原发布</strong> ${esc(ep.date)}</span>
+          <span class="dot-sep">·</span>
+          <span><strong>更新时间</strong> ${esc(ep.updatedAt || ep.date)}</span>
+          ${catFull ? `<span class="dot-sep">·</span><span>${esc(catFull)}</span>` : ''}
+          <span class="dot-sep">·</span>
+          <span>${regionTxt}</span>
+        `;
+        h1.insertAdjacentElement('afterend', dateline);
+        anchorAfterH1 = dateline;
+      }
+
+      // Place YouTube player right below the dateline (matching Open Artifacts Docs layout)
       els.videoMount.innerHTML = '';
       if ((state.tab === 'digest' || state.tab === 'transcript') && ep.youtubeId) {
-        const h1 = els.docContent.querySelector('h1');
-        if (h1) {
-          h1.insertAdjacentElement('afterend', els.videoMount);
+        if (anchorAfterH1) {
+          anchorAfterH1.insertAdjacentElement('afterend', els.videoMount);
         }
         renderVideoMount(ep, null);
         // Hide redundant cover figure if it repeats the exact same cover image already shown in the YouTube poster
@@ -594,6 +629,13 @@
     state.query = ev.target.value;
     renderLibrary();
   });
+
+  if (els.sortSelect) {
+    els.sortSelect.addEventListener('change', (ev) => {
+      state.sortBy = ev.target.value;
+      renderLibrary();
+    });
+  }
 
   els.verbatimSearchInput.addEventListener('input', (ev) => runVerbatimSearch(ev.target.value));
   els.verbatimSearchInput.addEventListener('keydown', (ev) => {

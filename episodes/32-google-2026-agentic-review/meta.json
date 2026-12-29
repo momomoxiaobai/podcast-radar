@@ -1,0 +1,38 @@
+{
+  "id": "32-google-2026-agentic-review",
+  "number": "32",
+  "kind": "blog",
+  "region": "international",
+  "category": "foundation",
+  "title": "Google 2026 AI 年度复盘：从元素周期模型、专用 TPU 8 到太空算力与蛋白水印，全栈押注智能体时代",
+  "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "subtitle": "DeepMind 与 Google 研究三巨头联名盘点：Gemini 氢氦氩碳氖钛矩阵、TPU 8 终结一芯通吃、量子魔态降错 40×、90 亿单碱基基因突变图谱与 Signal 加密协议形式化证明",
+  "show": "Google The Keyword",
+  "speakers": [
+    "James Manyika",
+    "Koray Kavukcuoglu",
+    "Demis Hassabis"
+  ],
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 14 分钟阅读",
+  "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Google DeepMind",
+    "Gemini 元素矩阵",
+    "TPU 8",
+    "AI for Science",
+    "Project Suncatcher",
+    "SynthID Bio",
+    "AlphaProof Code"
+  ],
+  "stats": {
+    "digestChars": 3441,
+    "transcriptChars": 9201,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

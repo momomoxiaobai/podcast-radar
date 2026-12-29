@@ -1,0 +1,37 @@
+{
+  "id": "31-deepmind-gemini-back-frontier",
+  "number": "31",
+  "kind": "blog",
+  "region": "international",
+  "category": "foundation",
+  "title": "Gemini 重返前沿的幕后账本：三轨汇流、10 万工程师盲测与「不惩罚思维链」安全铁律",
+  "originalTitle": "How we got Gemini back to the frontier",
+  "subtitle": "Google DeepMind VP Melvin Johnson 深度复盘 Neon 与 Helium：省超 40% 输出 Token、压低 43% 服务不足、严守思维链可监控性",
+  "show": "Google Official Blog",
+  "speakers": [
+    "Melvin Johnson",
+    "News from Google Team"
+  ],
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 12 分钟阅读",
+  "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Gemini Neon",
+    "Gemini Helium",
+    "后训练",
+    "行为工程",
+    "智能体安全",
+    "思维链可监控性",
+    "Google DeepMind"
+  ],
+  "stats": {
+    "digestChars": 4101,
+    "transcriptChars": 7882,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "52-zxj-r1-k15-o1-deep-read",
+  "number": "52",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "rl-reasoning",
+  "title": "最优美的算法最干净：精读 DeepSeek-R1、Kimi K1.5 与 OpenAI o1，揭秘强化学习推理拐点",
+  "originalTitle": "89. 逐句讲解DeepSeek-R1、Kimi K1.5、OpenAI o1技术报告——“最优美的算法最干净”",
+  "subtitle": "从预训练放缓到 10 万美元级 RL 杠杆、GRPO 删价值模型与 Aha Moment，再捞出 K1.5 被低估的 98.5% CoT 奖励模型与工程宝库",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "潘嘉宜（UC Berkeley AI Lab 博士生、TinyZero 作者）",
+    "张小珺"
+  ],
+  "date": "2025-02-04",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "2 小时 50 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/89.%20%E9%80%90%E5%8F%A5%E8%AE%B2%E8%A7%A3DeepSeek-R1%E3%80%81Kimi%20K1.5%E3%80%81OpenAI%20o1%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E2%80%94%E2%80%94%E2%80%9C%E6%9C%80%E4%BC%98%E7%BE%8E%E7%9A%84%E7%AE%97%E6%B3%95%E6%9C%80%E5%B9%B2%E5%87%80%E2%80%9D",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-R1",
+    "Kimi K1.5",
+    "OpenAI o1",
+    "强化学习",
+    "GRPO",
+    "思维链奖励模型",
+    "后训练缩放"
+  ],
+  "stats": {
+    "digestChars": 3524,
+    "transcriptChars": 10321,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

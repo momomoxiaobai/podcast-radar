@@ -1,0 +1,36 @@
+{
+  "id": "36-lilian-weng-scaling-laws-2026",
+  "number": "36",
+  "kind": "blog",
+  "region": "international",
+  "category": "foundation",
+  "title": "谨慎拟合缩放律：从算力配比演进、数据墙惩罚到对数外推的毫级陷阱",
+  "originalTitle": "Scaling Laws, Carefully",
+  "subtitle": "Lilian Weng 深度复盘 15 篇里程碑论文：和解 0.73 与 0.50、数据受限容量比过拟合惩罚，以及 L-BFGS 早停与 0.001 毫级噪声如何撕裂外推",
+  "show": "Lil'Log",
+  "speakers": [
+    "Lilian Weng（翁丽莲）"
+  ],
+  "date": "2026-06-24",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 25 分钟阅读",
+  "sourceUrl": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Scaling Laws",
+    "Chinchilla",
+    "IsoFLOP",
+    "数据墙",
+    "过拟合惩罚",
+    "对数外推",
+    "Lil'Log"
+  ],
+  "stats": {
+    "digestChars": 4100,
+    "transcriptChars": 9049,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

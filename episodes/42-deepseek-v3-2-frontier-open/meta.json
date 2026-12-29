@@ -1,0 +1,35 @@
+{
+  "id": "42-deepseek-v3-2-frontier-open",
+  "number": "42",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "DeepSeek-V3.2：用稀疏注意力、超 10% 算力 RL 与 8.5 万合成环境，把开源拉回闭源前沿",
+  "originalTitle": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+  "subtitle": "DSA 闪电索引器、GRPO 四大稳态护栏、1,827 个合成沙盒与 Speciale 国际四金全景拆解",
+  "show": "DeepSeek-AI 技术报告（arXiv）",
+  "speakers": [
+    "DeepSeek-AI"
+  ],
+  "date": "2025-12-02",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 25 分钟精读",
+  "sourceUrl": "https://arxiv.org/abs/2512.02556",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "DeepSeek-V3.2",
+    "DSA 稀疏注意力",
+    "GRPO 强化学习",
+    "智能体合成环境",
+    "国际奥赛四金",
+    "上下文管理"
+  ],
+  "stats": {
+    "digestChars": 3823,
+    "transcriptChars": 9260,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "55-openai-voyager-agent",
+  "number": "55",
+  "kind": "blog",
+  "region": "international",
+  "category": "agents-harness",
+  "title": "OpenAI Voyager 与 GPT-Ada：从芯片设计到自造 JS 引擎，前沿代理进入产业深水区",
+  "originalTitle": "Introducing OpenAI Voyager",
+  "subtitle": "从零设计 5.0× 吞吐 64 位 RISC-V 核、软件内核把 1 亿美元算力账单砍至 2,800 万、70 代理两天造出 37.5 万行 Safe Rust JS 引擎 jillclimb",
+  "show": "OpenAI Official Release",
+  "speakers": [
+    "OpenAI",
+    "Alex Starr (AMD)",
+    "Tom Pritchard (Shopify)",
+    "Axultan Alimkulov (Higgsfield)",
+    "Daniel Vogel (Epic Games)",
+    "Davide Asnaghi (Diode Computers)"
+  ],
+  "date": "2026-12-21",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 15 分钟阅读",
+  "sourceUrl": "https://openai.com/index/voyager/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "OpenAI Voyager",
+    "GPT-Ada",
+    "多代理编排",
+    "芯片与内核优化",
+    "jillclimb",
+    "具身机器人",
+    "迭代部署"
+  ],
+  "stats": {
+    "digestChars": 4920,
+    "transcriptChars": 10735,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

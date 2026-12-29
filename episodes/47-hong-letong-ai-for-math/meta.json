@@ -1,0 +1,37 @@
+{
+  "id": "47-hong-letong-ai-for-math",
+  "number": "47",
+  "kind": "podcast",
+  "region": "domestic",
+  "category": "rl-reasoning",
+  "title": "把数学变成 Lean：洪乐潼四小时深聊 AI for Math、半年 16 亿估值与“递归自进化”",
+  "originalTitle": "137. 对洪乐潼的4小时访谈：AI for Math、把数学变成Lean、数学天书中的证明、直觉、被创造与被发现的",
+  "subtitle": "从 Verve 餐巾纸算卡到普特南 12 题满分、Verina 98.93% 代码迁移、截胡小野肯与“盘子模型”的 ASI 扇形突刺",
+  "show": "张小珺 Jùn｜商业访谈录",
+  "speakers": [
+    "洪乐潼（Carina Hong，Axiom 创始人兼 CEO）",
+    "张小珺"
+  ],
+  "date": "2026-04-20",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "4 小时 24 分钟",
+  "sourceUrl": "https://www.xiaoyuzhoufm.com/episode/69e4e6951d989496e7fecc7b",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "AI for Math",
+    "Lean",
+    "Axiom",
+    "形式化证明",
+    "代码验证",
+    "递归自进化",
+    "Neo Lab"
+  ],
+  "stats": {
+    "digestChars": 3515,
+    "transcriptChars": 10854,
+    "svgCount": 4,
+    "figureCount": 4
+  }
+}

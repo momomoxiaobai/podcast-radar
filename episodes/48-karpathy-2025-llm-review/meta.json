@@ -1,0 +1,35 @@
+{
+  "id": "48-karpathy-2025-llm-review",
+  "number": "48",
+  "kind": "blog",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "Karpathy 2025 LLM 年度复盘：RLVR 吞噬预训练算力，我们在召唤「锯齿幽灵」而非饲养动物",
+  "originalTitle": "2025 LLM Year in Review",
+  "subtitle": "从 RLVR 成为第四大训练阶段、锯齿状幽灵智能与基准失信，到 Cursor 应用层、住进本地电脑的 Claude Code、Vibe Coding 与 Nano Banana 启示的 LLM GUI",
+  "show": "Andrej Karpathy Personal Blog",
+  "speakers": [
+    "Andrej Karpathy"
+  ],
+  "date": "2025-12-19",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 10 分钟阅读",
+  "sourceUrl": "https://karpathy.bearblog.dev/year-in-review-2025/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "RLVR",
+    "Jagged Intelligence",
+    "Context Engineering",
+    "Claude Code",
+    "Vibe Coding",
+    "LLM GUI"
+  ],
+  "stats": {
+    "digestChars": 3719,
+    "transcriptChars": 8687,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "34-openai-gpt-live-1-2",
+  "number": "34",
+  "kind": "blog",
+  "region": "international",
+  "category": "foundation",
+  "title": "GPT-Live-1.2：原生全双工视频落地，当 AI 首次在真实噪声中同时听、说、看",
+  "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+  "subtitle": "视听各 4/5 基准领跑、背景抗噪跃升至 94.0%、多语实体 pass³ 冲至 60.8%、API speech_eagerness 与 Be My Eyes 无障碍实测",
+  "show": "OpenAI Official Release",
+  "speakers": [
+    "OpenAI"
+  ],
+  "date": "2026-12-18",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 14 分钟阅读",
+  "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "GPT-Live-1.2",
+    "Full-Duplex Video",
+    "GPT-6.3 Astra",
+    "Voice Agents",
+    "speech_eagerness",
+    "Be My Eyes",
+    "Multimodal"
+  ],
+  "stats": {
+    "digestChars": 3289,
+    "transcriptChars": 6989,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

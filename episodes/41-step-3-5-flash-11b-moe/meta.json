@@ -1,0 +1,36 @@
+{
+  "id": "41-step-3-5-flash-11b-moe",
+  "number": "41",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "Step 3.5 Flash：11B 激活参数打平闭源旗舰，阶跃星辰如何用 S3F1 门控、MTP-3 与 MIS-PO 重绘 Agent 效率边界",
+  "originalTitle": "Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters",
+  "subtitle": "196B-A11B 稀疏底座 + 3:1 增头门控滑窗与 MTP-3（OpenRouter 首周 ~170 tok/s）、4,096 卡三类隐性 MoE 失稳破案、MIS-PO 离策略 RL 与全行业最高 +52.0% 工具增益",
+  "show": "阶跃星辰（StepFun · Technical Report）",
+  "speakers": [
+    "StepFun Team（沈向洋、姜大昕、张祥雨、朱亦博等）"
+  ],
+  "date": "2026-02-11",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 20 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2602.10604",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/orig-1.png",
+  "tags": [
+    "Step 3.5 Flash",
+    "11B 激活 MoE",
+    "S3F1 门控注意力",
+    "MTP-3 投机解码",
+    "MIS-PO",
+    "PaCoRe",
+    "Agent 基座"
+  ],
+  "stats": {
+    "digestChars": 3608,
+    "transcriptChars": 9357,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

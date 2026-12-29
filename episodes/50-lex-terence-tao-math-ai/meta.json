@@ -1,0 +1,37 @@
+{
+  "id": "50-lex-terence-tao-math-ai",
+  "number": "50",
+  "kind": "podcast",
+  "region": "international",
+  "category": "rl-reasoning",
+  "title": "陶哲轩深谈数学、物理与 AI：为什么“证明宇宙里没有阴谋”是最难的题，以及 Lean 如何开启无信任数学时代",
+  "originalTitle": "Terence Tao: Hardest Problems in Mathematics, Physics & the Future of AI | Lex Fridman Podcast #472",
+  "subtitle": "从挂谷猜想、三维纳维-斯托克斯超临界爆破与水力学图灵机，到 Lean 形式化 LaTeX 式相变、2,200 万道代数方程、AI“数学嗅觉”缺失与素数奇偶性障壁",
+  "show": "Lex Fridman Podcast",
+  "speakers": [
+    "陶哲轩（Terence Tao，UCLA 数学系教授、菲尔兹奖得主）",
+    "Lex Fridman"
+  ],
+  "date": "2025-06-15",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "3 小时 14 分钟",
+  "sourceUrl": "https://lexfridman.com/terence-tao-transcript",
+  "youtubeId": "HUkBz-cdB-k",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "陶哲轩",
+    "形式化证明 Lean",
+    "数学与 AI",
+    "纳维-斯托克斯",
+    "孪生素数",
+    "数学嗅觉",
+    "无信任数学"
+  ],
+  "stats": {
+    "digestChars": 3619,
+    "transcriptChars": 9610,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

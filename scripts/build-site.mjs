@@ -417,6 +417,11 @@ function main() {
     const hasVerbatim = fs.existsSync(verbatimPath);
     const verbatimMd = hasVerbatim ? fs.readFileSync(verbatimPath, 'utf8') : '';
 
+    // Ensure updatedAt (upload/record date) is always populated
+    if (!meta.updatedAt) {
+      meta.updatedAt = '2026-12-29';
+    }
+
     // Compute accurate char & asset counts
     const assetsDir = path.join(epDir, 'assets');
     const assetFiles = fs.existsSync(assetsDir) ? fs.readdirSync(assetsDir) : [];
@@ -476,8 +481,8 @@ function main() {
     );
   }
 
-  // Sort library index strictly reverse-chronological by publish date (newest 2026-12 first!)
-  index.sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.number || '').localeCompare(a.number || ''));
+  // Sort library index strictly reverse-chronological by publish date (newest first; numeric number tie-breaker for #100+)
+  index.sort((a, b) => (b.date || '').localeCompare(a.date || '') || (Number(b.number) || 0) - (Number(a.number) || 0));
 
   // Write index.html, styles.css, app.js, .nojekyll
   const tpl = fs.readFileSync(path.join(WEB_DIR, 'template.html'), 'utf8');

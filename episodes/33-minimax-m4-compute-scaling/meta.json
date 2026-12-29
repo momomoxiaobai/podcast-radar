@@ -1,0 +1,36 @@
+{
+  "id": "33-minimax-m4-compute-scaling",
+  "number": "33",
+  "kind": "blog",
+  "region": "domestic",
+  "category": "foundation",
+  "title": "MiniMax-M4：2.74T 稀疏多模态与软硬协同，如何在算力约束下逼近闭源前沿",
+  "originalTitle": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+  "subtitle": "MSA2 + MFlashKV 4KiB 直卸 SSD（Ascend 950DT 1,589 tps/chip）、功耗墙调优、28 专家先扩后聚 MOPD 与 27/30 开源第一",
+  "show": "MiniMax（MiniMax-M4 Technical Report）",
+  "speakers": [
+    "MiniMax 研发团队"
+  ],
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-29",
+  "durationOrReadTime": "约 24 分钟阅读",
+  "sourceUrl": "https://arxiv.org/abs/2612.11484",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "MiniMax-M4",
+    "MSA2",
+    "MFlashKV",
+    "MOPD",
+    "Forge",
+    "Power-Aware",
+    "Ascend 950DT"
+  ],
+  "stats": {
+    "digestChars": 3363,
+    "transcriptChars": 8314,
+    "svgCount": 4,
+    "figureCount": 8
+  }
+}
