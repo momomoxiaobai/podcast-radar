@@ -71,7 +71,7 @@ This section evaluates Seed1.8’s fundamental capabilities, including reasoning
 
 Specifically, we evaluate Seed1.8 on AIME-25 [4], HMMT-25(Feb) [4], BeyondAIME [7], AMO-Bench [3], IMO-AnswerBench [42], AetherCode [75], LiveCodeBench(v6) [32], LiveCodeBench pro [93], GPQA-Diamond [57], PHYBench [55], BioBench, KOR-Bench [43], ARC-AGI-1 [53], Inverse IFEval [90], MARS-Bench [81], MultiChallenge [17], Collie-Hard [84], EIFBench [99], MMLU [27], MMLU-pro [72], SuperGPQA [19], LPFQA [97], as well as six internal benchmarks designed for high-value real-world tasks.
 
-> **译**：具体而言，我们在 AIME-25 [4]、HMMT-25(Feb) [4]、BeyondAIME [7]、AMO-Bench [3]、IMO-AnswerBench [42]、AetherCode [75]、LiveCodeBench(v6) [32]、LiveCodeBench pro [93]、GPQA-Diamond [57]、PHYBench [55]、BioBench、KOR-Bench [43]、ARC-AGI-1 [53]、Inverse IFEval [90]、MARS-Bench [81]、MultiChallenge [17]、Collie-Hard [84]、EIFBench [99]、MMLU [27]、MMLU-pro [72]、SuperGPQA [19]、LPFQA [97] 以及六个专为高价值现实任务设计的内部基准上对 Seed1.8 进行了评估。
+> **译**：具体而言，我们在 AIME-25 [4]、HMMT-25(Feb) [4]、BeyondAIME [7]、AMO-Bench [3]、IMO-AnswerBench [42]、AetherCode [75]、LiveCodeBench(v6) [32]、LiveCodeBench pro [93]、GPQA-Diamond [57]、PHYBench [55]、BioBench、KOR-Bench [43]、ARC-AGI-1 [53]、Inverse IFEval [90]、MARS-Bench [81]、MultiChallenge [17]、Collie-Hard [84]、EIFBench [99]、MMLU [27]、MMLU-pro [72]、SuperGPQA [19]、LPFQA [97]，以及六项专为高价值真实世界任务设计的内部基准测试上对 Seed1.8 进行了评估。
 
 Reasoning.
 
@@ -103,19 +103,13 @@ Table 1: Evaluation of Seed1.8 across a wide range of benchmarks. We report Pass
 
  | High
 
- |
-
  | Claude-
 
  | Sonnet-4.5
 
- |
-
  | Gemini-
 
  | 2.5-pro
-
- |
 
  | Gemini-
 
@@ -237,25 +231,17 @@ Table 2: Performance of Seed1.8 on public visual-language benchmarks compared to
 
  | Sonnet-4.5
 
- |
-
  | GPT-5.1
 
  | High
-
- |
 
  | Gemini-
 
  | 2.5-Pro
 
- |
-
  | Gemini-
 
  | 3-Pro
-
- |
 
  | Seed1.5-VL
 
@@ -447,19 +433,13 @@ Table 4: Evaluation of Seed1.8 across a wide range of agentic tasks. Unless othe
 
  | High
 
- |
-
  | Claude-
 
  | Sonnet-4.5
 
- |
-
  | Gemini-
 
  | 2.5-pro
-
- |
 
  | Gemini-
 
@@ -537,7 +517,7 @@ To rigorously assess Seed1.8’s capabilities in real-world scenarios, we design
 
 Specifically, we evaluate Seed1.8 on GAIA [44], BrowseComp-en [77], BrowseComp-zh [95], MM-BrowseComp [35], WideSearch [78], HLE [51], SWE-Bench Verified [47], Multi-SWE-Bench [87], AInstein-SWE-Bench, Terminal Bench 2.0 [64], U-Artifacts (internal), DeepConsult [62], DeepResearchBench [18], DiscoX [91], BFCL-v4 [50], and τ2\tau^{2}-Bench [5]. We designed three benchmarks mirroring expert-level and daily life workflows, including FinSearchComp [30], XpertBench (internal), and World Travel (internal) benchmarks. Results are summarized in Table 4.
 
-> **译**：具体而言，我们在 GAIA [44]、BrowseComp-en [77]、BrowseComp-zh [95]、MM-BrowseComp [35]、WideSearch [78]、HLE [51]、SWE-bench Verified [47]、Multi-SWE-Bench [87]、AInstein-SWE-Bench、Terminal Bench 2.0 [64]、U-Artifacts（内部）、DeepConsult [62]、DeepResearchBench [18]、DiscoX [91]、BFCL-v4 [50] 和 \(\tau^2\)-Bench [5] 上对 Seed1.8 进行了评估。我们设计了三个模拟专家级及日常生活工作流的基准测试，包括 FinSearchComp [30]、XpertBench（内部）和 World Travel（内部）基准测试。结果总结在表 4 中。
+> **译**：具体而言，我们在 GAIA [44]、BrowseComp-en [77]、BrowseComp-zh [95]、MM-BrowseComp [35]、WideSearch [78]、HLE [51]、SWE-Bench Verified [47]、Multi-SWE-Bench [87]、AInstein-SWE-Bench、Terminal Bench 2.0 [64]、U-Artifacts（内部）、DeepConsult [62]、DeepResearchBench [18]、DiscoX [91]、BFCL-v4 [50] 以及 τ²-Bench [5] 上对 Seed1.8 进行了评估。我们设计了三个贴近专家级与日常生活工作流的基准测试，包括 FinSearchComp [30]、XpertBench（内部）和 World Travel（内部）基准测试。结果汇总于表 4。
 
 Agentic Search.
 
@@ -1752,8 +1732,6 @@ This is an internal benchmark for complex information processing frequently requ
 
  | Benchmark | Example Task
 
- |
-
  | Information
 
  | Processing
@@ -1767,8 +1745,6 @@ This is an internal benchmark for complex intention recognition, which is essent
 > **译**：这是一个用于复杂意图识别的内部基准测试，这对在线平台至关重要。这里有一个示例：
 
  | Benchmark | Example Task
-
- |
 
  | Intention
 
@@ -1784,8 +1760,6 @@ This is an internal benchmark to evaluate Seed1.8’s capability on structuerd e
 
  | Benchmark | Example Task
 
- |
-
  | Information
 
  | Extraction
@@ -1799,8 +1773,6 @@ This is an internal benchmark that defines various SOPs to evaluate Seed1.8’s 
 > **译**：这是一个定义了各种标准作业程序（SOP）以评估 Seed1.8 多步任务执行能力的内部基准测试。这里有一个示例：
 
  | Benchmark | Example Task
-
- |
 
  | Complex
 

@@ -358,7 +358,7 @@ Alex Albert
 
 And so, on today’s episode, how exactly are we going to turn what’s now our dream of this future into an actual plan, and maybe even change the way scientific discoveries are made going forward?
 
-> **译**：因此，在今天的节目中，我们究竟将如何把目前对未来的梦想转化为切实可行的计划，甚至改变未来科学发现诞生 А 的方式呢？
+> **译**：那么，在今天的节目中，我们究竟要如何把现在对这个未来的梦想转化为切实可行的计划，甚至改变未来科学发现的方式呢？
 
 [music]
 

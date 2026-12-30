@@ -207,11 +207,11 @@
 
 **Nathan Lambert** `[00:32:12]`: What does NCCL stand for? It&#8217;s NCCL.
 
-> **译**：Nathan Lambert：NCCL 代表什么？这就是 NCCL。
+> **译**：NCCL 代表什么？就是 NCCL。
 
 **Dylan Patel** `[00:32:14]`: Nvidia Communications Collectives Library.
 
-> **译**：Dylan Patel：Nvidia 集合通信库（Nvidia Communications Collectives Library）。
+> **译**：Nvidia 集合通信库。
 
 **Lex Fridman** `[00:32:16]`: Nice. Damn.
 
@@ -873,25 +873,25 @@
 
 **Nathan Lambert** `[01:26:20]`: Many companies have done seven nanometer chips. And the question is we don&#8217;t know how much Huawei was subsidizing production of that chip. Intel has made seven nanometer chips that are not profitable and things like this. So this is how it all feeds back into the economic engine of export controls.
 
-> **译**：许多公司都做过 7 纳米芯片。问题在于，我们不知道华为在多大程度上补贴了该芯片的生产。英特尔也制造过不赚钱的 7 纳米芯片，诸如此类。所以，这就是这一切如何反馈到出口管制的经济机器中去的。
+> **译**：很多公司都做过 7 纳米芯片。问题在于，我们不知道华为对那款芯片的生产补贴了多少。英特尔也造过不赚钱的 7 纳米芯片之类的产品。所以，这一切就是这样反过来作用于出口管制的经济引擎的。
 
 ## Cold war with China
 
 **Lex Fridman** `[01:26:36]`: Well, so you&#8217;re saying that for now, Xi Jinping has not felt the AGI, but it feels like the DeepSeek moment, there might be meetings going on now where he&#8217;s going to start wearing the same t-shirt and things are going to escalate.
 
-> **译**：那么，你是说目前习近平还没感受到 AGI 的压力，但感觉在经历了 DeepSeek 时刻之后，现在可能正在召开一些会议，他可能会开始穿上同款 T 恤，局势也要升级了。
+> **译**：嗯，所以你的意思是，目前为止习近平还没有感受到 AGI，但感觉就像迎来了 DeepSeek 时刻，现在可能已经在开会了，他也准备开始穿上同款 T 恤，局势将会升级。
 
 **Dylan Patel** `[01:26:52]`: I mean, he may have woken up last week. Liang Feng met the second command guy, and they had a meeting, and then the next day, they announced the AI subsidies, which are a trillion RMB.
 
-> **译**：我的意思是，他上周可能就已经惊醒了。梁丰（注：应为冯柳或相关人物/翻译误差，保持人名音译即可）会见了二把手，他们举行了会谈，紧接着第二天，他们就宣布了总额达一万亿元人民币的 AI 补贴。
+> **译**：我是说，他可能上周就已经醒悟过来了。梁文锋见了二号人物，他们开了个会，然后第二天就宣布了一万亿人民币的 AI 补贴。
 
 **Lex Fridman** `[01:27:05]`: So it&#8217;s possible that this DeepSeek moment is truly the beginning of a cold war.
 
-> **译**：所以，这个 DeepSeek 时刻很有可能真的是一场冷战的开始。
+> **译**：所以，这个 DeepSeek 时刻很有可能真的是一场冷战的开端。
 
 **Nathan Lambert** `[01:27:10]`: That&#8217;s what a lot of people are worried about. People in AI have been worried that this is going towards a cold war or already is.
 
-> **译**：这正是许多人所担心的。AI 界的人士一直担心局势正朝着冷战发展，或者说已经身处冷战之中。
+> **译**：这正是很多人所担心的。AI 领域的人一直担心这正在走向冷战，或者已经处于冷战之中了。
 
 **Lex Fridman** `[01:27:16]`: But it&#8217;s not DeepSeek&#8217;s fault, but there&#8217;s something, a bunch of factors came together where-
 
@@ -1529,7 +1529,7 @@
 
 **Nathan Lambert** `[02:18:41]`: Nine to 10 months ago [inaudible 02:18:42].
 
-> **译**：Nathan Lambert：九到十个月前。
+> **译**：9 到 10 个月前（听不清 02:18:42）。
 
 **Dylan Patel** `[02:18:42]`: Nine to 10 months ago. And I think it took them another handful of months to release it. So it&#8217;s like, there is a significant gap here. And especially with reasoning models, the word in the San Francisco street is that Anthropic has a better model than o3 and they won&#8217;t release it. Why? Because chains-of-thought are scary, and they are legitimately scary. If you look at R1, it flips back and forth between Chinese and English, sometimes it&#8217;s gibberish, and then the right answer comes out. And for you and I, it&#8217;s like, &#8220;Great. Great.&#8221;
 
@@ -1988,7 +1988,7 @@
 
 **Lex Fridman** `[02:59:13]`: So, we&#8217;re now using Gemini 2.0 Flash Thinking Experimental 121.
 
-> **译**：所以，我们现在使用的是 Gemini 2.0 Flash Thinking Experimental 121。
+> **译**：所以，我们现在正在使用 Gemini 2.0 Flash Thinking Experimental 121。
 
 **Nathan Lambert** `[02:59:20]`: It summarized the problem as humans self-domesticated apes.
 
@@ -2382,7 +2382,7 @@
 
 **Lex Fridman** `[03:32:09]`: All right, [inaudible 03:32:10].
 
-> **译**：Lex Fridman：好吧，[听不清 03:32:10]。
+> **译**：好的，（听不清 03:32:10）。
 
 **Dylan Patel** `[03:32:10]`: So, Japan has a law which you&#8217;re allowed to train on any training data and copyrights don&#8217;t apply if you want to train a model, A. B, Japan has 9 gigawatts of curtailed nuclear power. C, Japan is allowed under the AI diffusion rule to import as many GPUs as they&#8217;d like. So, all we have to do&#8230;
 
@@ -2666,15 +2666,15 @@
 
 **Dylan Patel** `[03:54:31]`: Today, individual largest is Elon. Right?
 
-> **译**：Dylan Patel：就目前而言，单个规模最大的是埃隆。对吧？
+> **译**：目前，单体最大的是 Elon。对吧？
 
 **Lex Fridman** `[03:54:36]`: Right. Elon&#8217;s cluster.
 
-> **译**：Lex Fridman：没错。埃隆的集群。
+> **译**：对，Elon 的集群。
 
 **Dylan Patel** `[03:54:36]`: Elon&#8217;s cluster in Memphis, 200,000 GPUs. Meta has 128,000, OpenAI has 100,000 now. Now to be clear, other companies have more GPUs than Elon. They just don&#8217;t have them in one place. And for training, you want them tightly connected. There&#8217;s some techniques that people are researching and working on that let you train across multiple regions. But for the most part, you want them all in one area so you can connect them highly with high-speed networking.
 
-> **译**：Dylan Patel：埃隆在孟菲斯的集群有 20 万张 GPU。Meta 有 12.8 万张，OpenAI 现在有 10 万张。需要说明的是，其他公司拥有的 GPU 总数其实比埃隆更多。它们只是没有把这些 GPU 放在同一个地方。对于训练来说，你希望它们紧密连接。人们目前正在研究和探索一些技术，能够让你跨多个区域进行训练。但大多数情况下，你还是希望把它们放在同一个地方，以便通过高速网络将它们紧密连接起来。
+> **译**：埃隆在孟菲斯的集群有 20 万块 GPU。Meta 现在有 12.8 万块，OpenAI 有 10 万块。不过需要说明的是，其他公司拥有的 GPU 比埃隆更多，只是没有集中在一个地方。而在进行训练时，你希望它们紧密相连。现在人们正在研究和开发一些支持跨多区域训练的技术，但大多数情况下，你还是希望把它们都部署在同一个区域，这样就能通过高速网络将它们高度互联起来。
 
 **** `[03:55:02]`: And so, Elon today has 200,000 H100s, 100,000 H100s and 100,000 H200s. Meta, OpenAI, and Amazon all have on the scale of a hundred thousand, a little bit less. But next this year, people are building much more. Anthrophic and Amazon are building a cluster of 400,000 trainium 2, which is Amazon-specific chip trying to get away from NVIDIA. Meta and OpenAI have scales for hundreds of thousands. But by next year, you&#8217;ll have 500,000 to 700,000 GPU clusters. And note, those GPUs are much higher power consumption than existing ones. Hopper&#8217;s 700 watts, Blackwell goes to 1,200 watts.
 
@@ -2682,11 +2682,11 @@
 
 **Lex Fridman** `[03:55:50]`: Nuts. Elon said he&#8217;ll get to a million. Do you think that&#8217;s actually feasible?
 
-> **译**：Lex Fridman：太疯狂了。埃隆说他要达到 100 万张。你觉得这真的可行吗？
+> **译**：太疯狂了。埃隆说他要做到一百万块。你觉得这真的可行吗？
 
 **Dylan Patel** `[03:55:56]`: I mean, I don&#8217;t doubt Elon. The filings that he has for the power plant and the Tesla battery packs, it&#8217;s clear he has some crazy plans for Memphis. Permits and stuff is open record, but it&#8217;s not quite clear what the time scales are. I just never doubt Elon. He&#8217;s going to surprise us.
 
-> **译**：Dylan Patel：我的意思是，我不会怀疑埃隆。他为发电厂和特斯拉电池组提交的备案文件表明，他对孟菲斯显然有一些疯狂的计划。许可证之类的是公开记录，但具体的具体时间表还不是很明确。我只是从来不会怀疑埃隆。他总会给我们带来惊喜。
+> **译**：我是说，我不怀疑埃隆。从他为发电厂和特斯拉电池组提交的申报文件来看，很明显他在孟菲斯有着一些疯狂的计划。许可证之类的文件都是公开记录，但具体的时间表还不太清楚。我就是从不怀疑埃隆，他会让我们大吃一惊的。
 
 **Lex Fridman** `[03:56:16]`: So, what&#8217;s the idea with these clusters? If you have a million GPUs, what percentage in a, let&#8217;s say 2 or 3 years, is used for training? What percent pre-training, and what percent is used for the actual computation?
 
@@ -3042,7 +3042,7 @@
 
 **Nathan Lambert** `[04:14:18]`: Powerful AI. Super powerful AI.
 
-> **译**：Nathan Lambert：强大的 AI。超级强大的 AI。
+> **译**：强大的 AI。超级强大的 AI。
 
 **Lex Fridman** `[04:14:20]`: But it&#8217;s a gradually increasing set of features that are useful and make-
 
@@ -3410,7 +3410,7 @@
 
 **Lex Fridman** `[04:41:24]`: And then you also said better than DeepSeek V3?
 
-> **译**：Lex Fridman：那你刚才还说比 DeepSeek V3 更好？
+> **译**：然后你还说过比 DeepSeek V3 更好？
 
 **Nathan Lambert** `[04:41:26]`: Yeah, on our eval benchmark. DeepSeek V3 is really similar. We have a safety benchmark to understand if it will say harmful things and things like that. And that&#8217;s what draws down most of the way. It&#8217;s still-
 

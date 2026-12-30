@@ -69,6 +69,8 @@ function renderInline(raw, ctx) {
 
   // Escape HTML first (except preserved placeholders)
   s = escHtml(s);
+  // Allow explicit <br> / <br/> line breaks inside Markdown tables & prose (code spans are already shielded)
+  s = s.replace(/&lt;br\s*\/?&gt;/gi, '<br>');
 
   // Open Artifacts cross-tab mention pills: [[tab:transcript|精编文稿]]
   s = s.replace(/\[\[tab:([a-z]+)\|([^\]]+)\]\]/g, (_, tabId, label) => {

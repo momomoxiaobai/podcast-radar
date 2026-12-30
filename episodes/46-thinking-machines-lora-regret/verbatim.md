@@ -132,7 +132,7 @@ To eliminate potential confounds from using a suboptimal learning rate, we swept
 
 Our experiments used Llama 3 series modelsThe Llama 3 Herd of Models (Dubey et al, 2024) and Qwen3 modelsQwen3 Technical Report (Qwen Team, 2025), including a mixture of experts (MoE) model.
 
-> **译**：我们的实验使用了 Llama 3 系列模型 The Llama 3 Herd of Models (Dubey et al, 2024) 和 Qwen3 模型 Qwen3 Technical Report (Qwen Team, 2025)，其中包括一个混合专家（MoE）模型。
+> **译**：我们的实验使用了 Llama 3 系列模型（《The Llama 3 Herd of Models》，Dubey 等，2024）以及 Qwen3 模型（《Qwen3 Technical Report》，Qwen Team，2025），其中包括一个混合专家（MoE）模型。
 
 -
 
@@ -246,8 +246,6 @@ A key finding from our experiments is that LoRA fully matches the learning perfo
 
 For these experiments, we used a basic policy gradient algorithm with an importance sampling correction; objective=∑tplearnerpsamplerAdvt\text{objective} =\sum_t \frac{p_{\text{learner}}}{p_{\text{sampler}}} Adv_tobjective=∑t​psampler​plearner​​Advt​.See Your Efficient RL Framework Secretly Brings You Off-Policy RL Training We used a GRPO-like centering schemeDeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models (Shao et al, 2024) where we sample multiple completions per problem and subtract the mean reward per group.
 
-> **译**：对于这些实验，我们使用了一种带有重要性采样修正（importance sampling correction）的基础策略梯度算法；\(\text{objective} = \sum_t \frac{p_{\text{learner}}}{p_{\text{sampler}}} \text{Adv}_t\)。参见《Your Efficient RL Framework Secretly Brings You Off-Policy RL Training》。我们使用了类似 GRPO 的中心化方案《DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models (Shao et al, 2024)》，即对每个问题采样多个补全（completions），并减去每个分组的平均奖励。
-
 Figure 6 (below) shows LR sweeps on the MATHMeasuring Mathematical Problem Solving With the MATH Dataset (Hendrycks et al, 2021) and GSMGSM8K: Training Verifiers to Solve Math Word Problems (Cobbe et al, 2021) datasets, using typical hyperparameters for each. We used the Llama-3.1-8B base model as Qwen2.5 and Qwen3 are known to have been pretrained on data that improves their math performance, as described by the Qwen tech reportsQwen2.5 Technical Report (Qwen Team, 2024), which makes it harder to measure what is being learned only during RL.
 
 > **译**：图 6（下方）展示了在 MATH《Measuring Mathematical Problem Solving With the MATH Dataset (Hendrycks et al, 2021)》和 GSM《GSM8K: Training Verifiers to Solve Math Word Problems (Cobbe et al, 2021)》数据集上的学习率搜索结果，两者均使用了各自的典型超参数。我们使用了 Llama-3.1-8B 基础模型，因为已知 Qwen2.5 和 Qwen3 在经过预训练时使用了能提升其数学性能的数据（如 Qwen 技术报告《Qwen2.5 Technical Report (Qwen Team, 2024)》中所述），这使得很难衡量在 RL 期间学到了什么。
@@ -298,7 +296,7 @@ Following Hu et al., we consider the following parametrization for LoRA:
 
 W′=W+αrBAW' = W + \frac{\alpha}{r}BAW′=W+rα​BA
 
-> **译**：\(W' = W + \frac{\alpha}{r}BA\)
+> **译**：$$W' = W + \frac{\alpha}{r}BA$$
 
 Where rrr is the LoRA rank, α\alphaα is the LoRA scaling factor, and AAA, BBB are the LoRA weight matrices (of rank rrr). We use α=32\alpha = 32α=32 for the experiments in this article, following standard practice from other implementations.
 
@@ -313,8 +311,6 @@ These plots look at the differences in the learning curves, early in training, f
 > **译**：这些图表展示了在采用相同学习率的情况下，不同秩在训练初期的学习曲线差异。左侧展示了学习曲线。右侧展示了秩 16 与秩 256 之间的差异，该差异会随着时间推移而增长。奇怪的是，在最初的几个步骤中它是负值（尽管极小），因此曲线的那一部分在图中缺失了。
 
 We can partly explain this result by looking at the expected update to the LoRA matrix after the very first training update. We can think of the LoRA product BABABA as the sum of rrr rank-1 outer products: BA=∑i=1rbiaiT=∑i=1rΔiBA = \sum_{i=1}^r b_i a_i^T = \sum_{i=1}^r \Delta_iBA=∑i=1r​bi​aiT​=∑i=1r​Δi​, where we define Δi=biaiT\Delta_i = b_i a_i^TΔi​=bi​aiT​. Here, ∂Loss/∂Δi\partial \text{Loss}/\partial \Delta_i∂Loss/∂Δi​ is the same for all iii; however the gradients ∂Loss/∂bi\partial \text{Loss}/\partial b_i∂Loss/∂bi​ and ∂Loss/∂ai\partial \text{Loss}/\partial a_i∂Loss/∂ai​ will depend on the initialization (∂Loss/∂bi\partial \text{Loss}/\partial b_i∂Loss/∂bi​ depends on aia_iai​, for example). Since the initialization of aia_iai​ and bib_ibi​ do not depend on rank, it follows that E[Δi]\mathbb{E}[\Delta_i]E[Δi​] is the same for all iii and does not depend on rank. At the first step of training, the expected update from each of these terms is equal and independent of the rank. It follows that (1/r)∑i=1rΔi(1/r)\sum_{i=1}^r \Delta_i(1/r)∑i=1r​Δi​ is just a sample average of rrr terms with the same expectation, so the expectation of the average, i.e., the change to the adapter (1/r)BA(1/r)BA(1/r)BA, doesn’t depend on the rank.
-
-> **译**：通过观察第一次训练更新后 LoRA 矩阵的期望更新，我们可以部分解释这一结果。我们可以将 LoRA 乘积 \(BA\) 视为 \(r\) 个秩为 1 的外积之和：\(BA = \sum_{i=1}^r b_i a_i^T = \sum_{i=1}^r \Delta_i\)，其中我们定义 \(\Delta_i = b_i a_i^T\)。这里，\(\partial \text{Loss}/\partial \Delta_i\) 对于所有 \(i\) 都是相同的；然而，梯度 \(\partial \text{Loss}/\partial b_i\) 和 \(\partial \text{Loss}/\partial a_i\) 将取决于初始化（例如，\(\partial \text{Loss}/\partial b_i\) 取决于 \(a_i\)）。由于 \(a_i\) 和 \(b_i\) 的初始化不依赖于秩，因此可以得出结论：\(\mathbb{E}[\Delta_i]\) 对于所有 \(i\) 都是相同的，并且不依赖于秩。在训练的第一步中，来自这些项中每一项的期望更新是相等的，且与秩无关。由此可见，\((1/r)\sum_{i=1}^r \Delta_i\) 只是具有相同期望的 \(r\) 个项的样本平均值，因此平均值的期望值（即对适配器的修改 \((1/r)BA\)）并不取决于秩。
 
 ### Parametrization invariances
 
@@ -362,8 +358,6 @@ For p,q>0p, q > 0p,q>0:
 
 initA→p⋅initA\text{init}_A → p \cdot \text{init}_AinitA​→p⋅initA​
 
-> **译**：\(\text{init}_A \to p \cdot \text{init}_A\)
-
 -
 
 LRA→p⋅LRALR_A → p \cdot LR_ALRA​→p⋅LRA​
@@ -383,8 +377,6 @@ Since two degrees of freedom out of the four don’t affect the learning process
 -
 
 α⋅initA⋅LRBα \cdot \text{init}_A \cdot LR_Bα⋅initA​⋅LRB​. This determines the scale of initial updates, or, equivalently, the initial slope of the learning curve. Since BBB is initialized to zero, LRALR_ALRA​ and the initial updates to AAA are irrelevant.
-
-> **译**：\(\alpha \cdot \text{init}_A \cdot LR_B\)。这决定了初始更新的规模，或者等价地决定了学习曲线的初始斜率。由于 \(B\) 初始化为零，\(LR_A\) 以及对 \(A\) 的初始更新是无关紧要的。
 
 -
 
@@ -423,8 +415,6 @@ For our empirical analysis, we conducted an LR sweep of 14 different Llama and Q
 > **译**：为了进行实证分析，我们在 Tulu3 数据集上针对 LoRA 和全量微调对 14 种不同的 Llama 和 Qwen 模型进行了学习率网格搜索（sweep）。根据这些搜索结果，我们拟合了一个函数，该函数根据模型的隐藏层维度以及指示其为 Llama 还是 Qwen 的标志来预测最优学习率。所使用的函数形式为：
 
 LR=MLoRA⋅(2000hidden size)model pow+LoRA pow\text{LR} = M_{\text{LoRA}} \cdot \left(\frac{2000}{\text{hidden size}}\right)^{\text{model pow} + \text{LoRA pow}}LR=MLoRA​⋅(hidden size2000​)model pow+LoRA pow
-
-> **译**：\(\text{LR} = M_{\text{LoRA}} \cdot \left(\frac{2000}{\text{hidden size}}\right)^{\text{model pow} + \text{LoRA pow}}\)
 
 Where:
 
@@ -504,8 +494,6 @@ As we showed earlier, if we put LoRA on only the attention layers, we get slower
 
 One possible explanation could come from thinking about the empirical neural tangent kernel (eNTK) as an approximation of what happens when we do a small amount of fine-tuning, following Malladi et al.A Kernel-Based View of Language Model Fine-Tuning (Malladi et al, 2022) eNTK is based on the dot products of gradients, specifically gradients gi=∂/∂θlog⁡p(tokeni∣prefixi)g_i = \partial/\partial\theta \log p(\text{token}_i | \text{prefix}_i)gi​=∂/∂θlogp(tokeni​∣prefixi​), and K(i,j)=gi⋅gjK(i, j) = g_i \cdot g_jK(i,j)=gi​⋅gj​. As a consequence, the layers with the most parameters will typically have the most influence on the kernel. The paper also points out the eNTK for LoRA is approximately the same as that for full fine-tuning, when you train all the layers. So LoRA training ≈\approx≈ eNTK(LoRA) ≈\approx≈ eNTK(FullFT) ≈\approx≈ FullFT. The approximation eNTK(LoRA) ≈\approx≈ eNTK(FullFT) only holds when we apply LoRA to the layers that contain most of the parameters which make up the dot products.
 
-> **译**：一种可能的解释可以从经验神经切线核（eNTK）的角度来思考，它将其视为我们进行少量微调时所发生情况的近似，遵循 Malladi 等人的研究（语言模型微调的基于核的视角，Malladi 等，2022）。eNTK 基于梯度的点积，具体而言是梯度 \(g_i = \partial/\partial\theta \log p(\text{token}_i | \text{prefix}_i)\)，且 \(K(i, j) = g_i \cdot g_j\)。因此，参数最多的层通常对核的影响最大。该论文还指出，当你训练所有层时，LoRA 的 eNTK 与全量微调的 eNTK 大致相同。因此，\(\text{LoRA 训练} \approx \text{eNTK(LoRA)} \approx \text{eNTK(FullFT)} \approx \text{全量微调}\)。只有当我们把 LoRA 应用于包含构成点积的大部分参数的层时，近似关系 \(\text{eNTK(LoRA)} \approx \text{eNTK(FullFT)}\) 才能成立。
-
 ### How much capacity is needed by supervised and reinforcement learning?
 
 Past workPhysics of Language Models: Part 3.3, Knowledge Capacity Scaling Laws (Allen-Zhu and Li, 2024) has shown that neural networks can store 2 bits per parameter. These results pertain to the maximum amount of information absorbed in the long-training limit, not to the compute efficiency or rate of learning.
@@ -526,19 +514,13 @@ For RL, we claimed that policy gradient algorithms learn roughly 1 bit of inform
 
 We can sharpen the bits-counting argument in information-theoretic terms. Consider an episode, consisting of a trajectory τ\tauτ and final reward, as a message (i.e., a noisy channel) that provides some information about the unknown reward function RRR. We’ll condition on the current policy and training history and look at the mutual information between the policy gradient estimator and RRR. The REINFORCE update is G=S⋅AdvG = S \cdot \text{Adv}G=S⋅Adv with S=∇log⁡pθ(τ)S = \nabla \log p_\theta(\tau)S=∇logpθ​(τ). SSS is independent of RRR given the history, so the only RRR-dependent component is the scalar advantage.
 
-> **译**：我们可以用信息论的术语来使比特计数论证更加精确。考虑一个由轨迹 \(\tau\) 和最终奖励组成的回合，将其视为一条消息（即噪声信道），它提供了关于未知奖励函数 \(R\) 的一些信息。我们将以当前策略和训练历史为条件，考察策略梯度估计器与 \(R\) 之间的互信息。REINFORCE 的更新公式为 \(G = S \cdot \text{Adv}\)，其中 \(S = \nabla \log p_\theta(\tau)\)。在给定历史的条件下，\(S\) 与 \(R\) 是独立的，因此唯一与 \(R\) 相关的成分是标量优势函数（advantage）。
-
 By the data processing inequality:
 
 > **译**：根据数据处理不等式：
 
 I(G;R∣history)≤I((S,Adv);R∣history)=I(Adv;R∣S,history)≤H(Adv).I(G ; R | \text{history}) \leq I((S, \text{Adv}) ; R | \text{history}) = I(\text{Adv} ; R | S, \text{history}) \leq H(\text{Adv}).I(G;R∣history)≤I((S,Adv);R∣history)=I(Adv;R∣S,history)≤H(Adv).
 
-> **译**：\(I(G;R|\text{history}) \leq I((S,\text{Adv});R|\text{history}) = I(\text{Adv};R|S,\text{history}) \leq H(\text{Adv})\)。
-
 If we quantize the advantage into BBB bins, then H(Adv)≲log⁡(B)H(\text{Adv}) \lesssim \log(B)H(Adv)≲log(B). That is, the number of bits of useful information gleaned per episode is O(1)O(1)O(1), independent of model size. These bits tell us which member of a discrete set of reward functions (or, equivalently, optimal-policy classes) we’re in. This analysis of mutual information mirrors what’s used in some theoretical analysis of optimization algorithms.Information Complexity of Black-Box Convex Optimization: A New Look via Feedback Information Theory (Raginsky and Rakhlin, 2009) Note that this estimate is an upper bound on the information absorbed by training; the actual amount learned will depend on the policy initialization and other details. For example, if we initialize with a policy that doesn’t get any reward, then the entropy of the advantage is zero (not log(B)), and it won’t learn anything.
-
-> **译**：如果我们把优势函数量化成 \(B\) 个箱（bins），那么 \(H(\text{Adv}) \lesssim \log(B)\)。也就是说，每个回合收集到的有用信息的比特数是 \(O(1)\) 的，与模型大小无关。这些比特告诉我们，我们处于离散奖励函数集（或等价的、最优策略类集）中的哪一个成员。这种对互信息的分析反映了某些优化算法理论分析中所使用的方法。黑箱凸优化的信息复杂度：通过反馈信息理论的新视角（Raginsky 和 Rakhlin，2009 年）。请注意，这一估计是训练所吸收信息的上限；实际学到的量将取决于策略初始化和其他细节。例如，如果初始化的策略根本无法获得任何奖励，那么优势函数的熵就是零（而不是 \(\log(B)\)），并且它学不到任何东西。
 
 ### Compute efficiency advantage of LoRA
 
@@ -574,8 +556,6 @@ The forward pass requires N2N^2N2 multiply-adds, and the backward pass requires 
 > **译**：前向传递需要 \(N^2\) 次乘加运算，后向传递需要另外的 \(2 \cdot N^2\) 次，总计 \(3N^2\) 次。因此，同时需要这两者的训练所使用的 FLOPs 是仅前向推理的 3 倍。
 
 With LoRA, we replace WWW by W+BAW + BAW+BA, where B∈RN×RB \in \mathbb{R}^{N \times R}B∈RN×R and A∈RR×NA \in \mathbb{R}^{R \times N}A∈RR×N, with R≪NR \ll NR≪N. Since we only update Aˉ\bar{A}Aˉ and Bˉ\bar{B}Bˉ, we replace the third step of updating Wˉ\bar{W}Wˉ with a much cheaper operation. AAA and BBB are N⋅RN \cdot RN⋅R matrices, so the full forward-backward computation on each requires 3NR3NR3NR multiply-adds instead of 3N23N^23N2 for WWW. The total for both is 6NR6NR6NR. We also perform the forward-backward pass on WxWxWx and xˉ\bar{x}xˉ, equivalent to the first two steps of FullFT. The total number of multiply-adds is 2N2+6NR2N^2 + 6NR2N2+6NR. With R≪NR \ll NR≪N, this is slightly more than 23\frac{2}{3}32​ of 3N23N^23N2.
-
-> **译**：在使用 LoRA 时，我们将 \(W\) 替换为 \(W + BA\)，其中 \(B \in \mathbb{R}^{N \times R}\) 且 \(A \in \mathbb{R}^{R \times N}\)，并且 \(R \ll N\)。由于我们只更新 \(\bar{A}\) 和 \(\bar{B}\)，我们用一个开销小得多的操作来代替更新 \(\bar{W}\) 的第三步。\(A\) 和 \(B\) 是 \(N \cdot R\) 的矩阵，因此对每个矩阵进行完整的前向-后向计算需要 \(3NR\) 次乘加运算，而不是 \(W\) 的 \(3N^2\) 次。两者的总和为 \(6NR\)。我们还对 \(Wx\) 和 \(\bar{x}\) 执行前向-后向传递，这相当于全量微调的前两步。乘加运算的总数为 \(2N^2 + 6NR\)。由于 \(R \ll N\)，这略多于 \(3N^2\) 的 \(\frac{2}{3}\)。
 
 If we plotted LoRA performance over FLOPsThis analysis omits FLOPs used for attention, which could be significant in long-context settings. instead of training steps, it would show a clear advantage over FullFT.
 
@@ -625,7 +605,7 @@ Aside from its practical uses, research on LoRA has also led us to deeper invest
 
 We thank Dan Alexander Biderman, Weizhu Chen, Daniel Han, and Sadhika Malladi for their insightful feedback on an earlier draft of this post.
 
-> **译**：感谢 Dan Alexander Biderman、Weizhu Chen、Daniel Han 和 Sadhika Malladi 对本文早期草稿提出的深刻反馈。
+> **译**：我们感谢 Dan Alexander Biderman、Weizhu Chen、Daniel Han 和 Sadhika Malladi 对本文早期草稿提出的富有洞见的反馈。
 
 ## Citation
 
@@ -635,12 +615,10 @@ Please cite this work as:
 
 Schulman, John and Thinking Machines Lab, "LoRA Without Regret",Thinking Machines Lab: Connectionism, Sep 2025.
 
-> **译**：Schulman, John and Thinking Machines Lab, "LoRA Without Regret",Thinking Machines Lab: Connectionism, Sep 2025.
+> **译**：John Schulman 与 Thinking Machines Lab，“无悔使用 LoRA”，《Thinking Machines Lab：连接主义》，2025 年 9 月。
 
 Or use the BibTeX citation:
 
 > **译**：或使用 BibTeX 引用：
 
 @article{schulman2025lora, author = {John Schulman and Thinking Machines Lab}, title = {LoRA Without Regret}, journal = {Thinking Machines Lab: Connectionism}, year = {2025}, note = {https://thinkingmachines.ai/blog/lora/}, doi = {10.64434/tml.20250929},}
-
-> **译**：@article{schulman2025lora, author = {John Schulman and Thinking Machines Lab}, title = {LoRA Without Regret}, journal = {Thinking Machines Lab: Connectionism}, year = {2025}, note = {https://thinkingmachines.ai/blog/lora/}, doi = {10.64434/tml.20250929},}

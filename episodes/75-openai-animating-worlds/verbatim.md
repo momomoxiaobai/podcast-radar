@@ -148,7 +148,7 @@ Platformshot/station.cpp:396
 
 395Station kit(s);396kit.build(Build(a),portSign(s));397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));
 
-> **译**：Station kit(s); kit.build(Build(a), portSign(s)); a.finish(s).place(s, translate({-17, 14, 268}) * rotateZ(8 * deg));
+> **译**：第395行实例化车站套件 kit(s)；第396行调用 kit.build(Build(a), portSign(s)) 进行构建；第397行执行 a.finish(s) 完成构建，并按平移 {-17, 14, 268} 与绕 Z 轴旋转 8 度的变换将其放置于 s。
 
 Cameracamera.py:200
 
@@ -156,15 +156,13 @@ Cameracamera.py:200
 
 196lens = zoom_at(t) * breathing200return Camera(track(t), rotation,201lens=lens, aperture=lens/5., inv_focus=focus)
 
-> **译**：lens = zoom_at(t) * breathing200return Camera(track(t), rotation, lens=lens, aperture=lens/5., inv_focus=focus)
+> **译**：第196行：焦距 = 缩放(t) * 呼吸效应；第200行：返回 摄像机(轨迹(t), 旋转, 第201行：焦距=焦距, 光圈=焦距/5., 焦距倒数=焦点)
 
 Ice wallsshot/ice.cpp:16
 
 > **译**：Ice wallsshot/ice.cpp:16
 
 15return scene.add(Material{16.inside=Medium::ice,.shader=Shader::wall17});
-
-> **译**：返回 scene.add(Material{inside=Medium::ice,.shader=Shader::wall});
 
 Example direction
 
@@ -184,19 +182,17 @@ Follow a handrail down to a city beneath the ice.
 
 395Station kit(s);396kit.build(Build(a),portSign(s));397a.finish(s).place(s,translate({-17,14,268})*rotateZ(8*deg));
 
-> **译**：Station kit(s); kit.build(Build(a), portSign(s)); a.finish(s).place(s, translate({-17, 14, 268}) * rotateZ(8 * deg));
+> **译**：第395行实例化车站套件 kit(s)；第396行调用 kit.build(Build(a), portSign(s)) 进行构建；第397行执行 a.finish(s) 完成构建，并按平移 {-17, 14, 268} 与绕 Z 轴旋转 8 度的变换将其放置于 s。
 
 - Cameracamera.py
 
 196lens = zoom_at(t) * breathing200return Camera(track(t), rotation,201lens=lens, aperture=lens/5., inv_focus=focus)
 
-> **译**：lens = zoom_at(t) * breathing200return Camera(track(t), rotation, lens=lens, aperture=lens/5., inv_focus=focus)
+> **译**：第196行：焦距 = 缩放(t) * 呼吸效应；第200行：返回 摄像机(轨迹(t), 旋转, 第201行：焦距=焦距, 光圈=焦距/5., 焦距倒数=焦点)
 
 - Ice wallsshot/ice.cpp
 
 15return scene.add(Material{16.inside=Medium::ice,.shader=Shader::wall17});
-
-> **译**：返回 scene.add(Material{inside=Medium::ice,.shader=Shader::wall});
 
 SceneMaterialsFilm
 
@@ -226,7 +222,7 @@ Leaf bladedew/macro.py:27
 
 27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
 
-> **译**：27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
+> **译**：第 27 行：hem.tailor(leaf,mark)；第 28 行：v = Varnish(leaf,mark)；第 29 行：p,rel,n,tris = blade.mesh(leaf)
 
 Leaf bladedew/macro.py:29
 
@@ -234,7 +230,7 @@ Leaf bladedew/macro.py:29
 
 27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
 
-> **译**：27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
+> **译**：第 27 行：hem.tailor(leaf,mark)；第 28 行：v = Varnish(leaf,mark)；第 29 行：p,rel,n,tris = blade.mesh(leaf)
 
 Focusworld/glide.py:119
 
@@ -242,15 +238,13 @@ Focusworld/glide.py:119
 
 117def camera(t):119D = focus(t)123return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)
 
-> **译**：117def camera(t):119D = focus(t)123return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)
-
 Dropletdew/skin.py:204
 
 > **译**：Dropletdew/skin.py:204
 
 202M = poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
 
-> **译**：202M = poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
+> **译**：第202行：M = poise.matrix(poise.times)；第203行：遍历 enumerate(take) 中的 i 和 s：第204行：s.place(B, f'meniscus{i}', M, poise.times)
 
 Example direction
 
@@ -264,19 +258,17 @@ Start with a drop of dew and pull back to reveal a city in the clouds.
 
 27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
 
-> **译**：27hem.tailor(leaf,mark)28v = Varnish(leaf,mark)29p,rel,n,tris = blade.mesh(leaf)
+> **译**：第 27 行：hem.tailor(leaf,mark)；第 28 行：v = Varnish(leaf,mark)；第 29 行：p,rel,n,tris = blade.mesh(leaf)
 
 - Focusworld/glide.py
 
 117def camera(t):119D = focus(t)123return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)
 
-> **译**：117def camera(t):119D = focus(t)123return Camera.lens(position(t), basis, mm=mm, focus=1/D, fstop=mm/aperture)
-
 - Dropletdew/skin.py
 
 202M = poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
 
-> **译**：202M = poise.matrix(poise.times)203for i,s in enumerate(take):204s.place(B,f'meniscus{i}',M,poise.times)
+> **译**：第202行：M = poise.matrix(poise.times)；第203行：遍历 enumerate(take) 中的 i 和 s：第204行：s.place(B, f'meniscus{i}', M, poise.times)
 
 SceneMaterialsFilm
 
@@ -306,7 +298,7 @@ Housingrefuge/mech/collar.py:84
 
 80# The cassette. Hard plane underneath to mount to84case = g.plate(body, .171, .019, rounding=.038,pitch=.060)
 
-> **译**：# 卡带。下方用于安装的硬质平面 case = g.plate(body, .171, .019, rounding=.038, pitch=.060)
+> **译**：80 # 磁带盒。下方用于安装的硬质平面 84 case = g.plate(body, .171, .019, rounding=.038,pitch=.060)
 
 Fastenerrefuge/mech/collar.py:128
 
@@ -314,7 +306,7 @@ Fastenerrefuge/mech/collar.py:128
 
 128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore')129foot.bolts([[0,0,.039]], .026, "zinc")
 
-> **译**：128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), '矿石')129foot.bolts([[0,0,.039]], .026, "锌")
+> **译**：第 128 行：为脚部（foot）添加通过 g.lathe 车削生成的肩部（shoulder，圆角为 .0008，分段数为 38），材质为矿石（'ore'）；第 129 行：为脚部在 [[0,0,.039]] 位置添加规格为 .026、材质为锌（"zinc"）的螺栓（bolts）。
 
 Fastenerrefuge/mech/collar.py:129
 
@@ -322,23 +314,15 @@ Fastenerrefuge/mech/collar.py:129
 
 128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore')129foot.bolts([[0,0,.039]], .026, "zinc")
 
-> **译**：128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), '矿石')129foot.bolts([[0,0,.039]], .026, "锌")
+> **译**：第 128 行：为脚部（foot）添加通过 g.lathe 车削生成的肩部（shoulder，圆角为 .0008，分段数为 38），材质为矿石（'ore'）；第 129 行：为脚部在 [[0,0,.039]] 位置添加规格为 .026、材质为锌（"zinc"）的螺栓（bolts）。
 
 Raindroprefuge/rain.py:23
 
-> **译**：Raindrop refuge/rain.py:23
-
 23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
-
-> **译**：23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
 
 Raindroprefuge/rain.py:85
 
-> **译**：Raindroprefuge/rain.py:85
-
 23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
-
-> **译**：23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
 
 Example direction
 
@@ -352,19 +336,17 @@ Give two birds a place to nest inside a rusting machine.
 
 80# The cassette. Hard plane underneath to mount to84case = g.plate(body, .171, .019, rounding=.038,pitch=.060)
 
-> **译**：# 卡带。下方用于安装的硬质平面 case = g.plate(body, .171, .019, rounding=.038, pitch=.060)
+> **译**：80 # 磁带盒。下方用于安装的硬质平面 84 case = g.plate(body, .171, .019, rounding=.038,pitch=.060)
 
 - Fastenerrefuge/mech/collar.py
 
 128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), 'ore')129foot.bolts([[0,0,.039]], .026, "zinc")
 
-> **译**：128foot.add(g.lathe(shoulder,rounding=.0008,segments=38), '矿石')129foot.bolts([[0,0,.039]], .026, "锌")
+> **译**：第 128 行：为脚部（foot）添加通过 g.lathe 车削生成的肩部（shoulder，圆角为 .0008，分段数为 38），材质为矿石（'ore'）；第 129 行：为脚部在 [[0,0,.039]] 位置添加规格为 .026、材质为锌（"zinc"）的螺栓（bolts）。
 
 - Raindroprefuge/rain.py
 
 23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
-
-> **译**：23Bolt = np.array([-.61755,-.89157, .5585])84def _center(h, x, y):85return Bolt + np.array([x, y,-h])*.001
 
 SceneMaterialsFilm
 
@@ -394,7 +376,7 @@ Station wheelfall/station.py:36
 
 35b = Builder(stock)36b.install(wheel.ring)37self.hoop = b.group()
 
-> **译**：35b = Builder(stock)36b.install(wheel.ring)37self.hoop = b.group()
+> **译**：第 35 行：b = Builder(stock)；第 36 行：b.install(wheel.ring)；第 37 行：self.hoop = b.group()
 
 Spokesfall/station.py:41
 
@@ -402,7 +384,7 @@ Spokesfall/station.py:41
 
 39b = Builder(stock)40b.install(hub.rotor)41self.spokes = bend.spokes(b.group())
 
-> **译**：39b = Builder(stock)40b.install(hub.rotor)41self.spokes = bend.spokes(b.group())
+> **译**：第39行：b = Builder(stock)；第40行：b.install(hub.rotor)；第41行：self.spokes = bend.spokes(b.group())
 
 Sailsfall/station.py:70
 
@@ -410,7 +392,7 @@ Sailsfall/station.py:70
 
 68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
 
-> **译**：68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
+> **译**：第68行：self.chassis.add(g,t0,t1)（将 g 在 t0 到 t1 添加到底盘）；第69行：for i in range(3):（循环三次）；第70行：g.place(self.sails.wing(i,t0,t1))（由 g 放置第 i 个风帆翼）。
 
 Atmospherefall/production.py:82
 
@@ -418,7 +400,7 @@ Atmospherefall/production.py:82
 
 80self.station = station.Station()82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
 
-> **译**：80self.station = station.Station()82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
+> **译**：第80行：self.station = station.Station()；第82行：self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
 
 Example direction
 
@@ -432,25 +414,25 @@ Send a space station falling through Jupiter’s clouds.
 
 35b = Builder(stock)36b.install(wheel.ring)37self.hoop = b.group()
 
-> **译**：35b = Builder(stock)36b.install(wheel.ring)37self.hoop = b.group()
+> **译**：第 35 行：b = Builder(stock)；第 36 行：b.install(wheel.ring)；第 37 行：self.hoop = b.group()
 
 - Spokesfall/station.py
 
 39b = Builder(stock)40b.install(hub.rotor)41self.spokes = bend.spokes(b.group())
 
-> **译**：39b = Builder(stock)40b.install(hub.rotor)41self.spokes = bend.spokes(b.group())
+> **译**：第39行：b = Builder(stock)；第40行：b.install(hub.rotor)；第41行：self.spokes = bend.spokes(b.group())
 
 - Sailsfall/station.py
 
 68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
 
-> **译**：68self.chassis.add(g,t0,t1)69for i in range(3):70g.place(self.sails.wing(i,t0,t1))
+> **译**：第68行：self.chassis.add(g,t0,t1)（将 g 在 t0 到 t1 添加到底盘）；第69行：for i in range(3):（循环三次）；第70行：g.place(self.sails.wing(i,t0,t1))（由 g 放置第 i 个风帆翼）。
 
 - Atmospherefall/production.py
 
 80self.station = station.Station()82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
 
-> **译**：80self.station = station.Station()82self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
+> **译**：第80行：self.station = station.Station()；第82行：self.planet = atmos.create(device,quality.bake,palette.air,palette.pigments)
 
 SceneMaterialsFilm
 

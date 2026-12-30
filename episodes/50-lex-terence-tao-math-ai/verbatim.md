@@ -1271,7 +1271,7 @@
 
 **Lex Fridman** `[02:26:01]`: &#8230; that there&#8217;s an infinite number of?
 
-> **译**：Lex Fridman：……有无限多个？
+> **译**：……有无穷多个吗？
 
 **Terence Tao** `[02:26:03]`: So it&#8217;s ultimately based on what&#8217;s called the pigeonhole principle. So the pigeonhole principle is a statement that if you have a number of pigeons, and they all have to go into pigeonholes and you have more pigeons than pigeonholes, then one of the pigeonholes has to have at least two pigeons in it. So there has to be two pigeons that are close together. So for instance, if you have 100 numbers and they all range from one to 1,000, two of them have to be at most 10 apart because you can divide up the numbers from one to 100 into 100 pigeonholes. Let&#8217;s say if you have 101 numbers. 101 numbers, then two of them have to be a distance less than 10 apart because two of them have to belong to the same pigeonhole. So it&#8217;s a basic feature of a basic principle in mathematics.
 

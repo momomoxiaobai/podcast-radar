@@ -48,7 +48,7 @@ Axultan Alimkulov, Head of Product at Higgsfield
 
 Daniel Vogel, Chief Operating Officer, Epic Games
 
-> **译**：Daniel Vogel，Epic Games 首席运营官
+> **译**：丹尼尔·沃格尔，Epic Games 首席运营官
 
 “GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
 
@@ -157,7 +157,7 @@ GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s sco
 
 GPT-Ada and GPT-6.3 Astra used Persistent mode. Claude Fable 5.2 and GPT-6.2 Astra used Max reasoning.
 
-> **译**：GPT-Ada 和 GPT-6.3 Astra 使用了持久模式。Claude Fable 5.2 和 GPT-6.2 Astra 使用了最大推理。
+> **译**：GPT-Ada 和 GPT-6.3 Astra 使用了 Persistent 模式。Claude Fable 5.2 和 GPT-6.2 Astra 使用了 Max 推理。
 
 Optimizing the kernels that run on GPUs can significantly improve the performance of existing hardware, allowing teams to do more work with the same computing resources. A few months ago, we documented how GPT‑5.6 Sol⁠ helped us improve the software that powers our inference services and pass efficiency gains back to people and businesses. Since, GPT-Ada has helped us deliver significantly greater performance gains with far less guidance from our engineers. For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.
 
@@ -387,7 +387,7 @@ In two days, a fleet of ~70 GPT-Ada agents at a time collaborated over 3,000 cum
 
 PassedMissedHover, then click to pinTap or slideArrows change timeArrows move the cursor8%57m41%2.5h59%3h97%9.5h98%45.5h100%FinalMissed45.5hUppercase.js
 
-> **译**：已通过、未通过、悬停然后点击以固定、点击或滑动、箭头改变时间、箭头移动光标、8%、57分钟、41%、2.5小时、59%、3小时、97%、9.5小时、98%、45.5小时、100%、最终、未通过、45.5小时、Uppercase.js
+> **译**：通过 未通过 悬停后点击即可固定 轻点或滑动 方向键调整时间 方向键移动光标 8% 57分钟 41% 2.5小时 59% 3小时 97% 9.5小时 98% 45.5小时 100% 最终 未通过 45.5小时 Uppercase.js
 
 Matching capitals like A and ⁦Ω⁩
 

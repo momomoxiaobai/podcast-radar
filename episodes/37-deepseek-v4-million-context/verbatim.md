@@ -8,8 +8,6 @@
 
 \reportnumber
 
-> **译**：\\reportnumber
-
 001
 
 # DeepSeek-V4:
@@ -112,8 +110,6 @@ Mixture-of-Experts.
 
 As previous DeepSeek-series models (DeepSeek-AI, 2024b; DeepSeek-AI, 2024c), DeepSeek-V4 series also adopt the DeepSeekMoE paradigm (Dai et al., 2024) for Feed-Forward Networks (FFNs), which sets fine-grained routed experts and shared experts. Different from DeepSeek-V3, we change the activation function that computes the affinity scores from Sigmoid⁡(⋅)\operatorname{Sigmoid}(\cdot) into Sqrt⁡(Softplus⁡(⋅))\operatorname{Sqrt}(\operatorname{Softplus}(\cdot)). For load balancing, we also employ the auxiliary-loss-free strategy (Wang et al., 2024a; DeepSeek-AI, 2024c), augmented by a slight sequence-wise balance loss that prevents extreme imbalance within individual sequences. For DeepSeek-V4, we remove the constraint on the number of routing target nodes, and carefully redesign the parallelism strategy to maintain training efficiency. Furthermore, compared with DeepSeek-V3, we replace the dense FFN layers in the initial several Transformer blocks with MoE layers that employ Hash routing (Roller et al., 2021). The Hash routing strategy determines the target experts of each token according to a predefined hash function with regard to the input token ID.
 
-> **译**：与先前的 DeepSeek 系列模型（DeepSeek-AI, 2024b；DeepSeek-AI, 2024c）一样，DeepSeek-V4 系列在前馈网络（FFNs）中同样采用了 DeepSeekMoE 范式（Dai 等人，2024），设置了细粒度路由专家和共享专家。与 DeepSeek-V3 不同，我们将计算亲和得分的激活函数从 \(\operatorname{Sigmoid}(\cdot)\) 更改为 \(\operatorname{Sqrt}(\operatorname{Softplus}(\cdot))\)。在负载均衡方面，我们还采用了无辅助损失策略（Wang 等人，2024a；DeepSeek-AI, 2024c），并辅以轻微的序列级平衡损失，以防止单个序列内部出现极端的失衡。对于 DeepSeek-V4，我们去除了对路由目标节点数量的约束，并仔细重新设计了并行策略以维持训练效率。此外，与 DeepSeek-V3 相比，我们将最初几个 Transformer 块中的稠密 FFN 层替换为采用哈希路由（Hash routing）（Roller 等人，2021）的 MoE 层。哈希路由策略根据关于输入 token ID 的预定义哈希函数来确定每个 token 的目标专家。
-
 Multi-Token Prediction.
 
 > **译**：多 token 预测（Multi-Token Prediction）。
@@ -134,13 +130,9 @@ Standard Hyper-Connections.
 
 The standard HC expands the width of the residual stream by a factor of nhcn_{\text{hc}}. Specifically, the shape of the residual stream is expanded from ℝd\mathbb{R}^{d} to ℝnhc×d\mathbb{R}^{n_{\text{hc}}\times d}, where dd is the hidden size of the actual layer input. Let Xl=[𝐱l,1;…;𝐱l,nhc]T∈ℝnhc×dX_{l}=[\mathbf{x}_{l,1};\ldots;\mathbf{x}_{l,n_{\text{hc}}}]^{T}\in\mathbb{R}^{n_{\text{hc}}\times d} be the residual state before the ll-th layer. HC introduces three linear mappings: an input mapping Al∈ℝ1×nhcA_{l}\in\mathbb{R}^{1\times n_{\text{hc}}}, a residual transformation Bl∈ℝnhc×nhcB_{l}\in\mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}}, and an output mapping Cl∈ℝnhc×1C_{l}\in\mathbb{R}^{n_{\text{hc}}\times 1}. The update of the residual state is then formulated as:
 
-> **译**：标准 HC 将残差流的宽度扩大了 \(n_{\text{hc}}\) 倍。具体而言，残差流的形状从 \(\mathbb{R}^{d}\) 扩展为 \(\mathbb{R}^{n_{\text{hc}}\times d}\)，其中 \(d\) 是实际层输入的隐藏大小。设 \(X_l = [\mathbf{x}_{l,1}; \ldots; \mathbf{x}_{l,n_{\text{hc}}}]^T \in \mathbb{R}^{n_{\text{hc}}\times d}\) 为第 \(l\) 层之前的残差状态。HC 引入了三个线性映射：输入映射 \(A_l \in \mathbb{R}^{1\times n_{\text{hc}}}\)、残差变换 \(B_l \in \mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}}\) 以及输出映射 \(C_l \in \mathbb{R}^{n_{\text{hc}}\times 1}\)。随后，残差状态的更新公式化为：
-
  |  | Xl+1=Bl​Xl+Cl​ℱl​(Al​Xl),X_{l+1}=B_{l}X_{l}+C_{l}\mathcal{F}_{l}(A_{l}X_{l}), |  | (1)
 
 where ℱl\mathcal{F}_{l} denotes the ll-th layer (e.g., an MoE layer), whose input and output shapes are both ℝd\mathbb{R}^{d}. Note that the actual layer input Al​Xl∈ℝdA_{l}X_{l}\in\mathbb{R}^{d} is also dd-dimensional, so the expanded residual width does not influence the design of the inner layers. HC decouples the residual width from the actual hidden size, offering a complementary scaling axis with minimal computational overhead, as nhcn_{\text{hc}} is typically much smaller than the hidden size dd. However, even though HC has demonstrated potential in improving model performance, we find that the training will frequently exhibit numerical instability when stacking multiple layers, which hinders the scaling of HC.
-
-> **译**：其中 \(\mathcal{F}_{l}\) 表示第 \(l\) 层（例如 MoE 层），其输入和输出的维度均为 \(\mathbb{R}^{d}\)。需要注意的是，实际的层输入 \(A_{l}X_{l}\in\mathbb{R}^{d}\) 同样是 \(d\) 维的，因此扩展的残差宽度并不会影响内部层的设计。HC 将残差宽度与实际的隐藏层维度解耦，在引入极小计算开销的同时提供了一条互补的缩放轴，因为 \(n_{\text{hc}}\) 通常远小于隐藏层维度 \(d\)。然而，尽管 HC 在提升模型性能方面展现出了潜力，但我们发现当堆叠多层时，训练过程经常会出现数值不稳定性，这阻碍了 HC 的进一步扩展。
 
 Manifold-Constrained Residual Mapping.
 
@@ -154,15 +146,11 @@ The core innovation of mHC is to constrain the residual mapping matrix BlB_{l} t
 
 This constraint ensures that the spectral norm of the mapping matrix ‖Bl‖2\|B_{l}\|_{2} is bounded by 1, so the residual transformation is non-expansive, which increases the numerical stability during both the forward pass and backpropagation. Besides, the set ℳ\mathcal{M} is closed under multiplication, which guarantees stability in the scenarios of deep stacks of mHC. In addition, the input transformation AlA_{l} and output transformation ClC_{l} are also constrained to be non-negative and bounded via a Sigmoid function to avoid the risk of signal cancellation.
 
-> **译**：这一约束确保了映射矩阵的谱范数 \(\|B_{l}\|_{2}\) 有界且不超过 1，从而使残差变换具有非膨胀性，进而增强了前向传播和反向传播过程中的数值稳定性。此外，集合 \(\mathcal{M}\) 在乘法运算下是封闭的，这保证了在 mHC 深层堆叠场景下的稳定性。不仅如此，输入变换 \(A_{l}\) 和输出变换 \(C_{l}\) 也通过 Sigmoid 函数约束为非负且有界的，以避免信号抵消的风险。
-
 Dynamic Parameterization.
 
 > **译**：动态参数化。
 
 The parameters of three linear mappings are dynamically generated, which are decomposed into a dynamic (input-dependent) component and a static (input-independent) component. Given the input Xl∈ℝnhc×dX_{l}\in\mathbb{R}^{n_{\text{hc}}\times d}, it is first flattened and normalized: X^l=RMSNorm⁡(vec⁡(Xl))∈ℝ1×nhc​d\hat{X}_{l}=\operatorname{RMSNorm}(\operatorname{vec}(X_{l}))\in\mathbb{R}^{1\times n_{\text{hc}}d}. Then, we follow the conventional HC to generate the unconstrained raw parameters A~l∈ℝ1×nhc\tilde{A}_{l}\in\mathbb{R}^{1\times n_{\text{hc}}}, B~l∈ℝnhc×nhc\tilde{B}_{l}\in\mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}}, and C~l∈ℝnhc×1\tilde{C}_{l}\in\mathbb{R}^{n_{\text{hc}}\times 1}:
-
-> **译**：三个线性映射的参数是动态生成的，它们被分解为动态（输入依赖）组件和静态（输入无关）组件。给定输入 \(X_{l}\in\mathbb{R}^{n_{\text{hc}}\times d}\)，首先对其进行展平和归一化：\(\hat{X}_{l}=\operatorname{RMSNorm}(\operatorname{vec}(X_{l}))\in\mathbb{R}^{1\times n_{\text{hc}}d}\)。然后，我们沿用传统的 HC 方式生成无约束的原始参数 \(\tilde{A}_{l}\in\mathbb{R}^{1\times n_{\text{hc}}}\)、\(\tilde{B}_{l}\in\mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}}\) 和 \(\tilde{C}_{l}\in\mathbb{R}^{n_{\text{hc}}\times 1}\)：
 
  |  | A~l\displaystyle\tilde{A}_{l} | =αlpre⋅(X^l​Wlpre)+Slpre,\displaystyle=\alpha_{l}^{\mathrm{pre}}\cdot(\hat{X}_{l}W^{\mathrm{pre}}_{l})+S_{l}^{\mathrm{pre}}, |  | (3)
 
@@ -172,15 +160,11 @@ The parameters of three linear mappings are dynamically generated, which are dec
 
 where Wlpre,Wlpost∈ℝnhc​d×nhcW^{\mathrm{pre}}_{l},W^{\mathrm{post}}_{l}\in\mathbb{R}^{n_{\text{hc}}d\times n_{\text{hc}}} and Wlres∈ℝnhc​d×nhc2W^{\mathrm{res}}_{l}\in\mathbb{R}^{n_{\text{hc}}d\times n_{\text{hc}}^{2}} are learnable parameters for generating the dynamic components; Mat⁡(⋅)\operatorname{Mat}(\cdot) reshapes a vector of size 1×nhc21\times n_{\text{hc}}^{2} into a matrix of size nhc×nhcn_{\text{hc}}\times n_{\text{hc}}; Slpre∈ℝ1×nhcS_{l}^{\mathrm{pre}}\in\mathbb{R}^{1\times n_{\text{hc}}}, Slpost∈ℝnhc×1S_{l}^{\mathrm{post}}\in\mathbb{R}^{n_{\text{hc}}\times 1}, and Slres∈ℝnhc×nhcS_{l}^{\mathrm{res}}\in\mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}} are learnable static biases; and αlpre\alpha_{l}^{\mathrm{pre}}, αlres\alpha_{l}^{\mathrm{res}}, αlpost∈ℝ\alpha_{l}^{\mathrm{post}}\in\mathbb{R} are learnable gating factors initialized to small values.
 
-> **译**：其中 \(W^{\mathrm{pre}}_{l}, W^{\mathrm{post}}_{l}\in\mathbb{R}^{n_{\text{hc}}d\times n_{\text{hc}}}\) 以及 \(W^{\mathrm{res}}_{l}\in\mathbb{R}^{n_{\text{hc}}d\times n_{\text{hc}}^{2}}\) 是用于生成动态组件的可学习参数；\(\operatorname{Mat}(\cdot)\) 将大小为 \(1\times n_{\text{hc}}^{2}\) 的向量重塑为大小为 \(n_{\text{hc}}\times n_{\text{hc}}\) 的矩阵；\(S_{l}^{\mathrm{pre}}\in\mathbb{R}^{1\times n_{\text{hc}}}\)、\(S_{l}^{\mathrm{post}}\in\mathbb{R}^{n_{\text{hc}}\times 1}\) 和 \(S_{l}^{\mathrm{res}}\in\mathbb{R}^{n_{\text{hc}}\times n_{\text{hc}}}\) 是可学习的静态偏置；\(\alpha_{l}^{\mathrm{pre}}\)、\(\alpha_{l}^{\mathrm{res}}\)、\(\alpha_{l}^{\mathrm{post}}\in\mathbb{R}\) 是初始化为较小值的可学习门控因子。
-
 Applying Parameter Constraints.
 
 > **译**：应用参数约束。
 
 After obtaining the unconstrained raw parameters A~l,B~l,C~l\tilde{A}_{l},\tilde{B}_{l},\tilde{C}_{l}, we then apply constraints described earlier to them to enhance the numerical stability. To be specific, for the input and output mappings, we employ a Sigmoid function σ⁡(⋅)\sigma(\cdot) to ensure their non-negativity and boundedness:
-
-> **译**：在获得无约束的原始参数 \(\tilde{A}_{l}, \tilde{B}_{l}, \tilde{C}_{l}\) 后，我们随后对其应用前面所述的约束以增强数值稳定性。具体而言，对于输入和输出映射，我们采用 Sigmoid 函数 \(\sigma(\cdot)\) 来确保其非负性与有界性：
 
  |  | Al\displaystyle A_{l} | =σ⁡(A~l),\displaystyle=\sigma(\tilde{A}_{l}), |  | (6)
 
@@ -188,13 +172,9 @@ After obtaining the unconstrained raw parameters A~l,B~l,C~l\tilde{A}_{l},\tilde
 
 As for the residual mapping B~l\tilde{B}_{l}, we project it onto the manifold of doubly stochastic matrices ℳ\mathcal{M}. This is achieved by the Sinkhorn-Knopp algorithm, which first applies an exponential function to B~l\tilde{B}_{l} to ensure positivity, getting M(0)=exp⁡(B~l)M^{(0)}=\exp(\tilde{B}_{l}), and then iteratively performs column and row normalization:
 
-> **译**：至于残差映射 \(\tilde{B}_{l}\)，我们将其投影到双随机矩阵流形 \(\mathcal{M}\) 上。这通过 Sinkhorn-Knopp 算法实现：该算法首先对 \(\tilde{B}_{l}\) 应用指数函数以确保正性，得到 \(M^{(0)}=\exp(\tilde{B}_{l})\)，接着迭代执行列归一化和行归一化：
-
  |  | M(t)=𝒯r​(𝒯c​(M(t−1))),M^{(t)}=\mathcal{T}_{r}(\mathcal{T}_{c}(M^{(t-1)})), |  | (8)
 
 where 𝒯r\mathcal{T}_{r} and 𝒯c\mathcal{T}_{c} denote row and column normalization, respectively. This iteration converges to a constrained doubly stochastic matrix Bl=M(tmax)B_{l}=M^{(t_{\text{max}})}. We choose tmax=20t_{\text{max}}=20 as a practical value.
-
-> **译**：其中 \(\mathcal{T}_{r}\) 和 \(\mathcal{T}_{c}\) 分别表示行归一化和列归一化。该迭代收敛到一个受约束的双随机矩阵 \(B_{l}=M^{(t_{\text{max}})}\)。我们在实践中取 \(t_{\text{max}}=20\)。
 
 ### 2.3 Hybrid Attention with CSA and HCA
 
@@ -218,15 +198,11 @@ Compressed Key-Value Entries.
 
 Let H∈ℝn×dH\in\mathbb{R}^{n\times d} be a sequence of input hidden states, where nn is the sequence length and dd is the hidden size. CSA first computes two series of KV entries Ca,Cb∈ℝn×cC^{a},C^{b}\in\mathbb{R}^{n\times c} and their corresponding compression weights Za,Zb∈ℝn×cZ^{a},Z^{b}\in\mathbb{R}^{n\times c}, where cc is the head dimension:
 
-> **译**：设 \(H\in\mathbb{R}^{n\times d}\) 为输入隐藏状态序列，其中 \(n\) 为序列长度，\(d\) 为隐藏层维度。CSA 首先计算两个系列的 KV 条目 \(C^{a}, C^{b}\in\mathbb{R}^{n\times c}\) 及其对应的压缩权重 \(Z^{a}, Z^{b}\in\mathbb{R}^{n\times c}\)，其中 \(c\) 为头维度：
-
  |  | Ca\displaystyle C^{a} | =H⋅Wa​K​V,Cb=H⋅Wb​K​V,\displaystyle=H\cdot W^{aKV},\quad C^{b}=H\cdot W^{bKV}, |  | (9)
 
  |  | Za\displaystyle Z^{a} | =H⋅Wa​Z,Zb=H⋅Wb​Z,\displaystyle=H\cdot W^{aZ},\quad\penalty\ \penalty\ Z^{b}=H\cdot W^{bZ}, |  | (10)
 
 where Wa​K​V,Wb​K​V,Wa​Z,Wb​Z∈ℝd×cW^{aKV},W^{bKV},W^{aZ},W^{bZ}\in\mathbb{R}^{d\times c} are trainable parameters. Next, each mm KV entries in CaC^{a} and CbC^{b} will be compressed into one entry according to their compression weights and learnable positional biases Ba,Bb∈ℝm×cB^{a},B^{b}\in\mathbb{R}^{m\times c}, producing CComp∈ℝnm×cC^{\text{Comp}}\in\mathbb{R}^{\frac{n}{m}\times c}. Each compressed entry CiComp∈ℝcC^{\text{Comp}}_{i}\in\mathbb{R}^{c} is computed by
-
-> **译**：其中 \(W^{a\mathrm{KV}}, W^{b\mathrm{KV}}, W^{a\mathrm{Z}}, W^{b\mathrm{Z}}\in\mathbb{R}^{d\times c}\) 是可训练参数。接着，\(C^{a}\) 和 \(C^{b}\) 中的每 \(m\) 个 KV 条目将根据其压缩权重和可学习的位置偏置 \(B^{a}, B^{b}\in\mathbb{R}^{m\times c}\) 被压缩为一个条目，从而产出 \(C^{\text{Comp}}\in\mathbb{R}^{\frac{n}{m}\times c}\)。每个压缩条目 \(C^{\text{Comp}}_{i}\in\mathbb{R}^{c}\) 的计算方式如下：
 
  |  | [Sm​i:m⁡(i+1)−1a;Sm⁡(i−1):m​i−1b]\displaystyle[S^{a}_{mi:m(i+1)-1};S^{b}_{m(i-1):mi-1}] | =Softmaxrow([Zm​i:m⁡(i+1)−1a+Ba;Zm⁡(i−1):m​i−1b+Bb]),\displaystyle=\operatorname{Softmax}_{\text{row}}([Z^{a}_{mi:m(i+1)-1}+B^{a};Z^{b}_{m(i-1):mi-1}+B^{b}]), |  | (11)
 
@@ -234,15 +210,11 @@ where Wa​K​V,Wb​K​V,Wa​Z,Wb​Z∈ℝd×cW^{aKV},W^{bKV},W^{aZ},W^{bZ}
 
 where ⊙\odot denotes the Hadamard product; Softmaxrow⁡(⋅)\operatorname{Softmax}_{\text{row}}(\cdot) denotes the softmax operation along the row dimension, which performs normalization across the total of 2​m2m elements from both ZaZ^{a} and ZbZ^{b}. When i=0i=0, Zbm⁡(i−1):m​i−1Z^{b}_{m(i-1):mi-1} is padded with negative infinity and Cbm⁡(i−1):m​i−1C^{b}_{m(i-1):mi-1} is padded with zeros. Note that each CiCompC^{\text{Comp}}_{i} is derived from 2​m2m KV entries, but the indexes of CbC^{b} used for CiCompC^{\text{Comp}}_{i} and the indexes of CaC^{a} used for Ci−1CompC^{\text{Comp}}_{i-1} are overlapped. Therefore, CSA in fact compresses the sequence length to 1m\frac{1}{m} times.
 
-> **译**：其中 \(\odot\) 表示阿达马乘积（Hadamard product）；\(\operatorname{Softmax}_{\text{row}}(\cdot)\) 表示沿行维度的 softmax 操作，它在来自 \(Z^{a}\) 和 \(Z^{b}\) 总共 \(2m\) 个元素上进行归一化。当 \(i=0\) 时，\(Z^{b}_{m(i-1):mi-1}\) 用负无穷填充，而 \(C^{b}_{m(i-1):mi-1}\) 用零填充。需要注意的是，每个 \(C^{\text{Comp}}_{i}\) 均源自 \(2m\) 个 KV 条目，但用于 \(C^{\text{Comp}}_{i}\) 的 \(C^{b}\) 索引与用于 \(C^{\text{Comp}}_{i-1}\) 的 \(C^{a}\) 索引存在重叠。因此，CSA 实际上将序列长度压缩了 \(\frac{1}{m}\) 倍。
-
 Lightning Indexer for Sparse Selection.
 
 > **译**：用于稀疏选择的闪电索引器（Lightning Indexer）。
 
 After obtaining the compressed KV entries CCompC^{\text{Comp}}, CSA applies the DSA strategy to select top-k compressed KV entries for core attention. First, CSA performs the same compression operation used for CCompC^{\text{Comp}} to get compressed indexer keys KIComp∈ℝnm×cIK^{\text{IComp}}\in\mathbb{R}^{\frac{n}{m}\times c^{I}}, where cIc^{I} is the indexer head dimension. Then, for a query token tt, we produce the indexer queries {𝐪t,1I;𝐪t,2I;…;𝐪t,nhII}\{\mathbf{q}_{t,1}^{I};\mathbf{q}_{t,2}^{I};...;\mathbf{q}_{t,n_{h}^{I}}^{I}\} in a low-rank manner:
-
-> **译**：在获得压缩的 KV 条目 \(C^{\text{Comp}}\) 后，CSA 应用 DSA 策略为核心注意力选择 top-k 个压缩的 KV 条目。首先，CSA 执行与 \(C^{\text{Comp}}\) 相同的压缩操作以得到压缩的索引器键 \(K^{\text{IComp}}\in\mathbb{R}^{\frac{n}{m}\times c^{I}}\)，其中 \(c^{I}\) 是索引器头维度。然后，对于查询标记 \(t\)，我们以低秩方式生成索引器查询 \(\{\mathbf{q}_{t,1}^{I};\mathbf{q}_{t,2}^{I};...;\mathbf{q}_{t,n_{h}^{I}}^{I}\}\)：
 
  |  | 𝐜tQ\displaystyle\mathbf{c}_{t}^{Q} | =𝐡t⋅WD​Q,\displaystyle=\mathbf{h}_{t}\cdot W^{DQ}, |  | (13)
 
@@ -250,15 +222,11 @@ After obtaining the compressed KV entries CCompC^{\text{Comp}}, CSA applies the 
 
 where 𝐡t∈ℝd\mathbf{h}_{t}\in\mathbb{R}^{d} is the input hidden state of the query token tt; 𝐜tQ∈ℝdc\mathbf{c}_{t}^{Q}\in\mathbb{R}^{d_{c}} is the compressed latent vector for queries; dcd_{c} denotes the query compression dimension; nhIn_{h}^{I} denotes the number of indexer query heads; WD​Q∈ℝd×dcW^{DQ}\in\mathbb{R}^{d\times d_{c}} and WI​U​Q∈ℝdc×cI​nhIW^{IUQ}\in\mathbb{R}^{d_{c}\times c^{I}n_{h}^{I}} are the down-projection and up-projection matrices for indexer queries, respectively. Next, the index score It,s∈ℝI_{t,s}\in\mathbb{R} between the query token tt and a preceding compressed block ss (ss < Floor⁡(tm)\operatorname{Floor}(\frac{t}{m})) is computed by
 
-> **译**：其中 \(\mathbf{h}_{t}\in\mathbb{R}^{d}\) 是查询标记 \(t\) 的输入隐藏状态；\(\mathbf{c}_{t}^{Q}\in\mathbb{R}^{d_{c}}\) 是查询的压缩潜在向量；\(d_{c}\) 表示查询压缩维度；\(n_{h}^{I}\) 表示索引器查询头的数量；\(W^{DQ}\in\mathbb{R}^{d\times d_{c}}\) 和 \(W^{IUQ}\in\mathbb{R}^{d_{c}\times c^{I}n_{h}^{I}}\) 分别是索引器查询的降维矩阵和升维矩阵。接下来，查询标记 \(t\) 与前置压缩块 \(s\)（\(s < \operatorname{Floor}(\frac{t}{m})\)）之间的索引得分 \(I_{t,s}\in\mathbb{R}\) 计算如下：
-
  |  | [wt,1I;wt,2I;…;wt,nhII]=𝐰tI\displaystyle[w_{t,1}^{I};w_{t,2}^{I};...;w_{t,n_{h}^{I}}^{I}]=\mathbf{w}_{t}^{I} | =𝐡t⋅Ww,\displaystyle=\mathbf{h}_{t}\cdot W^{w}, |  | (15)
 
  |  | It,s\displaystyle I_{t,s} | =∑h=1nhIwt,hI⋅ReLU​(𝐪t,hI⋅KsIComp),\displaystyle=\sum_{h=1}^{n_{h}^{I}}w_{t,h}^{I}\cdot\text{ReLU}\left(\mathbf{q}^{I}_{t,h}\cdot K^{\text{IComp}}_{s}\right), |  | (16)
 
 where Ww∈ℝd×nhIW^{w}\in\mathbb{R}^{d\times n_{h}^{I}} is a learnable matrix; wt,hI∈ℝw_{t,h}^{I}\in\mathbb{R} is the weight of the hh-th indexer head. For a query token tt, given its index scores It,:I_{t,:}, we employ a top-k selector to selectively retain a subset of compressed KV entries 𝒞tSprsComp\mathcal{C}^{\text{SprsComp}}_{t} for subsequent core attention:
-
-> **译**：其中 \(W^{w}\in\mathbb{R}^{d\times n_{h}^{I}}\) 是一个可学习矩阵；\(w_{t,h}^{I}\in\mathbb{R}\) 是第 \(h\) 个索引器头的权重。对于查询标记 \(t\)，给定其索引得分 \(I_{t,:}\)，我们采用一个 top-k 选择器来选择性地保留一部分压缩的 KV 条目 \(\mathcal{C}^{\text{SprsComp}}_{t}\) 用于后续的核心注意力：
 
  |  | 𝒞tSprsComp={CsComp|It,s∈Top−k(It,:)}.\mathcal{C}^{\text{SprsComp}}_{t}=\left\{C^{\text{Comp}}_{s}\penalty\ \Big|\penalty\ I_{t,s}\in\operatorname{Top-k}(I_{t,:})\right\}. |  | (17)
 
@@ -268,27 +236,19 @@ Shared Key-Value MQA.
 
 After selecting the sparse KV entries, CSA then performs core attention in a Multi-Query Attention (MQA) (Shazeer, 2019) manner, where each compressed KV entry in 𝒞tSprsComp\mathcal{C}^{\text{SprsComp}}_{t} serves as both attention key and value. To be specific, for a query token tt, we first produce attention queries {𝐪t,1;𝐪t,2;…;𝐪t,nh}\{\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}\} from the compressed latent vector 𝐜tQ\mathbf{c}_{t}^{Q}:
 
-> **译**：在选择稀疏 KV 条目后，CSA 接着以多查询注意力（MQA）（Shazeer, 2019）的方式执行核心注意力，其中 \(\mathcal{C}^{\text{SprsComp}}_{t}\) 中的每个压缩 KV 条目同时充当注意力键和值。具体而言，对于查询标记 \(t\)，我们首先从压缩潜在向量 \(\mathbf{c}_{t}^{Q}\) 生成注意力查询 \(\{\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}\}\)：
-
  |  | [𝐪t,1;𝐪t,2;…;𝐪t,nh]=𝐪t=𝐜tQ⋅WU​Q,[\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}]=\mathbf{q}_{t}=\mathbf{c}_{t}^{Q}\cdot W^{UQ}, |  | (18)
 
 where nhn_{h} denotes the number of query heads; WU​Q∈ℝdc×c​nhW^{UQ}\in\mathbb{R}^{d_{c}\times cn_{h}} is the up-projection matrices for queries. Note that the latent query vector 𝐜tQ\mathbf{c}_{t}^{Q} is shared with that used for the indexer queries. Next, we perform MQA on {𝐪t,i}\{\mathbf{q}_{t,i}\} and 𝒞tSprsComp\mathcal{C}^{\text{SprsComp}}_{t}:
 
-> **译**：其中 \(n_{h}\) 表示查询头的数量；\(W^{UQ}\in\mathbb{R}^{d_{c}\times cn_{h}}\) 是用于查询的升维矩阵。注意，潜在查询向量 \(\mathbf{c}_{t}^{Q}\) 与用于索引器查询的向量是共享的。接下来，我们在 \(\{\mathbf{q}_{t,i}\}\) 和 \(\mathcal{C}^{\text{SprsComp}}_{t}\) 上执行 MQA：
-
  |  | 𝐨t,i=CoreAttn⁡(query=​𝐪t,i,key=​𝒞tSprsComp,value=​𝒞tSprsComp),\mathbf{o}_{t,i}=\operatorname{CoreAttn}\left(\texttt{query=}\mathbf{q}_{t,i},\texttt{key=}\mathcal{C}^{\text{SprsComp}}_{t},\texttt{value=}\mathcal{C}^{\text{SprsComp}}_{t}\right), |  | (19)
 
 where 𝐨t,i∈ℝc\mathbf{o}_{t,i}\in\mathbb{R}^{c} is the core attention output of the ii-th head at the tt-th token; CoreAttn⁡(⋅)\operatorname{CoreAttn}(\cdot) denotes the core attention operation.
-
-> **译**：其中 \(\mathbf{o}_{t,i}\in\mathbb{R}^{c}\) 是第 \(t\) 个标记处第 \(i\) 个头的核心注意力输出；\(\operatorname{CoreAttn}(\cdot)\) 表示核心注意力操作。
 
 Grouped Output Projection.
 
 > **译**：分组输出投影。
 
 In the configuration of DeepSeek-V4, c​nhcn_{h} is quite large. Therefore, directly projecting the outputs of the core attention operation [𝐨t,1;𝐨t,2;…;𝐨t,nh]=𝐨t∈ℝc​nh[\mathbf{o}_{t,1};\mathbf{o}_{t,2};...;\mathbf{o}_{t,n_{h}}]=\mathbf{o}_{t}\in\mathbb{R}^{cn_{h}} to a dd-dimensional hidden state will impose a substantial computational burden. To mitigate this cost, we design a grouped output projection strategy. To be specific, we first split nhn_{h} outputs into gg groups, and then for each group of output 𝐨t,iG∈ℝc​nhg\mathbf{o}^{G}_{t,i}\in\mathbb{R}^{c\frac{n_{h}}{g}}, we project it to a dgd_{g}-dimensional intermediate output 𝐨t,iG′∈ℝdg\mathbf{o}^{G^{\prime}}_{t,i}\in\mathbb{R}^{d_{g}}, where dg<c​nhgd_{g}<c\frac{n_{h}}{g}. Finally, we project the intermediate output [𝐨t,1G′;𝐨t,2G′;…;𝐨t,gG′]∈ℝdg​g[\mathbf{o}^{G^{\prime}}_{t,1};\mathbf{o}^{G^{\prime}}_{t,2};...;\mathbf{o}^{G^{\prime}}_{t,g}]\in\mathbb{R}^{d_{g}g} to the final attention output 𝐨^t∈ℝd\mathbf{\hat{o}}_{t}\in\mathbb{R}^{d}.
-
-> **译**：在 DeepSeek-V4 的配置中，\(cn_{h}\) 相当大。因此，直接将核心注意力操作的输出 \([\mathbf{o}_{t,1};\mathbf{o}_{t,2};...;\mathbf{o}_{t,n_{h}}]=\mathbf{o}_{t}\in\mathbb{R}^{cn_{h}}\) 投影到 \(d\) 维隐藏状态将带来巨大的计算负担。为了缓解这一开销，我们设计了一种分组输出投影策略。具体来说，我们首先将 \(n_{h}\) 个输出拆分为 \(g\) 个组，然后对于每一组输出 \(\mathbf{o}^{G}_{t,i}\in\mathbb{R}^{c\frac{n_{h}}{g}}\)，将其投影到 \(d_{g}\) 维中间输出 \(\mathbf{o}^{G^{\prime}}_{t,i}\in\mathbb{R}^{d_{g}}\)，其中 \(d_{g}<c\frac{n_{h}}{g}\)。最后，将中间输出 \([\mathbf{o}^{G^{\prime}}_{t,1};\mathbf{o}^{G^{\prime}}_{t,2};...;\mathbf{o}^{G^{\prime}}_{t,g}]\in\mathbb{R}^{d_{g}g}\) 投影到最终的注意力输出 \(\mathbf{\hat{o}}_{t}\in\mathbb{R}^{d}\)。
 
 Figure 4:  Core architectures of HCA. It performs heavier compression, where the KV entries of m′m^{\prime} (≫m\gg m) tokens will be consolidated into one. Also, we additionally introduce a small set of sliding window KV entries to enhance local fine-grained dependencies.
 
@@ -306,15 +266,11 @@ Compressed Key-Value Entries.
 
 By and large, the compression strategy of HCA is similar to that of CSA, but employs a larger compression rate m′m^{\prime} (≫m\gg m) and does not perform overlapped compression. Let H∈ℝn×dH\in\mathbb{R}^{n\times d} be a sequence of input hidden states, HCA first computes the original KV entries C∈ℝn×cC\in\mathbb{R}^{n\times c} and their corresponding compression weights Z∈ℝn×cZ\in\mathbb{R}^{n\times c}:
 
-> **译**：总的来说，HCA 的压缩策略与 CSA 相似，但采用了更大的压缩率 \(m^{\prime}\)（\(\gg m\)）且不执行重叠压缩。设 \(H\in\mathbb{R}^{n\times d}\) 为输入隐藏状态序列，HCA 首先计算原始 KV 条目 \(C\in\mathbb{R}^{n\times c}\) 及其对应的压缩权重 \(Z\in\mathbb{R}^{n\times c}\)：
-
  |  | C\displaystyle C | =H⋅WK​V,\displaystyle=H\cdot W^{KV}, |  | (20)
 
  |  | Z\displaystyle Z | =H⋅WZ,\displaystyle=H\cdot W^{Z}, |  | (21)
 
 where WK​V,WZ∈ℝd×cW^{KV},W^{Z}\in\mathbb{R}^{d\times c} are trainable parameters. Next, each m′m^{\prime} KV entries in CC will be compressed into one according to the compression weights and learnable positional biases B∈ℝm′×cB\in\mathbb{R}^{m^{\prime}\times c}, producing CComp∈ℝnm′×cC^{\text{Comp}}\in\mathbb{R}^{\frac{n}{m^{\prime}}\times c}. Each compressed entry CiComp∈ℝcC^{\text{Comp}}_{i}\in\mathbb{R}^{c} is computed by
-
-> **译**：其中 \(W^{KV},W^{Z}\in\mathbb{R}^{d\times c}\) 是可训练参数。接下来，根据压缩权重和可学习的位置偏置 \(B\in\mathbb{R}^{m^{\prime}\times c}\)，\(C\) 中的每 \(m^{\prime}\) 个 KV 条目将被压缩为一个，从而产生 \(C^{\text{Comp}}\in\mathbb{R}^{\frac{n}{m^{\prime}}\times c}\)。每个压缩条目 \(C^{\text{Comp}}_{i}\in\mathbb{R}^{c}\) 的计算方式如下：
 
  |  | Sm′​i:m′​(i+1)−1\displaystyle S_{m^{\prime}i:m^{\prime}(i+1)-1} | =Softmaxrow(Zm′​i:m′​(i+1)−1+B),\displaystyle=\operatorname{Softmax}_{\text{row}}(Z_{m^{\prime}i:m^{\prime}(i+1)-1}+B), |  | (22)
 
@@ -330,21 +286,15 @@ Shared Key-Value MQA and Grouped Output Projection.
 
 HCA also employs the shared KV MQA and grouped output projection strategies as CSA does. After the KV compression, for a query token tt, HCA first produces attention queries {𝐪t,1;𝐪t,2;…;𝐪t,nh}\{\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}\} in a low-rank manner:
 
-> **译**：HCA 同样采用了与 CSA 相同的共享 KV MQA 和分组输出投影策略。在 KV 压缩之后，对于查询标记 \(t\)，HCA 首先以低RANK（低秩）方式生成注意力查询 \(\{\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}\}\)：
-
  |  | 𝐜tQ\displaystyle\mathbf{c}_{t}^{Q} | =𝐡t⋅WD​Q,\displaystyle=\mathbf{h}_{t}\cdot W^{DQ}, |  | (24)
 
  |  | [𝐪t,1;𝐪t,2;…;𝐪t,nh]=𝐪t\displaystyle[\mathbf{q}_{t,1};\mathbf{q}_{t,2};...;\mathbf{q}_{t,n_{h}}]=\mathbf{q}_{t} | =𝐜tQ⋅WU​Q,\displaystyle=\mathbf{c}_{t}^{Q}\cdot W^{UQ}, |  | (25)
 
 where 𝐡t∈ℝd\mathbf{h}_{t}\in\mathbb{R}^{d} is the input hidden state of the query token tt; nhn_{h} denotes the number of query heads; WD​Q∈ℝd×dcW^{DQ}\in\mathbb{R}^{d\times d_{c}} and WU​Q∈ℝdc×c​nhW^{UQ}\in\mathbb{R}^{d_{c}\times cn_{h}} are the down-projection and up-projection matrices for queries, respectively. Next, we perform MQA on {𝐪t,i}\{\mathbf{q}_{t,i}\} and CCompC^{\text{Comp}}:
 
-> **译**：其中 \(\mathbf{h}_{t}\in\mathbb{R}^{d}\) 是查询标记 \(t\) 的输入隐藏状态；\(n_{h}\) 表示查询头的数量；\(W^{DQ}\in\mathbb{R}^{d\times d_{c}}\) 和 \(W^{UQ}\in\mathbb{R}^{d_{c}\times cn_{h}}\) 分别是用于查询的降维矩阵和升维矩阵。接下来，我们在 \(\{\mathbf{q}_{t,i}\}\) 和 \(C^{\text{Comp}}\) 上执行 MQA：
-
  |  | 𝐨t,i=CoreAttn⁡(query=​𝐪t,i,key=​CComp,value=​CComp),\mathbf{o}_{t,i}=\operatorname{CoreAttn}\left(\texttt{query=}\mathbf{q}_{t,i},\texttt{key=}C^{\text{Comp}},\texttt{value=}C^{\text{Comp}}\right), |  | (26)
 
 where 𝐨t,i∈ℝc\mathbf{o}_{t,i}\in\mathbb{R}^{c} is the core attention output of the ii-th head at the tt-th token. Next, as CSA does, HCA splits nhn_{h} outputs into gg groups, and for each group of output 𝐨t,iG∈ℝc​nhg\mathbf{o}^{G}_{t,i}\in\mathbb{R}^{c\frac{n_{h}}{g}}, HCA projects it to a dgd_{g}-dimensional intermediate output 𝐨t,iG′∈ℝdg\mathbf{o}^{G^{\prime}}_{t,i}\in\mathbb{R}^{d_{g}}, where dg<c​nhgd_{g}<c\frac{n_{h}}{g}. Finally, HCA projects the intermediate output [𝐨t,1G′;𝐨t,2G′;…;𝐨t,gG′]∈ℝdg​g[\mathbf{o}^{G^{\prime}}_{t,1};\mathbf{o}^{G^{\prime}}_{t,2};...;\mathbf{o}^{G^{\prime}}_{t,g}]\in\mathbb{R}^{d_{g}g} to the final attention output 𝐨^t∈ℝd\mathbf{\hat{o}}_{t}\in\mathbb{R}^{d}.
-
-> **译**：其中 \(\mathbf{o}_{t,i}\in\mathbb{R}^{c}\) 是第 \(t\) 个标记处第 \(i\) 个头的核心注意力输出。接下来，与 CSA 类似，HCA 将 \(n_{h}\) 个输出拆分为 \(g\) 个组，对于每一组输出 \(\mathbf{o}^{G}_{t,i}\in\mathbb{R}^{c\frac{n_{h}}{g}}\)，HCA 将其投影到 \(d_{g}\) 维中间输出 \(\mathbf{o}^{G^{\prime}}_{t,i}\in\mathbb{R}^{d_{g}}\)，其中 \(d_{g}<c\frac{n_{h}}{g}\)。最后，HCA 将中间输出 \([\mathbf{o}^{G^{\prime}}_{t,1};\mathbf{o}^{G^{\prime}}_{t,2};...;\mathbf{o}^{G^{\prime}}_{t,g}]\in\mathbb{R}^{d_{g}g}\) 投影到最终的注意力输出 \(\mathbf{\hat{o}}_{t}\in\mathbb{R}^{d}\)。
 
 #### 2.3.3 Other Details
 
@@ -366,23 +316,17 @@ Partial Rotary Positional Embedding.
 
 For both CSA and HCA, we partially employ the Rotary Positional Embedding (RoPE) (Su et al., 2024) to the attention queries, KV entries, and the core attention outputs. To be specific, for each query vector and KV entry vector used in CSA and HCA, we apply RoPE to its last 64 dimensions. Since the KV entries serve as both attention keys and values, the naive core attention outputs {𝐨t,i}\{\mathbf{o}_{t,i}\} will carry absolute position embeddings, derived from the weighted sum of KV entries. As a countermeasure, we also apply RoPE with position −i-i on the last 64 dimensions of each 𝐨t,i\mathbf{o}_{t,i}. In this way, the output of the core attention will also carry relative position embeddings — the contribution of each KV entry to the core attention outputs will also be related to the distance between the query and the KV entry.
 
-> **译**：对于 CSA 和 HCA，我们在注意力查询、KV 条目以及核心注意力输出上部分采用了旋转位置编码（RoPE）（Su 等人，2024 年）。具体而言，对于 CSA 和 HCA 中使用的每个查询向量和 KV 条目向量，我们在其最后 64 个维度上应用 RoPE。由于 KV 条目既作为注意力键又作为注意力值，朴素的核心注意力输出 \(\mathbf{o}_{t,i}\) 将带有由 KV 条目加权求和导出的绝对位置编码。作为应对措施，我们还在每个 \(\mathbf{o}_{t,i}\) 的最后 64 个维度上应用位置为 \(-i\) 的 RoPE。通过这种方式，核心注意力输出也将带有相对位置编码——每个 KV 条目对核心注意力输出的贡献也与查询和 KV 条目之间的距离相关。
-
 Additional Branch of Sliding Window Attention.
 
 > **译**：滑动窗口注意力的额外分支。
 
 In order to strictly preserve causality in CSA and HCA, each query attends to only preceding compressed KV blocks. Consequently, a query cannot access information from other tokens within its own compressed block. Meanwhile, recent tokens usually possess greater relevance to the query token in language modeling. For these reasons, we introduce a supplementary attention branch to both CSA and HCA in a sliding window manner, for better modeling of local dependencies. To be specific, for each query token, we additionally produce nwinn_{\text{win}} uncompressed KV entries corresponding to the recent nwinn_{\text{win}} tokens. In the core attention of CSA and HCA, these KV entries in the sliding window will be used along with the compressed KV entries.
 
-> **译**：为了在 CSA 和 HCA 中严格保持因果性，每个查询仅关注其前面的压缩 KV 块。因此，查询无法访问其自身压缩块内其他标记的信息。同时，在语言建模中，最近的标记通常对查询标记具有更大的相关性。出于这些原因，我们在 CSA 和 HCA 中以滑动窗口的方式引入了补充注意力分支，以更好地对局部依赖关系进行建模。具体而言，对于每个查询标记，我们额外生成对应于最近 \(n_{\text{win}}\) 个标记的 \(n_{\text{win}}\) 个未压缩 KV 条目。在 CSA 和 HCA 的核心注意力中，滑动窗口中的这些 KV 条目将与压缩 KV 条目一起使用。
-
 Attention Sink.
 
 > **译**：注意力收纳（Attention Sink）。
 
 In the core attention of CSA and HCA, we employ the trick of attention sink (Xiao et al., 2024; OpenAI, 2025). To be specific, we set a series of learnable sink logits {z1′,z2′,…,znh′}\{z^{\prime}_{1},z^{\prime}_{2},...,z^{\prime}_{n_{h}}\}. For the hh-th attention head, Exp⁡(zh′)\operatorname{Exp}(z^{\prime}_{h}) will be added to the denominator of the attention score:
-
-> **译**：在 CSA 和 HCA 的核心注意力中，我们采用了注意力收纳技巧（Xiao 等人，2024 年；OpenAI，2025 年）。具体而言，我们设置了一系列可学习的收纳对数几率（logits）\(\{z'_{1}, z'_{2}, ..., z'_{n_{h}}\}\)。对于第 \(h\) 个注意力头，\(\operatorname{Exp}(z'_{h})\) 将被加到注意力得分的分母中：
 
  |  | sh,i,j=Exp⁡(zh,i,j)∑kExp⁡(zh,i,k)+Exp⁡(zh′),s_{h,i,j}=\frac{\operatorname{Exp}(z_{h,i,j})}{\sum_{k}\operatorname{Exp}(z_{h,i,k})+\operatorname{Exp}(z^{\prime}_{h})}, |  | (27)
 
@@ -401,8 +345,6 @@ Taking BF16 GQA8 (Ainslie et al., 2023) with a head dimension of 128 as the base
 > **译**：以头维度为 128 的 BF16 GQA8（Ainslie 等人，2023 年）作为基准（LLM 注意力的常见配置之一）——在 1M 上下文设置下，DeepSeek-V4 系列的 KV 缓存大小可显式大幅降至该基准的约 \(2\%\)。此外，即使与本已是高效基准的 DeepSeek-V3.2（DeepSeek-AI，2025b）相比，DeepSeek-V4 系列仍然展现出巨大的效率优势。图 1 右侧展示了它们的推理 FLOPs 和 KV 缓存大小的对比。
 
 Algorithm 1 Muon Optimizer for DeepSeek-V41: Learning rate η\eta, momentum μ\mu, weight decay λ\lambda, update rescaling factor γ\gamma2:for each training step ttdo3:for each logically independent weight W∈ℝn×mW\in\mathbb{R}^{n\times m}do4:Gt=∇Wℒt​(Wt−1)G_{t}=\nabla_{W}\mathcal{L}_{t}(W_{t-1})⊳\triangleright Compute gradients 5:Mt=μ​Mt−1+GtM_{t}=\mu M_{t-1}+G_{t}⊳\triangleright Accumulate momentum buffer 6:Ot′=HybridNewtonSchulz⁡(μ​Mt+Gt)O^{\prime}_{t}=\operatorname{HybridNewtonSchulz}(\mu M_{t}+G_{t})⊳\triangleright Nesterov trick and hybrid Newton-Schulz 7:Ot=Ot′⋅max⁡(n,m)⋅γO_{t}=O^{\prime}_{t}\cdot\sqrt{\max(n,m)}\cdot\gamma⊳\triangleright Rescale the update RMS 8:Wt=Wt−1⋅(1−η​λ)−η​OtW_{t}=W_{t-1}\cdot\left(1-\eta\lambda\right)-\eta O_{t}⊳\triangleright Perform weight decay and update 9:endfor10:endfor
-
-> **译**：算法 1 DeepSeek-V4 的 Muon 优化器 1：学习率 \(\eta\)，动量 \(\mu\)，权重衰减 \(\lambda\)，更新重标定因子 \(\gamma\) 2：对于每个训练步骤 \(t\) 3：对于每个逻辑独立的权重 \(W\in\mathbb{R}^{n\times m}\) 4：\(G_{t}=\nabla_{W}\mathcal{L}_{t}(W_{t-1})\ \triangleright\) 计算梯度 5：\(M_{t}=\mu M_{t-1}+G_{t}\ \triangleright\) 累积动量缓冲区 6：\(O'_{t}=\operatorname{HybridNewtonSchulz}(\mu M_{t}+G_{t})\ \triangleright\) Nesterov 技巧与混合牛顿-舒尔茨迭代 7：\(O_{t}=O'_{t}\cdot\sqrt{\max(n,m)}\cdot\gamma\ \triangleright\) 重标定更新的 RMS 8：\(W_{t}=W_{t-1}\cdot(1-\eta\lambda)-\eta O_{t}\ \triangleright\) 执行权重衰减和更新 9：结束循环 10：结束循环
 
 ### 2.4 Muon Optimizer
 
@@ -423,8 +365,6 @@ Hybrid Newton-Schulz Iterations.
 > **译**：混合牛顿-舒尔茨迭代。
 
 For a given matrix MM, let its Singular Value Decomposition (SVD) be M=U​Σ​VTM=U\Sigma V^{T}. The Newton-Schulz iterations aim to approximately orthogonalize MM to be U​VTUV^{T}. Usually, MM will be first normalized as M0=M/‖M‖FM_{0}=M/||M||_{F} to ensure its maximum singular value does not exceed 1. Then, each Newton-Schulz iteration performs the following operation:
-
-> **译**：对于给定矩阵 \(M\)，设其奇异值分解（SVD）为 \(M=U\Sigma V^{T}\)。牛顿-舒尔茨迭代旨在将 \(M\) 近似正交化为 \(U V^{T}\)。通常，\(M\) 首先会被归一化为 \(M_{0}=M/\|M\|_{F}\)，以确保其最大奇异值不超过 1。随后，每次牛顿-舒尔茨迭代执行以下操作：
 
  |  | Mk=a​Mk−1+b⁡(Mk−1​Mk−1T)​Mk−1+c​(Mk−1​Mk−1T)2​Mk−1.M_{k}=aM_{k-1}+b(M_{k-1}M_{k-1}^{T})M_{k-1}+c(M_{k-1}M_{k-1}^{T})^{2}M_{k-1}. |  | (28)
 
@@ -470,8 +410,6 @@ Performance and Open-Sourced Mega-Kernel.
 
 We validated the fine-grained EP scheme on both NVIDIA GPUs and HUAWEI Ascend NPUs platforms. Compared against strong non-fused baselines, it achieves 1.50∼1.73×1.50\sim 1.73\times speedup for general inference workloads, and up to 1.96×1.96\times for latency-sensitive scenarios such as RL rollouts and high-speed agent serving. We have open-sourced the CUDA-based mega-kernel implementation named MegaMoE222https://github.com/deepseek-ai/DeepGEMM/pull/304 as a component of DeepGEMM.
 
-> **译**：我们在 NVIDIA GPU 和华为昇腾 NPU 平台上对细粒度 EP 方案进行了验证。与强大的非融合基线相比，它在通用推理工作负载上实现了 \(1.50\sim 1.73\times\) 的加速，在强化学习 Rollout 和高速 Agent 服务等对延迟敏感的场景下加速比高达 \(1.96\times\）。我们已经开源了基于 CUDA 的 Mega-Kernel 实现，名为 MegaMoE（https://github.com/deepseek-ai/DeepGEMM/pull/304），作为 DeepGEMM 的一个组件。
-
 Observations and Proposals.
 
 > **译**：观察与建议。
@@ -483,8 +421,6 @@ We share observations and lessons from kernel development and offer some proposa
 - •
 
 Computation-Communication Ratio. Full communication-computation overlap hinges on the computation-communication ratio, rather than the bandwidth solely. Denoting peak compute throughput as CC and interconnect bandwidth as BB, communication can be fully hidden when C/B⩽Vcomp/VcommC/B\leqslant V_{\text{comp}}/V_{\text{comm}}, where VcompV_{\text{comp}} denotes the computation volume and VcommV_{\text{comm}} refers to the communication volume. For DeepSeek-V4-Pro, where each token-expert pair requires 6​h​d6hd FLOPs (SwiGLU gate, up, and down projections) but only 3​h3h bytes of communication (FP8 Dispatch + BF16 Combine), this simplifies to:
-
-> **译**：计算-通信比。完全的通信与计算重叠取决于计算-通信比，而不仅仅是带宽。设峰值计算吞吐量为 \(C\)，互连带宽为 \(B\)，当 \(C/B \leqslant V_{\text{comp}}/V_{\text{comm}}\) 时，通信可以被完全掩盖，其中 \(V_{\text{comp}}\) 表示计算量，\(V_{\text{comm}}\) 表示通信量。对于 DeepSeek-V4-Pro 而言，每个 Token-专家对需要 \(6hd\) FLOPs（SwiGLU 的 Gate、Up 和 Down 投影）但仅需 \(3h\) 字节的通信（FP8 分发 + BF16 合并），这可以简化为：
 
  |  | CB⩽2​d=6144​FLOPs/Byte.\frac{C}{B}\leqslant 2d=6144\;\mathrm{FLOPs/Byte}. |
 
@@ -652,8 +588,6 @@ Conventional Context Parallelism (CP) partitions the sequence dimension, with ea
 
 To address these challenges, we design a two-stage communication approach. In the first stage, each rank ii sends its last mm uncompressed KV entries to rank i+1i+1. Then, rank i+1i+1 compresses some of these received entries together with its local ss uncompressed KV entries, producing a fixed length of sm+1\frac{s}{m}+1 compressed entries, in which exist some padding entries. In the second stage, an all-gather operation across all CP ranks collects the locally compressed KV entries. Then, a fused select-and-pad operator reorganizes them into the full set of compressed KV entries with a total length of cp_size⋅sm\texttt{cp\_size}\cdot\frac{s}{m}. Any padding entries are placed at the tail. For HCA and the indexer in CSA, the visible range of compressed KV entries for each query token can be precomputed by rules. For the sparse attention in CSA, the top-kk selector explicitly specifies the indices of visible compressed KV entries for each query.
 
-> **译**：为了应对这些挑战，我们设计了一种两阶段通信方法。在第一阶段，每个 rank \(i\) 将其最后 \(m\) 个未压缩的 KV 条目发送给 rank \(i+1\)。接着，rank \(i+1\) 将接收到的部分条目与本地的 \(s\) 个未压缩 KV 条目一起进行压缩，生成固定长度为 \(\frac{s}{m}+1\) 的压缩条目，其中包含一些填充条目。在第二阶段，跨所有 CP rank 的 all-gather 操作收集本地压缩的 KV 条目。随后，一个融合的 select-and-pad 算子将它们重新组织为总长度为 \(\texttt{cp\_size}\cdot\frac{s}{m}\) 的完整压缩 KV 条目集。所有填充条目均放置在末尾。对于 HCA 和 CSA 中的索引器（indexer），每个查询 token 可见的压缩 KV 条目范围可以通过规则预先计算。对于 CSA 中的稀疏注意力，top-\(k\) 选择器明确指定了每个查询可见的压缩 KV 条目的索引。
-
 #### 3.4.4 Extended Automatic Differentiation for Flexible Activation Checkpointing
 
 Conventional activation checkpointing implementations operate at the granularity of an entire module, deciding whether to retain or recompute its output activations during the backward pass. This coarse granularity often leads to suboptimal trade-offs between recomputation cost and activation memory footprint. An alternative approach is to manually implement the forward and backward logic of an entire layer, explicitly managing tensor checkpointing states. While enabling fine-grained control, this method loses the convenience of the automatic differentiation framework, substantially increasing development complexity.
@@ -686,11 +620,7 @@ Heterogeneous KV Entries in DeepSeek-V4.
 
 The hybrid attention mechanism in DeepSeek-V4 series introduces multiple types of KV entries with different Key-Value (KV) cache sizes and update rules. The lightning indexer for sparse selection introduces additional dimensions into the KV cache that possess embedding sizes distinct from those in the primary attention. The compression techniques employed in CSA and HCA reduce the sequence length by factors of 1m\frac{1}{m} and 1m′\frac{1}{m^{\prime}}, respectively, thereby decreasing the overall KV cache size. As a result, KV cache sizes vary across different layers. Furthermore, Sliding Window Attention (SWA) layers also operate with distinct KV cache sizes, as well as separate cache hit and eviction policies. In the compression branch, one KV entry is generated for every mm tokens. When the number of remaining tokens is insufficient for compression, all pending tokens and their associated hidden states must be retained in a buffer until the compression operation can be executed. These buffered tokens represent a sequence state determined by positional context and are also managed within the KV cache framework.
 
-> **译**：DeepSeek-V4 系列中的混合注意力机制引入了多种类型的 KV 条目，这些条目具有不同的键值（KV）缓存大小和更新规则。用于稀疏选择的闪电索引器在 KV 缓存中引入了额外的维度，其嵌入大小与主注意力机制中的嵌入大小不同。CSA 和 HCA 中采用的压缩技术分别将序列长度按 \(\frac{1}{m}\) 和 \(\frac{1}{m^{\prime}}}\) 的比例进行缩减，从而减小了整体的 KV 缓存大小。因此，KV 缓存大小在不同层之间会有所不同。此外，滑动窗口注意力（SWA）层也以不同的 KV 缓存大小以及独立的缓存命中与驱逐策略运行。在压缩分支中，每 \(m\) 个 Token 会生成一个 KV 条目。当剩余 Token 数量不足以进行压缩时，所有未处理的 Token 及其关联的隐藏状态必须保留在缓冲区中，直到能够执行压缩操作。这些缓冲的 Token 代表了由位置上下文决定的序列状态，它们也在 KV 缓存框架内进行管理。
-
 Figure 6:  Illustration of the KV cache Layout for DeepSeek-V4. The KV cache is organized into two primary components: a classical KV cache for CSA/HCA, and a state cache for SWA and unready-for-compression tokens in CSA/HCA. In the state cache, each request is assigned a fixed-size cache block. Within this block, the SWA segment stores the KV entries corresponding to the most recent nwinn_{\text{win}} tokens, while the CSA/HCA segment stores uncompressed tail states that are not yet ready for compression. In the classical KV cache, we allocate multiple blocks per request. Each cache block covers lcm⁡(m,m′)\mathrm{lcm}(m,m^{\prime}) original tokens, producing k1=lcm⁡(m,m′)mk_{1}=\frac{\mathrm{lcm}(m,m^{\prime})}{m} CSA compressed tokens and k2=lcm⁡(m,m′)m′k_{2}=\frac{\mathrm{lcm}(m,m^{\prime})}{m^{\prime}} HCA compressed tokens. Challenges in Managing Hybrid Attention KV Cache.
-
-> **译**：图 6：DeepSeek-V4 的 KV 缓存布局示意图。KV 缓存主要由两个组件组成：用于 CSA/HCA 的经典 KV 缓存，以及用于 SWA 和 CSA/HCA 中未就绪压缩 Token 的状态缓存。在状态缓存中，每个请求被分配一个固定大小的缓存块。在该块内，SWA 片段存储对应于最近 \(n_{\text{win}}\) 个 Token 的 KV 条目，而 CSA/HCA 片段存储尚未准备好进行压缩的未压缩尾部状态。在经典 KV 缓存中，我们为每个请求分配多个块。每个缓存块覆盖 \(\mathrm{lcm}(m, m^{\prime})\) 个原始 Token，从而产生 \(k_{1}=\frac{\mathrm{lcm}(m, m^{\prime})}{m}\) 个 CSA 压缩 Token 以及 \(k_{2}=\frac{\mathrm{lcm}(m, m^{\prime})}{m^{\prime}}\) 个 HCA 压缩 Token。管理混合注意力 KV 缓存面临的挑战。
 
 The hybrid attention mechanism violates fundamental assumptions behind PagedAttention and its variants. Although recent hybrid KV cache managing algorithms (e.g., Jenga (Zhang et al., 2025a), Hymba (Dong et al., 2025)) target general hybrid attention models or specific structures, two principal obstacles prevent consolidating KV caches across all layers under the PagedAttention framework:
 
@@ -726,8 +656,6 @@ Sparse Attention Kernel Co-Design.
 
 Regarding the second obstacle, conventional high-performance attention kernels typically assume a fixed number BB of tokens per block to optimize performance, corresponding to B⋅mB\cdot m original tokens in CSA and B⋅m′B\cdot m^{\prime} in HCA. Through employing a high-performance sparse-attention kernel, different layers can accommodate variable tokens per block without performance degradation. Achieving this requires co-designing the KV cache layout and the sparse attention kernel. For instance, padding blocks to align with cache lines can improve performance. Thus, for CSA with compression ratio mm and HCA with ratio m′m^{\prime}, the number of original tokens per block can be any multiple of lcm⁡(m,m′)\operatorname{lcm}(m,m^{\prime}), the least common multiple of these two compression ratios.
 
-> **译**：关于第二个障碍，传统的高性能注意力内核通常假设每个块具有固定的 Token 数量 \(B\) 以优化性能，这对应于 CSA 中的 \(B \cdot m\) 个原始 Token 以及 HCA 中的 \(B \cdot m^{\prime}\) 个原始 Token。通过采用高性能的稀疏注意力内核，不同的层可以在不降低性能的情况下适应可变的每块 Token 数量。实现这一点需要对 KV 缓存布局和稀疏注意力内核进行协同设计。例如，通过填充块以对齐缓存行可以提升性能。因此，对于压缩比为 \(m\) 的 CSA 和压缩比为 \(m^{\prime}\) 的 HCA，每个块的原始 Token 数量可以是这两个压缩比的最小公倍数 \(\operatorname{lcm}(m, m^{\prime})\) 的任意倍数。
-
 #### 3.5.2 On-Disk KV Cache Storage
 
 When serving DeepSeek-V4, we leverage an on-disk KV cache storage mechanism to eliminate repeated prefilling for shared-prefix requests. For the compressed KV entries in CSA/HCA and the uncompressed KV entries in Sliding Window Attention (SWA), we design separate solutions for storage management.
@@ -758,8 +686,6 @@ Periodic Checkpointing. This strategy checkpoints SWA KV entries of the last nwi
 
 Zero SWA Caching. This strategy does not store any SWA KV entries. For a hitting prefix, we need to perform more recomputation to restore the SWA KV entries. To be specific, in each attention layer, the SWA KV entry of each token depends on the SWA KV entries of only the most recent nwinn_{\text{win}} tokens from the previous layer. Therefore, leveraging cached CSA and HCA KV entries, recomputing the last nwin⋅Ln_{\text{win}}\cdot L tokens is enough to restore the last nwinn_{\text{win}} SWA KV entries for an LL-layer model.
 
-> **译**：零 SWA 缓存。该策略不存储任何 SWA KV 条目。对于命中的前缀，我们需要执行更多的重新计算来恢复 SWA KV 条目。具体而言，在每个注意力层中，每个 Token 的 SWA KV 条目仅依赖于上一层中最近 \(n_{\text{win}}\) 个 Token 的 SWA KV 条目。因此，利用缓存的 CSA 和 HCA KV 条目，对于一个 \(L\) 层的模型，重新计算最后的 \(n_{\text{win}} \cdot L\) 个 Token 足以恢复最后的 \(n_{\text{win}}\) 个 SWA KV 条目。
-
 Depending on specific deployment scenarios, we select the most suitable strategy to achieve the desired trade-off between storage and computation.
 
 > **译**：根据具体的部署场景，我们选择最合适的策略来实现存储和计算之间所需的权衡。
@@ -786,15 +712,11 @@ DeepSeek-V4-Flash.
 
 We set the number of Transformer layers to 43 and the hidden dimension dd to 4096. For the first two layers, we use pure sliding window attention. For the subsequent layers, CSA and HCA are used in an interleaved manner. For CSA, we set the compression rate mm to 4, the number of indexer query heads nhIn_{h}^{I} to 64, the indexer head dimension cIc^{I} to 128, and the number of KV entries selected for sparse attention (i.e., attention top-k) to 512. For HCA, we set the compression rate m′m^{\prime} to 128. For both CSA and HCA, we set the number of query heads nhn_{h} to 64, the head dimension cc to 512, and the query compression dimension dcd_{c} to 1024. The number of output projection groups gg is set to 8, and the dimension of each intermediate attention output dgd_{g} is set to 1024. For the additional branch of sliding window attention, the window size nwinn_{\text{win}} is set to 128. We employ MoE layers in all Transformer blocks, but use the Hash routing strategy for the first 3 MoE layers. Each MoE layer consists of 1 shared expert and 256 routed experts, where the intermediate hidden dimension of each expert is 2048. Among the routed experts, 6 experts will be activated for each token. The multi-token prediction depth is set to 1. As for mHC, the expansion factor nhcn_{\text{hc}} is set to 4, and the number of Sinkhorn-Knopp iterations tmaxt_{\text{max}} is set to 20. Under this configuration, DeepSeek-V4-Flash comprises 284B total parameters, of which 13B are activated for each token.
 
-> **译**：我们将 Transformer 层数设为 43 层，隐藏维度 \(d\) 设为 4096。在前两层中，我们使用纯滑动窗口注意力。对于后续层，CSA（压缩稀疏注意力）和 HCA（分层上下文注意力）以交错方式使用。对于 CSA，我们将压缩率 \(m\) 设为 4，索引器查询头数 \(n_{h}^{I}\) 设为 64，索引器头维度 \(c^{I}\) 设为 128，为稀疏注意力选定的 KV 条目数（即注意力 top-k）设为 512。对于 HCA，我们将压缩率 \(m^{\prime}\) 设为 128。对于 CSA 和 HCA，我们将查询头数 \(n_{h}\) 设为 64，头维度 \(c\) 设为 512，查询压缩维度 \(d_{c}\) 设为 1024。输出投影组数 \(g\) 设为 8，每个中间注意力输出的维度 \(d_{g}\) 设为 1024。对于滑动窗口注意力的附加分支，窗口大小 \(n_{\text{win}}\) 设为 128。我们在所有 Transformer 块中均采用 MoE 层，但在前 3 个 MoE 层中使用哈希路由策略。每个 MoE 层由 1 个共享专家和 256 个路由专家组成，其中每个专家的中间隐藏维度为 2048。在路由专家中，每个 Token 将激活 6 个专家。多 Token 预测深度设为 1。至于 mHC，其扩张因数 \(n_{\text{hc}}\) 设为 4，Sinkhorn-Knopp 迭代次数 \(t_{\text{max}}\) 设为 20。在此配置下，DeepSeek-V4-Flash 包含总计 2840 亿（284B）个参数，其中每个 Token 激活 130 亿（13B）个参数。
-
 DeepSeek-V4-Pro.
 
 > **译**：DeepSeek-V4-Pro。
 
 We set the number of Transformer layers to 61 and the hidden dimension dd to 7168. For the first two layers, we use HCA. For the subsequent layers, CSA and HCA are used in an interleaved manner. For CSA, we set the compression rate mm to 4, the number of indexer query heads nhIn_{h}^{I} to 64, the indexer head dimension cIc^{I} to 128, and the number of KV entries selected for sparse attention (i.e., attention top-k) to 1024. For HCA, we set the compression rate m′m^{\prime} to 128. For both CSA and HCA, we set the number of query heads nhn_{h} to 128, the head dimension cc to 512, and the query compression dimension dcd_{c} to 1536. The number of output projection groups gg is set to 16, and the dimension of each intermediate attention output dgd_{g} is set to 1024. For the additional branch of sliding window attention, the window size nwinn_{\text{win}} is set to 128. We employ MoE layers in all Transformer blocks, but use the Hash routing strategy for the first 3 MoE layers. Each MoE layer consists of 1 shared expert and 384 routed experts, where the intermediate hidden dimension of each expert is 3072. Among the routed experts, 6 experts will be activated for each token. The multi-token prediction depth is set to 1. As for mHC, the expansion factor nhcn_{\text{hc}} is set to 4, and the number of Sinkhorn-Knopp iterations tmaxt_{\text{max}} is set to 20. Under this configuration, DeepSeek-V4-Pro comprises 1.6T total parameters, of which 49B are activated for each token.
-
-> **译**：我们将 Transformer 层数设为 61，隐藏维度 \(d\) 设为 7168。前两层采用 HCA，后续层则交替使用 CSA 和 HCA。对于 CSA，我们将压缩率 \(m\) 设为 4，索引器查询头数 \(n_{h}^{I}\) 设为 64，索引器头维度 \(c^{I}\) 设为 128，稀疏注意力（即注意力 top-k）选取的 KV 项数设为 1024。对于 HCA，我们将压缩率 \(m^{\prime}\) 设为 128。对于 CSA 和 HCA，我们将查询头数 \(n_{h}\) 设为 128，头维度 \(c\) 设为 512，查询压缩维度 \(d_{c}\) 设为 1536。输出投影组数 \(g\) 设为 16，每个中间注意力输出的维度 \(d_{g}\) 设为 1024。对于滑动窗口注意力的附加分支，窗口大小 \(n_{\text{win}}\) 设为 128。我们在所有 Transformer 块中都采用了 MoE 层，但前 3 个 MoE 层使用哈希路由（Hash routing）策略。每个 MoE 层由 1 个共享专家和 384 个路由专家组成，每个专家的中间隐藏维度为 3072。在路由专家中，每个 token 将激活 6 个专家。多 token 预测深度设为 1。至于 mHC，其扩展因子 \(n_{\text{hc}}\) 设为 4，Sinkhorn-Knopp 迭代次数 \(t_{\max}\) 设为 20。在此配置下，DeepSeek-V4-Pro 总共包含 1.6T 个参数，其中每个 token 激活 49B 个参数。
 
 #### 4.2.2 Training Setups
 
@@ -803,8 +725,6 @@ DeepSeek-V4-Flash.
 > **译**：DeepSeek-V4-Flash。
 
 We employ the Muon optimizer (Jordan et al., 2024; Liu et al., 2025) for the majority of parameters, but use the AdamW optimizer (Loshchilov and Hutter, 2017) for the embedding module, the prediction head module, and the weights of all RMSNorm modules. For AdamW, we set its hyper-parameters to β1=0.9\beta_{1}=0.9, β2=0.95\beta_{2}=0.95, ε=10−20\varepsilon=10^{-20}, and weight​_​decay=0.1\mathrm{weight\_decay}=0.1. For Muon, we set the momentum to 0.95 and the weight decay to 0.1, and rescale the RMS of each update matrix to 0.18 for reutilization of the AdamW learning rate. We train DeepSeek-V4-Flash on 32T tokens, and as in DeepSeek-V3, we also employ a batch size scheduling strategy that increases the batch size (in tokens) from a small size to 75.5M and then keeps it at 75.5M during most of the training. The learning rate is linearly warmed up in the first 2000 steps, maintained at 2.7×10−42.7\times 10^{-4} for most of the training. Near the end of the training, we finally decay the learning rate to 2.7×10−52.7\times 10^{-5} following a cosine schedule. The training starts with a sequence length of 4K, and we gradually extend the training sequence length to 16K, 64K, and 1M. As for the setups of sparse attention, we first warmup the model with dense attention for the first 1T tokens, and introduce sparse attention at the sequence length of 64K and keep sparse attention during the rest of the training. When introducing attention sparsity, we first set a short stage to warm up the lightning indexer in CSA, and then train the model with sparse attention for most of the training. For auxiliary-loss-free load balancing, we set the bias update speed to 0.001. For the balance loss, we set its loss weight to 0.0001 to avoid extreme imbalance within single sequences. The MTP loss weight is set to 0.3 for most of the training, and to 0.1 upon the start of learning rate decay.
-
-> **译**：我们对绝大部分参数采用 Muon 优化器（Jordan 等人，2024 年；Liu 等人，2025 年），但对嵌入模块、预测头模块以及所有 RMSNorm 模块的权重使用 AdamW 优化器（Loshchilov 和 Hutter，2017 年）。对于 AdamW，我们将其超参数设为 \(\beta_{1}=0.9\)、\(\beta_{2}=0.95\)、\(\varepsilon=10^{-20}\) 以及 \(\mathrm{weight\_decay}=0.1\)。对于 Muon，我们将动量设为 0.95，权重衰减设为 0.1，并将每个更新矩阵的 RMS 重新缩放为 0.18，以便复用 AdamW 的学习率。我们在 32T 个 token 上训练 DeepSeek-V4-Flash；与 DeepSeek-V3 类似，我们还采用了批大小调度策略，将批大小（以 token 计）从小幅提升至 75.5M，并在大部分训练过程中将其保持在 75.5M。学习率在前 2000 步中线性预热，在绝大部分训练期间维持在 \(2.7\times 10^{-4}\)。在训练接近尾声时，我们最终按照余弦调度将学习率衰减至 \(2.7\times 10^{-5}\)。训练从 4K 的序列长度开始，随后我们逐渐将训练序列长度扩展至 16K、64K 和 1M。至于稀疏注意力的设置，我们在前 1T 个 token 期间首先使用密集注意力对模型进行预热，在序列长度达到 64K 时引入稀疏注意力，并在其余训练过程中保持稀疏注意力。在引入注意力稀疏性时，我们首先设置一个短阶段来预热 CSA 中的闪电索引器（lightning indexer），然后在绝大部分训练中使用稀疏注意力训练模型。对于无辅助损失的负载均衡，我们将偏置更新速度设为 0.001。对于均衡损失，我们将其损失权重设为 0.0001，以避免单个序列内部出现极端不均衡。MTP 损失权重在绝大部分训练中设为 0.3，并在学习率开始衰减时设为 0.1。
 
 DeepSeek-V4-Pro.
 
@@ -826,8 +746,6 @@ Anticipatory Routing.
 
 We found that decoupling the synchronous updates of the backbone network and the routing network significantly improves training stability. Consequently, at step tt, we use the current network parameters θt\theta_{t} for feature computation, but the routing indices are computed and applied using the historical network parameters θt−Δ​t\theta_{t-\Delta t}. In practice, to circumvent the overhead of loading model parameters twice, we fetch the data for step tt in advance at step t−Δ​tt-\Delta t. We "anticipatorily" compute and cache the routing indices to be used later at step tt, which is why we name this approach Anticipatory Routing. We also heavily optimized this at the infrastructure level. First, given that pre-computing the routing indices only requires a single forward pass over the data, we carefully orchestrated the pipeline execution and the overlapping of computation with Expert Parallelism (EP) communication, successfully bounding the additional wall-clock time overhead of Anticipatory Routing to approximately 20%. Second, we introduced an automatic detection mechanism that triggers a short rollback and activates Anticipatory Routing exclusively when a loss spike occurs; after operating in this mode for a certain period, the system reverts to standard training. Ultimately, this dynamic application allows us to avert loss spikes with negligible overall additional training overhead, all without compromising model performance.
 
-> **译**：我们发现，将骨干网络与路由网络的同步更新进行解耦，可以显着提高训练稳定性。因此，在第 \(t\) 步时，我们使用当前的网络参数 \(\theta_t\) 进行特征计算，但路由索引（routing indices）则是使用历史网络参数 \(\theta_{t-\Delta t}\) 计算并应用的。在实践中，为了避免两次加载模型参数的开销，我们在第 \(t-\Delta t\) 步提前获取第 \(t\) 步的数据。我们“预判性”地计算并缓存随后将在第 \(t\) 步使用的路由索引，这也是我们将该方法命名为预判式路由（Anticipatory Routing）的原因。我们还在基础设施层面对此进行了深度优化。首先，鉴于预计算路由索引只需要对数据进行单次前向传播，我们精心编排了流水线执行以及计算与专家并行（EP）通信的重叠，成功将预判式路由带来的额外时钟时间开销控制在 20% 左右。其次，我们引入了一种自动检测机制，仅在发生损失尖峰时触发短暂的回滚并激活预判式路由；在以此模式运行一段时间后，系统会恢复为标准训练。最终，这种动态应用使我们能够以微乎其微的整体额外训练开销避免损失尖峰，且完全不损害模型性能。
-
 SwiGLU Clamping.
 
 > **译**：SwiGLU 截断（SwiGLU Clamping）。
@@ -846,19 +764,17 @@ For the evaluation of the base models, we consider benchmarks spanning four key 
 
 World knowledge benchmarks include AGIEval (Zhong et al., 2023), C-Eval (Huang et al., 2023), CMMLU (Li et al., 2023) MMLU (Hendrycks et al., 2020), MMLU-Redux (Gema et al., 2024), MMLU-Pro (Wang et al., 2024b), MMMLU (OpenAI, 2024d), MultiLoKo (Hupkes and Bogoychev, 2025), Simple-QA verified (Haas et al., 2025), SuperGPQA (Du et al., 2025), FACTS Parametric (Cheng et al., 2025), and TriviaQA (Joshi et al., 2017).
 
-> **译**：世界知识基准测试包括 AGIEval（Zhong 等，2023）、C-Eval（Huang 等，2023）、CMMLU（Li 等，2023）、MMLU（Hendrycks 等，2020）、MMLU-Redux（Gema 等，2024）、MMLU-Pro（Wang 等，2024b）、MMMLU（OpenAI，2024d）、MultiLoKo（Hupkes 和 Bogoychev，2025）、Simple-QA verified（Haas 等，2025）、SuperGPQA（Du 等，2025）、FACTS Parametric（Cheng 等，2025）以及 TriviaQA（Joshi 等，2017）。
+> **译**：世界知识基准测试包括 AGIEval（Zhong 等，2023）、C-Eval（Huang 等，2023）、CMMLU（Li 等，2023）、MMLU（Hendrycks 等，2020）、MMLU-Redux（Gema 等，2024）、MMLU-Pro（Wang 等，2024b）、MMMLU（OpenAI，2024d）、MultiLoKo（Hupkes 与 Bogoychev，2025）、Simple-QA verified（Haas 等，2025）、SuperGPQA（Du 等，2025）、FACTS Parametric（Cheng 等，2025）以及 TriviaQA（Joshi 等，2017）。
 
 Language understanding and reasoning benchmarks include BigBench Hard (BBH) (Suzgun et al., 2022), DROP (Dua et al., 2019), HellaSwag (Zellers et al., 2019), CLUEWSC (Xu et al., 2020), and WinoGrande (Sakaguchi et al., 2019).
 
-> **译**：语言理解与推理基准测试包括 BigBench Hard (BBH)（Suzgun 等，2022）、DROP（Dua 等，2019）、HellaSwag（Zellers 等，2019）、CLUEWSC（Xu 等，2020）和 WinoGrande（Sakaguchi 等，2019）。
+> **译**：语言理解与推理基准测试包括 BigBench Hard（BBH）（Suzgun 等，2022）、DROP（Dua 等，2019）、HellaSwag（Zellers 等，2019）、CLUEWSC（Xu 等，2020）以及 WinoGrande（Sakaguchi 等，2019）。
 
 Coding and mathematical benchmarks include BigCodeBench (Zhuo et al., 2025), HumanEval (Chen et al., 2021), GSM8K (Cobbe et al., 2021), MATH (Hendrycks et al., 2021), MGSM (Shi et al., 2023), and CMath (Wei et al., 2023).
 
-> **译**：编程与数学基准测试包括 BigCodeBench（Zhuo 等，2025）、HumanEval（Chen 等，2021）、GSM8K（Cobbe 等，2021）、MATH（Hendrycks 等，2021）、MGSM（Shi 等，2023）和 CMath（Wei 等，2023）。
+> **译**：代码与数学基准测试包括 BigCodeBench（Zhuo 等，2025）、HumanEval（Chen 等，2021）、GSM8K（Cobbe 等，2021）、MATH（Hendrycks 等，2021）、MGSM（Shi 等，2023）和 CMath（Wei 等，2023）。
 
 Long context benchmarks include LongBench-V2 (Bai et al., 2025b).
-
-> **译**：长文本基准测试包括 LongBench-V2（Bai 等，2025b）。
 
 Table 1:  Comparison among DeepSeek-V3.2-Base, DeepSeek-V4-Flash-Base, and DeepSeek-V4-Pro-Base. All models are evaluated in our internal framework and share the same evaluation setting. Scores with a gap not exceeding 0.3 are considered to be at the same level. The highest score in each row is in bold font, and the second is underlined.
 
@@ -1041,17 +957,11 @@ In chatbot scenarios, a number of auxiliary tasks (e.g., determining whether to 
 
 After training multiple domain-specific experts via specialized fine-tuning and reinforcement learning, we employ multi-teacher On-Policy Distillation (OPD; Lu and Lab 2025; Gu et al. 2024) as the primary technique for merging expert capabilities into the final model. OPD has emerged as an effective post-training paradigm for efficiently transferring the knowledge and capabilities of domain experts to a single, unified model. This is achieved by having the student learn from the output distributions of teacher models on its own generated trajectories. Formally, given a set of NN expert models {πE1,πE2,…,πEN}\{\pi_{E_{1}},\pi_{E_{2}},\dots,\pi_{E_{N}}\}, the OPD objective function is defined as:
 
-> **译**：通过专门的微调和强化学习训练了多个领域特定专家后，我们采用多教师策略内蒸馏（OPD；Lu and Lab 2025；Gu et al. 2024）作为将专家能力合并到最终模型中的核心技术。OPD 已成为一种高效的后训练范式，能够将领域专家的知识和能力高效迁移到单一的统一模型中。这是通过让学生模型从教师模型在其自身生成的轨迹上的输出分布中学习来实现的。形式化地，给定一组 \(N\) 个专家模型 \(\{\pi_{E_{1}},\pi_{E_{2}},\dots,\pi_{E_{N}}\}\)，OPD 目标函数定义为：
-
  |  | ℒOPD(θ)=∑i=1Nwi⋅DKL(πθ∥πEi).\mathcal{L}_{\text{OPD}}(\theta)=\sum_{i=1}^{N}w_{i}\cdot\text{D}_{\text{KL}}\left(\pi_{\theta}\parallel\pi_{E_{i}}\right). |  | (29)
 
 In this formulation, wiw_{i} represents the assigned weight for each expert, typically determined by the relative importance of the expert. Computing the reverse KL loss DKL(πθ∥πEi)\text{D}_{\text{KL}}\left(\pi_{\theta}\parallel\pi_{E_{i}}\right) requires sampling training trajectories from the student πθ\pi_{\theta} to maintain on-policy learning. The underlying logic ensures that the unified policy πθ\pi_{\theta} selectively learns from the specialized expert relevant to the current task context (e.g., aligning with the mathematics expert for math reasoning tasks and the coding expert for programming tasks). Through this mechanism, the knowledge from physically distinct expert weights is consolidated into a unified parameter space via logits-level alignment, practically circumventing the performance degradation often encountered in traditional weight-merging or mixed RL techniques. In this stage, more than ten teacher models covering various domains are employed to distill a single student model.
 
-> **译**：在该公式中，\(w_i\) 表示分配给每个专家的权重，通常由该专家的相对重要性决定。计算反向 KL 散度 \(D_{\text{KL}}(\pi_{\theta}\parallel\pi_{E_{i}})\) 需要从学生模型 \(\pi_{\theta}\) 中采样训练轨迹，以保持在线学习（on-policy learning）。其底层逻辑确保了统一策略 \(\pi_{\theta}\) 有选择性地从与当前任务上下文相关的专业专家处进行学习（例如，在数学推理任务中对齐数学专家，在编程任务中对齐代码专家）。通过这种机制，来自物理上独立的专家权重的知识通过 logits 级别的对齐被整合到统一的参数空间中，从而实际上避免了传统权重合并或混合 RL 技术中常遇到的性能退化。在此阶段，采用了涵盖各个领域的十多个教师模型来蒸馏出一个单一的学生模型。
-
 In handling the above OPD objective, prior works usually simplify the full-vocabulary KL loss into a token-level KL estimate at each token position, and reuse RL framework by replacing sg​[log⁡πEi​(yt|x,y<t)πθ​(yt|x,y<t)]\texttt{sg}\big[\log\frac{\pi_{E_{i}}(y_{t}|x,y_{<t})}{\pi_{\theta}(y_{t}|x,y_{<t})}\big] (sg represents the stop gradient operation) as the per-token advantage estimate in the policy loss calculation. Although this approach is resource-efficient, it leads to high variance in gradient estimation and often causes training instability. Therefore, we adopt full-vocabulary logit distillation in our OPD. Preserving the complete logit distribution in calculating reverse KL loss yields more stable gradient estimates and ensures faithful distillation of the teachers’ knowledge. In the following subsection, we describe the engineering efforts that make full-vocabulary OPD feasible at scale.
-
-> **译**：在处理上述 OPD 目标时，以往的工作通常将全词表 KL 散度简化为每个 token 位置处的 token 级别 KL 估计，并通过将 \(\text{sg}\big[\log\frac{\pi_{E_{i}}(y_{t}|x,y_{<t})}{\pi_{\theta}(y_{t}|x,y_{<t})}\big]\)（其中 \(\text{sg}\) 表示梯度停止操作）替换为策略损失计算中的每个 token 优势估计，来复用 RL 框架。尽管这种方法资源效率高，但它会导致梯度估计具有高方差，并经常引起训练不稳定。因此，我们在 OPD 中采用了全词表 logit 蒸馏。在计算反向 KL 散度时保留完整的 logit 分布可以产生更稳定的梯度估计，并确保对教师模型知识的忠实蒸馏。在接下来的小节中，我们将描述使大规模全词表 OPD 成为可能的工作。
 
 ### 5.2 Post-Training Infrastructures
 
@@ -1151,15 +1061,13 @@ Knowledge and Reasoning.
 
 Knowledge and reasoning datasets include MMLU-Pro (Wang et al., 2024b), GPQA (Rein et al., 2023), Human Last Exam (Phan et al., 2025), Simple-QA Verified (Haas et al., 2025), Chinese-SimpleQA (He et al., 2024), LiveCodeBench-v6 (Jain et al., 2024), CodeForces (Internal Benchmark), HMMT 2026 Feb, Apex (Balunović et al., 2025), Apex Shortlist (Balunović et al., 2025), IMOAnswerBench (Luong et al., 2025), and PutnamBench (Tsoukalas et al., 2024).
 
-> **译**：知识与推理数据集包括 MMLU-Pro（Wang 等人，2024b）、GPQA（Rein 等人，2023）、Human Last Exam（Phan 等人，2025）、Simple-QA Verified（Haas 等人，2025）、Chinese-SimpleQA（He 等人，2024）、LiveCodeBench-v6（Jain 等人，2024）、CodeForces（内部基准测试）、HMMT 2026 Feb、Apex（Balunović 等人，2025）、Apex Shortlist（Balunović 等人，2025）、IMOAnswerBench（Luong 等人，2025）和 PutnamBench（Tsoukalas 等人，2024）。
+> **译**：知识与推理数据集包括 MMLU-Pro（Wang 等，2024b）、GPQA（Rein 等，2023）、Human Last Exam（Phan 等，2025）、Simple-QA Verified（Haas 等，2025）、Chinese-SimpleQA（He 等，2024）、LiveCodeBench-v6（Jain 等，2024）、CodeForces（内部基准）、HMMT 2026 年 2 月、Apex（Balunović 等，2025）、Apex Shortlist（Balunović 等，2025）、IMOAnswerBench（Luong 等，2025）以及 PutnamBench（Tsoukalas 等，2024）。
 
 For code, we evaluate DeepSeek-V4 series on LiveCodeBench-v6 and an internal Codeforces benchmark. For Codeforces, we collect 14 Codeforces Division 1 contests comprising 114 problems (May 2025 - November 2025). The Elo rating is computed as follows. For each contest, we generate 32 candidate solutions per problem. For each problem independently, we sample 10 of these solutions without replacement and arrange them in a random order to form the submission sequence. Each submission is judged against a test suite constructed by domain experts. The score for a solved problem follows the penalty scheme of OpenAI (2025): the model receives the median score of human participants who solved the same problem with the same number of prior failed attempts. This yields a total contest score for each sampled submission sequence, which is then converted into a contest rank and subsequently into an estimated rating via the standard Codeforces rating system. The contest-level expected rating is defined as the expectation of this estimated rating over all possible random selections and orderings of the 10 submissions per problem. The model’s overall rating is the average of these contest-level expected ratings across all 14 contests.
 
 > **译**：在代码方面，我们在 LiveCodeBench-v6 和内部 Codeforces 基准测试上评估了 DeepSeek-V4 系列。对于 Codeforces，我们收集了 14 场 Codeforces Division 1 竞赛，共包含 114 道题目（2025 年 5 月至 2025 年 11 月）。Elo 评级的计算方式如下。对于每场竞赛，我们为每个题目生成 32 个候选解。对于每个题目，我们独立地无放回地从中抽取 10 个解，并按随机顺序排列以形成提交序列。每个提交都会根据领域专家构建的测试套件进行评判。已解题目的得分遵循 OpenAI（2025）的罚分方案：模型获得以相同先前失败次数解决同一问题的真人参与者的中位数得分。这为每个抽样的提交序列产生了一个总竞赛得分，然后将其转换为竞赛排名，随后通过标准的 Codeforces 评级系统转换为估计评级。竞赛级别的期望评级定义为该估计评级在每个题目 10 个提交的所有可能随机选择和排序上的期望值。模型的总体评级是这 14 场竞赛中各个竞赛级期望评级的平均值。
 
 For reasoning and knowledge tasks, we set the temperature to 1.0 and the context window to 8K, 128K, and 384K tokens for the Non-think, High, and Max modes, respectively. For math tasks (e.g., HMMT, IMOAnswerBench, Apex, and HLE), we evaluate using the following template: "{question}\nPlease reason step by step, and put your final answer within \boxed{}." For DeepSeek-V4-Pro-Max on math tasks, we use the following template to elicit deeper reasoning: "Solve the following problem. The problem may ask you to prove a statement, or ask for an answer. If finding an answer is required, you should come up with the answer, and your final solution should also be a rigorous proof of that answer being valid.\n\n{question}".
-
-> **译**：对于推理与知识任务，我们将 Non-think、High 和 Max 模式下的温度（temperature）分别设为 1.0，上下文窗口分别设为 8K、128K 和 384K tokens。对于数学任务（例如 HMMT、IMOAnswerBench、Apex 和 HLE），我们采用以下模板进行评估：“{question}\nPlease reason step by step, and put your final answer within \boxed{}。”对于数学任务中的 DeepSeek-V4-Pro-Max，我们使用以下模板来激发更深层次的推理：“Solve the following problem. The problem may ask you to prove a statement, or ask for an answer. If finding an answer is required, you should come up with the answer, and your final solution should also be a rigorous proof of that answer being valid.\n\n{question}”。
 
 For formal math tasks, we evaluate in an agentic setting on Lean v4.28.0-rc1 (Moura and Ullrich, 2021), with access to the Lean compiler and a semantic tactic search engine, running up to 500 tool calls with max reasoning effort. In addition, we evaluate a more compute-intensive pipeline in which candidate natural-language solutions are first generated and filtered by self-verification(Shao et al., 2025), and the retained solutions are then provided as guidance to a formal agent for proving the corresponding Lean statement. This design uses informal reasoning to improve exploration while preserving strict correctness through formal verification. A submission is counted as correct only if the strict verifier Comparator accepts it for both settings.
 
@@ -1181,7 +1089,7 @@ Agent.
 
 Agent datasets include Terminal Bench 2.0 (Merrill et al., 2026), SWE-Verified (OpenAI, 2024b), SWE Multilingual (Yang et al., 2025), SWE-Pro (Deng et al., 2025), BrowseComp (Wei et al., 2025), the public evaluation set of MCPAtlas (Bandi et al., 2026), GDPval-AA (Patwardhan et al., 2025; AA, 2025), and Tool-Decathlon (Li et al., 2025).
 
-> **译**：智能体数据集包括 Terminal Bench 2.0（Merrill 等人，2026）、SWE-Verified（OpenAI，2024b）、SWE Multilingual（Yang 等人，2025）、SWE-Pro（Deng 等人，2025）、BrowseComp（Wei 等人，2025）、MCPAtlas 的公开评估集（Bandi 等人，2026）、GDPval-AA（Patwardhan 等人，2025；AA, 2025）以及 Tool-Decathlon（Li 等人，2025）。
+> **译**：智能体数据集包括 Terminal Bench 2.0（Merrill 等，2026）、SWE-Verified（OpenAI，2024b）、SWE Multilingual（Yang 等，2025）、SWE-Pro（Deng 等，2025）、BrowseComp（Wei 等，2025）、MCPAtlas 公开评测集（Bandi 等，2026）、GDPval-AA（Patwardhan 等，2025；AA，2025）以及 Tool-Decathlon（Li 等，2025）。
 
 For code agent tasks (SWE-Verified, Terminal-Bench, SWE-Pro, SWE Multilingual), we evaluate DeepSeek-V4 series using an internally developed evaluation framework. This framework provides a minimal set of tools — a bash tool and a file-edit tool. The maximum number of interaction steps is set to 500, and the maximum context length is set to 512K tokens. Regarding Terminal-Bench 2.0, we acknowledge the environment-related issues noted by GLM-5.1. Nevertheless, we report our performance on the original Terminal-Bench 2.0 dataset for consistency. On the Terminal-Bench 2.0 Verified subset, DeepSeek-V4-Pro achieves a score of approximately 72.0.
 
@@ -1602,7 +1510,7 @@ We would like to thank Dolly Deng and other testers for their valuable suggestio
 
 Table 9: Agentic Search vs. Retrieval Augmented Search for DeepSeek-V4-Pro.
 
-> **译**：表 9：DeepSeek-V4-Pro 的智能体搜索（Agentic Search）与检索增强搜索（Retrieval Augmented Search）对比。
+> **译**：表 9：DeepSeek-V4-Pro 的智能体搜索与检索增强搜索对比。
 
  | Difficulty | Category | # | Agent Win | RAG Win | Tie | Agent% | RAG% | Tie%
 
@@ -1662,7 +1570,7 @@ Table 11: Comparative Evaluation of DeepSeek-V4-Pro and DeepSeek-V3.2 on Search 
 
 Table 12: Comparative Analysis of DeepSeek-V4-Pro and Gemini-3.1-Pro in Chinese Functional Writing.
 
-> **译**：表 12：DeepSeek-V4-Pro 与 Gemini-3.1-Pro 在中文应用文写作（Chinese Functional Writing）方面的对比分析。
+> **译**：表 12：DeepSeek-V4-Pro 与 Gemini-3.1-Pro 在中文实用写作方面的对比分析。
 
  |  |  |  | Internal Evaluation (内部综合评估)
 
@@ -1756,7 +1664,7 @@ Table 12: Comparative Analysis of DeepSeek-V4-Pro and Gemini-3.1-Pro in Chinese 
 
 Table 13:  Comparative Analysis of DeepSeek-V4-Pro and Gemini-3.1-Pro in Chinese Creative Writing.
 
-> **译**：表 13：DeepSeek-V4-Pro 与 Gemini-3.1-Pro 在中文创意写作（Chinese Creative Writing）方面的对比分析。
+> **译**：表 13：DeepSeek-V4-Pro 与 Gemini-3.1-Pro 在中文创意写作方面的对比分析。
 
  |  |  | Instruction Following(指令遵循) | Writing Quality (写作质量)
 

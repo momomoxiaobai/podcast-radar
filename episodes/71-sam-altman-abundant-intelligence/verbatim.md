@@ -140,7 +140,7 @@ Anyone in 2035 should be able to marshall the intellectual capacity equivalent t
 
 Thanks especially to Josh Achiam, Boaz Barak and Aleksander Madry for reviewing drafts of this.
 
-> **译**：特别感谢 Josh Achiam、Boaz Barak 和 Aleksander Madry 对本文初稿的审阅。
+> **译**：特别感谢 Josh Achiam、Boaz Barak 和 Aleksander Madry 审阅本文草稿。
 
 *By using the term AGI here, we aim to communicate clearly, and we do not intend to alter or interpret the definitions and processes that define our relationship with Microsoft. We fully expect to be partnered with Microsoft for the long term. This footnote seems silly, but on the other hand we know some journalists will try to get clicks by writing something silly so here we are pre-empting the silliness…
 

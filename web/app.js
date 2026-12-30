@@ -813,6 +813,9 @@
       if (!btn) return;
       state.biMode = btn.dataset.bi;
       applyBiMode();
+      if (state.tab === 'verbatim' && els.verbatimSearchInput && els.verbatimSearchInput.value.trim().length >= 2) {
+        runVerbatimSearch(els.verbatimSearchInput.value);
+      }
     });
   }
   els.verbatimNextBtn.addEventListener('click', () => jumpVerbatimHit(verbatimHitIdx + 1));

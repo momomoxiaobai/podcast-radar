@@ -8,8 +8,6 @@
 
 \reportnumber\paperurl
 
-> **译**：\reportnumber\paperurl
-
 # MiniMax-M4: Scaling Model Intelligence Under Compute Constraints
 
 MiniMax1Abstract
@@ -88,17 +86,11 @@ M4 employs MSA2 (Lai et al., 2026b) across all attention layers (Figure 3). MSA2
 
 Figure 3: Overview of M4 architecture. Text embeddings and MiniMax ViT features are processed by stacked MSA2 and MoE layers. For n≥2n\geq 2, the Main Branch performs sparse attention on xnx_{n}, while the lookahead Index Branch uses xn−2′x^{\prime}_{n-2}, compresses index keys by 4×4\times, and selects top-kk attention blocks. The MoE router combines shared and routed experts, routing each text token to its selected experts and applying block-wise expert-choice routing to visual tokens.Shared-KV MQA and Rotary-Free Values.
 
-> **译**：图 3：M4 架构概览。文本嵌入与 MiniMax ViT 特征由堆叠的 MSA2 和 MoE 层进行处理。对于 n ≥ 2，主分支对 x_n 执行稀疏注意力，而前瞻索引分支则使用 x'_{n-2}，将索引键压缩 4 倍，并选择 Top-k 个注意力块。MoE 路由器将共享专家和路由专家结合起来，将每个文本 token 路由到其选定的专家，并对视觉 token 应用块级专家选择路由。共享 KV MQA 与无旋转位置编码的值。
-
 The Main Branch of MSA2 adopts MQA with Hq=128H_{q}=128 query heads sharing a single key-value head (Hk​v=1H_{kv}=1), where each token caches one shared vector 𝒄j∈ℝdh{\bm{c}}_{j}\in\mathbb{R}^{d_{h}} of dimension dh=256d_{h}=256 per layer for both key and value. Concentrating 128 query heads onto a single shared vector reduces the per-token KV footprint by 4×4\times relative to MSA while raising kernel arithmetic intensity by over an order of magnitude, amortizing softmax overhead, and reducing global gradient-accumulation traffic in the backward pass (Section 3.1). Rotary Position Embedding (RoPE) (Su et al., 2023) is applied to dR=64d_{R}=64 dimensions of each head, partitioning 𝒄j{\bm{c}}_{j} into rotary and non-rotary subspaces 𝒄jR∈ℝdR{\bm{c}}^{R}_{j}\in\mathbb{R}^{d_{R}} and 𝒄jN∈ℝdh−dR{\bm{c}}^{N}_{j}\in\mathbb{R}^{d_{h}-d_{R}}:
-
-> **译**：MSA2 的主分支采用 MQA，其中 H_q = 128 个查询头共享单个键值头（H_kv = 1）。在每一层中，每个 token 缓存一个维度为 d_h = 256 的共享向量 c_j ∈ ℝ^{d_h}（同时用于键和值）。将 128 个查询头集中到一个共享向量上，使每个 token 的 KV 占用空间相比 MSA 减少了 4 倍，同时将内核算术强度提高了逾一个数量级，摊销了 softmax 开销，并减少了反向传播过程中的全局梯度累积流量（第 3.1 节）。旋转位置编码（RoPE）（Su et al., 2023）被应用于每个头中 d_R = 64 维度的空间，将 c_j 划分为旋转与非旋转子空间 c_j^R ∈ ℝ^{d_R} 和 c_j^N ∈ ℝ^{d_h - d_R}：
 
  |  | 𝒄j=[𝒄jR;𝒄jN],𝒌j=[𝑹j​𝒄jR;𝒄jN],𝒗j=𝒄jN∈ℝdh−dR,{\bm{c}}_{j}=[{\bm{c}}^{R}_{j};{\bm{c}}^{N}_{j}],\qquad{\bm{k}}_{j}=[{\bm{R}}_{j}{\bm{c}}^{R}_{j};{\bm{c}}^{N}_{j}],\qquad{\bm{v}}_{j}={\bm{c}}^{N}_{j}\in\mathbb{R}^{d_{h}-d_{R}}, |  | (1)
 
 where 𝑹j{\bm{R}}_{j} denotes the rotary transformation at position jj. If the value instead reused the full rotated vector 𝒌j{\bm{k}}_{j}, the attention output would inherit absolute positional information; DeepSeek-V4 (DeepSeek-AI, 2026b) cancels this term via VO-RoPE (Su, 2025) by inversely rotating the output rotary subspace. Such cancellation holds only in exact arithmetic: when intermediate representations are stored in BF16 or FP8 between the two rotations, outlier channels within a rotary pair cause irreversible rounding errors, particularly on self-attended positions (j=ij=i) where trailing-token value gradients suffer severe relative error. Restricting 𝒗j{\bm{v}}_{j} to the 192192 non-rotary dimensions avoids any inverse rotation while retaining the full 256-dimensional key without increasing the shared-KV footprint.
-
-> **译**：其中 R_j 表示位置 j 处的旋转变换。如果值改为复用完整旋转后的向量 k_j，则注意力输出将继承绝对位置信息；DeepSeek-V4（DeepSeek-AI, 2026b）通过 VO-RoPE（Su, 2025）对输出旋转子空间进行逆向旋转来抵消这一项。这种抵消仅在精确算术下成立：当两个旋转之间的中间表示以 BF16 或 FP8 存储时，旋转对内的异常通道会导致不可逆的舍入误差，特别是在自注意力位置（j = i）上，尾随 token 的值梯度会遭受严重的相对误差。将 v_j 限制在 192 维的非旋转维度中，既避免了任何逆向旋转，又保留了完整的 256 维键，且未增加共享 KV 的占用空间。
 
 Fine-Grained Block-Sparse Attention.
 
@@ -106,13 +98,9 @@ Fine-Grained Block-Sparse Attention.
 
 The causal context is partitioned into contiguous blocks ℬb\mathcal{B}_{b} of BkB_{k} tokens. For each query token ii, the Index Branch selects a set 𝒜i\mathcal{A}_{i} of kk blocks shared across all HqH_{q} query heads, and the Main Branch computes exact softmax attention over the selected tokens:
 
-> **译**：因果上下文被划分为包含 B_k 个 token 的连续块 ℬ_b。对于每个查询 token i，索引分支会选择一组在所有 H_q 个查询头之间共享的块 𝒜_i，而主分支则针对所选 token 计算精确的 softmax 注意力：
-
  |  | 𝒐h,i=∑j∈𝒮isoftmaxj∈𝒮i(⟨𝒒h,i,𝒌j⟩dh)𝒗j,𝒮i={j:j≤i,j∈⋃b∈𝒜iℬb},{\bm{o}}_{h,i}=\sum_{j\in\mathcal{S}_{i}}\operatorname{softmax}_{j\in\mathcal{S}_{i}}\!\Big(\frac{\langle{\bm{q}}_{h,i},{\bm{k}}_{j}\rangle}{\sqrt{d_{h}}}\Big)\,{\bm{v}}_{j},\qquad\mathcal{S}_{i}=\left\{j:j\leq i,\ j\in\bigcup_{b\in\mathcal{A}_{i}}\mathcal{B}_{b}\right\}, |  | (2)
 
 where 𝒒h,i∈ℝdh{\bm{q}}_{h,i}\in\mathbb{R}^{d_{h}} is the hh-th query head after per-head normalization and partial RoPE, and the HqH_{q} head outputs are concatenated and projected back to the hidden size. Whereas MSA relied on large blocks (Bk=128B_{k}=128, k=16k=16) to sustain kernel arithmetic intensity (Lai et al., 2026a), shared-KV MQA achieves high compute density across the query-head dimension independently of the block size. This decoupling allows MSA2 to set Bk=16B_{k}=16 and k=128k=128, retaining the 2,048-token attention budget at an 8×8\times finer selection granularity to capture dispersed relevant tokens more precisely. Conversely, compared with token-level selection (Bk=1B_{k}=1), retaining a 16-token block avoids severe indexing and I/O fragmentation: it substantially shrinks the candidate pool and index bit-width for long-context top-kk selection, while ensuring contiguous memory segments that align with hardware transfer granularities across both HBM and offloaded SSD storage (Sections 3.1 and 3.3).
-
-> **译**：其中 q_{h,i} ∈ ℝ^{d_h} 是经过逐头归一化和部分 RoPE 之后的第 h 个查询头，H_q 个头的输出被拼接并投影回隐藏层大小。鉴于 MSA 依赖较大的块（B_k = 128, k = 16）来维持内核算术强度（Lai et al., 2026a），共享 KV MQA 在查询头维度上实现了高计算密度，且独立于块大小。这种解耦使得 MSA2 能够将 B_k = 16 且 k = 128，在 8 倍更细的选择粒度下保留 2,048 个 token 的注意力预算，从而更精准地捕获分散的相关 token。相反，与 token 级选择（B_k = 1）相比，保留 16 个 token 的块避免了严重的索引和 I/O 碎片化：它大幅缩减了长上下文 Top-k 选择的候选池和索引位宽，同时确保了跨 HBM 和卸载 SSD 存储与硬件传输粒度对齐的连续内存段（第 3.1 节和第 3.3 节）。
 
 Compressed Multi-Head Indexer.
 
@@ -120,13 +108,9 @@ Compressed Multi-Head Indexer.
 
 Because all 128 query heads share one block selection 𝒜i\mathcal{A}_{i}, the Index Branch uses HI=16H_{I}=16 index query heads alongside a single index key head of dimension dI=128d_{I}=128 to capture diverse retrieval patterns across heads. Given the indexer input 𝒙I{\bm{x}}^{I} (specified in Equation 6), index queries and keys are projected as
 
-> **译**：由于所有 128 个查询头共享一个块选择 𝒜_i，索引分支使用了 H_I = 16 个索引查询头以及一个维度为 d_I = 128 的单索引键头，以捕获不同头之间的多样化检索模式。给定索引器输入 x^I（在公式 6 中指定），索引查询和键被投影为
-
  |  | [𝒒1,iI;…;𝒒HI,iI]=RoPE⁡(Norm⁡(𝑾I​Q​𝒙iI)),𝒌jI=RoPE⁡(Norm⁡(𝑾I​K​𝒙jI)),[{\bm{q}}^{I}_{1,i};\dots;{\bm{q}}^{I}_{H_{I},i}]=\mathrm{RoPE}\big(\mathrm{Norm}({\bm{W}}^{IQ}{\bm{x}}^{I}_{i})\big),\qquad{\bm{k}}^{I}_{j}=\mathrm{RoPE}\big(\mathrm{Norm}({\bm{W}}^{IK}{\bm{x}}^{I}_{j})\big), |  | (3)
 
 with RoPE applied to dR=64d_{R}=64 of the dId_{I} dimensions. Since full-context indexing still grows quadratically in computation, MSA2 applies key-sequence compression (DeepSeek-AI, 2026b; Qiu et al., 2026), pooling each window 𝒲\mathcal{W} of four consecutive index keys within a document into one representative key via a learned per-layer query 𝒒^∈ℝdI\hat{{\bm{q}}}\in\mathbb{R}^{d_{I}}:
-
-> **译**：其中 RoPE 应用于 d_I 维度中的 d_R = 64 维。由于全上下文索引在计算上仍然呈二次方增长，MSA2 采用了键序列压缩（DeepSeek-AI, 2026b；Qiu et al., 2026），通过学习得到的每层查询 q̂ ∈ ℝ^{d_I}，将文档内连续四个索引键的每个窗口 𝒲 池化为一个代表性键：
 
  |  | 𝒌¯𝒲I=∑j∈𝒲wj​𝒌jI,wj=exp⁡(𝒒^⊤​𝒌jI/dI)∑t∈𝒲exp⁡(𝒒^⊤​𝒌tI/dI),\bar{{\bm{k}}}^{I}_{\mathcal{W}}=\sum_{j\in\mathcal{W}}w_{j}{\bm{k}}^{I}_{j},\qquad w_{j}=\frac{\exp\big(\hat{{\bm{q}}}^{\top}{\bm{k}}^{I}_{j}/\sqrt{d_{I}}\big)}{\sum_{t\in\mathcal{W}}\exp\big(\hat{{\bm{q}}}^{\top}{\bm{k}}^{I}_{t}/\sqrt{d_{I}}\big)}, |  | (4)
 
@@ -138,25 +122,17 @@ which reduces both indexer computation and key-cache storage by 4×4\times (leav
 
 where the first block of the sequence and the local blocks of the query are always included in 𝒜i\mathcal{A}_{i}. Inference scoring thus relies solely on matrix multiplications and max reductions without exponential evaluations. During training, the Index Branch is detached from the backbone and optimized with a KL loss that aligns each index head with the averaged attention distribution of its group of Hq/HI=8H_{q}/H_{I}=8 query heads over the selected tokens.
 
-> **译**：其中序列的第一块和查询的本地块始终包含在 𝒜_i 中。因此，推理评分仅依赖于矩阵乘法和最大值归约（Max Reductions），而无需进行指数运算。在训练期间，索引分支与主干网络分离，并使用 KL 损失进行优化，该损失使每个索引头与其对应的 H_q / H_I = 8 个查询头组在所选 token 上的平均注意力分布保持一致。
-
 Indexer Lookahead.
 
 > **译**：索引器前瞻。
 
 To move index scoring and offloaded KV-block transfers off the decoding critical path, MSA2 computes the block selection for layer nn at layer n−mn-m, with a lookahead distance of m=2m=2. For layer n≥mn\geq m, the Index Branch takes the residual stream 𝒙n−m′{\bm{x}}^{\prime}_{n-m} of layer n−mn-m after its attention block and before its MoE block:
 
-> **译**：为了将索引评分和卸载的 KV 块传输移出解码的关键路径，MSA2 在层 n - m 处计算层 n 的块选择，前瞻距离 m = 2。对于层 n ≥ m，索引分支获取层 n - m 在其注意力块之后、MoE 块之前的残差流 x'_{n-m}：
-
  |  | 𝒙nI={RMSNormn​(𝒙n−m′),n≥m,RMSNormn​(𝒙n),n<m,{\bm{x}}^{I}_{n}=\begin{cases}\mathrm{RMSNorm}_{n}\big({\bm{x}}^{\prime}_{n-m}\big),&n\geq m,\\[2.0pt] \mathrm{RMSNorm}_{n}\big({\bm{x}}_{n}\big),&n<m,\end{cases} |  | (6)
 
 where RMSNormn\mathrm{RMSNorm}_{n} is the attention-input normalization of layer nn. Layer nn retains its own indexer parameters (𝑾I​Q{\bm{W}}^{IQ}, 𝑾I​K{\bm{W}}^{IK}, normalizations, and 𝒒^\hat{{\bm{q}}}) and still feeds 𝒙n{\bm{x}}_{n} to the Main Branch, while the first mm layers (n<mn<m) use their own attention inputs without lookahead. Tapping the pre-MoE state 𝒙n−2′{\bm{x}}^{\prime}_{n-2} provides a scheduling window of two MoE blocks and one attention block to overlap indexer computation with expert-parallel communication and asynchronously prefetch selected KV blocks from host memory or SSDs (Figure 11).
 
-> **译**：其中 \(\mathrm{RMSNorm}_{n}\) 是第 \(n\) 层的注意力输入归一化。第 \(n\) 层保留其自身的索引器参数（\(\bm{W}^{IQ}\)、\(\bm{W}^{IK}\)、归一化及 \(\hat{\bm{q}}\)），并仍将 \(\bm{x}_{n}\) 输入主分支，而前 \(m\) 层（\(n<m\)）则使用其自身的注意力输入且不进行超前预测。抓取 MoE 之前的状态 \(\bm{x}'_{n-2}\) 提供了一个包含两个 MoE 块和一个注意力块的调度窗口，从而将索引器计算与专家并行通信重叠，并从主机内存或 SSD 异步预取选定的 KV 块（图 11）。
-
 Figure 4: Vision pathway of M4. Images and video frames are resized to multiples of 28 pixels, grouped into 2×14×142\times 14\times 14 spatio-temporal patches, encoded by a 32-layer ViT with 3D RoPE, projected and merged 2×22\times 2 into language-model tokens, and interleaved with text.
-
-> **译**：图 4：M4 的视觉通路。图像和视频帧被调整大小为 28 像素的整数倍，分组为 \(2\times 14\times 14\) 的时空补丁，由配备 3D 旋转位置编码的 32 层 ViT 进行编码，以 \(2\times 2\) 的比例进行投影和合并后转化为语言模型 Token，并与文本交错排列。
 
 ### 2.2 Multimodal Architecture
 
@@ -178,8 +154,6 @@ Vision Encoder.
 
 Our MiniMax ViT follows the backbone dimensions of ViT-H (Dosovitskiy et al., 2021) and contains approximately 631M parameters. Its Transformer blocks use GELU feed-forward layers, with pre-LayerNorm and residual connections around both the attention and feed-forward sublayers. The linear projections in both sublayers include biases. The encoder uses neither absolute positional embeddings nor a class token. Self-attention is bidirectional within each visual segment. Each image forms one segment, while videos are partitioned into segments containing at most Fmax=4F_{\max}=4 compressed frames, corresponding to at most 88 sampled input frames. A video segment also does not cross boundaries with text or images. All patches within a segment attend jointly across spatial locations and temporal groups, enabling cross-frame interactions while preventing attention across segment boundaries. For frames sharing a resized resolution of H×WH\times W, each segment contains at most Fmax​(H/14)​(W/14)F_{\max}(H/14)(W/14) encoder patches. Segments are packed with explicit boundaries and processed using variable-length attention, allowing different resolutions and frame counts within the same batch.
 
-> **译**：我们的 MiniMax ViT 遵循 ViT-H（Dosovitskiy 等人，2021 年）的主干维度，包含大约 6.31 亿个参数。其 Transformer 块使用 GELU 前馈层，在注意力和前馈子层周围均采用 Pre-LayerNorm 和残差连接。两个子层中的线性投影均包含偏置。该编码器既不使用绝对位置嵌入，也不使用类别 Token（class token）。在每个视觉片段内，自注意力是双向的。每个图像构成一个片段，而视频则被划分为包含最多 \(F_{\max}=4\) 个压缩帧的片段，对应于最多 88 个采样的输入帧。视频片段也不会跨越与文本或图像的边界。片段内的所有补丁在空间位置和时间组之间进行联合注意力计算，从而实现跨帧交互，同时防止跨片段边界的注意力。对于共享调整后分辨率 \(H\times W\) 的帧，每个片段最多包含 \(F_{\max}(H/14)(W/14)\) 个编码器补丁。片段采用显式边界打包，并使用变长注意力进行处理，从而允许在同一批次中使用不同的分辨率和帧数。
-
 3D Rotary Position Embedding.
 
 > **译**：3D 旋转位置编码。
@@ -192,21 +166,15 @@ Each encoder patch is assigned a coordinate (t,h,w)(t,h,w), where hh and ww deno
 
 with rotation angles t​θjt\theta_{j}, h​θjh\theta_{j}, and w​θjw\theta_{j} for the corresponding coordinate axes. This formulation makes the positional contribution to query–key interactions depend on relative temporal and spatial offsets. Computing rotations directly from grid coordinates supports variable resolutions and aspect ratios without interpolating learned positional embeddings. Temporal indices restart at each segment boundary, while cross-segment ordering is preserved through the placement of visual embeddings in the language-model input sequence.
 
-> **译**：对应坐标轴的旋转角度分别为 \(t\theta_{j}\)、\(h\theta_{j}\) 和 \(w\theta_{j}\)。这种公式使得位置对查询-键交互的贡献取决于相对的时间和空间偏移。直接从网格坐标计算旋转支持可变分辨率和宽高比，而无需对学习到的位置嵌入进行插值。时间索引在每个片段边界处重新开始，同时通过视觉嵌入在语言模型输入序列中的放置来保持跨片段的顺序。
-
 Spatio-Temporal Token Compression.
 
 > **译**：时空 Token 压缩。
 
 Temporal compression takes place at the encoder input. Within each video segment, we group consecutive sampled frames into pairs, repeating the final frame if the frame count is odd. For a static image, we form a pair from two copies of the image. At each spatial patch location, we flatten the RGB values in the 2×14×142\times 14\times 14 spatiotemporal volume and apply a bias-free linear projection. This projection is equivalent to a 3D convolution with kernel size and stride 2×14×142\times 14\times 14. The encoder represents each frame pair as a single grid of patch embeddings, which we call a compressed frame. Spatial compression takes place at the encoder output. Patches are serialized in (t,hblk,wblk,hm,wm)(t,h_{\mathrm{blk}},w_{\mathrm{blk}},h_{m},w_{m}) order, where (hm,wm)(h_{m},w_{m}) indexes a position within a 2×22\times 2 merge window. The four outputs for each window are therefore consecutive. A GELU MLP projects each encoder output 𝐡i\mathbf{h}_{i} to the language-model width. We concatenate the four projected vectors and fuse them with a second GELU MLP, giving
 
-> **译**：时间压缩发生在编码器输入端。在每个视频片段内，我们将连续采样的帧分组为对，如果帧数为奇数，则重复最后一帧。对于静态图像，我们由图像的两个副本构成一对。在每个空间补丁位置，我们将 \(2\times 14\times 14\) 时空体积中的 RGB 值展平，并应用无偏置线性投影。该投影等效于内核大小和步幅为 \(2\times 14\times 14\) 的 3D 卷积。编码器将每一帧对表示为单个补丁嵌入网格，我们称之为压缩帧。空间压缩发生在编码器输出端。补丁按 \((t,h_{\mathrm{blk}},w_{\mathrm{blk}},h_{m},w_{m})\) 顺序序列化，其中 \((h_{m},w_{m})\) 索引 \(2\times 2\) 合并窗口内的位置。因此，每个窗口的四个输出是连续的。GELU MLP 将每个编码器输出 \(\mathbf{h}_{i}\) 投影到语言模型宽度。我们连接四个投影向量，并使用第二个 GELU MLP 将其融合，得到：
-
  |  | 𝐳i=MLPproj​(𝐡i),𝐞m=MLPmerge​([𝐳4​m,…,𝐳4​m+3]).\mathbf{z}_{i}=\mathrm{MLP}_{\mathrm{proj}}(\mathbf{h}_{i}),\qquad\mathbf{e}_{m}=\mathrm{MLP}_{\mathrm{merge}}\bigl([\mathbf{z}_{4m},\ldots,\mathbf{z}_{4m+3}]\bigr). |  | (8)
 
 Each fused embedding corresponds to a 28×2828\times 28 input region in an image or the same region across two video frames. Relative to one token per 14×1414\times 14 patch per input frame, this gives a 4×4\times reduction for images and an 8×8\times reduction for full video frame pairs. In the decoder sequence, the fused embeddings fill the visual placeholder positions in order. Image boundary special tokens delimit the visual token sequence of each image or compressed video frame. We omit textual video timestamps during pretraining. The decoder applies its standard 1D RoPE across the full sequence, including visual segments and intervening text.
-
-> **译**：每个融合嵌入对应于图像中的 \(28\times 28\) 输入区域，或者两个视频帧中的相同区域。相对于每个输入帧每个 \(14\times 14\) 补丁一个 Token，这使得图像的压缩比例达到 \(4\times\)，完整视频帧对的压缩比例达到 \(8\times\)。在解码器序列中，融合嵌入按顺序填充视觉占位符位置。图像边界特殊Token界定了每个图像或压缩视频帧的视觉 Token 序列。我们在预训练期间省略了文本视频时间戳。解码器在整个序列（包括视觉片段和中间文本）上应用其标准的 1D RoPE。
 
 ### 2.3 Muon Optimizer
 
@@ -219,8 +187,6 @@ Update Scaling and Attention Stability.
 > **译**：更新缩放与注意力稳定性。
 
 We scale the orthogonalized update for each m×nm\times n matrix by 0.2​max⁡(m,n)0.2\sqrt{\max(m,n)}(Liu et al., 2025). This targets the update root-mean-square (RMS) magnitude of approximately 0.20.2 observed for our AdamW (Loshchilov and Hutter, 2019) parameters, facilitating hyperparameter tuning. We combine Muon with per-head QK-Norm (Henry et al., 2020) to normalize query and key magnitudes.
-
-> **译**：我们对每个 \(m\times n\) 矩阵的正交化更新按 \(0.2\sqrt{\max(m,n)}\) 进行缩放（Liu 等人，2025 年）。这针对的是为我们的 AdamW（Loshchilov 和 Hutter，2019 年）参数观察到的约 \(0.2\) 的更新均方根（RMS）幅度，从而简化了超参数调优。我们将 Muon 与逐头 QK-Norm（Henry 等人，2020 年）相结合，以归一化查询和键的幅度。
 
 Parameter Selection.
 
@@ -259,8 +225,6 @@ Text Routing and Stateful Load Balancing.
 > **译**：文本路由与状态感知负载均衡。
 
 For text tokens, M4 uses per-expert routing biases to balance expert loads (Wang et al., 2024). Let si,e=σ⁡(ℓi,e)s_{i,e}=\sigma(\ell_{i,e}) denote the bias-free affinity of token ii for expert ee. The router selects kk experts according to the bias-adjusted scores si,e+bes_{i,e}+b_{e}, while the routing weights are computed by renormalizing the bias-free scores over the selected experts:
-
-> **译**：对于文本 token，M4 使用每个专家专属的路由偏置来平衡专家负载（Wang et al., 2024）。设 \(s_{i,e}=\sigma(\ell_{i,e})\) 表示 token \(i\) 对于专家 \(e\) 的无偏置亲和度。路由器根据偏置调整后的得分 \(s_{i,e}+b_{e}\) 选择 \(k\) 个专家，而路由权重则是通过对所选专家上的无偏置得分进行重新归一化计算得出的：
 
  |  | ℰi=TopKe​(si,e+be,k),gi,e=γ​si,e∑e′∈ℰisi,e′,e∈ℰi.\mathcal{E}_{i}=\mathrm{TopK}_{e}\big(s_{i,e}+b_{e},\ k\big),\qquad g_{i,e}=\gamma\frac{s_{i,e}}{\sum_{e^{\prime}\in\mathcal{E}_{i}}s_{i,e^{\prime}}},\quad e\in\mathcal{E}_{i}. |  | (9)
 
@@ -322,8 +286,6 @@ In MSA2, query heads sharing a KV head at the same position also share the selec
 
 Let NN denote the sequence length, HqH_{q} and Hk​vH_{kv} the numbers of query and KV heads, and G=Hq/Hk​vG=H_{q}/H_{kv} the Q/KV head ratio. Each query position selects kk KV blocks per KV head, with BkB_{k} tokens per block. Let dkd_{k} and dvd_{v} denote the query/key and value dimensions. Counting each multiply-accumulate as two FLOPs, the two forward matrix multiplications require
 
-> **译**：设 \(N\) 表示序列长度，\(H_q\) 和 \(H_{kv}\) 分别表示查询头和 KV 头的数量，\(G=H_q/H_{kv}\) 为 Q/KV 头比例。每个查询位置为每个 KV 头选择 \(k\) 个 KV 块，每个块有 \(B_k\) 个 token。设 \(d_k\) 和 \(d_v\) 分别表示查询/键和值的维度。将每个乘积累加计为两个 FLOP，两个前向矩阵乘法需要
-
  |  | FMMA\displaystyle F_{\mathrm{MMA}} | =2​Hq​N​k​Bk​dk+2​Hq​N​k​Bk​dv\displaystyle=2H_{q}NkB_{k}d_{k}+2H_{q}NkB_{k}d_{v} |  | (11)
 
  |  |  | =2​Hq​N​k​Bk​(dk+dv).\displaystyle=2H_{q}NkB_{k}(d_{k}+d_{v}). |
@@ -335,8 +297,6 @@ Assuming one read per query vector, one write per output vector, and reuse of se
  |  | IO=Hq​N​(sQ+sO)+Hk​v​N​k​Bk​sKV,\mathrm{IO}=H_{q}N(s_{Q}+s_{O})+H_{kv}NkB_{k}s_{\mathrm{KV}}, |  | (12)
 
 where sQs_{Q}, sOs_{O}, and sKVs_{\mathrm{KV}} are the bytes per query vector, output vector, and selected KV token, respectively; sKVs_{\mathrm{KV}} accounts for the shared KV representation. When selected KV reads dominate,
-
-> **译**：其中 \(s_Q\)、\(s_O\) 和 \(s_{\mathrm{KV}}\) 分别是每个查询向量、输出向量和所选 KV token 的字节数；\(s_{\mathrm{KV}}\) 占用了共享 KV 表征。当选定的 KV 读取占主导地位时，
 
  |  | FMMAIO≈2​G​(dk+dv)sKV.\frac{F_{\mathrm{MMA}}}{\mathrm{IO}}\approx\frac{2G(d_{k}+d_{v})}{s_{\mathrm{KV}}}. |
 
@@ -421,8 +381,6 @@ To accelerate TopK computation, MSA2 uses FP16 selection scores. At a 1M-token c
 > **译**：为了加速 TopK 计算，MSA2 使用 FP16 选择得分。在 1M 令牌的上下文长度下，16 令牌块产生 65,536 个候选，其块 ID 可以放入 16 位中。我们进一步将每个得分保持顺序的 16 位编码与其块 ID 打包到一个单一的 32 位键中，从而能够利用原生 32 位比较和子群级规约来联合处理得分和 ID。
 
 Finally, we compare the achieved throughput (TFLOP/s) of the sparse attention kernels for QSA (Qiu et al., 2026), GLM DSA (GLM-5 Team et al., 2026), DeepSeek-V4-Pro CSA (DeepSeek-AI, 2026b), MSA (Lai et al., 2026a), and MSA2 (Figure 6). Timings cover only the attention kernels (excluding indexer computation and TopK selection), with each method retaining its native head configuration. Throughput is computed from useful attention FLOPs, including attention-probability recomputation in the backward pass. Relative to MSA, MSA2 delivers 3.98×3.98\times the throughput in BF16 forward, 1.54×1.54\times in BF16 backward, 4.48×4.48\times in FP8 prefill, and 8.00×8.00\times in FP8 decode. Across all four workloads, MSA2 achieves the highest throughput among the tested implementations and configurations.
-
-> **译**：最后，我们比较了 QSA（Qiu 等人，2026 年）、GLM DSA（GLM-5 团队等人，2026 年）、DeepSeek-V4-Pro CSA（DeepSeek-AI，2026b）、MSA（Lai 等人，2026a）以及 MSA2 的稀疏注意力内核达到的吞吐量（TFLOP/s，如图 6 所示）。计时仅涵盖注意力内核（不包括索引器计算和 TopK 选择），每种方法均保留其原生的头配置。吞吐量根据有用的注意力 FLOP 计算得出，包括反向传播中的注意力概率重计算。相对于 MSA，MSA2 在 BF16 前向传播中实现了 \(3.98\times\) 的吞吐量，在 BF16 反向传播中实现了 \(1.54\times\)，在 FP8 预填充中实现了 \(4.48\times\)，在 FP8 解码中实现了 \(8.00\times\)。在所有四种工作负载中，MSA2 在所测试的实现和配置中实现了最高的吞吐量。
 
 ### 3.2 Training Infrastructure
 
@@ -530,8 +488,6 @@ Failures are routine rather than exceptional (Grattafiori et al., 2024; Kokolis 
 
 where TdetectT_{\text{detect}} is the time to notice the failure, TdiagnoseT_{\text{diagnose}} the time to find its root cause, TrestartT_{\text{restart}} the time to bring the job back up, and TreloadT_{\text{reload}} the time to reload the last checkpoint and recover the progress lost since it was saved. Agent-driven root-cause analysis reduces TdetectT_{\text{detect}} and TdiagnoseT_{\text{diagnose}}, and removes recurring faults at their source. Fast recovery reduces TrestartT_{\text{restart}} and TreloadT_{\text{reload}}.
 
-> **译**：其中 \(T_{\text{detect}}\) 是发现故障的时间，\(T_{\text{diagnose}}\) 是找到根本原因的时间，\(T_{\text{restart}}\) 是恢复作业运行的时间，\(T_{\text{reload}}\) 是重新加载最近一个检查点（checkpoint）并恢复自保存以来丢失的进度的时间。智能体驱动的根因分析减少了 \(T_{\text{detect}}\) 和 \(T_{\text{diagnose}}\)，并从源头消除了重复发生的故障。快速恢复减少了 \(T_{\text{restart}}\) 和 \(T_{\text{reload}}\)。
-
 Agent-Driven Root-Cause Analysis.
 
 > **译**：智能体驱动的根因分析。
@@ -571,8 +527,6 @@ Minimizing Failure-Recovery Overhead.
 > **译**：最小化故障恢复开销。
 
 After resolving the root cause, recovery incurs job startup overhead (TrestartT_{\text{restart}}) plus checkpoint reload and lost progress (TreloadT_{\text{reload}}). To shrink these costs, we prebuild C++ extensions into the container image, load compiled Triton (Tillet et al., 2019) kernels and autotuning results from a shared cache, fetch dataset indices once per node, and prefetch checkpoints into the page cache during initialization. Finally, a startup warm-up pass initializes collective communication and JIT kernels so one-time setup latency does not slow down the first iterations.
-
-> **译**：解决根本原因后，恢复过程会产生作业启动开销（\(T_{\text{restart}}\)）以及检查点重新加载和丢失的进度（\(T_{\text{reload}}\)）。为了缩短这些成本，我们将 C++ 扩展预构建到容器镜像中，从共享缓存加载已编译的 Triton（Tillet 等人，2019 年）内核和自动调优结果，每个节点获取一次数据集索引，并在初始化期间将检查点预取到页面缓存中。最后，启动预热通道会初始化集合通信和 JIT 内核，从而确保一次性设置延迟不会减慢前几次迭代的速度。
 
 Because lost progress per failure is bounded by the checkpoint interval, we move checkpointing off the training critical path via asynchronous saving (Mohan et al., 2021; Wan et al., 2025a). Training stalls only while parameters and optimizer states are copied into pinned /dev/shm buffers; the trainer then passes buffer references to a background worker, avoiding costly inter-process GPU memory sharing under expandable allocator segments. These buffers also serve as a node-local, in-memory checkpoint tier (Wang et al., 2023) flushed asynchronously to persistent storage. Combined with cached metadata, skipped redundant validation, and iterative state-dict traversal, this supports much more frequent checkpointing and reduces progress lost per failure.
 
@@ -648,17 +602,11 @@ Architectural Asymmetry in Saturation
 
 Each routed expert has hidden dimension h=7168h{=}7168 and intermediate dimension f=5120f{=}5120 (Section 4.2). Block-scaled FP4 quantization uses β4\beta_{4} per element, including scaling metadata. A SwiGLU routed expert processing nen_{e} tokens performs 6​h​f​ne6hf\,n_{e} FLOPs against 3​β4​h​f3\beta_{4}hf weight bytes. With gate/up projection, SwiGLU, and FP4 output quantization fused in FC1, followed by FC2 with BF16 output, the modeled activation traffic is c=β4​h+2​β4​f+2​hc=\beta_{4}h+2\beta_{4}f+2h bytes per token: one FP4 FC1 input read, one FP4 intermediate write/read, and one BF16 FC2 output write. The resulting arithmetic intensity is
 
-> **译**：每个路由专家具有隐藏维度 \(h=7168\) 和中间维度 \(f=5120\)（第 4.2 节）。块缩放 FP4 量化对每个元素使用 \(\beta_{4}\)，包括缩放元数据。处理 \(n_{e}\) 个 token 的 SwiGLU 路由专家针对 \(3\beta_{4}hf\) 权重字节执行 \(6hf\,n_{e}\) FLOP。通过在 FC1 中融合 gate/up 投影、SwiGLU 和 FP4 输出量化，随后是带有 BF16 输出的 FC2，建模的激活流量为每个 token \(c = \beta_{4}h + 2\beta_{4}f + 2h\) 字节：一次 FP4 FC1 输入读取、一次 FP4 中间写入/读取以及一次 BF16 FC2 输出写入。由此产生的算术强度为
-
  |  | IFFN​(ne)=6​h​f​ne3​β4​h​f+c​ne=Imax​nene+n1/2,I_{\mathrm{FFN}}(n_{e})=\frac{6hf\,n_{e}}{3\beta_{4}hf+c\,n_{e}}=\frac{I_{\max}\,n_{e}}{n_{e}+n_{1/2}}, |  | (19)
 
 where Imax=6​h​f/cI_{\max}=6hf/c is the asymptotic arithmetic intensity and n1/2=3​β4​h​f/cn_{1/2}=3\beta_{4}hf/c tokens is the half-saturation scale. For ne≪n1/2n_{e}\ll n_{1/2}, expert weight traffic dominates, so the FFN can process substantially more tokens with only a modest increase in latency.
 
-> **译**：其中 \(I_{\max} = 6hf/c\) 是渐近算术强度，\(n_{1/2} = 3\beta_{4}hf/c\) 个 token 是半饱和规模。对于 \(n_{e} \ll n_{1/2}\)，专家权重流量占主导地位，因此 FFN 可以处理显著更多的 token，而延迟仅有小幅增加。
-
 Under colocated decoding with expert-parallel width DD, each data-parallel attention rank serves BcoB_{\mathrm{co}} concurrent requests. Top-KK routing activates K=4K{=}4 experts per token out of E=384E{=}384 routed experts, giving mean expert load neco=s​K​D​Bco/En_{e}^{\mathrm{co}}=sKDB_{\mathrm{co}}/E under balanced routing. Increasing expert load toward the compute-bound regime therefore admits three approaches. Increasing BcoB_{\mathrm{co}} enlarges each attention rank’s batch, but is constrained by latency SLOs. Increasing DD aggregates tokens from more ranks, but also increases inter-node communication fan-out; particularly at large batches, dispatch and combine can become bottlenecks and reduce throughput. AFD instead aggregates tokens from multiple attention ranks into a fixed-width FFN group, allowing the FFN to process larger batches without increasing the attention-side batch or widening the expert group.
-
-> **译**：在具有专家并行宽度 \(D\) 的协同解码下，每个数据并行注意力 rank 服务于 \(B_{\mathrm{co}}\) 个并发请求。在 \(E = 384\) 个路由专家中，Top-\(K\) 路由为每个 token 激活 \(K = 4\) 个专家，在平衡路由下给出平均专家负载 \(n_{e}^{\mathrm{co}} = sKDB_{\mathrm{co}}/E\)。因此，将专家负载增加到计算受限 regime 承认三种方法。增加 \(B_{\mathrm{co}}\) 会增大每个注意力 rank 的批次，但受到延迟 SLO 的限制。增加 \(D\) 会聚合来自更多 rank 的 token，但也增加了节点间通信扇出；特别是在大批次下，分发和合并可能成为瓶颈并降低吞吐量。相反，AFD 将来自多个注意力 rank 的 token 聚合到固定宽度的 FFN 组中，允许 FFN 处理更大的批次，而无需增加注意力侧的批次或扩大专家组。
 
 Specifically, let bb be the micro-batch request count per attention rank, RAR_{A} the number of attention ranks, and gg the number of EP16 FFN groups, containing RF=16​gR_{F}=16g FFN ranks in total. Balanced aggregation gives
 
@@ -675,8 +623,6 @@ Co-Design with Model and Runtime
 > **译**：与模型和运行时的协同设计
 
 With sufficient micro-batches in flight and full stage overlap, steady-state throughput is determined by the slowest of attention, FFN computation, and communication, with respective stage times TAT_{A}, TFT_{F}, and TCT_{C} and a pipeline interval governed by max⁡(TA,TF,TC)\max(T_{A},T_{F},T_{C}). GPU-direct dispatch and combine, however, contend with local kernels for compute units and HBM bandwidth. Four co-designed optimizations translate improved expert utilization into net throughput gains:
-
-> **译**：在有足够的微批次在运行且实现完全阶段重叠的情况下，稳态吞吐量由注意力、FFN 计算和通信中最慢的一个决定，其各自的阶段时间分别为 \(T_{A}\)、\(T_{F}\) 和 \(T_{C}\)，流水线间隔由 \(\max(T_{A}, T_{F}, T_{C})\) 控制。然而，GPU 直接分发和合并与本地内核争夺计算单元和 HBM 带宽。四项协同设计的优化将提高的专家利用率转化为净吞吐量收益：
 
 - •
 
@@ -732,8 +678,6 @@ Treating frequency as a shared pipeline state reshapes how we write, schedule, a
 
 Accepting hardware throttling rather than dodging it. Dynamic power scales approximately as Pdyn∝fclkκP_{\mathrm{dyn}}\propto f_{\mathrm{clk}}^{\kappa}, where fclkf_{\mathrm{clk}} is operating frequency and κ>2\kappa>2 is the effective exponent over the voltage–frequency range considered. For frequency-scaling workloads, energy per operation therefore scales as Eop∝Pdyn/fclk∝fclkκ−1E_{\mathrm{op}}\propto P_{\mathrm{dyn}}/f_{\mathrm{clk}}\propto f_{\mathrm{clk}}^{\kappa-1}: allowing hardware-managed frequency reduction provides an efficient means of reducing power demand. Empirically, it also preserves throughput more effectively than explicit resource restrictions. Limiting active compute resources or serializing the pipeline can eliminate operation at the power limit, but increases the constrained kernels’ own latency by approximately 6060–150%150\%; idle bubbles sacrifice more computational throughput than subsequent stages can recover. In our measurements, these alternatives yield strict performance regressions.
 
-> **译**：接受硬件限频而非躲避它。动态功率近似随 \(P_{\mathrm{dyn}}\propto f_{\mathrm{clk}}^{\kappa}\) 变化，其中 \(f_{\mathrm{clk}}\) 是运行频率，\(\kappa>2\) 是所考虑的电压–频率范围内的有效指数。对于频率缩放型工作负载，每次操作的能量因此按 \(E_{\mathrm{op}}\propto P_{\mathrm{dyn}}/f_{\mathrm{clk}}\propto f_{\mathrm{clk}}^{\kappa-1}\) 缩放：允许硬件管理的频率降低提供了一种降低功率需求的有效方法。从经验来看，它也比显式资源限制更有效地保持了吞吐量。限制活动的计算资源或串行化流水线可以消除功率极限下的运行，但会将受限核函数自身的延迟增加约 \(60\%\,–\,150\%\)；闲置气泡所牺牲的计算吞吐量远超后续阶段所能恢复的水平。在我们的测量中，这些替代方案会导致严重的性能退化。
-
 - •
 
 Energy-centric kernel tuning for spillover gains. Rather than chasing isolated speed on frequency-insensitive, power-constrained projections, we minimize their EopE_{\mathrm{op}} at fixed arithmetic workload via tile ordering, data-layout transformations, and cooperative data reuse to reduce off-chip memory traffic and cache accesses. Lowering memory traffic and energy consumption in the attention output projection frees power budget that the hardware power-management mechanism can translate into higher operating frequencies for subsequent MSA2 and MoE kernels, reducing multi-layer prefill latency by nearly 6%6\%, with over half of the improvement coming from faster downstream operators.
@@ -766,11 +710,7 @@ In the implementation described here, each layer executes as two persistent kern
 
 Figure 13: Decoding timeline of the persistent kernel chain, illustrated for single-request decoding (B=1B=1). From layer 2 on, each layer is two persistent kernels per GPU (outlined), chained by early kernel launch; hand-offs across GPUs are epoch-tagged records pushed into peer-mapped GPU memory (within a GPU also release/acquire counters and per-token stamps), and the tensor-parallel all-reduces (hatched boxes marked AR) run inside the kernels. Rank0 serves the Index Branch: in the kernels of layer nn it scores and selects the blocks of layer n+1n{+}1 from 𝒙n−1′\bm{x}^{\prime}_{n-1} and pushes the block IDs to other ranks, whose attention kernel of layer n+1n{+}1 prefetches exactly the selected KV blocks while its consumers normalize and project.Dedicated Indexer Rank.
 
-> **译**：图 13：持久化内核链的解码时间轴，以单请求解码（B=1）为例说明。从第 2 层开始，每层是每个 GPU 两个持久化内核（带轮廓），通过早期内核启动进行链式连接；跨 GPU 的交接是推送到对端映射 GPU 内存中的带纪元标签的记录（在 GPU 内部还包括释放/获取计数器和每个标记的时间戳），并且张量并行的 all-reduce（带阴影标有 AR 的方框）在内核内部运行。Rank0 服务于索引分支：在第 \(n\) 层的内核中，它从 \(\bm{x}^{\prime}_{n-1}\) 对第 \(n+1\) 层的块进行打分和选择，并将块 ID 推送到其他秩，其第 \(n+1\) 层的注意力内核在其消费者进行归一化和投影的同时，准确预取选定的 KV 块。专门的索引器秩。
-
 The 2-layer indexer lookahead provides the dependency slack needed to overlap index selection and KV loading. In the ultra-low-latency configuration, we exploit this lookahead by running the Index Branch on a dedicated GPU ahead of the Main Branch. Rank0 holds the index projections and the compressed index cache of all 68 layers and serves the index heads alone; other ranks share the 128 query heads of the Main Branch. The Index Branch of layer n+1n{+}1 takes 𝒙n−1′\bm{x}^{\prime}_{n-1}, which is final once the MoE kernel of layer n−1n{-}1 has formed it, so rank0 computes the index of layer n+1n{+}1 inside the kernels of layer nn (Figure 13): its attention-side kernel normalizes 𝒙n−1′\bm{x}^{\prime}_{n-1} from a three-slot residual ring, projects, quantizes and appends the index keys.
-
-> **译**：两层索引器前瞻提供了重叠索引选择和 KV 加载所需的依赖松弛度。在极低延迟配置中，我们通过在主分支前方的一个专门 GPU 上运行索引分支来利用这种前瞻性。Rank0 持有所有 68 层的索引投影和压缩索引缓存，并单独服务索引头；其他秩共享主分支的 128 个查询头。第 \(n+1\) 层的索引分支获取 \(\bm{x}^{\prime}_{n-1}\)（一旦第 \(n-1\) 层的 MoE 内核形成它，该值即确定），因此 rank0 在第 \(n\) 层的内核内部计算第 \(n+1\) 层的索引（图 13）：其注意力侧内核从三槽残差环中对 \(\bm{x}^{\prime}_{n-1}\) 进行归一化、投影、量化并追加索引键。
 
 The exact top-128 selection runs on MoE workgroups that have no routed-expert work, and the block IDs are pushed as records into the attention ranks’ arenas of layer n+1n{+}1. When their attention kernel of layer n+1n{+}1 starts, its producer thread groups find the block IDs already published and, once the predecessor MoE has drained, prefetch exactly the 2,048 recalled tokens while the consumers normalize and project. The first two layers select blocks from their own inputs on the critical path. From layer 2 on, context-dependent index selection largely overlaps with Main Branch attention.
 
@@ -916,11 +856,7 @@ Together, MSynth, our two-stage domain-specialized RL and MOPD paradigm, and For
 
 Sustained RL scaling requires a continuous, high-throughput supply of verifiable tasks that cover broad real-world competence while actively targeting frontier capability gaps. To achieve this without manual bottlenecks, we build MSynth, a fully automated, end-to-end RL task synthesis system spanning all target agentic domains. Across every domain, MSynth represents tasks in a standardized Harbor format (Harbor Framework Team, 2026) formalized as a self-contained (Query,World,Verifier)(\text{Query},\text{World},\text{Verifier}) triplet: the Query states the user objective in natural, solution-agnostic terms; the World provides an isolated, reproducible execution environment (such as a container image, workspace snapshot, virtual desktop, or multi-service network) containing all accessible files, tools, and states; and the Verifier grades the final state or deliverable via executable assertions, test suites, or fine-grained rubrics while remaining strictly hidden from the policy during rollout.
 
-> **译**：持续的 RL 扩展需要持续、高吞吐量的可验证任务供应，这些任务既要涵盖广泛的现实世界能力，又要积极针对前沿能力缺口。为了在没有人工瓶颈的情况下实现这一点，我们构建了 MSynth——一个完全自动化、端到端的 RL 任务合成系统，跨越了所有目标智能体领域。在每个领域中，MSynth 都将任务表示为标准化的 Harbor 格式（Harbor Framework Team, 2026），并将其形式化为一个自包含的 `(Query, World, Verifier)` 三元组：Query（查询）以自然、与解决方案无关的术语阐述用户目标；World（世界）提供了一个隔离的、可复现的执行环境（例如容器镜像、工作区快照、虚拟桌面或多服务网络），其中包含所有可访问的文件、工具和状态；Verifier（验证器）通过可执行断言、测试套件或细粒度评分标准对最终状态或交付物进行评分，同时在 rollout 期间对策略保持严格隐藏。
-
 Figure 14: Overview of the MSynth RL task synthesis system.Left (Coverage): Four agentic domains (Coding, Cowork, Computer Use, and Cybersecurity) are standardized in Harbor format as (Query,World,Verifier)(\text{Query},\text{World},\text{Verifier}) triplets. Center (Synthesize): A broad Standard Pipeline mines real-world scenarios, while three Targeted Pipelines synthesize tasks from weak categories, de-identified online failure patterns, and opt-in internal workspace snapshots. Right (Refine): All candidates pass through Mill, a context-isolated Author →\rightarrow Solver →\rightarrow Reviewer loop that reduces false negatives (FN) and false positives (FP) before promotion to the RL training pool. A continuous feedback loop routes newly observed failure signals back into the targeted pipelines.
-
-> **译**：图 14：MSynth RL 任务 synthesis 系统的概述。左侧（覆盖范围）：四个智能体领域（编码、协同办公、计算机使用和网络安全）在 Harbor 格式中标准化为 `(Query, World, Verifier)` 三元组。中间（合成）：一个广泛的标准流水线挖掘现实世界场景，而三个有针对性的流水线则从薄弱类别、去标识化的在线失败模式以及选择加入的内部工作区快照中合成任务。右侧（精炼）：所有候选任务都通过 Mill（一个上下文隔离的 `Author -> Solver -> Reviewer` 循环），在晋升到 RL 训练池之前减少假阴性（FN）和假阳性（FP）。一个持续的反馈循环将新观察到的失败信号路由回有针对性的流水线。
 
 As depicted in Figure 14, MSynth is organized into three tightly coupled architectural components:
 
@@ -1052,8 +988,6 @@ RL Objective and Low-Precision Training.
 
 We use Clipped Importance Sampling Policy Optimization (CISPO) (MiniMax, 2025) as the base algorithm for domain-specialized reinforcement learning. Given a group of trajectories {yi}i=1G\{y_{i}\}_{i=1}^{G} sampled from the rollout policy πroll\pi_{\mathrm{roll}}, CISPO optimizes
 
-> **译**：我们采用裁剪重要性采样策略优化（CISPO）（MiniMax, 2025）作为领域专业强化学习的基础算法。给定一组从采样策略 \(\pi_{\mathrm{roll}}\) 中抽样的轨迹 \(\{y_{i}\}_{i=1}^{G}\)，CISPO 优化的目标为：
-
  |  | 𝒥CISPO(θ)=𝔼x,{yi}i=1G∼πroll(⋅∣x)[1∑i=1G|yi|∑i=1G∑t=1|yi|sg[min(ri,t(θ),c)]Ai,tlogπθ(yi,t∣x,yi,<t)],\mathcal{J}_{\mathrm{CISPO}}(\theta)=\mathbb{E}_{x,\;\{y_{i}\}_{i=1}^{G}\sim\pi_{\mathrm{roll}}(\cdot\mid x)}\left[\frac{1}{\sum_{i=1}^{G}|y_{i}|}\sum_{i=1}^{G}\sum_{t=1}^{|y_{i}|}\operatorname{sg}\left[\min\left(r_{i,t}(\theta),c\right)\right]A_{i,t}\log\pi_{\theta}(y_{i,t}\mid x,y_{i,<t})\right], |  | (21)
 
 where
@@ -1074,23 +1008,15 @@ We adopt the Muon optimizer (Jordan et al., 2024; Liu et al., 2025), under which
 
 Consider a row wk∈ℝdw_{k}\in\mathbb{R}^{d} of the LM head associated with token kk, and let ht∈ℝdh_{t}\in\mathbb{R}^{d} denote the final-layer hidden state at token position tt given (x,y<t)(x,y_{<t}), so that the logit of token kk is wk⊤​htw_{k}^{\top}h_{t} and πθ​(k∣x,y<t)\pi_{\theta}(k\mid x,y_{<t}) is obtained by a softmax over all logits. Under a general policy-gradient update (omitting importance weighting and normalization for brevity), the gradient of the token-level loss −At​log⁡πθ​(yt∣x,y<t)-A_{t}\log\pi_{\theta}(y_{t}\mid x,y_{<t}) with respect to wkw_{k} is
 
-> **译**：考虑与标记 \(k\) 相关的语言模型头部的一行 \(w_{k}\in\mathbb{R}^{d}\)，并设 \(h_{t}\in\mathbb{R}^{d}\) 表示在给定 \((x,y_{<t})\) 的情况下标记位置 \(t\) 处的最后一层隐藏状态，从而标记 \(k\) 的逻辑斯蒂输出（logit）为 \(w_{k}^{\top}h_{t}\)，而 \(\pi_{\theta}(k\mid x,y_{<t})\) 则通过对所有 logits 进行 softmax 运算获得。在常规的策略梯度更新下（为简便起见，省略了重要性加权和归一化），标记级损失 \(-A_{t}\log\pi_{\theta}(y_{t}\mid x,y_{<t})\) 关于 \(w_{k}\) 的梯度为：
-
  |  | gt,k=−At(𝟙[yt=k]−πθ(k∣x,y<t))ht,g_{t,k}=-A_{t}\left(\mathbb{1}[y_{t}=k]-\pi_{\theta}(k\mid x,y_{<t})\right)h_{t}, |  | (23)
 
 where 𝟙​[⋅]\mathbb{1}[\cdot] denotes the indicator function. For the sampled token (k=ytk=y_{t}), this gradient contains a direct learning signal. For unsampled tokens (k≠ytk\neq y_{t}), however, it reduces to At​πθ​(k∣x,y<t)​htA_{t}\,\pi_{\theta}(k\mid x,y_{<t})\,h_{t}, a softmax residual whose magnitude scales with πθ​(k∣x,y<t)\pi_{\theta}(k\mid x,y_{<t}). Such residuals are individually negligible for low-probability tokens but occur across a large fraction of the vocabulary and may accumulate into substantial parameter drift.
 
-> **译**：其中 \(\mathbb{1}[\cdot]\) 表示指示函数。对于采样得到的标记（\(k=y_{t}\)），该梯度包含直接的学习信号。然而，对于未采样的标记（\(k\neq y_{t}\)），它简化为了 \(A_{t}\,\pi_{\theta}(k\mid x,y_{<t})\,h_{t}\)，这是一个 softmax 残差，其幅值随 \(\pi_{\theta}(k\mid x,y_{<t})\) 缩放。此类残差对于低概率标记而言通常微不足道，但它们会出现在很大一部分词表中，并可能累积成显著的参数漂移。
-
 Let g¯k(s)\bar{g}_{k}^{(s)} denote the aggregate of gt,kg_{t,k} over all valid tokens in the batch at optimizer step ss. The corresponding AdamW update is
-
-> **译**：设 \(\bar{g}_{k}^{(s)}\) 表示批次中所有有效标记的 \(g_{t,k}\) 在优化器步骤 \(s\) 上的聚合。相应的 AdamW 更新为：
 
  |  | Δ​wk(s)=−ηs​m^k(s)v^k(s)+ε,\Delta w_{k}^{(s)}=-\eta_{s}\frac{\hat{m}_{k}^{(s)}}{\sqrt{\hat{v}_{k}^{(s)}}+\varepsilon}, |  | (24)
 
 where m^k(s)\hat{m}_{k}^{(s)} and v^k(s)\hat{v}_{k}^{(s)} are the bias-corrected first- and second-moment estimates of g¯k(s)\bar{g}_{k}^{(s)}, all operations are element-wise, and decoupled weight decay is omitted. When v^k(s)≪ε\sqrt{\hat{v}_{k}^{(s)}}\ll\varepsilon, the denominator is dominated by ε\varepsilon, which suppresses the adaptive amplification of small gradients; conversely, when v^k(s)≫ε\sqrt{\hat{v}_{k}^{(s)}}\gg\varepsilon, the standard adaptive scaling is preserved. An excessively small ε\varepsilon therefore normalizes even tiny softmax residuals in the LM head into non-negligible updates. We instead choose ε\varepsilon above the residual-gradient scale but below that of informative gradients. In this regime, ε\varepsilon selectively damps low-magnitude residual updates, reducing drift in the LM head, embeddings, and normalization parameters while preserving meaningful policy updates.
-
-> **译**：其中 \(\hat{m}_{k}^{(s)}\) 和 \(\hat{v}_{k}^{(s)}\) 是 \(\bar{g}_{k}^{(s)}\) 经过偏差校正的一阶和二阶矩估计，所有运算均按元素进行，并且省略了解耦权重衰减。当 \(\sqrt{\hat{v}_{k}^{(s)}}\ll\varepsilon\) 时，分母由 \(\varepsilon\) 主导，从而抑制了小梯度的自适应放大；相反，当 \(\sqrt{\hat{v}_{k}^{(s)}}\gg\varepsilon\) 时，标准的自适应缩放得以保留。因此，过小的 \(\varepsilon\) 会将语言模型头部中哪怕极小的 softmax 残差也归一化为不可忽视的更新。相反，我们将 \(\varepsilon\) 选择在残差梯度规模之上、但在信息丰富梯度规模之下。在此区间内，\(\varepsilon\) 有选择地阻尼低幅度的残差更新，从而减少语言模型头部、嵌入和归一化参数中的漂移，同时保留有意义的策略更新。
 
 In FP4 RL, small updates to the FP32 master weights (Micikevicius et al., 2017) may be lost during quantization and fail to propagate to the low-precision model parameters used for rollouts, resulting in limited early-stage improvement and slower convergence. We find that initializing the master weights from high-precision SFT master weights, or using stochastic rounding (Gupta et al., 2015) when synchronizing to FP4 parameters, can improve update sensitivity and accelerate convergence. These strategies are enabled independently for each domain based on empirical results.
 
@@ -1110,13 +1036,9 @@ We jointly train the model at multiple reasoning-effort levels to provide explic
 
 where the responses sharing the same (x,b)(x,b) form a subgroup 𝒢x,b={yb,j}j=1Mb\mathcal{G}_{x,b}=\{y_{b,j}\}_{j=1}^{M_{b}} for computing group-relative advantages (Shao et al., 2024). DeepSeek-V4.1-Flash (DeepSeek-AI, 2026a) controls reasoning cost through an effort-dependent token penalty whose coefficient decreases exponentially with bb:
 
-> **译**：其中共享相同 \((x,b)\) 的响应构成用于计算群组相对优势的子群 \(\mathcal{G}_{x,b}=\{y_{b,j}\}_{j=1}^{M_{b}}\)（Shao et al., 2024）。DeepSeek-V4.1-Flash（DeepSeek-AI, 2026a）通过与努力相关的标记惩罚来控制推理成本，其系数随 \(b\) 呈指数衰减：
-
  |  | k⁡(b)=k0​exp⁡(−b−bminτ),τ=λ​Δ​b¯.k(b)=k_{0}\exp\left(-\frac{b-b_{\min}}{\tau}\right),\qquad\tau=\lambda\overline{\Delta b}. |  | (26)
 
 Here, k0k_{0} controls the overall efficiency pressure, bminb_{\min} is the lowest training effort, Δ​b¯\overline{\Delta b} is the average spacing between training effort levels, and λ\lambda controls how rapidly the penalty decays.
-
-> **译**：在此，\(k_{0}\) 控制整体效率压力，\(b_{\min}\) 是最低的训练努力水平，\(\overline{\Delta b}\) 是训练努力水平之间的平均间距，\(\lambda\) 控制惩罚衰减的速度。
 
 We find that controlling reasoning length alone can produce an undesirable form of efficiency. The model may shorten its initial reasoning but compensate through repeated tool calls and revision rounds, reducing token count while making execution more fragmented and less transferable. We therefore extend the token penalty with an effort-dependent turn penalty. Let ℓb,j\ell_{b,j} be the total number of reasoning tokens and nb,jn_{b,j} the number of interaction turns in trajectory yb,jy_{b,j}. Our joint efficiency penalty takes the simple form
 
@@ -1125,8 +1047,6 @@ We find that controlling reasoning length alone can produce an undesirable form 
  |  | rb,jeff=−min⁡{Cmax,k⁡(b)​(ℓb,jLnorm+γ​nb,jNnorm)},r_{b,j}^{\mathrm{eff}}=-\min\left\{C_{\max},\;k(b)\left(\frac{\ell_{b,j}}{L_{\mathrm{norm}}}+\gamma\frac{n_{b,j}}{N_{\mathrm{norm}}}\right)\right\}, |  | (27)
 
 where LnormL_{\mathrm{norm}} and NnormN_{\mathrm{norm}} are reference scales, γ\gamma controls the relative strength of the turn penalty, and CmaxC_{\max} caps the total deduction. Jointly penalizing reasoning tokens and interaction turns encourages the model to perform more complete reasoning and implementation within each interaction, rather than merely terminating individual turns earlier.
-
-> **译**：其中 \(L_{\mathrm{norm}}\) 和 \(N_{\mathrm{norm}}\) 是参考规模，\(\gamma\) 控制轮次惩罚的相对强度，\(C_{\max}\) 限制了扣分的上限。对推理标记和交互轮次进行联合惩罚，可鼓励模型在每次交互中执行更完整的推理和实现，而不仅仅是提早终止单个轮次。
 
 Group-Relative Length and Turn Costs.
 
@@ -1143,8 +1063,6 @@ We therefore apply efficiency penalties relative to a lower quantile within each
  |  | qx,bℓ=Qρℓ​({ℓb,j}j=1Mb),qx,bn=Qρn​({nb,j}j=1Mb),q_{x,b}^{\ell}=Q_{\rho_{\ell}}\left(\{\ell_{b,j}\}_{j=1}^{M_{b}}\right),\qquad q_{x,b}^{n}=Q_{\rho_{n}}\left(\{n_{b,j}\}_{j=1}^{M_{b}}\right), |  | (28)
 
 where Qρ​(⋅)Q_{\rho}(\cdot) denotes the empirical ρ\rho-quantile. We replace the absolute penalty in Equation 27 with
-
-> **译**：其中 \(Q_{\rho}(\cdot)\) 表示经验 \(\rho\) 分位数。我们将公式 27 中的绝对惩罚替换为：
 
  |  | rb,jeff=−min⁡{Cmax,k⁡(b)​([ℓb,j−qx,bℓ]+Lnorm+γ​[nb,j−qx,bn]+Nnorm)},r_{b,j}^{\mathrm{eff}}=-\min\left\{C_{\max},\;k(b)\left(\frac{[\ell_{b,j}-q_{x,b}^{\ell}]_{+}}{L_{\mathrm{norm}}}+\gamma\frac{[n_{b,j}-q_{x,b}^{n}]_{+}}{N_{\mathrm{norm}}}\right)\right\}, |  | (29)
 
@@ -1163,8 +1081,6 @@ Efficiency optimization must not allow a short but unsuccessful trajectory to ou
  |  | R~b,j=Rb,j+rb,jeff.\widetilde{R}_{b,j}=R_{b,j}+r_{b,j}^{\mathrm{eff}}. |  | (30)
 
 We constrain CmaxC_{\max} to remain below the reward margin between positive and negative samples. In the binary-reward setting, since −Cmax≤rb,jeff≤0-C_{\max}\leq r_{b,j}^{\mathrm{eff}}\leq 0, choosing Cmax<1C_{\max}<1 guarantees
-
-> **译**：我们将 \(C_{\max}\) 约束为保持在正样本和负样本之间的奖励边界以下。在二元奖励设置中，由于 \(-C_{\max}\leq r_{b,j}^{\mathrm{eff}}\leq 0\)，选择 \(C_{\max}<1\) 可以保证：
 
  |  | min(b,j):Rb,j=1R~b,j>max(b′,j′):Rb′,j′=0R~b′,j′.\min_{(b,j):\,R_{b,j}=1}\widetilde{R}_{b,j}>\max_{(b^{\prime},j^{\prime}):\,R_{b^{\prime},j^{\prime}}=0}\widetilde{R}_{b^{\prime},j^{\prime}}. |  | (31)
 
@@ -1234,8 +1150,6 @@ We first introduce the base MOPD recipe in Section 6.3.1. Section 6.3.2 describe
 
 MOPD uses sampled-token supervision on student-generated trajectories. The student first samples trajectories {yi}i=1G∼πroll(⋅∣x)\{y_{i}\}_{i=1}^{G}\sim\pi_{\mathrm{roll}}(\cdot\mid x). For a sample from domain dd, the corresponding expert EdE_{d} evaluates the same sampled tokens under the same contexts (x,y<t)(x,y_{<t}), which include the prompt, previous model outputs, tool responses, and environment observations. We first compute the raw expert–student log-probability gap
 
-> **译**：MOPD 在学生模型生成的轨迹上使用采样 Token 监督。学生模型首先采样轨迹 \(\{y_{i}\}_{i=1}^{G}\sim\pi_{\mathrm{roll}}(\cdot\mid x)\)。对于来自领域 \(d\) 的样本，相应的专家 \(E_{d}\) 在相同的上下文 \((x,y_{<t})\) 下评估相同的采样 Token，这些上下文包括提示词、以前的模型输出、工具响应和环境观测。我们首先计算原始的专家-学生对数概率差。
-
  |  | Δt(d)=log⁡πEd​(yt∣x,y<t)−log⁡πroll​(yt∣x,y<t).\Delta_{t}^{(d)}=\log\pi_{E_{d}}(y_{t}\mid x,y_{<t})-\log\pi_{\mathrm{roll}}(y_{t}\mid x,y_{<t}). |  | (32)
 
 The token-level distillation advantage is obtained by clipping this gap:
@@ -1245,8 +1159,6 @@ The token-level distillation advantage is obtained by clipping this gap:
  |  | At(d)=clip⁡(Δt(d),−cA−,cA+),A_{t}^{(d)}=\operatorname{clip}\left(\Delta_{t}^{(d)},-c_{A}^{-},c_{A}^{+}\right), |  | (33)
 
 where cA−>0c_{A}^{-}>0 and cA+>0c_{A}^{+}>0 are fixed hyperparameters controlling the lower and upper clipping bounds, respectively. Clipping prevents a small number of tokens with unusually large expert–student discrepancies from dominating the update. Apart from this clipping operation, the log-probability gap is used without normalization or centering.
-
-> **译**：其中 \(c_{A}^{-}>0\) 和 \(c_{A}^{+}>0\) 是固定的超参数，分别控制下限和上限裁剪边界。裁剪可以防止少量具有异常大专家-学生差异的 Token 主导更新。除此裁剪操作外，对数概率差在其余部分使用时无需归一化或中心化。
 
 The base recipe does not require the expert to generate trajectories, produce full-vocabulary logits, or combine the distillation signal with an outcome-based task advantage. We optimize the clipped token-level advantage using CISPO (MiniMax, 2025):
 
@@ -1276,11 +1188,7 @@ We set the entry weight of each domain based on four signals. The first three ch
 
 Figure 18: Mean expert–student log-probability gap during MOPD under different Muon momentum coefficients β\beta. A large momentum (β=0.95\beta=0.95) causes a sharp early drop and converges to a worse plateau, whereas β=0.80\beta=0.80 recovers rapidly and reaches a much smaller steady-state gap. Reducing β\beta further to 0.500.50 brings no additional gain in the final plateau.
 
-> **译**：图 18：在不同 Muon 动量系数 \(\beta\) 下 MOPD 期间的平均专家-学生对数概率差。较大的动量（\(\beta=0.95\)）会导致急剧的早期下降并收敛到一个较差的平台期，而 \(\beta=0.80\) 则能快速恢复并达到小得多的稳态差。进一步将 \(\beta\) 降至 0.50 不会为最终平台期带来额外增益。
-
 We track optimization dynamics in MOPD through the expert–student log-probability gap Δt(d)\Delta_{t}^{(d)} in Equation 32 at the token, domain, and reasoning effort levels. Unlike SFT on a fixed offline dataset, MOPD optimizes against a shifting distribution produced by asynchronous student rollouts. On-policy RL updates are also much more selective, so many parameter matrices and singular directions carry little task signal and should ideally remain close to the SFT initialization. In this regime, we find that the default Muon momentum coefficient β=0.95\beta=0.95 can produce severe early overshoot and a lower steady-state ceiling, which we address by reducing β\beta to 0.800.80.
-
-> **译**：我们通过方程 32 中的专家-学生对数概率差 \(\Delta_{t}^{(d)}\) 在 Token、领域和推理努力程度级别上追踪 MOPD 中的优化动态。与在固定离线数据集上的 SFT 不同，MOPD 针对由异步学生 Rollout 产生的不断变化的分布进行优化。在线强化学习更新也具有更高的选择性，因此许多参数矩阵和奇异方向承载的信号很少，理想情况下应保持接近 SFT 初始化。在这种情况下，我们发现默认的 Muon 动量系数 \(\beta=0.95\) 可能会产生严重的早期过冲和较低的稳态上限，我们通过将 \(\beta\) 降至 0.80 来解决这个问题。
 
 Muon normalizes the Nesterov-adjusted momentum matrix (Nesterov, 1983) and drives active singular values toward unity through Newton–Schulz iterations (Jordan et al., 2024; Liu et al., 2025), fixing the overall update scale at each step. Consequently, signal quality is reflected primarily in the update’s directional structure rather than its raw magnitude. Conceptually, for a given weight matrix, the stochastic gradient at optimizer step ss can be written as
 
@@ -1290,11 +1198,7 @@ Muon normalizes the Nesterov-adjusted momentum matrix (Nesterov, 1983) and drive
 
 where μssignal\mu_{s}^{\mathrm{signal}} is the shifting learning signal, μsbias\mu_{s}^{\mathrm{bias}} captures weak systematic operator or engineering bias, and ξs\xi_{s} is zero-mean sampling noise. This structure explains two failure modes of large momentum.
 
-> **译**：其中 \(\mu_{s}^{\mathrm{signal}}\) 是不断变化的学习信号，\(\mu_{s}^{\mathrm{bias}}\) 捕获微弱的系统性算子或工程偏差，而 \(\xi_{s}\) 是零均值采样噪声。这种结构解释了大动量的两种失效模式。
-
 First, β=0.95\beta=0.95 suppresses isotropic sampling variance too aggressively. Lowering this noise floor in a normalized update allows weak persistent biases μsbias\mu_{s}^{\mathrm{bias}} along otherwise neutral directions to stand out and be amplified by Newton–Schulz into coherent parameter drift. On noise-dominated matrices, although smaller momentum increases instantaneous directional noise, it reduces temporal correlation between successive normalized updates, resulting in greater step-to-step cancellation and less cumulative random-walk displacement. Lowering β\beta from 0.950.95 to 0.800.80 predicts a 100-step pure-noise displacement ratio of 0.466×0.466\times, closely matching the 0.464×0.464\times ratio measured across all 64 router layers in our MOPD runs.
-
-> **译**：首先，\(\beta=0.95\) 过度积极地抑制了各向同性采样方差。在归一化更新中降低此噪声底限，使得原本处于中性方向的微弱持久偏差 \(\mu_{s}^{\mathrm{bias}}\) 能够凸显出来，并被 Newton-Schulz 放大为相干的参数漂移。在噪声主导的矩阵上，尽管较小的动量会增加瞬时方向噪声，但它降低了连续归一化更新之间的的时间相关性，从而导致更大的逐步抵消和更小的累积随机漫步位移。将 \(\beta\) 从 0.95 降至 0.80 预示着 100 步纯噪声位移比为 \(0.466\times\)，这与我们在 MOPD 运行中测得的所有 64 个路由层上的 \(0.464\times\) 比例非常吻合。
 
 Second, large momentum compounds the lag of asynchronous rollouts when the student policy is changing rapidly. Unlike offline supervised learning, where overshooting an optimum generates a direct restoring gradient, overshoot in on-policy distillation can be difficult to reverse. Once excess inertia pushes the student into a degraded rollout regime or perturbs domain-irrelevant parameters, the experts only score the student’s newly visited states and provide weak corrective signal elsewhere. As shown in Figure 18, the β=0.95\beta=0.95 run experiences a sharp early drop in the mean log-probability gap and settles near −0.060-0.060, failing to reach the −0.048-0.048 plateau achieved with β=0.80\beta=0.80.
 
@@ -1302,13 +1206,9 @@ Second, large momentum compounds the lag of asynchronous rollouts when the stude
 
 Notably, β=0.80\beta=0.80 already makes the Muon update substantially less persistent than standard momentum at the same nominal β\beta, because Muon applies Nesterov lookahead before orthogonalization. With momentum ms=β​ms−1+(1−β)​gsm_{s}=\beta m_{s-1}+(1-\beta)g_{s}, the orthogonalized update is computed from
 
-> **译**：值得注意的是，在相同的名义 \(\beta\) 下，\(\beta=0.80\) 已经使得 Muon 更新的持续性显著低于标准动量，因为 Muon 在正交化之前应用了 Nesterov 前瞻。借助动量 \(m_{s}=\beta m_{s-1}+(1-\beta)g_{s}\)，正交化更新计算自
-
  |  | us=(1−β)​gs+β​ms=(1−β2)​gs+β2​ms−1.u_{s}=(1-\beta)g_{s}+\beta m_{s}=(1-\beta^{2})g_{s}+\beta^{2}m_{s-1}. |  | (36)
 
 The current gradient therefore receives linear weight 1−β21-\beta^{2} rather than 1−β1-\beta. At β=0.80\beta=0.80, gsg_{s} already carries 36%36\% of the linear weight and 74%74\% of the variance energy, leaving a short effective memory that largely eliminates the inertia-induced overshoot and drift seen at β=0.95\beta=0.95 while preserving basic variance smoothing. Consequently, reducing β\beta further to 0.500.50—even though it raises the current-step variance share to 96.4%96.4\%—yields no additional gain in the converged gap: as shown in Figure 18, β=0.80\beta=0.80 and β=0.50\beta=0.50 reach essentially the same plateau.
-
-> **译**：因此，当前梯度获得的线性权重为 \(1-\beta_2\)，而非 \(1-\beta_1\)。在 \(\beta=0.80\) 时，\(g_s\) 已经承载了 \(36\%\) 的线性权重和 \(74\%\) 的方差能量，从而形成了一个较短的有效记忆，这在很大程度上消除了在 \(\beta=0.95\) 时产生的惯性引起的过冲和漂移，同时保留了基本的方差平滑效果。因此，将 \(\beta\) 进一步降低到 \(0.50\)（尽管它将当前步的方差占比提高到了 \(96.4\%\)）并不能在收敛差距上带来额外的增益：如图 18 所示，\(\beta=0.80\) 和 \(\beta=0.50\) 基本上达到了相同的平台期。
 
 #### 6.3.4 Efficient MOPD through Staged Horizon Expansion
 
@@ -1383,8 +1283,6 @@ On the control plane, Forge’s global RL Scheduler formulates a lookahead cost 
 > **译**：在控制平面上，Forge 的全局 RL 调度器基于在线捕获的预填充和解码性能配置文件表构建了一个前瞻性成本模型，明确考虑了 HBM KV 容量约束以及 P/D 切换本身的成本。在每个调度间隔，它会求解出未来视野下的最优 P/D 划分，并在预计的吞吐量增益超过净收益阈值时触发主动切换，同时允许请求队列吸收不会分摊切换开销的短暂尖峰。与此同时，调度器根据预测的剩余生成长度和轮次对活跃会话进行排序，将前 Top-K 长尾轨迹尽早路由至低延迟的 Fast MegaEngine 实例（图 20 和图 21），从而在保持常规解码池高聚合吞吐量的同时削减沉重的长尾。
 
 Realizing global throughput gains from lookahead scheduling hinges on both accurate demand prediction and minimal reconfiguration overhead. On M4, Forge achieves 55–10​s10\,\mathrm{s} in-place P/D hot-switching: beyond the unavoidable weight communication and resharding across differing Prefill and Decode parallelism layouts, role transitions incur virtually zero extra overhead. All runtime states, execution graphs, and metadata required by both roles are pre-captured at startup within reserved virtual address ranges, with physical accelerator memory mapped on demand only for the active role, allowing interrupted in-flight requests to resume seamlessly with their emitted token prefixes intact. Compared with a fixed P/D split and reactive lagging P/D switching, predictive rollout scheduling improves effective rollout throughput (completed trajectories per unit time) by 51%51\% and 13%13\%, respectively.
-
-> **译**：利用前瞻性调度实现全局吞吐量的提升，关键在于准确的需求预测以及极小的重新配置开销。在 M4 上，Forge 实现了 5 到 10 秒的原地 P/D 热切换：除了不同预填充与解码并行布局之间不可避免的权重通信和重分片之外，角色转换几乎不产生额外的额外开销。两种角色所需的全部运行时状态、执行图和元数据都在启动时预先捕获在预留的虚拟地址范围内，物理加速器内存仅按需为活跃角色进行映射，从而允许被中断的正在进行的请求无缝恢复并保留其已发出的 Token 前缀。与固定的 P/D 划分和反应式滞后的 P/D 切换相比，预测式 rollout 调度使有效的 rollout 吞吐量（单位时间内完成的轨迹数）分别提升了 51% 和 13%。
 
 Fast-Lane Semi-Asynchronous RL with Fast MegaEngine.
 
@@ -1462,8 +1360,6 @@ Both MoE training and inference efficiency are sensitive to expert routing imbal
 
 Constrained by both optimizer-state memory and inter-node communication bandwidth, the trainer cannot dynamically replicate experts at scale across the cluster and instead resolves load skew across inter-node and intra-node tiers. Before each training step (e.g., step n−1n{-}1), Forge executes a cross-node Expert Shuffle across the expert-parallel group from aggregated mini-batch routing counts, swapping clustered hot experts on overloaded nodes with cold experts on peer nodes—migrating expert parameters and optimizer states together—and keeping that placement fixed within the step. During each single-layer MoE execution inside the step, layer-local hotspots are resolved via intra-node Expert Duplication: hot expert weights for the current layer are streamed over high-bandwidth intra-node interconnects into a per-layer temporary buffer on peer accelerators within the same node, splitting that expert’s token batch across multiple accelerators and reducing gradients in backward; the buffer lives only for the current layer and is immediately reused by the next layer without adding resident parameter or optimizer memory. On the rollout side, which carries no optimizer-state overhead, weight synchronization into step nn updates cross-node resident expert mappings and redundant replica slots directly from step n−1n{-}1 routing statistics (Rollout EPLB), balancing accelerator loads via a static resident layout throughout the rollout step. Compared with a baseline without EPLB, this joint design improves training efficiency by ∼15%{\sim}15\%, increases rollout Decode throughput by 18%18\%, and yields a 6%6\% rollout Prefill throughput gain in small-EP regimes.
 
-> **译**：受优化器状态内存和节点间通信带宽的限制，训练器无法在集群中大规模动态复制专家，而是通过节点间和节点内两个层级来解决负载倾斜问题。在每个训练步骤之前（例如第 \(n-1\) 步），Forge 根据聚合的小批次路由计数，在专家并行组之间执行跨节点专家混洗，将过载节点上聚集的热门专家与对等节点上的冷门专家进行交换——同时迁移专家参数和优化器状态——并在该步骤内保持该放置固定不变。在步骤内的每个单层 MoE 执行期间，通过节点内专家复制来解决层局部热点问题：当前层的热门专家权重通过高带宽节点内互联流式传输到同一节点内对等加速器上的每层临时缓冲区中，将该专家的 token 批次分摊到多个加速器上，并在反向传播中减少梯度；该缓冲区仅存在于当前层，并可立即被下一层复用，而不会增加常驻参数或优化器内存。在不带优化器状态开销的推理侧，权重同步到第 \(n\) 步直接根据第 \(n-1\) 步的路由统计数据更新跨节点常驻专家映射和冗余副本槽位（Rollout EPLB），在整个推理步骤中通过静态常驻布局平衡加速器负载。与没有 EPLB 的基线相比，这种联合设计将训练效率提升了约 15%，将推理 Decode 吞吐量提高了 18%，并在小 EP 方案中带来了 6% 的推理 Prefill 吞吐量提升。
-
 Figure 27: Expected acceptance length (EAL, including the bonus token) of DSpark over RL training steps on a coding RL task under a frozen draft model, joint training without Rollout Anchor Replay (RAR), and joint training with RAR.Online DSpark Co-Training with Rollout Anchor Replay.
 
 > **译**：图 27：在冻结草稿模型、无推理锚点重放（RAR）的联合训练、以及带 RAR 的联合训练下，DSpark 在编码强化学习任务上的期望接受长度（EAL，包含奖励 token）。在线 DSpark 协同训练与推理锚点重放。
@@ -1507,8 +1403,6 @@ Per-iteration async snapshots. Each step, the trainer asynchronously persists mo
 - •
 
 HBM-resident fast recovery. After weight sync, inference engines pass accelerator weight handles by reference to a local holder daemon so live weights survive process crashes. A replacement instance reclaims them in ∼7​s\sim 7\,\mathrm{s} (falling back to Checkpoint Service’s memory plane for cross-node rebuilds), while AFlow sandboxes persist and in-flight requests fail over with prefixes intact.
-
-> **译**：HBM 常驻快速恢复。权重同步后，推理引擎通过引用将加速器权重句柄传递给本地守护进程，以确保实时权重在进程崩溃时存活。替换实例在约 7 秒内回收它们（若跨节点重建则回退到检查点服务的内存平面），同时 AFlow 沙箱持久化且进行中的请求在保留前缀的情况下实现故障转移。
 
 - •
 
@@ -1656,8 +1550,6 @@ Notes. For each benchmark, bold marks overall SOTA and underlining marks open-we
 
 Figure 28: Score versus output length across the five reasoning effort levels (low, medium, high, xhigh, and max) on Code++ (internal), OSWorld V2.1, and Frontier Finance. Each effort level occupies a distinct operating point: on all three benchmarks, both output length and score increase monotonically from low to max, so higher levels consistently spend more tokens and achieve higher scores. Moving from low to max improves the score by 18.3, 10.6, and 7.4 points at 1.5×1.5\times, 1.9×1.9\times, and 5.7×5.7\times the output tokens, respectively, allowing users to trade inference compute for performance in predictable steps.
 
-> **译**：图 28：在 Code++（内部）、OSWorld V2.1 和 Frontier Finance 上，分数与五个推理努力程度级别（低、中、高、超高和最大）下输出长度的关系。每个努力程度级别占据一个不同的操作点：在这三个基准测试中，输出长度和分数都从“低”到“最大”单调递增，因此更高的级别会持续消耗更多词元并取得更高分数。从“低”提升至“最大”，在消耗 1.5 倍、1.9 倍和 5.7 倍输出词元的情况下，分数分别提升了 18.3、10.6 和 7.4 分，使用户能够以可预测的步长权衡推理算力与性能。
-
 #### 6.5.1 Evaluation Setup
 
 Our post-training evaluation assesses M4’s agentic and domain-specific capabilities across multiple domains:
@@ -1668,31 +1560,27 @@ Our post-training evaluation assesses M4’s agentic and domain-specific capabil
 
 Agentic Coding. FrontierCode-AA 2.0 (Artificial Analysis, 2026a), Terminal Bench 4.1 (Merrill et al., 2026), SWE-Marathon v1.2 (Desai et al., 2026), SWE-SWEEP (Lieret et al., 2026), Frontier SWE-v2 (Kondra et al., 2026), ProgramBench (Yang et al., 2026), NL2Repo-Pro Bench (Qi et al., 2026), Vibe Code Bench v1.1.1 (Tran et al., 2026), and our internal Code++ benchmark.
 
-> **译**：智能体编程。FrontierCode-AA 2.0（Artificial Analysis, 2026a）、Terminal Bench 4.1（Merrill 等人，2026）、SWE-Marathon v1.2（Desai 等人，2026）、SWE-SWEEP（Lieret 等人，2026）、Frontier SWE-v2（Kondra 等人，2026）、ProgramBench（Yang 等人，2026）、NL2Repo-Pro Bench（Qi 等人，2026）、Vibe Code Bench v1.1.1（Tran 等人，2026）以及我们的内部 Code++ 基准测试。
+> **译**：智能体编程。FrontierCode-AA 2.0（Artificial Analysis, 2026a）、Terminal Bench 4.1（Merrill 等，2026）、SWE-Marathon v1.2（Desai 等，2026）、SWE-SWEEP（Lieret 等，2026）、Frontier SWE-v2（Kondra 等，2026）、ProgramBench（Yang 等，2026）、NL2Repo-Pro Bench（Qi 等，2026）、Vibe Code Bench v1.1.1（Tran 等，2026），以及我们的内部基准测试 Code++。
 
 - •
 
 Research & Systems Engineering. Terminal Bench Science (Terminal-Bench-Science Team, 2026), FrontierCS 2 (FCI) (Mang et al., 2026), FrontierRSI v1.1 (Abundant AI, 2026), Posttrain Bench v1.2 (Rank et al., 2026), and RSI-Infra Bench (researchBoost-Agent Team, 2026).
 
-> **译**：研究与系统工程。Terminal Bench Science（Terminal-Bench-Science Team, 2026）、FrontierCS 2 (FCI)（Mang 等人，2026）、FrontierRSI v1.1（Abundant AI, 2026）、Posttrain Bench v1.2（Rank 等人，2026）及 RSI-Infra Bench（researchBoost-Agent Team, 2026）。
+> **译**：研究与系统工程。Terminal Bench Science（Terminal-Bench-Science 团队，2026）、FrontierCS 2 (FCI)（Mang 等，2026）、FrontierRSI v1.1（Abundant AI，2026）、Posttrain Bench v1.2（Rank 等，2026）以及 RSI-Infra Bench（researchBoost-Agent 团队，2026）。
 
 - •
 
 Computer Use. OSWorld v2.1 (Yuan et al., 2026).
 
-> **译**：计算机操作（Computer Use）。OSWorld v2.1（Yuan 等人，2026）。
-
 - •
 
 Circuit Engineering. Analog Design Bench (Analog Design Bench Team, 2026) and Razavi-Bench (Zhang et al., 2026c).
-
-> **译**：电路工程。Analog Design Bench（Analog Design Bench Team, 2026）和 Razavi-Bench（Zhang 等人，2026c）。
 
 - •
 
 Finance & Business. Finance Agent v2 (Bigeard et al., 2025), Frontier Finance (Zhang et al., 2026b), Banker Tool Bench (Lau et al., 2026), EMB (Vals AI, 2026a), Tax Agent Bench (Vals AI, 2026b), and YC-Bench (He et al., 2026), for which we report net worth in USD.
 
-> **译**：金融与商业。Finance Agent v2（Bigeard 等人，2025）、Frontier Finance（Zhang 等人，2026b）、Banker Tool Bench（Lau 等人，2026）、EMB（Vals AI, 2026a）、Tax Agent Bench（Vals AI, 2026b）以及 YC-Bench（He 等人，2026），我们在该基准中以美元报告净资产。
+> **译**：金融与商业。Finance Agent v2（Bigeard 等，2025）、Frontier Finance（Zhang 等，2026b）、Banker Tool Bench（Lau 等，2026）、EMB（Vals AI, 2026a）、Tax Agent Bench（Vals AI, 2026b），以及 YC-Bench（He 等，2026），其中我们以美元报告净资产。
 
 We additionally report results from three third-party arenas: Code Arena (WebDev Overall) (Arena Team, 2025), DesignArena (HTML) (Design Arena Team, 2026), and Agent Arena (Arena Team, 2026). Ratings are based on human votes before the report publish.
 
@@ -1758,8 +1646,6 @@ Performance across Reasoning Effort Levels.
 
 MiniMax-M4 supports five reasoning effort levels: low, medium, high, xhigh, and max. As shown in Figure 28, both scores and output tokens per trajectory increase monotonically with effort on Code++ (Internal), OSWorld v2.1, and Frontier Finance. Moving from low to max improves scores by 18.3, 10.6, and 7.4 percentage points, respectively, using approximately 1.5×1.5\times, 1.9×1.9\times, and 5.7×5.7\times as many output tokens. These settings allow users to balance token usage against task performance, with the cost of additional gains varying across workloads.
 
-> **译**：MiniMax-M4 支持五个推理努力水平：低（low）、中（medium）、高（high）、特高（xhigh）和最大（max）。如图 28 所示，在 Code++ (Internal)、OSWorld v2.1 和 Frontier Finance 上，得分和每个轨迹的输出 Token 数量均随努力程度呈单调递增。从 low 提升到 max，得分分别提高了 18.3、10.6 和 7.4 个百分点，同时大约消耗了 1.5 倍、1.9 倍和 5.7 倍的输出 Token。这些设置允许用户在 Token 消耗与任务性能之间进行权衡，而获得额外性能提升所需的成本在不同工作负载下有所不同。
-
 ### 6.6 Performance on Real-World Tasks
 
 #### 6.6.1 Constructing Composite Design Tasks with Real-World References
@@ -1781,8 +1667,6 @@ Composite production tasks. We connect production stages by requiring them to sh
 > **译**：复合生产任务。我们通过要求各生产阶段共享中间结果来将它们连接起来。例如，在铁路转向架影片中，同一个仿真既驱动了 Blender 中的悬挂动画，又提供了在合成过程中叠加的位移曲线。当影片切换到特写镜头或慢动作时，弹簧位置和绘制的位移必须仍然对应于仿真中的同一瞬间。
 
 \subsubsubsection
-
-> **译**：\subsubsubsection
 
 3D
 
@@ -1832,19 +1716,13 @@ Cryptanalysis is a rigorous test of long-horizon reasoning, mathematics, and cod
 
 Peer-reviewed schemes: M4 uncovered a structural flaw in the CAESAR winner 𝖢𝖮𝖫𝖬0\mathsf{COLM}_{0}(Andreeva et al., 2024), enabling a nonce-respecting forgery in only two encryption queries. On the post-quantum signature 𝖲𝖡𝖢𝖵𝖮𝖫𝖤\mathsf{SBC}_{\mathsf{VOLE}}(Huth and Joux, 2026), it exploited a compression weakness to extract the full secret key from a single signature in 0.06​s0.06\,\mathrm{s} across all six parameter sets. For the NSA block cipher ARADI (Greene et al., 2024), the model leveraged structure in the public constants to extend practical single-core key recovery from 55 to 88 rounds (2.42.4–16.0​s16.0\,\mathrm{s}) and theoretical integral attacks to 99–1212 rounds.
 
-> **译**：经同行评审的方案：M4 发现了 CAESAR 竞赛优胜者 \(\mathsf{COLM}_{0}\)（Andreeva 等人，2024）中的一个结构缺陷，仅通过两次加密查询便实现了遵守随机数（nonce）规则的伪造。在后量子签名 \(\mathsf{SBC}_{\mathsf{VOLE}}\)（Huth 与 Joux，2026）上，它利用压缩弱点，在所有六个参数集下仅凭单个签名就在 \(0.06\,\mathrm{s}\) 内提取出了完整的密钥。针对 NSA 分组密码 ARADI（Greene 等人，2024），该模型利用公共常量中的结构，将实用的单核密钥恢复从 55 轮扩展至 88 轮（\(2.4\text{–}16.0\,\mathrm{s}\)），并将理论积分攻击扩展至 9\(\text{–}12\) 轮。
-
 - •
 
 Past NIST candidates: The model produced the first practical collisions on SHA-3 candidates Waterfall (Hattersley, 2008) (0.045​s0.045\,\mathrm{s}) and full-round Blender-256 (Bradbury, 2008) (0.73​s0.73\,\mathrm{s}). Turning to post-quantum KEMs, M4 first patched memory-corruption bugs in the LOCKER reference implementation (Aragon et al., 2017) to run its experiments, then compressed the attack’s linear system from 42​PB42\,\mathrm{PB} to 58​MB58\,\mathrm{MB}, breaking all nine parameter sets in under 2​s2\,\mathrm{s}. It similarly recovered an equivalent secret key for ROLLO-I-128 (Aguilar Melchor et al., 2019a) in 5.97​s5.97\,\mathrm{s}, and autonomously discovered and exploited over a dozen previously unknown vulnerabilities across ten other candidates (Plantard et al., 2017; Aguilar Melchor et al., 2019b; Lu et al., 2019; Zhao et al., 2017; Baldi et al., 2017; Dobraunig et al., 2019; Penazzi and Montes, 2019; Yamada et al., 2017; Iwata et al., 2019; Andreeva et al., 2019).
 
-> **译**：历届 NIST 候选算法：该模型对 SHA-3 候选算法 Waterfall（Hattersley，2008）（\(0.045\,\mathrm{s}\)）和满轮 Blender-256（Bradbury，2008）（\(0.73\,\mathrm{s}\)）产生了首批实际碰撞。转向后量子 KEM 时，M4 首先修补了 LOCKER 参考实现（Aragon 等人，2017）中的内存破坏漏洞以运行其实验，随后将攻击的线性系统从 \(42\,\mathrm{PB}\) 压缩至 \(58\,\mathrm{MB}\)，在不到 \(2\,\mathrm{s}\) 的时间内破解了全部九个参数集。类似地，它在 \(5.97\,\mathrm{s}\) 内恢复了 ROLLO-I-128（Aguilar Melchor 等人，2019a）的等效密钥，并自主发现并利用了其他十个候选算法中的十几个此前未知的漏洞（Plantard 等人，2017；Aguilar Melchor 等人，2019b；Lu 等人，2019；Zhao 等人，2017；Baldi 等人，2017；Dobraunig 等人，2019；Penazzi 与 Montes，2019；Yamada 等人，2017；Iwata 等人，2019；Andreeva 等人，2019）。
-
 - •
 
 Cryptographic challenges and open problems: On the TII McEliece challenges (Technology Innovation Institute, 2023), M4 reduced the underlying algebraic system by up to 6.59×6.59\times, solving 9494 Track-2 instances (5555 previously unbroken) at 6,180×6{,}180\times–43,400×43{,}400\times the speed of prior records (Bardet et al., 2026; Weis, 2026; Saarinen, 2026). On HAWK (Ducas et al., 2022; Bos et al., 2025), its algorithmic optimizations lowered attack complexity by 9.39.3–23.823.8 bits across all parameter sets and recovered a challenge key in 30.9​min30.9\,\mathrm{min} on a single core (690×690\times speedup). Beyond cryptanalysis, M4 disproved two of Tokareva’s conjectures on Boolean bent functions (Tokareva, 2014; Tokareva, 2016), formalizing the counterexamples in Lean 4 (Feng et al., 2026).
-
-> **译**：密码学挑战与开放问题：在 TII McEliece 挑战赛（Technology Innovation Institute，2023）中，M4 将底层代数系统简化了最多 \(6.59\times\)，以先前记录 \(6,180\times\text{至}43,400\times\) 的速度解决了 94 个赛道 2 实例（其中 55 个此前未被破解）（Bardet 等人，2026；Weis，2026；Saarinen，2026）。在 HAWK（Ducas 等人，2022；Bos 等人，2025）上，其算法优化将所有参数集的攻击复杂度降低了 \(9.3\text{–}23.8\) 比特，并在单核上于 \(30.9\,\mathrm{min}\) 内恢复了挑战密钥（加速 \(690\times\)）。除密码分析外，M4 还推翻了托卡列娃（Tokareva）关于布尔弯曲函数的两个猜想（Tokareva，2014；Tokareva，2016），并在 Lean 4 中形式化了这些反例（Feng 等人，2026）。
 
 Scope and responsible disclosure. None of these findings affect standardized or production cryptography. All targets are unstandardized submissions, round-reduced variants, or public challenges. We notified the respective authors prior to publication and released our verification scripts and artifacts at https://github.com/MiniMax-AI/Research.
 
@@ -2152,7 +2030,7 @@ The contributors to the report are listed in alphabetical order as follows:
 
 Alan Shen, An Chen, Aonian Li, Baichuan Zhou, Bangwei Gong, Ben Yu, Binyan Xu, Binyang Jiang, Bohan Zhang, Boji Shan, Canyu Cai, Changhao Li, Changqing Yu, Chao Han, Chenchu Zhou, Cheng Wang, Cheng Zhong, Cheng Zhu, Chenghao An, Chengjun Xiao, Chengyi Yang, Chenhao Zhang, Chenxi Wang, Chenyang Zhang, Chenyu Fang, Chi Zhang, Chi Zhou, Chuan Lin, Chunfu Zhou, Chunhao Zhang, Chunhui Du, Chunyu Zhao, Congchao Guo, Da Chen, Deming Ding, Dianjun Sun, Didi Zhu, Dingyan Zhang, Dongxu Yang, Dongyu Zhang, Fanchen Meng, Fangqi Zhou, Fei Yu, Feilong Tang, Feng Ge, Gaofeng Liu, Gengcan Chen, Gengxin Li, Guancheng Li, Guangzhe Zhang, Guanle Wang, Guodong Zheng, Hai Cheng, Haichao Zhu, Haimo Zhang, Haitao Chen, Han Ding, Han Ke, Han Wu, Hanbo Song, Hang Shu, Hanglong Lv, Hao Jiang, Hao Zhang, Haohai Sun, Haojie Tang, Haonan Lu, Haotian Zhang, Haoyu Sun, Haoyu Tang, Haoyu Wang, Haoze Wu, Hezijian Xiao, Hongbin Zhang, Hongji Wu, Houle Yang, Huiyang Li, Jiachen Yu, Jiahao Zhao, Jiahao Zheng, Jialong Li, Jian Zhang, Jianhang Cao, Jianhui Li, Jianlong Yue, Jiaqi Huang, Jiaqi Wang, Jiaqi Zhuang, Jiarong Zhao, Jiarui Song, Jiawei Wang, Jiayao Li, Jiayi Liu, Jiayuan Song, Jiayuan Xin, Jichuan Zhang, Jie Wang, Jihao Gu, Jin Zhang, Jin Zhu, Jing Mai, Jingbo Chen, Jingkai Zhou, Jingtao Wu, Jingxian Chen, Jingxin Li, Jingxuan Hou, Jingyang Li, Jingze Zhuang, Jinkai Hu, Jinyao Guo, Jitao Liu, Jize Guo, Jun Tao, Jun Zhang, Jun Zhu, Junbin Ruan, Junhao Xu, Junjie Huang, Junjie Sheng, Junjie Yan, Junlong Ke, Junxi Qian, Junyuan Zhang, Kaicheng Shi, Kaixin Wang, Kaiyan Chang, Kang Xu, Ke Yang, Kecheng Xiao, Kewei Li, Keyu Duan, Kun Wang, Lang Liu, Le Han, Lei Wang, Leon Yang, Leyi Pan, Lianfei Yu, Liang Qing, Lidong Wang, Lili Tang, Lin Li, Lin Yang, Lingyu Yang, Linxuan Li, Lisheng Huang, Liyuan Zhang, Long Liao, Lu Chen, Lu Zhang, Lunbin Zeng, Mengxin Liu, Ming Li, Ming Xu, Ming Zhong, Mingliang Tao, Minlong Zhou, Mo Gu, Nan Hu, Ningxin Chen, Peilin Zhu, Peipei Sun, Peiyin Zhu, Peng Gao, Peng Lai, Peng Yu, Pengfei Jiang, Pengfei Li, Pengfei Tian, Penglin Li, Pengyu Zhao, Qiantong Tang, Qidi Xu, Qihua Han, Qijian Tian, Qin Wang, Qingchuan Li, Qingxin Ran, Qingyang Liu, Qingyao Li, Qingyu Yin, Qingyuan Tian, Quan Chen, Quanliang Chen, Qunhong Zeng, Rong Tian, Rui Dong, Rui Gao, Ruichen Shao, Ruifeng Li, Ruijie Miao, Ruilin Hu, Ruitao Leng, Ruiwen Zhou, Ruize Zhang, Rungeng Qiu, Runyu He, Runzhe Zhan, Shanqi Liu, Shaobo Wang, Shaopu Song, Shengdi Zhou, Shidong Yang, Shijie Xie, Shiqi Zhou, Shuai Liu, Shun Yao, Shuwen Li, Sichen Li, Sicheng Pan, Simin Xiong, Siqian Fu, Siyu Chen, Songlin Wu, Songquan Zhu, Taiyuan Yang, Tao He, Tao Li, Tao Zhu, Taozhu Zhou, Tian Xie, Tiancheng Qin, Tianrun Liang, Tianrun Zhang, Tianshuo Han, Tianyi Li, Tianyi Xu, Tianyu Wang, Tiehu Peng, Tong Chen, Vito Zhang, Wei Li, Wei Liu, Wei Xiong, Weiduan Sang, Weiming Xie, Weiqi Xu, Weitao Li, Weiwei Chen, Weixiang Chen, Weiyu Cheng, Weiyuan Xu, Wenhui Gu, Wenming Ding, Wenqiang Peng, Xi Su, Xiancai Chen, Xiang An, Xiangjun Song, Xiangxin Meng, Xiangyuan Wang, Xianzhen Luo, Xiao Deng, Xiaobo Li, Xiaodong Han, Xiaolong Li, Xiaoxu He, Xiaoyu He, Xiaoyu Tan, Xihao Song, Xincheng Wen, Xingjian Wu, Xingyi Han, Xinhao Song, Xinjie Zhang, Xinyu Guan, Xirui Nie, Xiule Lin, Xu Min, Xuan Lu, Xuan Ouyang, Xue Zhang, Xuesen Cai, Xuhang Chen, Xun Zou, Xunhao Lai, Xutong Li, Yan Gong, Yan Ying, Yan Zhang, Yang Wang, Yang Xiang, Yang Xu, Yang Zhang, Yansi Li, Yansong Feng, Yanxi Wu, Yao Yao, Ye Shi, Ye Tang, Yichen Wang, Yicheng Chen, Yicun Yang, Yifang Qin, Yige Lou, Yiheng Cao, Yikuan Tuo, Yilun Jin, Yingjie Zhu, Yiwei Yin, Yiwen Huang, Yixuan Diao, Yizheng Zhu, Yonghong Duan, Yongshuo Huang, Yu Gao, Yu Wang, Yuan Li, Yuanxiang Ying, Yuanzhe Shen, Yudong Pan, Yufan Feng, Yufeng Yang, Yuhao Li, Yuhuan Liu, Yulin Hu, Yulong Ao, Yunan Huang, Yunji Li, Yuntao Wen, Yunyi Huang, Yunze Wu, Yusen Zhang, Yushen Lin, Yusu Hong, Yutao Xie, Yuwen Liao, Yuxiang Tang, Yuxin Chen, Yuxin Zhang, Yuxuan Chen, Yuxuan Sun, Yuze Wenren, Zaiyuan Wu, Zehao Li, Zejian Luo, Zekun Li, Zeliang Chu, Zerui Chen, Zetao Liang, Zeyu Gu, Zezhou Wang, Zhaibin Cui, Zhaohui Wang, Zhaohui Zhong, Zhaowu Pan, Zhaoxuan Liu, Zhen Gao, Zheng Huang, Zheng Pan, Zhengbo Jiao, Zhengmao Zhu, Zhengting Wu, Zhengyuan Peng, Zhenhua Fan, Zhenjie Hong, Zhennan Shen, Zhenzhen Wang, Zhi Shi, Zhi Zhang, Zhichao Xu, Zhihang Lin, Zhihao Liang, Zhihao Luo, Zhikai Lei, Zhilin Wang, Zhishuai Zhang, Zhitao He, Zhiwang Shi, Zhiwei He, Zhixuan Li, Zhiyi Wan, Zhiyuan Liu, Zhongyuan Li, Zichen Wen, Zihang Ma, Zijia Wu, Zijian Zhou, Zijun Sun, Zishan Huang, Zixuan Wang, Ziyao Ren, Zuhao Zhang
 
-> **译**：Alan Shen, An Chen, Aonian Li, Baichuan Zhou, Bangwei Gong, Ben Yu, Binyan Xu, Binyang Jiang, Bohan Zhang, Boji Shan, Canyu Cai, Changhao Li, Changqing Yu, Chao Han, Chenchu Zhou, Cheng Wang, Cheng Zhong, Cheng Zhu, Chenghao An, Chengjun Xiao, Chengyi Yang, Chenhao Zhang, Chenxi Wang, Chenyang Zhang, Chenyu Fang, Chi Zhang, Chi Zhou, Chuan Lin, Chunfu Zhou, Chunhao Zhang, Chunhui Du, Chunyu Zhao, Congchao Guo, Da Chen, Deming Ding, Dianjun Sun, Didi Zhu, Dingyan Zhang, Dongxu Yang, Dongyu Zhang, Fanchen Meng, Fangqi Zhou, Fei Yu, Feilong Tang, Feng Ge, Gaofeng Liu, Gengcan Chen, Gengxin Li, Guancheng Li, Guangzhe Zhang, Guanle Wang, Guodong Zheng, Hai Cheng, Haichao Zhu, Haimo Zhang, Haitao Chen, Han Ding, Han Ke, Han Wu, Hanbo Song, Hang Shu, Hanglong Lv, Hao Jiang, Hao Zhang, Haohai Sun, Haojie Tang, Haonan Lu, Haotian Zhang, Haoyu Sun, Haoyu Tang, Haoyu Wang, Haoze Wu, Hezijian Xiao, Hongbin Zhang, Hongji Wu, Houle Yang, Huiyang Li, Jiachen Yu, Jiahao Zhao, Jiahao Zheng, Jialong Li, Jian Zhang, Jianhang Cao, Jianhui Li, Jianlong Yue, Jiaqi Huang, Jiaqi Wang, Jiaqi Zhuang, Jiarong Zhao, Jiarui Song, Jiawei Wang, Jiayao Li, Jiayi Liu, Jiayuan Song, Jiayuan Xin, Jichuan Zhang, Jie Wang, Jihao Gu, Jin Zhang, Jin Zhu, Jing Mai, Jingbo Chen, Jingkai Zhou, Jingtao Wu, Jingxian Chen, Jingxin Li, Jingxuan Hou, Jingyang Li, Jingze Zhuang, Jinkai Hu, Jinyao Guo, Jitao Liu, Jize Guo, Jun Tao, Jun Zhang, Jun Zhu, Junbin Ruan, Junhao Xu, Junjie Huang, Junjie Sheng, Junjie Yan, Junlong Ke, Junxi Qian, Junyuan Zhang, Kaicheng Shi, Kaixin Wang, Kaiyan Chang, Kang Xu, Ke Yang, Kecheng Xiao, Kewei Li, Keyu Duan, Kun Wang, Lang Liu, Le Han, Lei Wang, Leon Yang, Leyi Pan, Lianfei Yu, Liang Qing, Lidong Wang, Lili Tang, Lin Li, Lin Yang, Lingyu Yang, Linxuan Li, Lisheng Huang, Liyuan Zhang, Long Liao, Lu Chen, Lu Zhang, Lunbin Zeng, Mengxin Liu, Ming Li, Ming Xu, Ming Zhong, Mingliang Tao, Minlong Zhou, Mo Gu, Nan Hu, Ningxin Chen, Peilin Zhu, Peipei Sun, Peiyin Zhu, Peng Gao, Peng Lai, Peng Yu, Pengfei Jiang, Pengfei Li, Pengfei Tian, Penglin Li, Pengyu Zhao, Qiantong Tang, Qidi Xu, Qihua Han, Qijian Tian, Qin Wang, Qingchuan Li, Qingxin Ran, Qingyang Liu, Qingyao Li, Qingyu Yin, Qingyuan Tian, Quan Chen, Quanliang Chen, Qunhong Zeng, Rong Tian, Rui Dong, Rui Gao, Ruichen Shao, Ruifeng Li, Ruijie Miao, Ruilin Hu, Ruitao Leng, Ruiwen Zhou, Ruize Zhang, Rungeng Qiu, Runyu He, Runzhe Zhan, Shanqi Liu, Shaobo Wang, Shaopu Song, Shengdi Zhou, Shidong Yang, Shijie Xie, Shiqi Zhou, Shuai Liu, Shun Yao, Shuwen Li, Sichen Li, Sicheng Pan, Simin Xiong, Siqian Fu, Siyu Chen, Songlin Wu, Songquan Zhu, Taiyuan Yang, Tao He, Tao Li, Tao Zhu, Taozhu Zhou, Tian Xie, Tiancheng Qin, Tianrun Liang, Tianrun Zhang, Tianshuo Han, Tianyi Li, Tianyi Xu, Tianyu Wang, Tiehu Peng, Tong Chen, Vito Zhang, Wei Li, Wei Liu, Wei Xiong, Weiduan Sang, Weiming Xie, Weiqi Xu, Weitao Li, Weiwei Chen, Weixiang Chen, Weiyu Cheng, Weiyuan Xu, Wenhui Gu, Wenming Ding, Wenqiang Peng, Xi Su, Xiancai Chen, Xiang An, Xiangjun Song, Xiangxin Meng, Xiangyuan Wang, Xianzhen Luo, Xiao Deng, Xiaobo Li, Xiaodong Han, Xiaolong Li, Xiaoxu He, Xiaoyu He, Xiaoyu Tan, Xihao Song, Xincheng Wen, Xingjian Wu, Xingyi Han, Xinhao Song, Xinjie Zhang, Xinyu Guan, Xirui Nie, Xiule Lin, Xu Min, Xuan Lu, Xuan Ouyang, Xue Zhang, Xuesen Cai, Xuhang Chen, Xun Zou, Xunhao Lai, Xutong Li, Yan Gong, Yan Ying, Yan Zhang, Yang Wang, Yang Xiang, Yang Xu, Yang Zhang, Yansi Li, Yansong Feng, Yanxi Wu, Yao Yao, Ye Shi, Ye Tang, Yichen Wang, Yicheng Chen, Yicun Yang, Yifang Qin, Yige Lou, Yiheng Cao, Yikuan Tuo, Yilun Jin, Yingjie Zhu, Yiwei Yin, Yiwen Huang, Yixuan Diao, Yizheng Zhu, Yonghong Duan, Yongshuo Huang, Yu Gao, Yu Wang, Yuan Li, Yuanxiang Ying, Yuanzhe Shen, Yudong Pan, Yufan Feng, Yufeng Yang, Yuhao Li, Yuhuan Liu, Yulin Hu, Yulong Ao, Yunan Huang, Yunji Li, Yuntao Wen, Yunyi Huang, Yunze Wu, Yusen Zhang, Yushen Lin, Yusu Hong, Yutao Xie, Yuwen Liao, Yuxiang Tang, Yuxin Chen, Yuxin Zhang, Yuxuan Chen, Yuxuan Sun, Yuze Wenren, Zaiyuan Wu, Zehao Li, Zejian Luo, Zekun Li, Zeliang Chu, Zerui Chen, Zetao Liang, Zeyu Gu, Zezhou Wang, Zhaibin Cui, Zhaohui Wang, Zhaohui Zhong, Zhaowu Pan, Zhaoxuan Liu, Zhen Gao, Zheng Huang, Zheng Pan, Zhengbo Jiao, Zhengmao Zhu, Zhengting Wu, Zhengyuan Peng, Zhenhua Fan, Zhenjie Hong, Zhennan Shen, Zhenzhen Wang, Zhi Shi, Zhi Zhang, Zhichao Xu, Zhihang Lin, Zhihao Liang, Zhihao Luo, Zhikai Lei, Zhilin Wang, Zhishuai Zhang, Zhitao He, Zhiwang Shi, Zhiwei He, Zhixuan Li, Zhiyi Wan, Zhiyuan Liu, Zhongyuan Li, Zichen Wen, Zihang Ma, Zijia Wu, Zijian Zhou, Zijun Sun, Zishan Huang, Zixuan Wang, Ziyao Ren, Zuhao Zhang
+> **译**：Alan Shen、An Chen、Aonian Li、Baichuan Zhou、Bangwei Gong、Ben Yu、Binyan Xu、Binyang Jiang、Bohan Zhang、Boji Shan、Canyu Cai、Changhao Li、Changqing Yu、Chao Han、Chenchu Zhou、Cheng Wang、Cheng Zhong、Cheng Zhu、Chenghao An、Chengjun Xiao、Chengyi Yang、Chenhao Zhang、Chenxi Wang、Chenyang Zhang、Chenyu Fang、Chi Zhang、Chi Zhou、Chuan Lin、Chunfu Zhou、Chunhao Zhang、Chunhui Du、Chunyu Zhao、Congchao Guo、Da Chen、Deming Ding、Dianjun Sun、Didi Zhu、Dingyan Zhang、Dongxu Yang、Dongyu Zhang、Fanchen Meng、Fangqi Zhou、Fei Yu、Feilong Tang、Feng Ge、Gaofeng Liu、Gengcan Chen、Gengxin Li、Guancheng Li、Guangzhe Zhang、Guanle Wang、Guodong Zheng、Hai Cheng、Haichao Zhu、Haimo Zhang、Haitao Chen、Han Ding、Han Ke、Han Wu、Hanbo Song、Hang Shu、Hanglong Lv、Hao Jiang、Hao Zhang、Haohai Sun、Haojie Tang、Haonan Lu、Haotian Zhang、Haoyu Sun、Haoyu Tang、Haoyu Wang、Haoze Wu、Hezijian Xiao、Hongbin Zhang、Hongji Wu、Houle Yang、Huiyang Li、Jiachen Yu、Jiahao Zhao、Jiahao Zheng、Jialong Li、Jian Zhang、Jianhang Cao、Jianhui Li、Jianlong Yue、Jiaqi Huang、Jiaqi Wang、Jiaqi Zhuang、Jiarong Zhao、Jiarui Song、Jiawei Wang、Jiayao Li、Jiayi Liu、Jiayuan Song、Jiayuan Xin、Jichuan Zhang、Jie Wang、Jihao Gu、Jin Zhang、Jin Zhu、Jing Mai、Jingbo Chen、Jingkai Zhou、Jingtao Wu、Jingxian Chen、Jingxin Li、Jingxuan Hou、Jingyang Li、Jingze Zhuang、Jinkai Hu、Jinyao Guo、Jitao Liu、Jize Guo、Jun Tao、Jun Zhang、Jun Zhu、Junbin Ruan、Junhao Xu、Junjie Huang、Junjie Sheng、Junjie Yan、Junlong Ke、Junxi Qian、Junyuan Zhang、Kaicheng Shi、Kaixin Wang、Kaiyan Chang、Kang Xu、Ke Yang、Kecheng Xiao、Kewei Li、Keyu Duan、Kun Wang、Lang Liu、Le Han、Lei Wang、Leon Yang、Leyi Pan、Lianfei Yu、Liang Qing、Lidong Wang、Lili Tang、Lin Li、Lin Yang、Lingyu Yang、Linxuan Li、Lisheng Huang、Liyuan Zhang、Long Liao、Lu Chen、Lu Zhang、Lunbin Zeng、Mengxin Liu、Ming Li、Ming Xu、Ming Zhong、Mingliang Tao、Minlong Zhou、Mo Gu、Nan Hu、Ningxin Chen、Peilin Zhu、Peipei Sun、Peiyin Zhu、Peng Gao、Peng Lai、Peng Yu、Pengfei Jiang、Pengfei Li、Pengfei Tian、Penglin Li、Pengyu Zhao、Qiantong Tang、Qidi Xu、Qihua Han、Qijian Tian、Qin Wang、Qingchuan Li、Qingxin Ran、Qingyang Liu、Qingyao Li、Qingyu Yin、Qingyuan Tian、Quan Chen、Quanliang Chen、Qunhong Zeng、Rong Tian、Rui Dong、Rui Gao、Ruichen Shao、Ruifeng Li、Ruijie Miao、Ruilin Hu、Ruitao Leng、Ruiwen Zhou、Ruize Zhang、Rungeng Qiu、Runyu He、Runzhe Zhan、Shanqi Liu、Shaobo Wang、Shaopu Song、Shengdi Zhou、Shidong Yang、Shijie Xie、Shiqi Zhou、Shuai Liu、Shun Yao、Shuwen Li、Sichen Li、Sicheng Pan、Simin Xiong、Siqian Fu、Siyu Chen、Songlin Wu、Songquan Zhu、Taiyuan Yang、Tao He、Tao Li、Tao Zhu、Taozhu Zhou、Tian Xie、Tiancheng Qin、Tianrun Liang、Tianrun Zhang、Tianshuo Han、Tianyi Li、Tianyi Xu、Tianyu Wang、Tiehu Peng、Tong Chen、Vito Zhang、Wei Li、Wei Liu、Wei Xiong、Weiduan Sang、Weiming Xie、Weiqi Xu、Weitao Li、Weiwei Chen、Weixiang Chen、Weiyu Cheng、Weiyuan Xu、Wenhui Gu、Wenming Ding、Wenqiang Peng、Xi Su、Xiancai Chen、Xiang An、Xiangjun Song、Xiangxin Meng、Xiangyuan Wang、Xianzhen Luo、Xiao Deng、Xiaobo Li、Xiaodong Han、Xiaolong Li、Xiaoxu He、Xiaoyu He、Xiaoyu Tan、Xihao Song、Xincheng Wen、Xingjian Wu、Xingyi Han、Xinhao Song、Xinjie Zhang、Xinyu Guan、Xirui Nie、Xiule Lin、Xu Min、Xuan Lu、Xuan Ouyang、Xue Zhang、Xuesen Cai、Xuhang Chen、Xun Zou、Xunhao Lai、Xutong Li、Yan Gong、Yan Ying、Yan Zhang、Yang Wang、Yang Xiang、Yang Xu、Yang Zhang、Yansi Li、Yansong Feng、Yanxi Wu、Yao Yao、Ye Shi、Ye Tang、Yichen Wang、Yicheng Chen、Yicun Yang、Yifang Qin、Yige Lou、Yiheng Cao、Yikuan Tuo、Yilun Jin、Yingjie Zhu、Yiwei Yin、Yiwen Huang、Yixuan Diao、Yizheng Zhu、Yonghong Duan、Yongshuo Huang、Yu Gao、Yu Wang、Yuan Li、Yuanxiang Ying、Yuanzhe Shen、Yudong Pan、Yufan Feng、Yufeng Yang、Yuhao Li、Yuhuan Liu、Yulin Hu、Yulong Ao、Yunan Huang、Yunji Li、Yuntao Wen、Yunyi Huang、Yunze Wu、Yusen Zhang、Yushen Lin、Yusu Hong、Yutao Xie、Yuwen Liao、Yuxiang Tang、Yuxin Chen、Yuxin Zhang、Yuxuan Chen、Yuxuan Sun、Yuze Wenren、Zaiyuan Wu、Zehao Li、Zejian Luo、Zekun Li、Zeliang Chu、Zerui Chen、Zetao Liang、Zeyu Gu、Zezhou Wang、Zhaibin Cui、Zhaohui Wang、Zhaohui Zhong、Zhaowu Pan、Zhaoxuan Liu、Zhen Gao、Zheng Huang、Zheng Pan、Zhengbo Jiao、Zhengmao Zhu、Zhengting Wu、Zhengyuan Peng、Zhenhua Fan、Zhenjie Hong、Zhennan Shen、Zhenzhen Wang、Zhi Shi、Zhi Zhang、Zhichao Xu、Zhihang Lin、Zhihao Liang、Zhihao Luo、Zhikai Lei、Zhilin Wang、Zhishuai Zhang、Zhitao He、Zhiwang Shi、Zhiwei He、Zhixuan Li、Zhiyi Wan、Zhiyuan Liu、Zhongyuan Li、Zichen Wen、Zihang Ma、Zijia Wu、Zijian Zhou、Zijun Sun、Zishan Huang、Zixuan Wang、Ziyao Ren、Zuhao Zhang
 
 ### B Evaluation Details
 
@@ -2162,13 +2040,13 @@ Alan Shen, An Chen, Aonian Li, Baichuan Zhou, Bangwei Gong, Ben Yu, Binyan Xu, B
 
 FrontierCode-AA 2.0. Evaluated by Artificial Analysis using Stirrup (Artificial Analysis, 2026b). Source: https://artificialanalysis.ai/evaluations/frontiercode-2-0.
 
-> **译**：FrontierCode-AA 2.0。由 Artificial Analysis 采用 Stirrup 进行评估（Artificial Analysis, 2026b）。来源：https://artificialanalysis.ai/evaluations/frontiercode-2-0。
+> **译**：FrontierCode-AA 2.0。由 Artificial Analysis 使用 Stirrup 评测（Artificial Analysis, 2026b）。来源：https://artificialanalysis.ai/evaluations/frontiercode-2-0。
 
 - •
 
 Terminal Bench 4.1. Competitor scores come from Artificial Analysis. Neon uses the AA / Antigravity CLI (Google Antigravity Team, 2026) result cited by Google; other competitors use AA / mini-swe-agent results. Source: https://artificialanalysis.ai/evaluations/terminalbench-4-1.
 
-> **译**：Terminal Bench 4.1。竞争对手得分来自 Artificial Analysis。Neon 采用谷歌引用的 AA / Antigravity CLI（Google Antigravity Team, 2026）结果；其他竞争对手采用 AA / mini-swe-agent 结果。来源：https://artificialanalysis.ai/evaluations/terminalbench-4-1。
+> **译**：Terminal Bench 4.1。竞品得分来自 Artificial Analysis。Neon 采用 Google 引用的 AA / Antigravity CLI（Google Antigravity 团队，2026）评测结果；其他竞品采用 AA / mini-swe-agent 评测结果。来源：https://artificialanalysis.ai/evaluations/terminalbench-4-1。
 
 - •
 
@@ -2198,13 +2076,13 @@ ProgramBench. MiniMax-M4 is evaluated internally using OpenCode v2.2.7. Other sc
 
 NL2Repo-Pro Bench. Scores from https://tokenwave.ai/.
 
-> **译**：NL2Repo-Pro Bench。得分来自 https://tokenwave.ai/。
+> **译**：NL2Repo-Pro 基准测试。分数来自 https://tokenwave.ai/。
 
 - •
 
 Vibe Code Bench v1.1.1. Evaluated by https://www.vals.ai/ on a private test set.
 
-> **译**：Vibe Code Bench v1.1.1。由 https://www.vals.ai/ 在私有测试集上进行评估。
+> **译**：Vibe Code Bench v1.1.1。由 https://www.vals.ai/ 在私有测试集上评估。
 
 - •
 
@@ -2222,7 +2100,7 @@ Code Arena (WebDev Overall). Source: https://arena.ai/leaderboard/code/webdev. M
 
 DesignArena (HTML). Source: https://www.designarena.ai/leaderboard?board=code&section=overall. Scores are based on human preference votes, as of December 3, 2026.
 
-> **译**：DesignArena（HTML）。来源：https://www.designarena.ai/leaderboard?board=code&section=overall。得分基于人工偏好投票，截至 2026 年 12 月 3 日。
+> **译**：DesignArena（HTML）。来源：https://www.designarena.ai/leaderboard?board=code&section=overall。评分基于人类偏好投票，截至 2026 年 12 月 3 日。
 
 #### Research & Systems Engineering
 
@@ -2242,13 +2120,13 @@ Terminal Bench Science. Competitor scores come from vendors or the official lead
 
 FrontierCS 2 (FCI). Evaluated using the official protocol at https://frontier-cs.org/#leaderboard.
 
-> **译**：FrontierCS 2 (FCI)。使用官方协议评估，详见 https://frontier-cs.org/#leaderboard。
+> **译**：FrontierCS 2 (FCI)。使用 https://frontier-cs.org/#leaderboard 上的官方协议进行评估。
 
 - •
 
 FrontierRSI v1.1. Based on official evaluation results from https://frontier-rsi.org/#leaderboard.
 
-> **译**：FrontierRSI v1.1。基于来自 https://frontier-rsi.org/#leaderboard 的官方评估结果。
+> **译**：FrontierRSI v1.1。基于 https://frontier-rsi.org/#leaderboard 的官方评估结果。
 
 - •
 
@@ -2260,7 +2138,7 @@ Posttrain Bench v1.2. MiniMax-M4 is evaluated internally under the official v1.2
 
 RSI-Infra Bench. Based on official evaluation results from https://ai4ai-for-anything.github.io.
 
-> **译**：RSI-Infra Bench。基于来自 https://ai4ai-for-anything.github.io 的官方评估结果。
+> **译**：RSI-Infra Bench。基于 https://ai4ai-for-anything.github.io 的官方评测结果。
 
 #### General Agent Capabilities
 
@@ -2268,19 +2146,19 @@ RSI-Infra Bench. Based on official evaluation results from https://ai4ai-for-any
 
 Agent Arena. Source: https://arena.ai/leaderboard/agent. Reports the overall Agent Arena Index, as of December 3, 2026.
 
-> **译**：Agent Arena。来源：https://arena.ai/leaderboard/agent。报告整体 Agent Arena 指数，截至 2026 年 12 月 3 日。
+> **译**：Agent Arena。来源：https://arena.ai/leaderboard/agent。报告截至 2026 年 12 月 3 日的 Agent Arena 综合指数。
 
 - •
 
 Vals Index v2.2. Scores evaluated and provided by Vals.ai. Source: https://www.vals.ai/benchmarks/vals_index.
 
-> **译**：Vals Index v2.2。由 Vals.ai 评估并提供的得分。来源：https://www.vals.ai/benchmarks/vals_index。
+> **译**：Vals Index v2.2。评分由 Vals.ai 评估并提供。来源：https://www.vals.ai/benchmarks/vals_index。
 
 - •
 
 GDPx v1.0 — Score. Scores evaluated and provided by SemiAnalysis. Source: https://gdpx.semianalysis.com/.
 
-> **译**：GDPx v1.0 — 评分。由 SemiAnalysis 评估并提供评分。来源：https://gdpx.semianalysis.com/。
+> **译**：GDPx v1.0 —— 评分。评分由 SemiAnalysis 评估并提供。来源：https://gdpx.semianalysis.com/。
 
 - •
 
@@ -2340,7 +2218,7 @@ Finance Agent v2. Scores evaluated and provided by Vals.ai.
 
 Vals Finance Index. Scores evaluated and provided by Vals.ai. Source: https://www.vals.ai/benchmarks/finance_index.
 
-> **译**：Vals Finance Index。评分由 Vals.ai 评估并提供。来源：https://www.vals.ai/benchmarks/finance_index。
+> **译**：Vals 金融指数。评分由 Vals.ai 评估并提供。来源：https://www.vals.ai/benchmarks/finance_index。
 
 - •
 
@@ -2375,8 +2253,6 @@ YC-Bench (Net Worth, USD). Internally evaluated using the official harness, repo
 ### C Newton–Schulz Iterations
 
 We use Newton–Schulz iterations to approximate the matrix sign function msign​(X)\texttt{msign}(X), where XX is scaled such that all of its singular values lie below 11. We orient XX so that the Gram matrix Xk​Xk⊤X_{k}X_{k}^{\top} is formed along its smaller dimension (transposing XX if it has more rows than columns, and transposing back afterward). Starting from X0=XX_{0}=X, each step k=1,…,10k=1,\ldots,10 takes the form
-
-> **译**：我们使用 Newton-Schulz 迭代来近似矩阵符号函数 \(\texttt{msign}(X)\)，其中 \(X\) 经过缩放，使得其所有奇异值均低于 1。我们调整 \(X\) 的方向，使 Gram 矩阵 \(X_{k}X_{k}^{\top}\) 沿其较小的维度形成（若 \(X\) 的行数多于列数则进行转置，随后再转置回来）。从 \(X_{0}=X\) 开始，每一步 \(k=1,\ldots,10\) 的形式如下：
 
  |  | Xk=ak​Xk−1+bk​(Xk−1​Xk−1⊤)​Xk−1+ck​(Xk−1​Xk−1⊤)2​Xk−1,X_{k}=a_{k}X_{k-1}+b_{k}(X_{k-1}X_{k-1}^{\top})X_{k-1}+c_{k}(X_{k-1}X_{k-1}^{\top})^{2}X_{k-1}, |  | (37)
 

@@ -283,7 +283,7 @@ User can select and delete placed entity spawn points
 
 FAIL — Delete key handler at LevelEditor.tsx:892 requires both selection and selectedEntityId to be set, but clicking an entity only sets selectedEntityId. Condition should be selection || (selectedEntityId && activeLayer === 'entity').
 
-> **译**：失败（FAIL）——位于 LevelEditor.tsx:892 的 Delete 键处理器要求同时设置 selection 和 selectedEntityId，但点击实体只会设置 selectedEntityId。条件应当为 selection || (selectedEntityId && activeLayer == 'entity')。
+> **译**：失败 —— LevelEditor.tsx:892 处的 Delete 键处理程序要求同时设置 selection 和 selectedEntityId，但点击实体只会设置 selectedEntityId。条件应为 selection || (selectedEntityId && activeLayer === 'entity')。
 
 User can reorder animation frames via API
 
@@ -527,8 +527,8 @@ All associated sprites, tilesets, levels, and entity definitions
 
 Special thanks to Mike Krieger, Michael Agaby, Justin Young, Jeremy Hadfield, David Hershey, Julius Tarng, Xiaoyi Zhang, Barry Zhang, Orowa Sidker, Michael Tingley, Ibrahim Madha, Martina Long, and Canyon Robbins for their contributions to this work.
 
-> **译**：特别感谢 Mike Krieger、Michael Agaby、Justin Young、Jeremy Hadfield、David Hershey、Julius Tarng、Xiaoyi Zhang、Barry Zhang、Orowa Sidker、Michael Tingley、Ibrahim Madha、Martina Long 以及 Canyon Robbins 对本工作做出的贡献。
+> **译**：特别感谢 Mike Krieger、Michael Agaby、Justin Young、Jeremy Hadfield、David Hershey、Julius Tarng、Xiaoyi Zhang、Barry Zhang、Orowa Sidker、Michael Tingley、Ibrahim Madha、Martina Long 和 Canyon Robbins 对这项工作的贡献。
 
 Thanks also to Jake Eaton, Alyssa Leonard, and Stef Sequeira for their help shaping the post.
 
-> **译**：同时也感谢 Jake Eaton、Alyssa Leonard 和 Stef Sequeira 对本文撰写提供的帮助。
+> **译**：同时感谢 Jake Eaton、Alyssa Leonard 和 Stef Sequeira 为完善本文提供的帮助。

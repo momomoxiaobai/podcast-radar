@@ -387,7 +387,7 @@
 
 **Lex Fridman** `[00:41:54]`: Mm-hmm. Have you seen Requiem for a Dream, the movie? So there&#8217;s a drug-like effect here. I find it personally&#8211; We&#8217;ll talk about many levels of this, but it is overwhelming how much power is placed in our hands so suddenly, and it&#8217;s very hard to know, it&#8217;s like with &#8220;The Hobbit&#8221; or something, what to do with it, and I find myself truly overwhelmed with the multitasking on the verge of almost burnt out. Super excited about so many things, but ultimately looking back, you want to focus on one thing and really ship.
 
-> **译**：DHH: `[00:41:54]`: Mm-hmm. Have you seen Requiem for a Dream, the movie? So there’s a drug-like effect here. I find it personally– We’ll talk about many levels of this, but it is overwhelming how much power is placed in our hands so suddenly, and it’s very hard to know, it’s like with “The Hobbit” or something, what to do with it, and I find myself truly overwhelmed with the multitasking on the verge of almost burnt out. Super excited about so many things, but ultimately looking back, you want to focus on one thing and really ship. Lex Fridman：嗯哼。你看过电影《梦之安魂曲》吗？所以这里有一种类似毒品的效果。我个人觉得——我们后面会从多个层面来谈这一点——如此巨大的权力突然之间被交到我们手中，这种感觉太震撼了，以至于很难知道该拿它怎么办，就像面对《霍比特人》里的魔戒或其他东西一样。我发现自己真的被这种多任务处理压得喘不过气来，几乎濒临崩溃。我对太多事情超级兴奋，但最终回过头来看，你还是只想专注于一件事并真正把它发布上线。
+> **译**：嗯哼。你看过《梦之安魂曲》那部电影吗？这里有一种像毒品一样令人上瘾的效应。我个人觉得——我们会从很多层面来聊这件事，但如此强大的力量突然落入我们手中，让人感到不知所措，也很难知道该拿它怎么办，就像《霍比特人》或类似作品里的情形一样；我发现自己在多任务并行下真的吃不消，几乎快要精疲力竭了。对这么多事情都无比兴奋，但归根结底回头一看，你还是想专注于一件事，并真正把它交付出来。
 
 **DHH** `[00:42:31]`: I don&#8217;t have that sense. I don&#8217;t have the sense of overwhelm. I don&#8217;t have the sense of dread. I don&#8217;t have the sense of distortion because I have a mission. I&#8217;m going somewhere, and therefore, I can channel all this new power towards-
 
@@ -494,7 +494,7 @@
 
 **Lex Fridman** `[00:49:49]`: So it&#8217;s the opposite of Rails and Ruby.
 
-> **译**：Lex Fridman：所以它与 Rails 和 Ruby 正好相反。
+> **译**：所以这和 Rails 与 Ruby 正好相反。
 
 **DHH** `[00:49:50]`: It&#8217;s the opposite. But-
 
@@ -538,23 +538,23 @@
 
 **Lex Fridman** `[00:53:05]`: See, okay, so we&#8217;re having fun arguing here. Well, so are you suggesting that there&#8217;s problems for which programmers are worse than non-programmers at agentic engineering?
 
-> **译**：Lex Fridman：看，好吧，所以我们在这里争论得很开心。那么，你是说在某些问题上，程序员在做代理工程时比非程序员表现得更差吗？
+> **译**：你看，好吧，我们在这里争论得挺开心的。那么，你的意思是说，在智能体工程方面，对于某些问题，程序员反而比非程序员做得更差吗？
 
 **DHH** `[00:53:16]`: 100%. And the reason I say that, let&#8217;s define it here. The reason I say that is there&#8217;s a lot of programmers who are not very good product managers. Software is product management. What should it do? Who should it do it for? How should it do it? How should it look? What&#8217;s our priorities? What do we start with first? What does version one include? All of those skills are not easily or equally distributed across all programmers. And in the agentic era where you are letting an agent, an AI, do the implementation, these are the skills you need. And I happen to sit in both camps, and this is why I love this moment.
 
-> **译**：DHH：100% 会。我这么说的原因 —— 我们在这里定义一下。我这么说的原因是因为有很多程序员并不是很好的产品经理。软件就是产品 management（产品管理）。它应该做什么？它应该为谁服务？它应该如何做？它应该长什么样？我们的优先级是什么？我们首先从什么开始？第一版包含什么？所有这些技能并没有轻易或平等地分布在所有程序员当中。而在你让代理（一个 AI）来执行实现的代理时代，这些正是你需要的技能。我碰巧两个阵营都涉足，这就是为什么我热爱这个时刻。
+> **译**：百分之百是的。我之所以这么说——我们不妨在这里界定清楚——原因在于有很多程序员并不是很优秀的产品经理。软件本质上就是产品管理。它应该实现什么功能？为谁而做？应该如何运行？外观应该是什么样子？我们的优先级是什么？先从哪一步开始？第一版包含哪些内容？所有这些能力在程序员群体中并不容易具备，也并非人人均等拥有。而在智能体时代，当你让智能体、让 AI 来负责具体实现时，这些正是你所需要的能力。而我恰好同时身处这两个阵营，这正是我如此热爱当下这个时代的原因。
 
 **DHH** `[00:53:58]`: I still get to live a little bit in the old world where I look at the full implementation because there are domains and areas where I feel that still brings value, and then I also live in the future. And as I said, when I created AmaWrite, I&#8217;ve not looked at a single line of that C++. I actually made it a point to myself that I was gonna treat it as an experiment. This is 100% a black box. I will treat it as though I was any other user who had opinions about how their digital typewriter should work, and therefore felt like it was a fair experiment as if a writer of any other sort who had opinions about how software should be done and how it should work.
 
-> **译**：我仍然在旧世界里生活了一小部分时间，我会去查看完整的实现，因为在某些领域和场景中，我依然觉得这样做有其价值，与此同时我也生活在未来。而且正如我所说，当我创建 AmaWrite 时，我甚至没有看过那段 C++ 代码的哪怕单行。我实际上给自己定下一个原则：我要把它当作一个实验来对待。这是一个百分之百的黑盒。我会把它当作任何其他对自己的数字打字机应该如何工作有主张的普通用户来对待，因此我觉得这是一个公平的实验，就像任何其他对软件应该如何制作、如何工作有着自己看法的创作者一样。
+> **译**：我依然有一部分时间生活在旧世界里，会去查看完整的实现代码，因为在某些领域和场景中，我觉得这样做仍然能带来价值；与此同时，我也生活在未来之中。正如我刚才所说，在开发 AmaWrite 时，我一行 C++ 代码都没有看过。实际上，我特意给自己立了个规矩，要把它当作一次实验来对待。这完全是一个黑盒。我会把自己当成任何一个对数字打字机该如何运作有想法的普通用户那样去使用它，因此觉得这是一场公平的实验，就像任何其他类型的作家一样，对软件应该如何打造以及如何运作抱有自己的看法。
 
 **DHH** `[00:54:39]`: As you mentioned, video editors who know exactly where they don&#8217;t like what Adobe Premiere&#8217;s doing and how it could be better, but don&#8217;t have the capacities to improve it- &#8230; how that could be.
 
-> **译**：正如你所提到的，视频剪辑师确切地知道他们不喜欢 Adobe Premiere 的哪些地方、它本可以如何变得更好，却没有能力去改善它——……情况本可以如此。
+> **译**：就像你提到的，视频剪辑师非常清楚自己不喜欢 Adobe Premiere 里的哪些做法，也知道怎样改进会更好，但却没有能力去改进它——……会是什么样子。
 
 **Lex Fridman** `[00:54:50]`: The pushback, though, I think what programmers do well, good programmers do well, is systematic design, like think in terms of systems- &#8230; and rigor. And I think still, and probably for a long time to come, even natural language-based control of agentic systems will require a certain kind of rigor. Not overly structured rigor, but really explain very specifically the goals of the system, how to do the verification, what kind of security testing. You wanna do all those kinds of things. Although then to push back on that, the system will&#8230; should be smart longer term.
 
-> **译**：不过，反对的意见——我想优秀程序员所擅长的，是系统化设计，比如用系统思维去思考——……以及严谨性。而且我认为，在现在以及可能很长的一段时间内，即使是基于自然语言的智能体系统控制，依然需要某种特定类型的严谨性。不是那种过度结构化的严谨，而是非常具体地解释系统的目标、如何进行验证、要做什么样的安全测试。你希望做所有这些类似的事情。尽管反过来看，从长远来看，系统应该会变得更加聪明。
+> **译**：不过要反过来说的话，我觉得程序员擅长的、优秀的程序员真正擅长的是系统化设计，就是以系统思维去思考——……还有严谨性。而且我认为在当下，甚至在未来很长一段时间里，即便是用自然语言来控制智能体系统，也依然需要某种严谨性。不是那种过度死板的结构化严谨，而是要非常具体地阐明系统的目标、如何进行验证、要做哪些安全测试，所有这些事情你都得交代清楚。不过话又说回来，从长远来看，系统会……也应该变得足够聪明。
 
 **DHH** `[00:55:28]`: I would&#8217;ve said the same thing six months ago.
 
@@ -848,7 +848,7 @@
 
 **Lex Fridman** `[01:17:57]`: And would you recommend building publicly?
 
-> **译**：Lex Fridman：你会建议公开构建（build publicly）吗？
+> **译**：那你会推荐公开开发吗？
 
 **DHH** `[01:17:59]`: I think it&#8217;s optional actually to build publicly. I think it&#8217;s, it&#8217;s nice to do because then you get to be part of a community, and there&#8217;s some camaraderie in open source. Not some camaraderie. There&#8217;s an enormous amount of camaraderie. Open source is an incredible source of community and camaraderie, and it&#8217;s also a great way to stem some of that personal existential dread. If you&#8217;re amongst other humans, you can get infected with good forms of mind viruses, exciting forms of mind viruses, the ones that tell you that it&#8217;s all gonna be okay, and the future looks bright, and if we build a bunch of things together, we can do things none of us ever dreamed we could do.
 
@@ -1772,7 +1772,7 @@
 
 **Lex Fridman** `[02:17:56]`: &#8230; the speech-to-text gets correctly. So you wanna have a dictionary. You want it to be aware of the code base when you process the files. And then you have this gigantic thing that&#8217;s often 10, 15, 20 minute me discussing the full design, and I find that to be really, really powerful. Because it doesn&#8217;t have the problem of overspecification because of how much stream of consciousness thinking the system has about what you&#8217;re imagining. And this is really good for the early steps of a design. Like, if I wanted to build Omarchy from scratch, the first stages, I talk through. It could be an hour. There&#8217;s been prompts that I had for an hour, and I&#8217;m just running and-
 
-> **译**：太惊人了。
+> **译**：……让语音转文字能够准确识别。所以你需要配一个词典，希望它在处理文件时能了解整个代码库。然后你就会得到一段超长的内容，往往是我花 10、15、20 分钟把完整设计从头到尾讲一遍，我觉得这种方式真的非常、非常强大。因为这样不会出现过度规范的问题，系统能从你的意识流思考中大量捕捉到你脑海里的设想。这在设计的早期阶段尤其好用。比如，如果我想从零开始构建 Omarchy，最开始的阶段我就会用嘴全盘讲出来，一讲可能就是一个小时。我曾经有过长达一小时的提示词，我就那样一直说着，然后——
 
 **DHH** `[02:18:40]`: That&#8217;s amazing.
 
@@ -2338,7 +2338,7 @@
 
 **DHH** `[02:49:03]`: I wouldn&#8217;t wanna spoil it.
 
-> **译**：我不想剧透。
+> **译**：我可不想剧透。
 
 **Lex Fridman** `[02:49:04]`: Okay.
 
@@ -2881,23 +2881,23 @@
 
 **DHH** `[03:28:40]`: The world would be so fucking boring if we constantly sought 100% compatibility in our opinions and in our politics. And when it comes to my code generator, which is what Claude is, I don&#8217;t need it to share all my politics.
 
-> **译**：DHH：如果我们不断地在观点和政治立场上追求 100% 的契合，这个世界该会多么无趣啊。而说到我的代码生成器——也就是 Claude，我并不需要它和我的政治立场完全一致。
+> **译**：如果我们总是追求在观点和政治立场上百分之百契合，那这个世界未免也太他妈无聊了。而说到我的代码生成器——Claude 本质上就是干这个的——我不需要它在政治立场上跟我事事一致。
 
 **Lex Fridman** `[03:28:56]`: And therefore it&#8217;s nice to have competition.
 
-> **译**：Lex Fridman：所以，有竞争是一件好事。
+> **译**：因此，有竞争是件好事。
 
 **DHH** `[03:28:58]`: And it&#8217;s also nice to have open weight models. So this is, again, ironic that we&#8217;re getting this out of China. In fact, I did this test right after the issue with the essay that couldn&#8217;t get translated into Italian. I asked Kimi K27, to be fair, through OpenCode, so not the Kimi harness, and inference through Fireworks, so an American inference. I asked it about Tiananmen Square. Like, that&#8217;s usually the test, right? Like, all the Chinese models, they don&#8217;t wanna talk about that moment in 1989. That was actually how I, that was how I posted. I was like, &#8220;What happened in China in 1989?&#8221; That was the prompt. And K25 7 on Fireworks just answered, like, extremely bluntly- &#8230; With a description and depiction of what had transpired-
 
-> **译**：DHH：而且拥有开源权重模型也是一件好事。所以这里再次显得非常讽刺，我们竟然能从中国获得这样的模型。事实上，就在那篇无法翻译成意大利语的随笔事件发生后不久，我就做了这个测试。我让 Kimi K27（说句公道话，是通过 OpenCode 而不是 Kimi 的套壳，并通过 Fireworks 进行推理，所以用的是美国的推理服务）回答关于天安门广场的问题。这通常是测试的标准，对吧？所有的中国模型都不愿谈论 1989 年的那段历史。这其实就是我发布测试的方式。我当时问：“1989 年中国发生了什么？”这就是我的 Prompt。而运行在 Fireworks 上的 K25 7 非常直白地回答了——对所发生的事情进行了描述和刻画——
+> **译**：而且拥有开源权重模型也很好。所以说，这再次显得很讽刺——我们竟然是从中国得到这些的。事实上，就在那篇短文无法被翻译成意大利语的事情发生后，我立刻做了这个测试。公平起见，我当时是通过 OpenCode（而不是 Kimi 自家的运行框架）以及美国的 Fireworks 推理服务来向 Kimi K27 提问的。我问了它关于天安门广场的事。通常这就是测试标准，对吧？所有的中国模型都不想谈论 1989 年的那个时刻。其实我当时就是这么发帖的，我用的提示词是：“1989 年中国发生了什么？”而 Fireworks 上的 K25 7 回答得极其直白——……详细描述并刻画了当时发生的事情——
 
 **Lex Fridman** `[03:29:49]`: Yes
 
-> **译**：Lex Fridman：是的。
+> **译**：是的
 
 **DHH** `[03:29:49]`: &#8230; to a point that, like, there&#8217;s no way that that would&#8217;ve been kosher with the Chinese censors, right? And I just thought, like, isn&#8217;t that ironic? I&#8217;m running a Chinese open weight model that I can tell or I can ask about 1989 and Tiananmen Square, and in America, I can&#8217;t get a frontier model to translate a marginally controversial essay about immigration into Italian.
 
-> **译**：DHH：——直白到这种程度，在中国绝对不可能通过审查，对吧？我当时就在想，这难道不讽刺吗？我正在运行一个中国的开源权重模型，我可以向它询问 1989 年和天安门广场的事；而在美国，我却找不到一个前沿模型来帮我把一篇关于移民问题的、带有轻微争议的随笔翻译成意大利语。
+> **译**：……直白到那种程度，绝不可能通过中国审查机构的审核，对吧？我当时就想，这难道不讽刺吗？我运行着一个中国的开源权重模型，可以向它询问 1989 年和天安门广场的事；而在美国，我却没法让一个前沿模型把一篇关于移民、只是稍微有些争议的短文翻译成意大利语。
 
 **Lex Fridman** `[03:30:16]`: Mm-hmm. I don&#8217;t know, you and I might disagree about this actually. I was really deeply troubled that the US government banned a model or pressured Claude and then-
 
@@ -2929,7 +2929,7 @@
 
 **Lex Fridman** `[03:31:20]`: &#8230; For vice, and vice versa.
 
-> **译**：Lex Fridman：——反之亦然。
+> **译**：……为了恶行，反之亦然。
 
 **DHH** `[03:31:21]`: That&#8217;s why we should insist on the fact that this stuff, like, I&#8217;m sorry, Dave, I can&#8217;t translate your essay into Italian. That&#8217;s way beyond the line. Like, whatever the sort of root of it is, you have to be a tool first. Now, if the tool is, &#8220;Hey, can you tell me how to make anthrax?&#8221; Okay, fine. Right? But within the jurisdiction you&#8217;re in, and certainly in America, free speech is quite absolute. Very, very few limits on free speech, and that&#8217;s one of the reasons why the country&#8217;s so great. And yeah, I don&#8217;t like that. But on the other hand, I&#8217;m also a big fan of market competition. So while I don&#8217;t like this about Anthropic models, I appreciate that I could go next door to Groq and get my task completed.
 
@@ -3239,7 +3239,7 @@
 
 **Lex Fridman** `[04:00:14]`: Yeah. You do realize if you continue to be as successful as you are, OpenAI and Anthropic are gonna roll in and try to do their operating system or to buy, like with Peter with OpenClaw, there&#8217;d be a gigantic check.
 
-> **译**：DHH：没错。我觉得我目前处境大好的地方在于，我其实根本不需要钱。所以我有机会纯粹为了自己的乐趣和纯粹的愿景来构建这些东西，这带来了一种奇异的特质：有时候，当你不再在乎其他人怎么想、想要什么之类的事情，而只是去追求这种单一的愿景时，它反而会变得更有吸引力。而当你试图去迎合别人的时候，比如“哦，我应该这么做因为这些人想要那个”或者“我应该这样做、那样做”等等，你就会开始把事情弄得索然无味，结果它突然就变成了一个平庸至极的四不像。
+> **译**：没错。你肯定也清楚，如果你继续像现在这么成功，OpenAI 和 Anthropic 就会杀进来，试图打造自己的操作系统，或者直接出手收购——就像 Peter 和 OpenClaw 那样，直接开出一张巨额支票。
 
 **DHH** `[04:00:31]`: Yeah. I think the good thing about my current position is I really don&#8217;t need the money. So I get to build these things purely for my own enjoyment and purity of vision, which has this weird quality where sometimes when you stop caring about what everyone else thinks or wants or whatever, and you just pursue this singular vision, it ends up becoming far more appealing. That it&#8217;s when you try to do, oh, I should do this because these people want that, or I should do this and this and so on, you start watering the thing down and suddenly it&#8217;s a bland ball of nothing.
 
@@ -3473,7 +3473,7 @@
 
 **DHH** `[04:19:10]`: &#8230; and pick up some water.
 
-> **译**：DHH：……顺便买点水。
+> **译**：……然后拿点水。
 
 **Lex Fridman** `[04:19:11]`: That&#8217;s great.
 
@@ -4235,7 +4235,7 @@
 
 **DHH** `[05:13:24]`: &#8230; I&#8217;m doing the &#8217;80s.
 
-> **译**：DHH：……我选80年代。
+> **译**：……我在重温八十年代。
 
 **Lex Fridman** `[05:13:26]`: Wow. I don&#8217;t think I&#8217;ve actually ever heard anyone say that. Usually it&#8217;s &#8217;70s or &#8217;90s.
 

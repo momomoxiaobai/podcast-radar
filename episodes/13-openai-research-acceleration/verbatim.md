@@ -416,7 +416,7 @@ type = {Research report},
 year = {2026},
 url = {https://openai.com/index/research-acceleration-jagged-frontier/}
 
-> **译**：url = {https://openai.com/index/research-acceleration-jagged-frontier/}
+> **译**：网址 = {https://openai.com/index/research-acceleration-jagged-frontier/}
 }
 
 ## Keep reading
@@ -450,8 +450,6 @@ ResearchPublicationSafety and Alignment
 > **译**：研究出版物 安全与对齐
 
 # Staying in the loop: Measuring human oversight of agent-mediated AI research
-
-Share
 
 We believe that people must remain in control of the future⁠—including the future of AI development. If we continue to scale model capabilities without augmenting our capacity for understanding, we risk offloading⁠(opens in a new window) the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and alignment, is important for reducing loss of control risks⁠.
 

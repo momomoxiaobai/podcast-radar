@@ -409,7 +409,7 @@
 
 **Sebastian Raschka** [00:40:13](https://www.youtube.com/watch?v=EV7WhVT270Q&t=2413s)：Yeah, so maybe we should start with GPT-2 architecture, the transformer that was derived from the “Attention Is All You Need” paper.
 
-> **译**：Sebastian Raschka：好的，所以也许我们应该从 GPT-2 架构开始，这个 transformer 是从《Attention Is All You Need》这篇论文中衍生出来的。
+> **译**：对，也许我们可以先从 GPT-2 架构说起，也就是那个源自《Attention Is All You Need》论文的 Transformer 架构。
 
 [00:40:21](https://www.youtube.com/watch?v=EV7WhVT270Q&t=2421s) So the “Attention Is All You Need” paper had a transformer architecture that had two parts: an encoder and a decoder. And GPT went with just focusing in on the decoder part. It is essentially still a neural network and it has this attention mechanism inside. And you predict one token at a time. You pass it through an embedding layer. There’s the transformer block. The transformer block has attention modules and a fully connected layer. And there are some normalization layers in between. But it’s essentially neural network layers with this attention mechanism. So coming from GPT-2 when we move on to gpt-oss-120b, there is, for example, the Mixture of Experts layer. It’s not invented by GPT-OSS; it’s a few years old.
 
@@ -567,7 +567,7 @@
 
 [00:58:36](https://www.youtube.com/watch?v=EV7WhVT270Q&t=3516s) But when you’re pre-training on 10,000 or 100,000 GPUs, you hit very different failures. GPUs are known to break in weird ways, and doing a 100,000 GPU run is like… you’re pretty much guaranteed to always have at least one GPU that is down. And you need to have your training code handle that redundancy, which is just a very different problem. Whereas what we’re doing like, “Oh, I’m playing with post-training on DJI Spark,” or people learning ML, what they’re battling to train these biggest models is just like— …mass distributed scale, and it’s very different. But that’s somewhat different than… that’s a systems problem—
 
-> **译**：But when you’re pre-training on 10,000 or 100,000 GPUs, you hit very different failures. GPUs are known to break in weird ways, and doing a 100,000 GPU run is like… you’re pretty much guaranteed to always have at least one GPU that is down. And you need to have your training code handle that redundancy, which is just a very different problem. Whereas what we’re doing like, “Oh, I’m playing with post-training on DJI Spark,” or people learning ML, what they’re battling to train these biggest models is just like— …mass distributed scale, and it’s very different. But that’s somewhat different than… that’s a systems problem—
+> **译**：但当你在 1 万或 10 万张 GPU 上做预训练时，你会遇到截然不同的故障。GPU 出了名地会以各种怪异的方式出问题，跑一次 10 万张 GPU 的训练任务，几乎可以肯定随时都至少有一张 GPU 是宕机的。而且你需要让训练代码去处理这种冗余容错，这完全是另一个层面的问题。相比之下，我们平时做的像是“哦，我在 DJI Spark 上玩玩后训练”，或者大家学习 ML 时的情况，跟他们为训练这些超大模型所应对的……大规模分布式尺度完全是两码事。不过这又有点不同于……那是一个系统问题——
 
 [00:59:11](https://www.youtube.com/watch?v=EV7WhVT270Q&t=3551s) …in order to enable the scaling laws, especially at pre-training. You need all of these GPUs at once. When we shift to reinforcement learning, it actually lends itself to heterogeneous compute because you have many copies of the model. To do a primer for language model reinforcement learning, what you’re doing is you have two sets of GPUs. One you can call the actor and one you call the learner. The learner is where your actual reinforcement learning updates happen. These are traditionally policy gradient algorithms. Proximal Policy Optimization, PPO, and Group Relative Policy Optimization, GRPO, are the two popular classes.
 
@@ -1484,25 +1484,25 @@
 
 [02:43:32](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9812s) These are basically, instead of updating the whole weight matrix, two smaller weight matrices that you have in parallel or overlays, like the delta. But you can do that to some extent, and then again, it is economics. There were also papers showing, for example, LoRA learns less but forgets less. There’s no free lunch. If you want to learn more, you need to use more weights, but it gets more expensive. And then if you learn more, you forget more; you have to find that Goldilocks zone.
 
-> **译**：它们基本上不是去更新整个权重矩阵，而是通过并行存在或叠加的两个较小权重矩阵（类似于 Delta 增量）来完成。但你只能在一定程度上这样做，归根结底这还是经济学问题。也有论文表明，例如，LoRA 学得少但忘得也少。世上没有免费的午餐。如果你想学到更多，就需要使用更多权重，但这会变得更贵；而如果你学得更多，遗忘也就越多，你必须在其中找到那个“黄金平衡点”。
+> **译**：这些做法的基本思路是，不去更新整个权重矩阵，而是并行放置或叠加两个更小的权重矩阵，就像 delta 一样。不过这种做法只能用到一定程度，说到底还是成本效益的权衡。也有论文表明，比如 LoRA 学得更少，但遗忘得也更少。天下没有免费的午餐。如果你想学到更多，就得动用更多权重，但开销也会随之变大。而且学得越多，忘得也越多；你必须找到那个恰到好处的“金发姑娘区”。
 
 ## Long context
 
 **Lex Fridman** [02:44:04](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9844s)：We haven’t really mentioned it much, but implied in this discussion is context length as well. Is there a lot of innovations that’s possible there?
 
-> **译**：Lex Fridman：我们之前其实没怎么提及，但这次讨论中潜含的一个话题也是上下文长度。在这方面，还有可能实现大量的创新吗？
+> **译**：我们其实还没怎么提到，但这次讨论中还隐含着上下文长度这个问题。在这个方向上，还有很大的创新空间吗？
 
 **Nathan Lambert** [02:44:13](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9853s)：I think the colloquially accepted thing is that it’s a compute and data problem. Sometimes there are small architecture things, like attention variants. We talked about hybrid attention models, which is essentially if you have what looks like a state space model within your transformer. Those are better suited because you have to spend less compute to model the furthest along token. But those aren’t free because they have to be accompanied by a lot of compute or the right data. How many sequences of 100,000 tokens do you have in the world, and where do you get these? It just ends up being pretty expensive to scale them.
 
-> **译**：Nathan Lambert：我认为大家普遍公认的看法是，这是一个计算和数据问题。有时会有一些微小的架构调整，比如注意力机制的变体。我们谈到过混合注意力模型，这本质上就是如果在你的 Transformer 内部包含一个类似于状态空间模型（SSM）的东西。它们更合适，因为你建模最远端的 Token 所需消耗的计算量更少。但天下没有免费的午餐，它们必须伴随着大量的计算或合适的数据。在这个世界上，你究竟有多少个长度达 10 万个 Token 的序列，又该从哪里去获取它们呢？将这些模型规模化，最终结果往往是非常昂贵的。
+> **译**：我认为大家普遍认可的一点是，这归根结底是个算力和数据问题。有时会有一些小的架构改进，比如注意力机制的变体。我们之前聊到过混合注意力模型，本质上就是在 Transformer 内部加入类似状态空间模型的结构。这类模型之所以更合适，是因为建模最远端的 token 所需消耗的算力更少。但它们并非没有代价，因为仍然必须配合大量算力或合适的数据。世界上又有多少包含 10 万个 token 的序列，你又要去哪里获取呢？到头来，把它们扩展到大规模依然非常昂贵。
 
 [02:44:56](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9896s) So we’ve gotten pretty quickly to a million tokens of input context length. And I would expect it to keep increasing and get to 2 million or 5 million this year, but I don’t expect it to go to, like, 100 million. That would be a true breakthrough, and I think those breakthroughs are possible. I think of the continual learning thing as a research problem where there could be a breakthrough that makes transformers work way better at this and it’s cheap. These things could happen with so much scientific attention. Но turning the crank, it’ll be consistent increases over time.
 
-> **译**：所以我们很快就达到了 100 万个 Token 的输入上下文长度。我预计它会继续增加，在今年达到 200 万或 500 万，但我预计不会达到诸如 1.05 亿（原文 100 million）这样的量级。那将是真正的突破，而且我认为这种突破是可能的。我认为持续学习是一个研究课题，在这方面可能会出现一种突破，让 Transformer 在这方面做得好得多而且成本低廉。在如此巨大的科研关注度下，这些事情是有可能发生的。不过就常规推进（turning the crank）而言，它会随着时间的推移保持持续的增长。
+> **译**：所以我们已经相当快地达到了 100 万 token 的输入上下文长度。我预计今年这个数字还会继续增长，达到 200 万或 500 万，但我并不指望它能达到比如 1 亿的量级。真要到那种程度才算得上是真正的突破，而且我认为这类突破是有可能实现的。我把持续学习这件事看作一个研究问题，在这方面可能会出现某种突破，让 Transformer 在这上面的表现好得多，而且成本低廉。在如此多科研精力的投入下，这些突破都有可能发生。但要是按部就班地推进，它就会随着时间推移稳步提升。
 
 **Sebastian Raschka** [02:45:27](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9927s)：I think also looking at the extremes, there’s no free lunch. One extreme to make it cheap is to have, let’s say, an RNN that has a single state where you save everything from the previous stuff. It’s a specific fixed-size thing, so you never really grow the memory. You are stuffing everything into one state, but then the longer the context gets, the more information you forget because you can’t compress everything into one state. Then on the other hand, you have the transformers, which try to remember every token. That is great if you want to look up specific information, but very expensive because you have the KV cache and the dot product that grow.
 
-> **译**：Sebastian Raschka：我想如果看看两个极端，同样也是没有免费午餐的。为了降低成本的一个极端做法是，比方说，采用一个只有一个状态的 RNN，把之前的所有内容都保存在这个单一状态中。这是一个特定固定大小的东西，所以你的记忆容量实际上从未真正增长。你把所有东西都塞进了一个状态里，但上下文越长，你忘记的信息就越多，因为你无法把一切都压缩到一个状态中。另一方面，你拥有 Transformer，它们试图记住每一个 Token。如果你想查找特定的信息，这非常棒，但由于存在不断增长的 KV 缓存和点积运算，其成本也非常高昂。
+> **译**：我觉得从两个极端来看，同样没有免费的午餐。要想把成本降下来，一个极端是采用比方说 RNN，它只有一个单一状态，用来保存之前的所有内容。这是一个特定且固定大小的结构，所以内存占用永远不会真正增长。你把所有东西都塞进这一个状态里，但上下文越长，你遗忘的信息就越多，因为你无法把所有信息都压缩进一个状态里。而另一方面，你还有 Transformer，它试图记住每一个 token。如果你想查找特定信息，这非常棒，但代价极其高昂，因为 KV cache 和点积都会不断增长。
 
 [02:46:06](https://www.youtube.com/watch?v=EV7WhVT270Q&t=9966s) But then, like you said, the Mamba layers kind of have the same problem. Like an RNN, you try to compress everything into one state, and you’re a bit more selective there. I think it’s like this Goldilocks zone again with NVIDIA Nemotron 3; they found a good ratio of how many attention layers you need for the global information where everything is accessible compared to having these compressed states. I think we will scale more by finding better ratios in that Goldilocks zone between making it cheap enough to run and making it powerful enough to be useful.
 
@@ -1753,23 +1753,23 @@
 
 **Lex Fridman** [03:13:13](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11593s)：But it might be worth it. If the final result is a working software system, it might be worth it. By the way, it’s funny how we converged from the discussion of the timeline to AGI to something more pragmatic and useful. Is there anything concrete and profound to be said about the timeline to AGI and ASI? Or are these discussions a bit too detached from the day-to-day?
 
-> **译**：Lex Fridman：但这也许是值得的。如果最后的成果是一个真正能运行的软件系统，那或许就物有所值。顺便说一句，有趣的是，我们怎么从讨论通往 AGI 的时间表，自然而然地聊到了更务实、更有用的东西。关于通往 AGI 和 ASI 的时间表，有什么具体且深刻的见解可言吗？还是说这些讨论跟现实的日常工作脱节得有点远？
+> **译**：但这也许是值得的。如果最终结果是一个能实际运转的软件系统，那也许就值了。顺便说一句，挺有意思的是，我们居然从讨论通往 AGI 的时间线，一路收敛到了更务实、更有用的话题上。关于通往 AGI 和 ASI 的时间线，还有什么具体而深刻的东西可谈吗？还是说这类讨论有点太过脱离日常实际了？
 
 **Nathan Lambert** [03:13:39](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11619s)：There’s interesting bets. There’s a lot of people trying to do Reinforcement Learning with Verifiable Rewards—RLVR—but in real scientific domains. There are startups spending hundreds of millions of dollars in funding, and they have wet labs where they’re having language models propose hypotheses that are tested in the real world. I would say that they’re early, but with the pace of progress—
 
-> **译**：Nathan Lambert：有一些很有趣的下注。很多人正试图在真实的科学领域中进行带有可验证奖励的强化学习——RLVR。有些初创公司投入了数亿美元的资金，并拥有自己的湿实验室，让语言模型提出在现实世界中进行测试的假设。我想说，它们现在还处于早期阶段，但随着进展的速度——
+> **译**：这方面有一些很有意思的押注。很多人在尝试把基于可验证奖励的强化学习（RLVR）应用到真实的科学领域。有些初创公司投入了数亿美元的融资，建起了湿实验室，让语言模型提出假设并在现实世界中进行验证。我觉得他们入局还算早，但以目前的进展速度来看——
 
 [03:14:00](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11640s) —maybe they’re early by six months and they make it because they were there first, or maybe they’re early by eight years. You don’t really know. So I think that type of moonshot to branch this momentum into other sciences would be very transformative if AlphaFold moments happen in all sorts of other scientific domains by a startup solving this. I think there are startups—maybe Harmonic is one—where they’re going all in on language models plus Lean for math. I think you had another podcast guest where you talked about this recently, and it’s like we don’t know exactly what’s going to fall out of spending $100 million on that model.
 
-> **译**：也许它们只是早了六个月，并且因为率先进入而成功了，或者它们可能早了八年。你真的很难说。因此，我认为这种旨在将这种势头扩展到其他科学领域的登月式探索，如果能由一家初创公司通过解决这个问题而在各种其他科学领域中实现“AlphaFold时刻”，那将是非常具有变革性的。我认为有些初创公司——也许 Harmonic 就是其中之一——它们正在全盘押注语言模型加 Lean 数学。我想你的另一个播客嘉宾最近也谈到过这一点，这就像我们并不清楚在那个模型上花费 1.0 亿美元究竟会催生出什么成果。
+> **译**：也许他们只提前了六个月，并且因为抢占先机而大获成功；又或者他们提前了八年。这真的说不准。所以我觉得，如果这种把当前势头拓展到其他学科的登月计划能够成功，有初创公司攻克了这一难题，让各个科学领域都迎来像 AlphaFold 那样的突破时刻，那将会带来极其深远的变革。我记得有些初创公司——也许 Harmonic 就是其中之一——正在全力押注将语言模型与 Lean 结合用于数学领域。你最近在另一期播客里好像也和嘉宾聊过这个，就像我们其实并不知道在那个模型上投入 1 亿美元最终会产出什么成果。
 
 [03:14:41](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11681s) Most of them will fail, but a couple of them might be big breakthroughs that are very different than ChatGPT or Claude Code type software experiences. Like a tool that’s only good for a PhD mathematician but makes them 100 times more effective.
 
-> **译**：其中大多数会失败，但其中一两个可能会取得重大突破，这与 ChatGPT 或 Claude Code 类型的软件体验截然不同。比如一种只对博士数学家有用、却能让他们效率提升 100 倍的工具。
+> **译**：其中大多数都会失败，但有那么一两家可能会取得重大突破，而且会带来与 ChatGPT 或 Claude Code 这类软件截然不同的体验。比如一个只适合数学博士使用的工具，但它能让他们的效率提升 100 倍。
 
 **Sebastian Raschka** [03:14:58](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11698s)：I agree. I think this will happen in a lot of domains, especially those with a lot of resources like finance, legal, and pharmaceutical companies. But then again, is it really AGI? Because we are specializing it again. Is it really that much different from how we had specialized algorithms back in the day? I think it’s just the same thing but way more sophisticated. Is there a threshold when we call it AGI? I think the real cool thing here is that we have foundation models that we can specialize. That’s the breakthrough.
 
-> **译**：Sebastian Raschka：我同意。我认为这会在很多领域发生，特别是在金融、法律和制药等拥有大量资源的领域。但话又说回来，这真的是 AGI 吗？因为我们又在对其进行专业化定制。这跟我们过去拥有的专业化算法到底有多大区别？我认为这只是同样的事情，但变得更加复杂了。我们何时才能设定一个阈值称之为 AGI？我认为这里真正酷的地方在于，我们拥有可以进行专业化定制的基础模型。这才是真正的突破。
+> **译**：我同意。我觉得这种情况会在很多领域发生，尤其是金融、法律和制药公司这类资源雄厚的行业。但话说回来，这真的算 AGI 吗？因为我们又在把它专门化了。这和我们过去使用的专用算法真的有那么大区别吗？我觉得本质上是一回事，只是要精密得多。到底存不存在一个可以称之为 AGI 的门槛呢？我觉得这里真正酷的地方在于，我们现在拥有了可以进行专门化的基础模型，这才是真正的突破。
 
 [03:15:34](https://www.youtube.com/watch?v=EV7WhVT270Q&t=11734s) Right now, I think we are not there yet because first, it’s too expensive, but also ChatGPT doesn’t just give away their model to customize it. I can imagine a business model where OpenAI says at some point, “Hey, Bank of America, for $100 million we will do your custom model.” I think that will be the huge economic value add. The other thing though is, what is the differentiating factor? If everyone uses ChatGPT, they will all do the same thing. Everyone is moving in lockstep, but usually companies want to have a competitive advantage. I think there is no way around using some of their private data and experimenting with specialization. It’s going to be interesting.
 

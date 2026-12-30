@@ -103,20 +103,20 @@ the parameters of this neural network.
 > **译**：而现在，我们在软件领域实际上拥有了相当于 GitHub 的存在。
 And I think like at the time, neural nets were kind of seen as like just a different kind
 
-> **译**：我认为 Hugging Face 基本上就是软件 2.0 时代的 GitHub。
+> **译**：而且我觉得在当时，神经网络差不多只是被视作另一种
 of classifier, like a decision tree or something like that.
 
-> **译**：此外还有 Model Atlas，你可以在那里可视化所有编写的代码。
+> **译**：分类器，比如决策树之类的东西。
 And so I think it was kind of like, I think this framing was a lot more appropriate.
 
-> **译**：（注：原输入有 35 项，上面列出了 0-31，我将补全剩余的索引 32, 33, 34 翻译并一并输出）
+> **译**：所以我觉得这有点像是，我觉得这种视角要贴切得多。
 And now actually what we have is kind of like an equivalent of GitHub in the realm of Software
 
-> **译**：（补充对应索引 32 的处理以确保 35 项完整对应）
+> **译**：而现在，实际上我们所拥有的，有点像是软件领域中相当于 GitHub 的存在
 2.0.
 And I think the hugging face is basically equivalent of GitHub in software 2.0.
 
-> **译**：（补充对应索引 33 的处理）
+> **译**：而且我认为 Hugging Face 基本就相当于软件 2.0 中的 GitHub。
 And there's also Model Atlas and you can visualize all the code written there.
 
 > **译**：（补充对应索引 34 的处理）
@@ -328,19 +328,19 @@ So LLM labs like OpenAI, Gemini, Anthropia, et cetera, they spend CAPEX to train
 > **译**：这有点相当于建设电网。
 and this is kind of equivalent to building a grid.
 
-> **译**：然后通过API向我们所有人提供这种智能服务则需要运营支出（OPEX）。
+> **译**：而这有点相当于建设电网。
 And then there's OPEX to serve that intelligence over APIs to all of us.
 
-> **译**：这是通过计量访问来实现的，我们按每百万token或其他类似单位付费。
+> **译**：然后还有运营支出（OPEX），用于通过 API 向我们所有人提供这种智能。
 And this is done through metered access where we pay per million tokens or something like that.
 
-> **译**：（注：原请求中给出的段落到104结束）
+> **译**：而这是通过按量计费的访问方式实现的，比如我们按每百万个 token 付费之类的。
 And we have a lot of demands that are very utility-like demands out of this API.
 
-> **译**：而且我们对这个 API 有很多类似公用事业（utility）的需求。
+> **译**：而且我们对这个 API 有很多非常类似公用事业的需求。
 We demand low latency, high uptime, consistent quality, etc.
 
-> **译**：我们要求低延迟、高正常运行时间、稳定的质量等。
+> **译**：我们要求低延迟、高可用性、稳定一致的质量等等。
 In electricity, you would have a transfer switch so you can transfer your electricity source from like grid and solar or battery or generator.
 
 > **译**：在电力方面，你会有一个转换开关，以便将电力来源从电网切换到太阳能、电池或发电机。
@@ -475,8 +475,6 @@ The context windows are kind of like the memory. And then the LLM is orchestrati
 
 > **译**：上下文窗口有点像内存，而大模型则在利用所有这些能力来协调内存和计算以解决问题。
 for problem solving, using all of these capabilities.
-
-> **译**：使用这里的各种功能。
 abilities here. And so definitely if you look at it looks very much like operating
 
 > **译**：从这个角度来看，它看起来非常像一个操作系统。
@@ -500,13 +498,13 @@ where LLM compute is still very expensive for this new kind of a computer, and t
 > **译**：对于这种新型计算机而言，大模型的计算成本仍然非常高，这迫使大模型集中在云端，而我们都只是通过网络与它交互的精简客户端（thin client）。
 LLMs to be centralized in the cloud, and we're all just sort of thing clients that interact with
 
-> **译**：云端。
+> **译**：大模型集中在云端，而我们都只是某种与之交互的瘦客户端
 it over the network. And none of us have full utilization of these computers, and therefore it
 
 > **译**：我们谁也没有完全充分利用这些计算机，因此使用分时复用（time sharing）就变得很有意义，当他们运行计算机时，我们大家其实都只是批处理中的一个维度。
 makes sense to use time sharing where we're all just, you know, a dimension of the batch
 
-> **译**：云端。
+> **译**：采用分时机制是很合理的，你知道，在其中我们都只是批处理中的一个维度
 when they're running the computer.
 
 > **译**：这非常像那个时期的计算机。
@@ -523,8 +521,6 @@ it doesn't make sense, but I think some people are trying. And it turns out that
 
 > **译**：我认为这些也许是个人电脑的一些早期迹象。
 for example, are a very good fit for some of the LLMs because it's all, if you're doing batch
-
-> **译**：但这还没有真正发生。
 batch one inference, this is all super memory bounds and this actually works. And I think these are
 
 > **译**：目前还不清楚这会是什么样子。
@@ -536,7 +532,7 @@ But this hasn't really happened yet. It's not clear what this looks like. Maybe 
 > **译**：也许我还要提到另一个类比，每当我直接用文本与 ChatGPT 或某些大模型对话时，我都觉得自己是在通过终端与操作系统对话。
 Maybe one more analogy that I'll mention is whenever I talk to chat GPT or some LLM directly in text, I feel like I'm talking to an operating system through the terminal.
 
-> **译**：就像它只是文本，是对操作系统的直接访问。
+> **译**：或许我还可以再举一个类比：每当我直接用文字和 ChatGPT 或某个 LLM 对话时，我都觉得自己像是在通过终端与操作系统对话。
 Like it's just, it's text, it's direct access to the operating system. And I think a GUI hasn't yet really been invented in like a general way.
 
 > **译**：而且我认为图形用户界面（GUI）还没有真正以通用的方式被发明出来。
@@ -545,7 +541,7 @@ Like should chat GPT have a GUI?
 > **译**：比如 ChatGPT 应该拥有一个图形用户界面吗？
 like different than just the tech bubbles. Certainly some of the apps that we're going to go into in a bit have GUI, but there's no like
 
-> **译**：它与仅仅是文本气泡不同。
+> **译**：就像不同于单纯的科技泡沫。当然，我们待会儿要聊到的一些应用确实有 GUI，但还没有那种像
 GUI across all the tasks if that makes sense.
 
 > **译**：如果合适的话，所有任务都采用图形用户界面（GUI）。
@@ -560,19 +556,19 @@ technology that is usually present in technology. So for example, with
 > **译**：技术通常所呈现的发展方向。例如，对于...
 electricity, cryptography, computing, flight, internet, GPS, lots of new transformative technologies
 
-> **译**：电力、密码学、计算、飞行、互联网、GPS等许多过去不曾存在的新变革性技术而言，
+> **译**：电力、密码学、计算技术、飞行、互联网、GPS，许多新的变革性技术
 that have not been around. Typically it is the government and corporations that are the first
 
-> **译**：通常都是政府和企业作为首批用户，因为这些新技术既新颖又昂贵，等等，随后才会普及到消费者。但我觉得...
+> **译**：过去从未存在过的。通常都是政府和企业最先
 users because it's new and expensive, et cetera, and it only later diffuses to consumer. But I feel
 
-> **译**：通常都是政府和企业作为首批用户，因为这些新技术既新颖又昂贵，等等，随后才会普及到消费者。但我觉得...
+> **译**：用户，因为它既新又贵等等，直到后来才扩散到普通消费者。但我觉得
 like LLMs are kind of like flipped around. So maybe with early computers, it was all about
 
-> **译**：大模型的情况正好完全倒过来了。也许早期计算机主要关乎...
+> **译**：LLM 有点像是反过来了。所以也许在早期计算机时代，大家关注的全是
 ballistics and military use, but with LLMs, it's all about how do you boil an egg or something
 
-> **译**：弹道学和军事用途，但对于大模型而言，关心的全都是怎么煮个鸡蛋之类的日常小事。
+> **译**：弹道计算和军事用途，但到了 LLM 这里，关注的全是怎么煮鸡蛋，或者什么
 like that. This is certainly like a lot of my use. And so it's really fascinating to me that we have a new
 
 > **译**：这绝对也是我的许多实际应用场景。因此，这让我感到非常着迷：我们拥有了一台充满魔力的新计算机，而它竟然是在帮我煮鸡蛋。
@@ -581,19 +577,19 @@ magical computer and it's like helping me boil an egg. It's not helping the gove
 > **译**：它并不是在帮政府做一些疯狂的事情，比如军事弹道学研究或某种特殊技术。事实上，各大企业和政府机构...
 really crazy like some military ballistics or some special technology. Indeed, corporations are governments
 
-> **译**：反而在这类技术的普及和采用上落后于我们所有人。所以说，这完全是反过来的。我认为...
+> **译**：特别疯狂的事情，比如某些军事弹道或某些特殊技术。确实，企业和政府
 are lagging behind the adoption of all of us, of all of these technologies. So it's just backwards. And I
 
-> **译**：这或许为我们如何看待和应用这项技术，以及第一批应用会出现在哪里等问题，提供了很多启发。
+> **译**：正落后于我们所有人的采用，落后于所有这些技术的普及。所以这完全反过来了。而且我
 think it informs maybe some of the uses of how we want to use this technology or like, where are some of the first apps and so on.
 
-> **译**：这或许为我们如何看待和应用这项技术，以及第一批应用会出现在哪里等问题，提供了很多启发。
+> **译**：觉得这或许能为我们想如何使用这项技术的一些用途提供启发，比如首批应用会出现在哪些领域等等。
 So in summary so far, LLM labs,
 
-> **译**：那么，总结一下目前为止的内容，大模型实验室，
+> **译**：所以到目前为止总结一下，LLM 实验室，
 LLMs, I think it's accurate language to use, but LLMs are complicated operating systems.
 
-> **译**：大模型——我认为这是一种准确的语言表述——其实就是复杂的操作系统。
+> **译**：LLM，我觉得这样表述很准确，但 LLM 是复杂的操作系统。
 They're circa 1960s in computing and we're redoing computing all over again. And they're
 
 > **译**：它们相当于计算机领域的 20 世纪 60 年代水平，我们正在重新走一遍计算机发展之路。并且它们...
@@ -894,19 +890,19 @@ to change just that chunk of code.
 > **译**：来仅仅修改那一段代码。
 You can do Command L to change the entire file.
 
-> **译**：你也可以按下 Command+L 来修改整个文件。
+> **译**：你可以用 Command L 来修改整个文件。
 Or you can do Command I, which just, you know,
 
-> **译**：或者你也可以按下 Command+I，你知道的，直接放手去干，在整个代码库中随心所欲地做你想做的事。
+> **译**：或者你也可以用 Command I，它就是，你知道的，
 letter rip, do whatever you want in the entire repo.
 
-> **译**：或者你也可以按下 Command+I，你知道的，直接放手去干，在整个代码库中随心所欲地做你想做的事。
+> **译**：放手去干，在整个代码库里想怎么改就怎么改。
 And that's the sort of full autonomy agentogenic version.
 
-> **译**：这就是那种完全自主的“智能体化（agentogenic）”版本。
+> **译**：这就是那种完全自主、由智能体驱动的版本。
 And so you are in charge of the autonomy slider.
 
-> **译**：所以，自主性滑块的控制权掌握在你的手里。
+> **译**：因此，由你来掌控这个自主性滑块。
 And depending on the complexity of the task at hand,
 
 > **译**：根据手头任务的复杂程度，
@@ -1002,19 +998,19 @@ vision GPU in all of our head.
 > **译**：GPU 在我们脑子里。
 Reading text is effortful and it's not fun, but looking at stuff is fun and it's just kind of like
 
-> **译**：阅读文本是费力的而且没什么乐趣，但观察各种事物很有趣，它就像是通往你大脑的高速公路。
+> **译**：阅读文字既费力又无趣，但看东西就很有趣，它有点像是
 a highway to your brain.
 
-> **译**：所以我觉得 GUI 对于系统审计以及各种视觉表示形式非常有用。
+> **译**：一条通往你大脑的高速公路。
 So I think GUIs are very useful for auditing systems and visual representations in general.
 
-> **译**：所以我觉得 GUI 对于系统审计以及各种视觉表示形式非常有用。
+> **译**：所以，我认为 GUI 对于审查系统以及一般的视觉呈现都非常有用。
 And number two, I would say is we have to keep the AI on the leash.
 
-> **译**：第二，我要说的是我们必须用绳子牵住 AI。
+> **译**：第二点，我想说的是，我们必须把 AI 拴在牵引绳上。
 I think a lot of people are getting way over-exeastern.
 
-> **译**：我认为很多人对 AI 代理过于兴奋了，对我来说，如果向我的代码库提交一个包含 1000 行代码的 diff，这其实并没有什么用。
+> **译**：我觉得很多人现在过于兴奋了。
 with AI agents and it's not useful to me to get a diff of 1,000 lines of code to my repo.
 
 > **译**：对我来说，如果向我的代码库提交一个包含 1000 行代码的 diff，这其实并没有什么用。
@@ -1187,7 +1183,7 @@ And I had a friend who worked at Waymo and he offered to give me a drive around 
 > **译**：这张照片是我当时用 Google Glass 拍的。
 I took this picture using Google Glass at the time.
 
-> **译**：Google Glass。
+> **译**：我当时用 Google Glass 拍了这张照片。
 And many of you are so young that you might not even know what that is.
 
 > **译**：你们很多人都很年轻，可能都不知道那是什么。
@@ -1310,7 +1306,7 @@ because everyone speaks natural language like English. So this is extremely
 > **译**：因为每个人都会说像英语这样的自然语言。所以这对我来说极度看好、非常有意思，而且我也认为这是前所未有的。过去，
 bullish and very interesting to me and also completely unprecedented, I would say. It used
 
-> **译**：过去，
+> **译**：看好，对我来说也非常有趣，而且我想说这完全是史无前例的。它曾经
 to be the case that you need to spend
 
 > **译**：你可能需要花上 3 到 10 年的时间去学习某样东西，才能在软件领域做成点事情。现在情况已经完全变了。
@@ -1612,19 +1608,19 @@ So I see some of the services now are transitioning
 > **译**：Vercel 和 Stripe 就是其中的先行者。
 a lot of their docks to be specifically for LLMs.
 
-> **译**：不过，我还看到了其他几家也已经这样做了。
+> **译**：让它们的大量文档专门面向 LLM。
 So Vursell and Stripe, as an example,
 
-> **译**：它们以 Markdown 格式提供文档。
+> **译**：所以，以 Vercel 和 Stripe 为例，
 are early movers here.
 
-> **译**：（注：原文中索引 520 与 521 的片段对应，这里保持完整覆盖）
+> **译**：是这方面的早期先行者。
 But there are a thing.
 
-> **译**：但它们确实存在。
+> **译**：但确实有这么一回事。
 few more that I've seen already.
 
-> **译**：我已经见过好几家了。
+> **译**：还有几个我已经见过的。
 And they offer their documentation in Markdown.
 
 > **译**：它们提供 Markdown 格式的文档。
@@ -1777,8 +1773,6 @@ But I still think it's very worth basically meeting LLM halfway, LMs halfway, an
 
 > **译**：但我依然认为，与 LLM 保持“半路相迎”非常值得，让它们更容易访问所有这些信息，
 for them to access all this information, because this is still fairly expensive, I would say,
-
-> **译**：因为使用浏览和点击的方式目前看来仍然相当昂贵，我也觉得会困难得多。
 to use, and a lot more difficult.
 
 > **译**：而且我也觉得困难得多。

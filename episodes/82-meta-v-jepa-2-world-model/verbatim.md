@@ -18,7 +18,7 @@ A major challenge for modern AI is to learn to understand the world and learn to
 
 ††date: August 24, 2026††correspondence: Nicolas Ballas ¡ballasn@meta.com¿ and Michael Rabbat ¡mikerabbat@meta.com¿††Code: https://github.com/facebookresearch/vjepa2††Blogpost: https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks
 
-> **译**：††日期：2026年8月24日††通讯作者：Nicolas Ballas ¡ballasn@meta.com¿ 和 Michael Rabbat ¡mikerabbat@meta.com¿††代码：https://github.com/facebookresearch/vjepa2††博客文章：https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks
+> **译**：日期：2026年8月24日；通讯作者：Nicolas Ballas（ballasn@meta.com）与 Michael Rabbat（mikerabbat@meta.com）；代码：https://github.com/facebookresearch/vjepa2；博客文章：https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks
 
 ## 1 Introduction
 
@@ -96,21 +96,15 @@ Mask-Denoising in Representation Space.
 
 The V-JEPA objective aims to predict the learned representation of a video yy from a view xx of that video that has been masked, i.e., from which patches have been randomly dropped (Figure2, left). The task meta-architecture consists of an encoder, Eθ​(⋅)E_{\theta}(\cdot), which extracts video representations, and a predictor, Pϕ​(⋅)P_{\phi}(\cdot), which predicts the representation of masked video parts. The encoder and predictor are trained simultaneously using the objective,
 
-> **译**：V-JEPA 目标的旨在根据视频 \(y\) 的一个已被掩码（即随机丢弃了补丁）的视图 \(x\)，预测该视频的学习表示（图 2，左）。任务元架构由以下部分组成：提取视频表示的编码器 \(E_\theta(\cdot)\)，以及预测被掩码视频部分表示的预测器 \(P_\phi(\cdot)\)。编码器和预测器使用该目标函数同时进行训练。
-
  |  | minimizeθ,ϕ,Δy∥Pϕ​(Δy,Eθ​(x))−sg​(Eθ¯​(y))∥1,\text{minimize}_{\theta,\phi,\Delta_{y}}\quad\lVert P_{\phi}(\Delta_{y},E_{\theta}(x))-\text{sg}(E_{\overline{\theta}}(y))\rVert_{1}, |  | (1)
 
 where Δy\Delta_{y} is a learnable mask token that indicates the locations of the dropped patches. The loss uses a stop-gradient operation, sg​(⋅)\text{sg}(\cdot), and an exponential moving average, θ¯\overline{\theta}, of the weights θ\theta of the encoder network to prevent representation collapse. The loss is applied only to the predictions of the masked patches.
-
-> **译**：其中 \(\Delta_y\) 是一个可学习的掩码标记（mask token），用于指示被丢弃图块（patch）的位置。该损失函数使用了梯度停止操作 \(\text{sg}(\cdot)\) 以及编码器网络权重 \(\theta\) 的指数移动平均 \(\bar{\theta}\)，以防止表征崩塌。该损失仅应用于被掩码图块的预测。
 
 Architecture.
 
 > **译**：架构。
 
 The encoder, Eθ​(⋅)E_{\theta}(\cdot), and predictor, Pϕ​(⋅)P_{\phi}(\cdot), are each parameterized as a vision transformer (Dosovitskiy et al., 2020) (or ViT). To encode relative position information in the vision transformer, we leverage RoPE (Rotary Position Embedding) instead of the absolute sincos position embedding used in Bardes et al. (2024). We use a 3D extension of traditional 1D-RoPE (Su et al., 2024) by partitioning the feature dimension into three approximately equal segments (for the temporal, height, and width axes) and applying the 1D rotations separately to the segment for each axis. We found that using 3D-RoPE instead of absolute sincos position embeddings (Vaswani et al., 2017) helps stabilize training for the largest models. To process a video with our transformer encoder, we first patchify it as a sequence of tubelets of size 2×16×162\times 16\times 16 (T×H×WT\times H\times W) and employ the same multiblock masking strategy as in Bardes et al. (2024).
-
-> **译**：编码器 \(E_{\theta}(\cdot)\) 和预测器 \(P_{\phi}(\cdot)\) 均采用视觉 Transformer (Dosovitskiy 等人，2020)（即 ViT）进行参数化。为了在视觉 Transformer 中编码相对位置信息，我们利用了 RoPE（旋转位置嵌入），而不是 Bardes 等人 (2024) 中使用的绝对 sincos 位置嵌入。我们通过将特征维度划分为三个近似相等的段（分别对应时间轴、高度轴和宽度轴），并将 1D 旋转分别应用于每个轴的段，从而采用了传统 1D-RoPE (Su 等人，2024) 的 3D 扩展。我们发现，使用 3D-RoPE 代替绝对 sincos 位置嵌入 (Vaswani 等人，2017) 有助于稳定最大模型的训练。为了用我们的 Transformer 编码器处理视频，我们首先将其切块（patchify）为大小为 \(2\times 16\times 16\)（\(T\times H\times W\)）的管状块（tubelets）序列，并采用与 Bardes 等人 (2024) 相同的多块掩码策略。
 
 Key Scaling Ingredients.
 
@@ -220,8 +214,6 @@ To explore the scaling behavior of our model, we trained a family of encoder mod
 
 Figure 5: Model Scaling. We explore the impact of scaling model size and input video resolution. All models are trained on the VideoMix22M pretraining dataset. (Left) Average performance across six understanding tasks as a function of model scale. Models are trained with a constant learning rate until performance plateaus on downstream tasks. We then cool down the model using 64 frames at 256×256256\times 256 resolution and report post-cooldown performance. Scaling the model size from 300M to 1B parameters yields a +1.7+1.7 point average improvement. (Middle) Training times (GPU-days) for ViT-g on A100 GPUs when training videos at 384×384384\times 384 resolution with different numbers of frames per clip. We compare progressive resolution training (252K iterations at 16 frames / 256×256256\times 256 resolution, followed by 12K cooldown iterations at 384×384384\times 384 resolution) to the projected time for full-resolution training. Progressive training provides up to 8×\times speedup, significantly reducing the pretraining compute requirement. (Right) Effect of inscreasing video duration at cooldown on downstream performance for ViT-g. Even when only using 16-frame clips during inference/evaluation, increasing video duration during the cooldown phase of training improves average task performance by +0.7+0.7 points. Training Schedule.
 
-> **译**：图 5：模型扩展。我们探索了扩展模型规模和输入视频分辨率的影响。所有模型均在 VideoMix22M 预training 数据集上进行训练。（左）六个理解任务的平均性能随模型规模的变化函数。模型使用恒定学习率进行训练，直到下游任务性能趋于平稳。随后我们使用 64 帧、\(256\times 256\) 分辨率对模型进行冷却，并报告冷却后的性能。将模型规模从 300M 扩展到 1B 参数可带来 +1.7 个百分点的平均提升。（中）在使用不同每剪辑帧数对 \(384\times 384\) 分辨率视频进行训练时，A100 GPU 上 ViT-g 的训练时间（GPU-天）。我们将渐进分辨率训练（在 16 帧 / \(256\times 256\) 分辨率下进行 252K 次迭代，随后在 \(384\times 384\) 分辨率下进行 12K 次冷却迭代）与全分辨率训练的预计时间进行了对比。渐进式训练可实现高达 8 倍的加速，显著降低了预训练计算需求。（右）冷却时增加视频时长对 ViT-g 下游性能的影响。即使在推理/评估时仅使用 16 帧剪辑，在训练的冷却阶段增加视频时长也能将平均任务性能提升 +0.7 个百分点。训练计划。
-
 V-JEPA 2 model training employs a warmup-constant learning rate schedule followed by a cooldown phase (Zhai et al., 2022; Hägele et al., 2024). Similarly to Hägele et al. (2024), we found that this schedule performs comparably to a half-cosine schedule (Loshchilov and Hutter, 2016); it also makes exploring long training runs more cost-effective, since multiple cooldown runs can be started from different checkpoints of the constant phase. We simplified the recipe from Bardes et al. (2024) by maintaining fixed teacher EMA and weight decay coefficients instead of using ramp-up schedule, as these variations showed minimal impact on downstream understanding tasks. Figure3 shows that extending the training schedule from 90K to 252K iterations yields a +0.8 average performance improvement with ViT-g models, validating the benefits of extended training durations. This schedule also facilitates progressive training by incrementally increasing video resolution during the cooldown phase.
 
 > **译**：V-JEPA 2 模型训练采用 warmup-constant（预热-常数）学习率调度，随后是冷却阶段（Zhai 等人，2022 年；Hägele 等人，2024 年）。与 Hägele 等人（2024 年）类似，我们发现该调度方案的性能与半余弦调度（Loshchilov 和 Hutter，2016 年）相当；它还使得探索长期训练运行更具成本效益，因为可以从常数阶段的不同检查点启动多个冷却运行。我们简化了 Bardes 等人（2024 年）的方案，保持固定的教师 EMA 和权重衰减系数，而不使用渐进式斜坡调度，因为这些变体对下游理解任务的影响微乎其微。图 3 显示，将训练计划从 90K 次迭代延长到 252K 次迭代，ViT-g 模型的平均性能提升了 +0.8，这验证了延长训练持续时间的好处。该计划还通过在冷却阶段逐步提高视频分辨率，促进了渐进式训练。
@@ -231,8 +223,6 @@ Efficient Progressive-Resolution Training.
 > **译**：高效的渐进分辨率训练。
 
 While most previous video encoders focus on short clips of 16 frames (roughly seconds) (Bardes et al., 2024; Wang et al., 2024b; Wang et al., 2023), we explore training with longer clips of up to 64 frames (16 seconds) at higher spatial resolutions. However, training time increases dramatically with longer durations and higher resolutions — training our ViT-g model on 64×384×38464\times 384\times 384 inputs would require roughly 6060 GPU-years (see Figure5, Middle). To reduce this, we adopt a progressive resolution strategy (Touvron et al., 2019; Oquab et al., 2023) that boosts training efficiency while maintaining downstream performance. Our training process begins with a warmup phase where we train on 16-frame, 256×256256\times 256-resolution videos with linear learning rate warmup over 12K iterations, followed by a main training phase with a constant learning rate for 228K iterations. Then, during the cooldown phase, we increase video duration and resolution while linearly decaying the learning rate over 12K iterations. Hence the additional computational overhead associated with training on longer-duration, higher-resolution videos is only incurred during the final cooldown phase. This approach enables efficient high-resolution training: as shown in Figure5 (Middle), we achieve an 8.4×8.4\times reduction in GPU time for a model that can ingest 64-frame, 384×384384\times 384 resolution inputs, compared to directly training such a model from scratch at full resolution throughout all phases of training. Furthermore, we still observe the benefits of a model that can process longer-duration and higher-resolution inputs as discussed next.
-
-> **译**：虽然以往的大多数视频编码器专注于 16 帧（大约几秒钟）的短剪辑（Bardes 等人，2024 年；Wang 等人，2024b；Wang 等人，2023 年），但我们探索了在更高空间分辨率下训练长达 64 帧（16 秒）的较长剪辑。然而，随着持续时间和分辨率的增加，训练时间急剧增加——在 \(64\times 384\times 384\) 输入上训练我们的 ViT-g 模型大约需要 60 个 GPU 年（见图 5，中）。为了减少这一开销，我们采用了一种渐进分辨率策略（Touvron 等人，2019 年；Oquab 等人，2023 年），在保持下游性能的同时提高训练效率。我们的训练过程从预热阶段开始，在此期间我们在 16 帧、\(256\times 256\) 分辨率的视频上进行训练，并在 12K 次迭代中进行线性学习率预热，随后是使用恒定学习率进行 228K 次迭代的主训练阶段。然后，在冷却阶段，我们增加视频持续时间和分辨率，同时在 12K 次迭代中线性衰减学习率。因此，与长持续时间、高分辨率视频训练相关的额外计算开销仅在最后的冷却阶段产生。这种方法实现了高效的高分辨率训练：如图 5（中）所示，对于能够输入 64 帧、\(384\times 384\) 分辨率输入的模型，我们实现了 8.4 倍的 GPU 时间缩减，而无需在所有训练阶段直接从头开始以全分辨率训练这样一个模型。此外，正如接下来所讨论的，我们仍然观察到了能够处理更长持续时间和更高分辨率输入的模型所带来的好处。
 
 Scaling temporal and spatial video resolution.
 
@@ -262,21 +252,15 @@ Model inputs.
 
 In each iteration of training we randomly sample a mini-batch of 4 second video clips from the Droid dataset, and, for simplicity, discard any videos shorter than 4 seconds, leaving us with a smaller subset of the dataset comprising under 62 hours of video. The video clips are sampled with resolution 256×256256\times 256 and a frame-rate of 4 frames-per-second (fps), yielding 16 frame clips denoted by (xk)k∈[16](x_{k})_{k\in[16]}, where each xkx_{k} represents a single video frame. The robot’s end-effector state in each observation is denoted by the sequence (sk)k∈[16](s_{k})_{k\in[16]}, where sks_{k} is a real-valued 7D vector defined relative to the base of the robot. The first three dimensions of sks_{k} encode the cartesian position of the end-effector, the next three dimensions encode its orientation in the form of extrinsic Euler angles, and the last dimension encodes the gripper state. We construct a sequence of actions (ak)k∈[15](a_{k})_{k\in[15]} by computing the change in end-effector state between adjacent frames. Specifically, each action aka_{k} is a real-valued 7-dimensional vector representing the change in end-effector state between frames kk and k+1k+1. We apply random-resize-crop augmentations to the sampled video clips with the aspect-ratio sampled in the range (0.75, 1.35).
 
-> **译**：在训练的每次迭代中，我们从 Droid 数据集中随机采样一个包含 4 秒视频片段的小批量，为简单起见，丢弃任何短于 4 秒的视频，从而得到包含不到 62 小时视频的数据集的较小子集。视频片段以 \(256 \times 256\) 的分辨率和每秒 4 帧（fps）的帧率进行采样，产生由 \((x_k)_{k\in[16]}\) 表示的 16 帧片段，其中每个 \(x_k\) 代表单个视频帧。机器人在每个观测中的末端执行器状态用序列 \((s_k)_{k\in[16]}\) 表示，其中 \(s_k\) 是相对于机器人基座定义的实值 7 维向量。\(s_k\) 的前三个维度编码末端执行器的主体笛卡尔位置，接下来的三个维度以外部欧拉角的形式编码其方向，最后一个维度编码夹爪状态。我们通过计算相邻帧之间末端执行器状态的变化来构建动作序列 \((a_k)_{k\in[15]}\)。具体而言，每个动作 \(a_k\) 是一个实值 7 维向量，表示帧 \(k\) 与 \(k+1\) 之间末端执行器状态的变化。我们对采样的视频片段应用随机缩放裁剪（random-resize-crop）增强，其宽高比在 \((0.75, 1.35)\) 范围内采样。
-
 Loss function.
 
 > **译**：损失函数。
 
 We use V-JEPA 2 encoder E⁡(⋅)E(\cdot) as an image encoder and encode each frame independently in a given clip to obtain a sequence of feature maps (zk)k∈[16](z_{k})_{k\in[16]}, where zk≔E⁡(xk)∈ℝH×W×Dz_{k}\coloneqq E(x_{k})\in\mathbb{R}^{H\times W\times D} with H×WH\times W denoting the spatial resolution of the feature map, and DD the embedding dimension. In practice, our feature maps are encoded using the ViT-g encoder and have the shape 16×16×140816\times 16\times 1408. Note that the encoder is kept frozen during this post-training phase. The sequence of feature maps, end-effector states, and actions are temporally interleaved as (ak,sk,zk)k∈[15](a_{k},s_{k},z_{k})_{k\in[15]} and processed with the transformer predictor network Pϕ​(⋅)P_{\phi}(\cdot) to obtain a sequence of next state representation predictions (z^k+1)k∈[15](\hat{z}_{k+1})_{k\in[15]}. The scalar-valued teacher-forcing loss function is finally computed as
 
-> **译**：我们使用 V-JEPA 2 编码器 \(E(\cdot)\) 作为图像编码器，并独立编码给定片段中的每一帧，以获得特征图序列 \((z_k)_{k\in[16]}\)，其中 \(z_k \coloneqq E(x_k)\in\mathbb{R}^{H\times W\times D}\)，\(H\times W\) 表示特征图的空间分辨率，\(D\) 表示嵌入维度。在实践中，我们的特征图使用 ViT-g 编码器进行编码，形状为 \(16\times 16\times 1408\)。请注意，在这一后训练阶段中，编码器保持冻结状态。特征图序列、末端执行器状态和动作在时间上交织为 \((a_k,s_k,z_k)_{k\in[15]}\)，并由 Transformer 预测器网络 \(P_\phi(\cdot)\) 处理，以获得下一状态表征预测序列 \((\hat{z}_{k+1})_{k\in[15]}\)。标量值的教师强制（teacher-forcing）损失函数最终计算为
-
  |  | ℒteacher-forcing​(ϕ)≔1T​∑k=1T∥z^k+1−zk+1∥1=1T​∑k=1T‖Pϕ​((at,st,E⁡(xt))t≤k)−E⁡(xk+1)‖1,\mathcal{L}_{\text{teacher-forcing}}(\phi)\coloneqq\frac{1}{T}\sum^{T}_{k=1}\lVert\hat{z}_{k+1}-z_{k+1}\rVert_{1}=\frac{1}{T}\sum^{T}_{k=1}\left\lVert P_{\phi}\left(\left(a_{t},s_{t},E(x_{t})\right)_{t\leq k}\right)-E(x_{k+1})\right\rVert_{1}, |  | (2)
 
 with T=15T=15. We also compute a two-step rollout loss to improve the model’s ability to perform autoregressive rollouts at inference time. For simplicity of exposition and with slight overloading of notation, let Pϕ(a^1:T;sk,zk)∈ℝH×W×DP_{\phi}(\hat{a}_{1:T};s_{k},z_{k})\in\mathbb{R}^{H\times W\times D} denote the final predicted state representation obtained by autoregressively running V-JEPA 2-AC with an action sequence (a^i)i∈[T](\hat{a}_{i})_{i\in[T]}, starting from (sks_{k}, zkz_{k}). We can now denote the rollout loss as:
-
-> **译**：其中 \(T=15\)。我们还计算了两步展开（rollout）损失，以提高模型在推理时执行自回归展开的能力。为阐述简单起见并稍微重载符号，令 \(P_\phi(\hat{a}_{1:T};s_k,z_k)\in\mathbb{R}^{H\times W\times D}\) 表示从 \((s_k, z_k)\) 开始，通过使用动作序列 \((\hat{i})_{i\in[T]}\) 自回归运行 V-JEPA 2-AC 获得的最终预测状态表征。我们现在可以将展开损失表示为：
 
  |  | ℒrollout(ϕ)≔∥Pϕ(a1:T,s1,z1)−zT+1∥1.\mathcal{L}_{\text{rollout}}(\phi)\coloneqq\lVert P_{\phi}(a_{1:T},s_{1},z_{1})-z_{T+1}\rVert_{1}. |  | (3)
 
@@ -300,8 +284,6 @@ Figure 6: V-JEPA 2-AC training. V-JEPA 2-AC is trained in an autoregressive fa
 
 The predictor network Pϕ​(⋅)P_{\phi}(\cdot) is a ∼\sim300M parameter transformer network with 24-layers, 16 heads, 1024 hidden dimension, and GELU activations. The action, end-effector state, and flattened feature maps input to the predictor are processed with separate learnable affine transformations to map them to the hidden dimension of the predictor. Similarly, the outputs of the last attention block of the predictor go through a learnable affine transformation to map them back to the embedding dimension of the encoder. We use our 3D-RoPE implementation to represent the spatiotemporal position of each video patch in the flattened feature map, while only applying the temporal rotary positional embeddings to the action and pose tokens. We use a block-causal attention pattern in the predictor so that each patch feature at a given time step can attend to the action, end-effector state, and other patch features from the same timestep, as well as those from previous time steps.
 
-> **译**：预测器网络 \(P_\phi(\cdot)\) 是一个包含约 3 亿参数的 Transformer 网络，具有 24 层、16 个注意力头、1024 隐层维度以及 GELU 激活函数。输入到预测器的动作、末端执行器状态和扁平化特征图通过单独的可学习仿射变换进行处理，将其映射到预测器的隐层维度。类似地，预测器最后一个注意力块的输出经过可学习仿射变换，将其映射回编码器的嵌入维度。我们使用我们的 3D-RoPE 实现来表示扁平化特征图中每个视频补丁（patch）的时空位置，同时仅将时间旋转位置嵌入应用于动作和姿态 Token。我们在预测器中使用块因果注意力模式，以便给定时间步的每个补丁特征可以关注来自同一时间步以及先前时间步的动作、末端执行器状态和其他补丁特征。
-
 ### 3.2 Inferring Actions by Planning
 
 Energy minimization.
@@ -310,13 +292,9 @@ Energy minimization.
 
 Given an image of the goal state, we leverage V-JEPA 2-AC for downstream tasks by planning. Specifically, at each time step, we plan an action sequence for a fixed time horizon by minimizing a goal-conditioned energy function. We then execute the first action, observe the new state, and repeat the process. Let sks_{k} denote the current end-effector state, and xkx_{k} and xgx_{g} denote the current observed frame and goal image, respectively, which are separately encoded with the video encoder to obtain the feature maps zkz_{k} and zgz_{g}. Given a planning horizon, TT, we optimize a sequence of robot actions, (ai⋆)i∈[T](a^{\star}_{i})_{i\in[T]}, by minimizing a goal-conditioned energy function,
 
-> **译**：给定目标状态的图像，我们通过规划利用 V-JEPA 2-AC 来执行下游任务。具体来说，在每个时间步，我们通过最小化目标条件能量函数，为固定的时间视野（horizon）规划动作序列。然后我们执行第一个动作，观测新状态，并重复此过程。令 \(s_k\) 表示当前的末端执行器状态，\(x_k\) 和 \(x_g\) 分别表示当前观测到的帧和目标图像，它们分别用视频编码器进行编码以获得特征图 \(z_k\) 和 \(z_g\)。给定规划视野 \(T\)，我们通过最小化目标条件能量函数来优化机器人动作序列 \((a^\star_i)_{i\in[T]}\)，
-
  |  | ℰ(a^1:T;zk,sk,zg)≔∥P(a^1:T;sk,zk)−zg∥1,\mathcal{E}(\hat{a}_{1:T};\ z_{k},s_{k},z_{g})\coloneqq\lVert P(\hat{a}_{1:T};s_{k},z_{k})-z_{g}\rVert_{1}, |  | (5)
 
 such that (ai⋆)i∈[T]≔argmina^1:Tℰ(a^1:T;zk,sk,zg)(a^{\star}_{i})_{i\in[T]}\coloneqq\text{argmin}_{\hat{a}_{1:T}}\ \mathcal{E}(\hat{a}_{1:T};\ z_{k},s_{k},z_{g}). As illustrated in Figure7, the model infers an action sequence (ai⋆)i∈[T](a^{\star}_{i})_{i\in[T]} by selecting a trajectory that minimizes the L1 distance between the world model’s imagined state representation TT steps into the future and its goal representation. In practice, we minimize (5) in each planning step using the Cross-Entropy Method (Rubinstein, 1997), and only execute the first action on the robot before re-planning, as in receding horizon control.
-
-> **译**：通过使得 \((a^{\star}_{i})_{i\in[T]}\coloneqq\text{argmin}_{\hat{a}_{1:T}}\ \mathcal{E}(\hat{a}_{1:T};\ z_{k},s_{k},z_{g})\)。正如图 7 所示，模型通过选择能够最小化世界模型在未来 \(T\) 步的想象状态表示与目标表示之间 L1 距离的轨迹，来推断动作序列 \((a^{\star}_{i})_{i\in[T]}\)。在实践中，我们在每个规划步骤中使用交叉熵方法（Rubinstein, 1997）最小化式（5），并且在重新规划之前仅在机器人上执行第一个动作，类似于滚动时域控制（receding horizon control）。
 
 ## 4 Planning: Zero-shot Robot Control
 
@@ -384,11 +362,7 @@ Figure8 shows the Euclidean distance between the end-effector and its goal posit
 
 In Figure9, we visualize the V-JEPA 2-AC energy landscape from equation (5) for the Δ​y\Delta y reaching task as a function of a single cartesian-control action, sweeping Δ​x\Delta x and Δ​y\Delta y while holding Δ​z=0\Delta z=0 fixed. The energy function achieves its minimum near the ground-truth action, providing further evidence that the model has learned to reasonably infer the effect of actions without requiring precision sensing. It is also interesting to observe that the energy landscape induced by V-JEPA 2-AC is relatively smooth and locally convex, which should facilitate planning.
 
-> **译**：在图 9 中，我们针对 \(\Delta y\) 到达任务，可视化了式（5）中的 V-JEPA 2-AC 能量地形图，其作为单一笛卡尔控制动作的函数，在保持 \(\Delta z=0\) 不变的同时对 \(\Delta x\) 和 \(\Delta y\) 进行扫描。该能量函数在接近真实动作处达到最小值，这进一步证明了模型已经学会了在无需精密传感的情况下合理推断动作的影响。同样有趣的是，由 V-JEPA 2-AC 诱导的能量地形图相对平滑且局部凸起，这将有助于规划。
-
 Figure 9: V-JEPA 2-AC Energy Landscape. Energy landscape for single-goal reaching task with respect to end-effector cartesian-control action (sweeping Δ​x\Delta x and Δ​y\Delta y while holding Δ​z=0\Delta z=0 fixed); ground truth action relating goal image to start frame is located at (Δ​x,Δ​y)=(0,−0.1)(\Delta x,\Delta y)=(0,-0.1). We see that the energy function achieves its minimum around (Δ​x,Δ​y)≈(0,−0.05)(\Delta x,\Delta y)\approx(0,-0.05), indicating that the model has learned to reasonably infer the effect of actions without requiring precision sensing.Prehensile manipulation.
-
-> **译**：图 9：V-JEPA 2-AC 能量景观。针对单目标到达任务、关于末端执行器笛卡尔控制动作（在保持 \(\Delta z=0\) 不变的同时扫描 \(\Delta x\) 和 \(\Delta y\)）的能量景观；将目标图像与起始帧关联的真实动作位于 \((\Delta x, \Delta y) = (0, -0.1)\)。可以看出，能量函数在 \((\Delta x, \Delta y) \approx (0, -0.05)\) 附近达到最小值，这表明该模型在无需高精度传感的情况下，已经学会了合理推断动作的效果。抓取操作。
 
 Next, we evaluate all models on more challenging prehensile object manipulation tasks, namely grasp, reach with object, and pick-and-place. Success rates are reported in Table2 and Table3, and averaged across 10 trials with various permutations to the task across trials (e.g., object location, starting pose, etc.). For the grasp and reach with object tasks the model is shown a single goal image. For the pick-and-place tasks we present two sub-goal images to the model in addition to the final goal. The first goal image shows the object being grasped, the second goal image shows the object in the vicinity of the goal position. The model first optimizes actions with respect to the first sub-goal for 4 time-steps before automatically switching to the second sub-goal for the next 10 time-steps, and finally the third goal for the last 4 time-steps. Examples of robot execution for the pick-and-place task are shown in Figure10. Start and goal frames for all individual tasks in Lab 1 are shown in SectionB.2. The grasp task requires precise control from visual feedback to correctly grip the object. The reach with object task requires the model to navigate while holding an object, which necessitates a basic understanding of intuitive physics to avoid dropping the object. Finally, the pick-and-place task tests for the ability to compose these atomic skills.
 
@@ -477,8 +451,6 @@ We train an 4-layers attentive probe on top of the frozen encoder output using t
 > **译**：我们在每个任务的训练数据基础之上，在冻结的编码器输出端训练了一个 4 层的注意力探针。我们的注意力探针由四个 Transformer 块组成，其中最后一个块用使用可学习查询 Token 的交叉注意力层替换了标准的自注意力。按照标准做法，在推理期间从视频中采样具有固定帧数的多个剪辑（clip）。然后，将分类 Logits 在各个剪辑上取平均。我们将分辨率保持得与 V-JEPA 2 预训练时使用的分辨率相似。我们在 C.2 节中对注意力探针的层数进行了消融实验，并详细说明了下游任务中使用的剪辑数量、剪辑大小以及其他超参数。
 
 Table 4: Action and Object Classification. We report the classification performance of V-JEPA 2 models pretrained on 64 frames at resolution 256×256256\times 256 for all models, except V-JEPA 2 ViT-g384 which was pretrained at resolution 384×384384\times 384, on action and object classification, and compare their performance with state-of-art image and video encoders. All models follow the same evaluation protocol except for V-JEPA 2 ViT-g384. We use 256×256256\times 256 resolution with 16×2×316\times 2\times 3 inputs for SSv2 (16 frames clip, 2 temporal crops, 3 spatial crops), 16×8×316\times 8\times 3 for K400, 32×8×332\times 8\times 3 for COIN and 32×4×332\times 4\times 3 for Diving-48 and Jester. V-JEPA 2 ViT-g384 uses a higher resolution of 384×384384\times 384 for all six tasks, and additionally uses 64×2×364\times 2\times 3 inputs for SSv2 and 32x8x3 inputs for COIN. Our V-JEPA 2 ViT-g significantly outperforms other vision encoders on motion understanding tasks and is competitive on appearance tasks. It achieves the best average performance of 87.587.5 across all image and videos encoders. V-JEPA 2 ViT-g384 further improves results consistently across tasks, reaching 88.288.2 average performance. ∗*: PEcoreG achieves an accuracy 89.8%89.8\% on ImageNet using an attentive probe and input resoluton of 448448px (Bolya et al., 2025). We use an input resolution of 256256px and a different probe architecture in our case.
-
-> **译**：表 4：动作和物体分类。我们报告了所有使用 64 帧、分辨率为 256×256 预训练的 V-JEPA 2 模型（V-JEPA 2 ViT-g384 除外，其预训练分辨率为 384×384）在动作和物体分类上的分类性能，并将其性能与最先进的图像和视频编码器进行了比较。除 V-JEPA 2 ViT-g384 外，所有模型均遵循相同的评估协议。对于 SSv2，我们使用 256×256 分辨率及 16×2×3 的输入（16 帧剪辑、2 个时间裁剪、3 个空间裁剪）；对于 K400，使用 16×8×3 的输入；对于 COIN，使用 32×8×3 的输入；对于 Diving-48 和 Jester，使用 32×4×3 的输入。V-JEPA 2 ViT-g384 在所有六个任务中均采用 384×384 的更高分辨率，此外 SSv2 还使用了 64×2×3 的输入，COIN 使用了 32x8x3 的输入。我们的 V-JEPA 2 ViT-g 在运动理解任务上明显优于其他视觉编码器，在外观任务上也极具竞争力。它在所有图像和视频编码器中实现了 87.5 的最佳平均性能。V-JEPA 2 ViT-g384 进一步在各项任务中持续提升结果，平均性能达到 88.2。*：PEcoreG 在使用注意力探针和 448px 输入分辨率的 ImageNet 上达到了 89.8% 的准确率（Bolya et al., 2025）。在我们的实验中，我们使用了 256px 的输入分辨率以及不同的探针架构。
 
  |  |  |  | Motion Understanding | Appearance Understanding
 
@@ -588,8 +560,6 @@ Results.
 
 Table5 summarizes the results on the EK100 action anticipation benchmark. We compare V-JEPA 2 ViT-L, ViT-H and ViT-g encoders, increasing parameter count from 300 millions to 1 billion. All three leverage 32 frames with 8 frames per second at resolution 256×256256\times 256 as video context. We also report results of ViT-g384 which uses a resolution of 384×384384\times 384. V-JEPA 2 demonstrates a linear scaling behavior with respect to model size, in terms of action prediction recall-at-5. V-JEPA 2 ViT-L with 300300 million parameters achieves 32.732.7 recall-at-5. Increasing the size of the model to 1 billion parameters leads to a +5.3+5.3 point improvement with an action recall-at-5 of 38.038.0. Furthermore, V-JEPA 2 benefits from using a context with higher resolution, and V-JEPA 2 ViT-g384 at resolution 384×384384\times 384 improves recall-at-5 by an additional +1.7+1.7 points over the other models using 256×256256\times 256 resolution.
 
-> **译**：表 5 总结了 EK100 动作预判基准测试的结果。我们对比了 V-JEPA 2 ViT-L、ViT-H 和 ViT-g 编码器，参数量从 3 万万（3 亿）到 10 亿不等。这三者均利用分辨率为 \(256 \times 256\) 的 32 帧（每秒 8 帧）作为视频上下文。我们还报告了使用 \(384 \times 384\) 分辨率的 ViT-g384 的结果。就动作预测的 Recall-at-5 而言，V-JEPA 2 表现出与模型规模相关的线性扩展行为。具有 3 亿参数的 V-JEPA 2 ViT-L 实现了 32.7 的 Recall-at-5。将模型规模扩大到 10 亿参数带来了 +5.3 点的性能提升，动作 Recall-at-5 达到 38.0。此外，V-JEPA 2 从使用更高分辨率的上下文中获益，分辨率为 \(384 \times 384\) 的 V-JEPA 2 ViT-g384 比使用 \(256 \times 256\) 分辨率的其他模型将 Recall-at-5 额外提升了 +1.7 点。
-
 V-JEPA 2 outperforms the previous state-of-the-art model PlausiVL by a significant margin, even with its 300 million parameters compared to the 8 billion parameters used in PlausiVL. In particular, V-JEPA 2 ViT-g384 demonstrates a +12.1+12.1 points improvement over PlausiVL on action recall-at-5, corresponding to a 44%44\% relative improvement.
 
 > **译**：V-JEPA 2 以显著优势超越了先前的最先进模型 PlausiVL，尽管其参数量仅为 3 亿，而 PlausiVL 使用了 80 亿参数。特别是，V-JEPA 2 ViT-g384 在动作 Recall-at-5 上比 PlausiVL 提高了 +12.1 点，相当于 44% 的相对提升。
@@ -648,19 +618,13 @@ PerceptionTest
 
 SFT / Acc
 
- |
-
 MVP
 
 Paired-Acc
 
- |
-
 TempCompass
 
 multi-choice
-
- |
 
 TemporalBench
 
@@ -668,19 +632,13 @@ TemporalBench
 
 (MBA-short QA)
 
- |
-
 TVBench
 
 Acc
 
- |
-
 TOMATO
 
 Acc
-
- |
 
 MVBench
 
@@ -708,19 +666,13 @@ PerceptionTest
 
 SFT / Acc
 
- |
-
 MVP
 
 Paired-Acc
 
- |
-
 TempCompass
 
 multi-choice
-
- |
 
 TemporalBench
 
@@ -728,19 +680,13 @@ TemporalBench
 
 (MBA-short QA)
 
- |
-
 TVBench
 
 Acc
 
- |
-
 TOMATO
 
 Acc
-
- |
 
 MVBench
 
@@ -786,19 +732,13 @@ PerceptionTest
 
 Test Acc
 
- |
-
 MVP
 
 Paired-Acc
 
- |
-
 TempCompass
 
 multi-choice
-
- |
 
 TemporalBench
 
@@ -806,19 +746,13 @@ TemporalBench
 
 (MBA-short QA)
 
- |
-
 TOMATO
 
 Acc
 
- |
-
 TVBench
 
 Acc
-
- |
 
 MVBench
 
@@ -904,7 +838,7 @@ Finally, in this work we scaled V-JEPA 2 models up to a modest 1B parameters. T
 
 We thank Rob Fergus, Joelle Pineau, Stephane Kasriel, Naila Murray, Mrinal Kalakrishnan, Jitendra Malik, Randall Balestriero, Julen Urain, Gabriel Synnaeve, Michel Meyer, Pascale Fung, Justine Kao, Florian Bordes, Aaron Foss, Nikhil Gupta, Cody Ohlsen, Kalyan Saladi, Ananya Saxena, Mack Ward, Parth Malani, Shubho Sengupta, Leo Huang, Kamila Benzina, Rachel Kim, Ana Paula Kirschner Mofarrej, Alyssa Newcomb, Nisha Deo, Yael Yungster, Kenny Lehmann, Karla Martucci, and the PerceptionLM team, including Christoph Feichtenhofer, Andrea Madotto, Tushar Nagarajan, and Piotr Dollar for their feedback and support of this project.
 
-> **译**：我们感谢 Rob Fergus、Joelle Pineau、Stephane Kasriel、Naila Murray、Mrinal Kalakrishnan、Jitendra Malik、Randall Balestriero、Julen Urain、Gabriel Synnaeve、Michel Meyer、Pascale Fung、Justine Kao、Florian Bordes、Aaron Foss、Nikhil Gupta、Cody Ohlsen、Kalyan Saladi、Ananya Saxena、Mack Ward、Parth Malani、Shubho Sengupta、Leo Huang、Kamila Benzina、Rachel Kim、Ana Paula Kirschner Mofarrej、Alyssa Newcomb、Nisha Deo、Yael Yungster、Kenny Lehmann、Karla Martucci，以及 PerceptionLM 团队（包括 Christoph Feichtenhofer、Andrea Madotto、Tushar Nagarajan 和 Piotr Dollar）对本项目的反馈和支持。
+> **译**：我们感谢 Rob Fergus、Joelle Pineau、Stephane Kasriel、Naila Murray、Mrinal Kalakrishnan、Jitendra Malik、Randall Balestriero、Julen Urain、Gabriel Synnaeve、Michel Meyer、Pascale Fung、Justine Kao、Florian Bordes、Aaron Foss、Nikhil Gupta、Cody Ohlsen、Kalyan Saladi、Ananya Saxena、Mack Ward、Parth Malani、Shubho Sengupta、Leo Huang、Kamila Benzina、Rachel Kim、Ana Paula Kirschner Mofarrej、Alyssa Newcomb、Nisha Deo、Yael Yungster、Kenny Lehmann、Karla Martucci，以及包括 Christoph Feichtenhofer、Andrea Madotto、Tushar Nagarajan 和 Piotr Dollar 在内的 PerceptionLM 团队对本项目提供的反馈与支持。
 
 ## References
 
@@ -1155,8 +1089,6 @@ We began curation of YT1B by applying scene extraction via the PySceneDetect lib
 
 Cluster-based retrieval matches the support, but not the weighting, of the target distribution. We use a weighted sampling scheme to rebalance the data to better match the target distribution. W sample from the clusters using a weighted sampling strategy: wc=∑d=1Dwd×Nd,cNdw_{c}=\sum_{d=1}^{D}w_{d}\times\frac{N_{d,c}}{N_{d}} where wcw_{c} is the weighting coefficient for the ccth cluster, wdw_{d} is the weighting coefficient for the ddth target dataset (from Table11, Nd,cN_{d,c} is the number of samples from the ddth dataset in the ccth cluster, NdN_{d} is the total number of samples in the ddth dataset, and DD is the total count of target datasets. We assigned the retrieval weights approximately based on how many scenes were retrieved by each target dataset, with some extra weighting assigned to EpicKitchen. This gave a final curated dataset with statistics more closely matching those of handcrafted datasets from the literature. We found that in isolation, using curated YT1B in place of its uncurated counterpart gave much better results on downstream understanding tasks (see Figure4).
 
-> **译**：基于聚类的检索匹配了目标分布的支持集，但并未匹配其权重。我们采用加权采样方案来重新平衡数据，以更好地匹配目标分布。我们使用加权采样策略从聚类中进行采样：\(w_{c}=\sum_{d=1}^{D}w_{d}\times\frac{N_{d,c}}{N_{d}}\)，其中 \(w_c\) 是第 \(c\) 个聚类的加权系数，\(w_d\) 是第 \(d\) 个目标数据集的加权系数（来自表 11），\(N_{d,c}\) 是第 \(d\) 个数据集在第 \(c\) 个聚类中的样本数，\(N_d\) 是第 \(d\) 个数据集中的样本总数，\(D\) 是目标数据集的总数。我们根据每个目标数据集检索到的场景数量大致分配检索权重，并对 EpicKitchen 赋予了一些额外的权重。这产生了一个最终的精选数据集，其统计数据与文献中的手工制作数据集更加吻合。我们发现，单独使用精选的 YT1B 代替未经精选的对应数据集，在下游理解任务上取得了显著更好的结果（见图 4）。
-
 Table 11: Data Curation Statistics. We summarized the number of extracted scenes and hours of videos across clusters extracted from YT1B. The final line includes duplicates among retrievals of K710, SSv2, COIN, and EpicKitchen.
 
 > **译**：表 11：数据精选统计。我们总结了从 YT1B 提取的聚类中提取的场景数量以及视频小时数。最后一行包括 K710、SSv2、COIN 和 EpicKitchen 检索结果之间的重复项。
@@ -1331,8 +1263,6 @@ V-JEPA 2-AC imagination: move with open gripper
 
 To visualize the model’s predictions, we train a frame decoder on the Droid dataset that maps the V-JEPA 2 representations to human-interpretable pixels. Specifically, we process 4 frame clips with the frozen V-JEPA 2 video encoder, decode each frame separately using our decoder network, and then update the weights of the decoder using a mean-squared error (L2) pixel reconstruction loss. The decoder is a feedforward network (fully deterministic regression model that does not use any sampling internally) with output dimension 256×256×3256\times 256\times 3, parameterized as a ViT-L. We train the decoder for 150000 optimization steps using AdamW with a fixed weight decay of 0.10.1, gradient clipping of 1.01.0, and a batch size of 10241024 frames. We linearly warmup the learning rate for 2000 steps to a peak value of 5×10−45\times 10^{-4} and then decay it following a cosine schedule. For inference, we take the decoder trained on the V-JEPA 2 encoder and apply it off-the-shelf to the representations produced by the V-JEPA 2-AC predictor. The decision to only use use a simple feedforward architecture and decode representations at the frame level (as opposed to video level), is to better leverage the decoder as an interpretability tool to analyze the V-JEPA 2-AC rollouts for a set of robot action sequences.
 
-> **译**：为了可视化模型的预测，我们在 Droid 数据集上训练了一个帧解码器，将 V-JEPA 2 表征映射到人类可解释的像素。具体而言，我们用冻结的 V-JEPA 2 视频编码器处理 4 帧片段，用我们的解码器网络分别解码每一帧，然后使用均方误差（L2）像素重建损失更新解码器的权重。该解码器是一个输出维度为 \(256\times 256\times 3\)、参数化为 ViT-L 的前馈网络（完全确定性的回归模型，内部不使用任何采样）。我们使用 AdamW 训练解码器 150000 个优化步，固定权重衰减为 0.1，梯度裁剪为 1.0，批量大小为 1024 帧。我们将学习率线性预热 2000 步至峰值 \(5\times 10^{-4}\)，然后按照余弦调度进行衰减。在推理时，我们采用在 V-JEPA 2 编码器上训练好的解码器，并将其直接应用于 V-JEPA 2-AC 预测器生成的表征。决定仅使用简单的前馈架构并在帧级别（而不是视频级别）解码表征，是为了更好地将解码器用作可解释性工具，以分析一组机器人动作序列的 V-JEPA 2-AC 展开。
-
 In Figure15(a), we show the video frames of a ground-truth trajectory from a robot in our lab (top row), the decoded V-JEPA 2 encoder representations of each frame (middle row), and the decoded V-JEPA 2-AC world model rollout using the ground-truth action sequence and a single starting frame as context (bottom row). Reconstructions of the V-JEPA 2 representations (middle row) show that the encoder captures the salient parts of the scene necessary for vision-based control; blurry background generation can be partially attributed to the low-capacity of our feedforward frame decoder. Reconstructions of the V-JEPA 2-AC rollout show that the action-conditioned world model successfully animates the robot while keeping the background and non-interactated objects (e.g., the shelf) unaffected. We also see that, with a closed gripper, the model correctly predicts the movement of the cup with the arm, suggesting a reasonable understanding of intuitive physics (e.g., object constancy, shape constancy, and gravity), but we do observe error accumulation as the world model predicts the location of the cup to be slightly lower than that of the real trajectory in the final frame. In Figure15(b) we explore how the V-JEPA 2-AC predictions change when driving the model with identical action sequences, but in one cause using a closed gripper (top row) and in the other with an open gripper (bottom row). The world model predicts the location of the cup to be unchanged across time steps when using an open gripper action sequence.
 
 > **译**：在图 15(a) 中，我们展示了我们实验室中机器人真实轨迹的视频帧（顶行）、每一帧经解码的 V-JEPA 2 编码器表征（中行），以及利用真实动作序列和单个起始帧作为上下文的解码后 V-JEPA 2-AC 世界模型展开（底行）。对 V-JEPA 2 表征的重建（中行）表明，编码器捕捉到了基于视觉控制所需的场景显著部分；背景生成模糊的部分原因可归咎于我们前馈帧解码器的低容量。对 V-JEPA 2-AC 展开的重建表明，动作条件世界模型成功地让机器人动起来，同时保持背景和未交互的物体（例如架子）不受影响。我们还发现，在夹爪闭合的情况下，模型能够随手臂正确预测杯子的运动，这表明其对直觉物理学（例如物体恒常性、形状恒常性和重力）有合理的理解，但随着世界模型预测杯子的位置在最后一帧比真实轨迹略低，我们确实观察到了误差累积。在图 15(b) 中，我们探究了当使用相同的动作序列驱动模型，但在一种情况下使用闭合夹爪（顶行）、另一种情况下使用张开夹爪（底行）时，V-JEPA 2-AC 的预测如何变化。在使用张开夹爪动作序列时，世界模型预测杯子的位置在各个时间步保持不变。
@@ -1349,19 +1279,13 @@ In practice, we manually tried different camera positions before settling on one
 
 We sweep several camera positions around the robot base, which we describe as a clockwise angular position around the center of the table, with 0 degrees being located at the robot base, and 90 degrees being left of the robot base. Since we train on the left exocentric camera views from the Droid dataset, we sweep camera positions between roughly 35 degrees and 85 degrees. Next, for each camera position, we collect a 201 step trajectory of random robot movements within the horizontal x-y plane. For each pair of adjacent frames in this 201 step trajectory, we compute the optimal action inferred by V-JEPA 2-AC, i.e., the action that minimizes the energy function in eq. (5) given a 1-step rollout. This allows us to construct a dataset for each camera position consisting of real action versus inferred action pairs. We only focus on the Δ​x\Delta x and Δ​y\Delta y cartesian control actions (first two dimensions of the action vector) for our analysis. Let A∈ℝ200×2A\in\mathbb{R}^{200\times 2} denote the inferred actions and B∈ℝ200×2B\in\mathbb{R}^{200\times 2} denote the ground truth actions. Based on this, we can solve a linear least squares problem to identify the linear transformation W⋆∈ℝ2×2W^{\star}\in\mathbb{R}^{2\times 2} that maps inferred actions AA to real actions BB,
 
-> **译**：我们在机器人基座周围扫描了几个相机位置，这些位置被描述为围绕桌子中心顺时针方向的角度位置：0度位于机器人基座处，90度位于机器人基座左侧。由于我们在 Droid 数据集的左侧外参相机视角上进行训练，因此我们将相机位置扫描范围设定在大约 35 度到 85 度之间。接下来，对于每个相机位置，我们收集一条包含 201 个步骤的轨迹，其中包含机器人水平 x-y 平面内的随机运动。对于该 201 步轨迹中的每一对相邻帧，我们计算由 V-JEPA 2-AC 推断出的最优动作，即在给定 1 步展开（rollout）的情况下，使式（5）中的能量函数最小化的动作。这使我们能够针对每个相机位置构建一个由真实动作与推断动作对组成的数据集。在我们的分析中，我们仅关注 $\Delta x$ 和 $\Delta y$ 笛卡尔控制动作（动作向量的前两个维度）。设 $A \in \mathbb{R}^{200 \times 2}$ 表示推断动作，$B \in \mathbb{R}^{200 \times 2}$ 表示真实动作。基于此，我们可以求解一个线性最小二乘问题，以确定将推断动作 $A$ 映射到真实动作 $B$ 的线性变换 $W^{\star} \in \mathbb{R}^{2 \times 2}$，
-
  |  | W⋆=argminW∈ℝ2×2​∥A​W−B∥2.W^{\star}=\underset{W\in\mathbb{R}^{2\times 2}}{\text{argmin}}\ \lVert AW-B\rVert_{2}. |
 
 The mean absolute prediction error for all camera position is roughly 1.61.6cm (compared to a ground truth delta pose of roughly 55cm), suggesting that the error is systematic. In addition, we observe that for each camera position, the matrix W⋆W^{\star} has condition number ≈1.5\approx 1.5, i.e., modulo a fixed scalar coefficient, W⋆W^{\star} is approximately a rotation matrix, and thus we can compute the rotation error in the inferred coordinate axis by using
 
-> **译**：所有相机位置的平均绝对预测误差大约为 $1.6\,\text{cm}$（相比之下，真实位姿差约为 $5\,\text{cm}$），这表明该误差具有系统性。此外，我们观察到对于每个相机位置，矩阵 $W^{\star}$ 的条件数 $\approx 1.5$，即在相差一个固定标量系数的情况下， $W^{\star}$ 近似为一个旋转矩阵，因此我们可以通过以下公式计算推断坐标轴中的旋转误差：
-
  |  | W⋆≈W¯⋆=[cos⁡θ−sin⁡θsin⁡θcos⁡θ],W^{\star}\approx\overline{W}^{\star}=\begin{bmatrix}\cos\theta&-\sin\theta\\ \sin\theta&\cos\theta\end{bmatrix}, |
 
 with W¯⋆≔U​V⊤\overline{W}^{\star}\coloneq UV^{\top} where UU and VV are the left and right singular vectors of W⋆W^{\star}, respectively.
-
-> **译**：其中 $\overline{W}^{\star} \coloneq UV^{\top}$，$U$ 和 $V$ 分别为 $W^{\star}$ 的左奇异向量和右奇异向量。
 
 Figure16 shows the camera position plotted against the rotation error in the V-JEPA 2-AC inferred coordinate axis. We observe that the rotation error in the inferred coordinate axis is almost a linear function of the camera position. We can most clearly see the effects of rotation errors in the inferred coordinate axis in our single-goal reaching experiments in Figure8. While the model is always able to move the arm within 44 cm of the goal based on visual feedback from the monocular RGB camera, rotation errors in the inferred coordinate axis result in relatively suboptimal actions at each planning step, yielding a non-maximal, albeit monotonic, decrease in the distance to goal at each step.
 
@@ -1392,8 +1316,6 @@ Evaluation setup parameters.
 > **译**：评估设置参数。
 
 All models follow the same evaluation protocol and use a resolution of 256×256256\times 256, except our V-JEPA 2 ViT-g384. For video evaluations, we sampled multiple clip segments from each input video. During validation, we also extracted three spatial views from each segment (instead of one view during training). The number of clip segments, frame step parameter, and global batch size vary for each eval; parameters used for each evaluation can be found in Table15. By default, we use 16×2×316\times 2\times 3 inputs for SSv2 (16 frames clip, 2 temporal crops, 3 spatial crops), 16×8×316\times 8\times 3 for K400, 32×8×332\times 8\times 3 for COIN, and 32×4×332\times 4\times 3 for Diving-48 and Jester. V-JEPA 2 ViT-g384 uses a higher resolution of 384×384384\times 384 for K400, COIN, Diving-48, and Jester, 512×512512\times 512 for ImageNet and 384×384384\times 384 with 64×2×364\times 2\times 3 inputs for SSv2.
-
-> **译**：除了我们的 V-JEPA 2 ViT-g384 之外，所有模型都遵循相同的评估协议，并使用 $256 \times 256$ 的分辨率。对于视频评估，我们从每个输入视频中采样了多个片段（clip）区间。在验证期间，我们还从每个片段中提取了三个空间视图（而不是训练期间的一个视图）。每个评估的片段区间数量、帧步长参数和全局批大小各不相同；各项评估所使用的参数可以在表 15 中找到。默认情况下，对于 SSv2，我们使用 $16 \times 2 \times 3$ 的输入（16 帧片段、2 个时间裁剪、3 个空间裁剪）；对于 K400，使用 $16 \times 8 \times 3$；对于 COIN，使用 $32 \times 8 \times 3$；对于 Diving-48 和 Jester，使用 $32 \times 4 \times 3$。V-JEPA 2 ViT-g384 针对 K400、COIN、Diving-48 和 Jester 使用 $384 \times 384$ 的更高分辨率，针对 ImageNet 使用 $512 \times 512$ 的分辨率，针对 SSv2 则使用 $384 \times 384$ 分辨率及 $64 \times 2 \times 3$ 的输入。
 
 ImageNet evaluation.
 
@@ -1520,8 +1442,6 @@ Evaluation setup parameters.
 > **译**：评估设置参数。
 
 We use a focal loss (Lin et al., 2017) with a α=0.25\alpha=0.25 and γ=2.0\gamma=2.0 when training the probe; this loss is more suited for training with long-tailed imbalanced class distributions. We use a context of 32 frames with a frame-rate of 8 frames per second at resolution 256×256256\times 256 for V-JEPA 2 ViT-L, ViT-H, and ViT-g; and resolution 384×384384\times 384 for V-JEPA 2 ViT-g384. During probe training, we randomly sample an anticipation time between 0.250.25 and 1.751.75 seconds, and an anticipation point between 0.00.0 and 0.250.25. The anticipation point identifies a point in the action segment from which to perform anticipation; i.e., an anticipation point of 00 means that we predict the representation of the first frame in the action segment using our V-JEPA 2 predictor before feeding it to the probe, whereas an anticipation point of 11 means that we predict the representation of the last frame in the action segment before feeding it to the probe. The validation anticipation time is set to 1 second and the validation anticipation point is set to 00. We provide a summary of the hyperparameters, including the optimization parameters in Table19.
-
-> **译**：我们在训练探针时使用了焦点损失（focal loss，Lin 等人，2017），其参数为 \(\alpha=0.25\) 和 \(\gamma=2.0\)；这种损失函数更适合长尾不平衡的类别分布训练。对于 V-JEPA 2 ViT-L、ViT-H 和 ViT-g，我们使用 32 帧的上下文、每秒 8 帧的帧率以及 \(256\times 256\) 的分辨率；对于 V-JEPA 2 ViT-g384，则使用 \(384\times 384\) 的分辨率。在探针训练期间，我们随机采样 0.25 到 1.75 秒之间的预期时间（anticipation time），以及 0.0 到 0.25 之间的预期点（anticipation point）。预期点确定了动作片段中开始进行预期的点；即，预期点为 0 意味着在使用 V-JEPA 2 预测器将其输入探针之前，预测动作片段中第一帧的表征，而预期点为 1 意味着在预测之前，预测动作片段中最后一帧的表征。验证预期时间设为 1 秒，验证预期点设酮为 0。我们在表 19 中总结了超参数，包括优化参数。
 
 Table 19: Action Anticipation Evaluation params. Default parameters used for the EK100 Action Anticipation evaluation.
 

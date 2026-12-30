@@ -876,31 +876,31 @@
 
 [1:52:40](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6760s) But what's interesting, you know, is I didn't realize that pharma companies bioprospect from the jungle, they still send people to the jungle. We always think of the jungle as like this place that only shamans go, right? You know, but no, American and Swiss and German companies send bio prospectors down there to isolate compounds from plants. With the understanding, there are all these medicines there. But we don't hear about all the others. The interesting thing about peptides is that this is the 1st time that we are bioprospecting from the body.
 
-> **译**：这些是人体自身产生的物质。我不能把这种理解归功于自己，这种区分——我认为人们理解这一点至关重要——来自于阿布德·巴克里（Abud Bakri）博士，这位医学博士，也就是你我都熟悉的那个，在我看来，他真正理解多肽的生物学特性；而且由于他是一位从事多肽生物学之外临床实践的医生，我想他是一个重症监护专家，所以他现在能够看清全貌。是的，胰岛素就是一种多肽，它来自人体；但对于所有这些多肽，现在的制药公司都在思考：人体究竟在制造什么？
+> **译**：但有意思的是，你知道吗，我之前并不知道制药公司会在丛林里做生物勘探，他们现在依然会派人去丛林。我们总以为丛林是只有萨满才会去的地方，对吧？但其实不是，美国、瑞士和德国的公司都会派生物勘探人员去那里，从植物中分离化合物，因为他们知道那里藏着各种各样能入药的成分。只是其他那些情况我们很少听说罢了。而多肽有趣的地方在于，这是我们第一次从人体自身进行生物勘探。
 
 [1:53:11](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6791s) These are things that the body makes. And I can't take credit for that understanding, that's really, that distinction, which I think is a key one for people to understand, is Dr. Abud Bakri, this, you know, MD, who, uh, you and I are familiar with, who, in my mind, just really understands the biology of peptides, and because he's a practicing physician outside of peptide biology, I think he's an intensive care guy, or critical care. He can kind of see the picture now. Yes, insulinza peptide. came from the body, but all these peptides, now pharma companies are like, what is the body making?
 
-> **译**：就像GLP（胰高血糖素样肽）的情况一样。当你将GLP的水平提高两倍、四倍时，你可以看到2型糖尿病得到了一些缓解。有些效果，但体重减轻并不多。这种情况已经持续了十年，但当你把它提高1000倍时。哇，人们根本不想吃东西了。人们甚至不去想，好吧，我们可以讨论这背后的后果，但制药公司现在正在非常认真地考虑寻找人体内的所有多肽，以及哪些多肽会具有药效。现在有一种新多肽可以增加骨密度，用于治疗骨质疏松症。
+> **译**：这些都是人体自身制造的物质。而且这种认知我可不敢居功，真正做出这一区分的——我认为这也是人们需要理解的一个关键点——是阿布德·巴克里医生，就是你我都熟悉的那位医学博士。在我看来，他真正吃透了多肽生物学，而且因为他在多肽生物学之外还是一名临床执业医生，我记得他是重症监护领域的，或者说危重症医学科的，他现在能够看清全局。没错，胰岛素就是一种多肽，它来自人体自身，但面对这么多其他多肽，现在制药公司都在想：人体到底还在制造些什么？
 
 [1:53:44](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6824s) Like in the case of GLPs. When you increase GLP is twofold, twofold, fourfold, you can see some relief from type 2 diabetes. Some, but not much weight loss. That'd been happening for a decade, but when you increase it a 1000 fold. Wow, people don't want to eat. People don't think, okay, we could talk about the ramifications of that, but pharma companies are now thinking very seriously about finding all the peptides in the body and which ones are going to be potent for there's a new one for increasing bone density. for osteoporosis.
 
-> **译**：然后所有这些，你知道的，人们也在考虑用它来进行生物黑客。这里有松果肽（Pinealon），我偶尔会服用它，当晚你就能获得3个小时的快速眼动睡眠（REM sleep），并且在接下来的几个晚上里，你的REM睡眠会得到丰富。有趣的是，你知道的，我们都知道GLP，显然，BPC 157是每个人似乎都会去尝试的药物。但我认为还有很多我们早就知道的有趣多肽，比如kisspeptin（kiss素），它参与重置生殖系统。它与青春期有关，但现在正被用来重置生殖系统。
+> **译**：就拿 GLP 类多肽来说吧。当你把 GLP 提高两倍、两倍到四倍时，2型糖尿病会得到一定缓解，体重也会降一点，但幅度不大。这种状况持续了十年，可当你把它提高一千倍时，哇，人就彻底不想吃东西了。人们甚至不会去想——好吧，我们可以聊一聊这会带来什么连锁影响——但制药公司现在都在非常认真地研究，想找出人体内所有的多肽，看看哪些会有强效作用，比如现在就新发现了一种能提高骨密度的多肽，用于治疗骨质疏松症。
 
 [1:54:15](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6855s) And then all the, you know, people are thinking about biohacking with this as well. There's pinealon, which I'll occasionally take and you get 3 hours of REM sleep that night and on subsequent nights, your REM sleep is enriched. Interesting. You know, um, we all, you know, GLPs, obviously, BPC 157 is the one everyone seems to kind of go to. But I think that there are a lot of interesting peptides that we've known about for a long time, like Kispepton, which is involved in resetting the reproductive system. It's involved in puberty, but it's being used to reset the reproductive system.
 
-> **译**：所有这些多肽。我认为未来几年，这将是一场多肽的淘金热。虽然我说这话挨了不少骂，但我超级兴奋，因为我那些极其传统的医生朋友都打电话给我，嘿，老兄，我的膝盖……这个BPC 157真的管用吗？我说，我不知道，你可以试试。我知道一些它的纯净来源。然后他们会在一周后回来说，为什么没有人销售、研究或讨论这个？我说，好吧，其实有人在研究，只是你们的圈子不喜欢谈论这个。
+> **译**：而且大家也都在考虑用这东西来做生物黑客优化。有一种叫 Pinealon 的多肽，我偶尔会用，用了之后当天晚上就能有 3 个小时的 REM 睡眠，而且接下来几个晚上的 REM 睡眠也会更充沛。真有意思。你知道，呃，我们都知道 GLP 显然很火，而 BPC-157 似乎是大家最常选择的那一种。但我觉得其实还有很多我们早就知道的有趣多肽，比如 Kisspeptin，它参与重置生殖系统。它本身在青春期发育中发挥作用，但现在正被用来重置生殖系统。
 
 [1:54:46](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6886s) All these peptides. I think the next few years, it's going to be a bonanza of peptides. And I get shit for saying it, but I'm super excited because my physician friends who are super standard physicians, they're calling me like, hey man, my knee. Is this BPC 157 stuff going to work? And I go, I don't know, you can try it. I know some clean sources of it. And then they'll come back a week later and like, why isn't anyone selling this, studying it, talking about this. I'm like, well, they are, but your community doesn't like to talk about this.
 
-> **译**：好吧，有很多人对此不屑一顾。他们Dismiss（打发/否定）它的方式非常具有精神控制（gaslighting）色彩。他们在跟你胡扯说，所有这些个人经验故事（anecdotal stories）都没有意义，所有这些大肆使用它并获得巨大收益的职业运动员都不知道自己在说什么。这对他们构成了威胁。我是说，我觉得我今天在引用我父亲的话。之所以构成威胁，是因为涉及复方药房（compound pharmacies）。之所以构成威胁，是因为随着这些人涌现，许多医生将失去他们在该领域的地位。
+> **译**：所有这些多肽。我觉得未来几年将会迎来多肽的大爆发。我这么说虽然没少挨骂，但我真的超级兴奋，因为我那些非常正统的医生朋友都在给我打电话问：“嘿老兄，我的膝盖，这个 BPC 157 到底管用吗？”我就说：“我不知道，你可以试试，我知道几个干净靠谱的渠道。”结果一周后他们就会回来问：“为什么没人在卖这个、研究这个、谈论这个？”我就说：“其实有的，只是你们这个圈子不喜欢聊这些。”
 
 [1:55:17](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6917s) Well, there's a lot of people that dismiss it. And the way they dismiss it, it's very, it's very gaslighty. They, they're, they're bullshitting you that all these anecdotal stories aren't significant, that all these professional athletes at using it or that are using it with great benefit. Don't know what they're talking about. It's threatening to them. I mean, I mean, as my, I feel like I'm quoting my dad today. threatening because of compound pharmacies. And it's threatening because a lot of these physicians are going to lose their standing in the field as these people.
 
-> **译**：关于医生，有一点很重要需要理解。再说一次，其中有很多优秀的医生。我今天提到过几个，对吧？嗯，有很多优秀的医生，但是他们对知识存在一种守护心理，这种心理在科学界一直存在，直到几年前播客兴起。不只是我，你知道的，罗伯特·萨珀斯基（Bob Sapolsky）就是走出去向公众传播知识的先驱，而且每一个走向公众的科学家最终都会遇到这种阻力，比如，是的，我们的学术界其实并不怎么严肃对待他或她。
+> **译**：嗯，有很多人对它嗤之以鼻。而且他们否定它的方式非常、非常带有煤气灯操控的味道。他们、他们就是在忽悠你，说所有这些个案故事都没有意义，说所有这些正在使用它并从中获益匪浅的职业运动员根本不知道自己在说什么。这对他们构成了威胁。我是说，我是说，就像我……我觉得我今天像是在引用我爸的话——之所以构成威胁，是因为复方药房；而且之所以构成威胁，还因为很多这类医生将会失去他们在这个领域里的地位，随着这些人……
 
 [1:55:46](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6946s) There's something important to understand about physicians. And again, there are many excellent ones. I referenced a few today, right? Um, many excellent ones, but they, there's a guarding of knowledge that existed in the science community up until a few years ago when podcast hit. wasn't just me, you know, Bob Sapolski was a pioneer and getting out there and teaching the public, and every scientist who's gone out into the public eventually gets this pushback, like, yeah, our field doesn't really take him or her seriously.
 
-> **译**：关于医生，有一点很重要需要了解。再次说明，有许多非常优秀的医生。我今天提到过好几位，对吧？嗯，有很多非常优秀的医生，但是，在几年前播客兴起之前，科学界一直存在对知识的保守和垄断。不仅仅是我，你知道，罗伯特·萨波斯基（Bob Sapolski）就是向公众普及知识的先驱，每一个走向公众的科学家最终都会遭到这种回击，比如，是的，我们这个领域其实并不怎么严肃看待他或她。
+> **译**：关于医生，有一点很重要需要理解。再强调一次，有很多非常优秀的医生，我今天也提到过几位，对吧？嗯，有很多优秀的医生，但他们……直到几年前播客兴起之前，科学界一直存在着一种对知识的垄断把持。不只是我，你知道的，鲍勃·萨波尔斯基就是走出去向公众科普的先驱，而每一位走向公众的科学家最终都会遭遇这种抵触，就好像别人会说：“是啊，我们这个领域其实并不怎么把她或他当回事。”
 
 [1:56:10](https://www.youtube.com/watch?v=KIY0np5KDfE&t=6970s) It's been, and sometimes that's legitimate, um, criticism, although not in Bob's case. In many cases, it's because you've taken their thing. It's their baby. It's what gives them value. I know I grew up around scientists. It's what gives them their value, their knowledge that no one else has. It allows them to be interesting. They now have to have people coming up to them and going, oh, did you see this podcast with so-and-so talking about this thing in anthropology on Rogan? and they're like, oh my god, like that's my field.
 
@@ -932,7 +932,7 @@
 
 [1:59:29](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7169s) the women's hormone trial basically was a mess because they said there were all these adverse effects and turns out it's when you started the hormone therapies and we now know that if those therapies are started early enough, they're immensely beneficial. So there's more kind of acceptance of hormone replacement there across the board. I think TRT now is kind of a broadly accepted thing, although I think a lot of guys are doing it too young. They don't even know why they're doing it, you know, like in their 20s or something. That's not TRT, really, right?
 
-> **译**：这根本不算TRT，他们只是在打药。对，他们只是在打药。
+> **译**：那项女性激素临床试验当时基本上一团糟，因为他们说有各种不良反应，但后来发现问题出在何时开始激素疗法，而我们现在知道，如果这些疗法开始得足够早，其实是极其有益的。所以现在整体上人们对激素替代疗法的接受度高了不少。我觉得 TRT 现在也算是一种被广泛接受的做法了，尽管我觉得很多小伙子用得太早了。他们甚至都不知道自己为什么要这么做，你知道吗，比如才二十来岁什么的。那其实根本不算 TRT，对吧？
 
 [1:59:57](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7197s) That's not TRT. they're just doing juice. Yeah, they're just doing juice.
 
@@ -946,23 +946,23 @@
 
 [2:00:35](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7235s) Is that also now people aren't afraid of needles. The GLP industry was so genius. In taking this thing, needles, everyone, the needle phobia, needles, what am I going to do? And they made a pen. Still a needle. The pens have gotten rid of everyone's needle phobia. So now, my sister, people are like, oh, what about peptides? You have to inject it and go, well, do they have the, like, the little needles with the pen? Yeah. Cool. No one's afraid of a pen, even if it has a needle on the end. But no one likes so it turns out it was the syringe that scared people.
 
-> **译**：推杆。是推杆。所以我很兴奋，而且我必须说明，这并不是因为我认为每个人都应该狂用这些东西。我只是因为认识许多科学家和医生，接到了他们打来的电话和邮件，比如：“你真的觉得这东西能帮到我的膝盖吗？”你知道的，它可能真的有用。我可以告诉你，它绝对有用。但当他们回过头来说：“这太疯狂了，为什么没有20个临床试验？”那是因为普通大众比科学界更快一步用上了它。我知道这可能会让一些人感到心碎。
+> **译**：还有就是现在大家都不怕打针了。GLP行业真是太天才了。以前一提到打针，所有人都有晕针恐惧症，“要打针啊，我该怎么办？”结果他们做成了注射笔。本质上还是针头，但注射笔治好了所有人的晕针恐惧。所以现在，比如我妹妹，大家就会说：“哦，那多肽呢？是不是得自己注射？”然后问：“那它有没有那种带小针头的注射笔？”“有。”“太好了。”没人会害怕一支笔，哪怕它前端带个针头。但没人喜欢——原来吓到大家的是传统注射器。
 
 [2:01:03](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7263s) plunger. the plunger. So I'm excited and I have to say, it's not because I think everyone should be blasting the stuff. I just think knowing scientists and physicians and getting the calls and emails from them. Like, do you really think this thing can help my knee? You know, like, it might. And I can tell you it's it absolutely will. But then when they come back and like, this is wild. How come there aren't 20 clinical trials? It's because the general public beat the scientific community to it. And I know this is going to break some hearts.
 
-> **译**：对于所有这些多肽中的每一种，永远不会有完美的临床试验。木已成舟，跑掉啦。已经流传出去了。就像是，结束了。可能会有一些研究，但人们还是会继续使用它。所以当医疗界意识到我们在2026年所处的位置时，一定会觉得很沮丧。就像是：靠，如果人们发现某些东西管用，他们就会讨论它，然后直接开始用了。我觉得你刚才关于掌握信息权力的人的“自我”这一点，切中要害。
+> **译**：推杆，就是那个推杆。所以我很兴奋，而且我得说，这并不是因为我觉得人人都应该狂打这些东西。我只是因为认识很多科学家和医生，经常接到他们的电话和邮件。比如他们会问：“你真的觉得这东西对我的膝盖有用吗？”你知道，我的回答通常是“可能会”，而且我甚至能告诉你，它绝对有用。但等他们回来反馈时就会惊叹：“这太神奇了，为什么没有20个临床试验来研究它呢？”那是因为普通大众抢在科学界之前先用上了。而且我知道，这话可能会让不少人伤心。
 
 [2:01:31](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7291s) There will never be good clinical trials of each and all of these peptides. The horse left the stable. It's out. It's out there. Like there's just, it's, it's over. There can be some studies, but people are just going to keep doing it. So I think it's frustrating for the medical community to realize where we are in 2026. It's like, shit, if people find stuff that works, they talk about it and then they just start doing it. I think you made a really good point about the ego of the people that are in control of the information.
 
-> **译**：这……而且通常是男性。这……对，让我想想。我的意思是，我觉得可能也有很多女性这么做，但这是一个非常具有男性特质的行为。好吧，这很有趣。我前几天发了一条推特，天哪，我只有一半后悔发了它。我说，你知道的，人们经常联系我，说有医生朋友提到，有患者通过全身核磁共振（MRI）查出了肿瘤。我认为随着成本下降，这将成为一个非常有趣的工具。结果神经外科等圈子直接对我群起而攻之。
+> **译**：永远不可能对每一种、所有的这些多肽都做出优质的临床试验了。马早就跑出马厩了，已经放出去了，已经在外面流传开了。就是说，木已成舟，这事已经收不住了。将来可能会有一些研究，但大家还是会照用不误。所以我认为，当医学界意识到2026年我们所处的现状时，肯定会感到很挫败。这就好比，见鬼，只要大家发现某种管用的东西，就会互相讨论，然后直接上手去用。我觉得你刚才关于那些掌控信息的人的自负心理，说得特别在理。
 
 [2:01:59](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7319s) It's uh, and it's generally men. It's gener- yeah, let me think. I mean, I think it's probably, there's a bunch of women that do it too, but it's a very masculine behavior. Well, it's interesting. I put out a tweet the other day and I, gosh, I only half regret doing it. I said, you know, people contact me all the time saying that physician friends, with people coming in who identify tumors from whole body MRIs. And I think as the cost comes down, I think it's going to be a very interesting tool. And the neurosurgery in other communities like dogpiled me.
 
-> **译**：就像我们……这太可怕了，这太可怕了。你知道谁没有围攻我吗？是几十位皮肤科医生和眼科医生。他们说，我们认为扫描和更多的数据是一件大好事。眼科界和皮肤科界非常乐于接受公众关于眼部健康、皮肤健康、AI以及筛查等话题的科普，他们对此感到非常舒心。他们正与这些新技术协同合作。而神经外科圈子却说：哦，现在我们有这么多人大惊小怪，因为他们觉得自己得了致命肿瘤。
+> **译**：呃，而且通常都是男性。通——嗯，让我想想。我的意思是，可能也有不少女性会这么做，但这确实是一种非常男性化的行为。不过这很有意思。前几天我发了一条推文，天哪，我发完只后悔了一半。我当时说，你知道，经常有医生朋友联系我，说有患者拿着全身MRI检查结果来找他们，自己就查出了肿瘤。我觉得随着成本下降，这会成为一个非常有意思的工具。结果神经外科和其他相关圈子的人就对我群起而攻之。
 
 [2:02:35](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7355s) Like we, this is terrible. This is terrible. You know who didn't dogpile me? Where the dozens of dermatologists and ophthalmologists saying, we think scans and more data are great. The ophthalmology community and the dermatology community have embraced public education on these topics of eye health and skin health and AI and scans and they're very comfortable with it. And they're working synergistically with it. The neurosurgery community. They say, oh, now we have all these people that are freaking out because they think they have a deadly tumor.
 
-> **译**：就像我们，这太糟糕了。这太糟糕了。你知道谁没有对我群起而攻之吗？是数十位皮肤科医生和眼科医生，他们说，我们认为扫描和更多数据太棒了。眼科界和皮肤科界都拥抱了关于眼部健康、皮肤健康以及人工智能和扫描等话题的公众教育，他们对此感到非常舒适。他们正在与之协同合作。神经外科界。他们说，哦，现在我们有这么多人大惊小怪，因为他们觉得自己得了致命的肿瘤。
+> **译**：就像我们——这太糟糕了。这太糟糕了。你知道谁没有围攻我吗？就是那几十位皮肤科和眼科医生，他们说，我们认为扫描检查和更多数据很棒。眼科界和皮肤科界欣然接受了关于眼部健康、皮肤健康、AI 以及扫描检查等话题的公众科普，他们对此非常坦然。而且他们还与之协同工作。神经外科界呢，他们说，哦，现在有这么多人惊慌失措，因为他们以为自己长了致命的肿瘤。
 
 [2:03:06](https://www.youtube.com/watch?v=KIY0np5KDfE&t=7386s) So it's, which is a valid criticism. So I called some friends. leaving Eddie out of the equation here. I called some friends who were in the neurosurgery community. And I said, what do you, what do you make of this? I haven't been dogpiled by members of my community in a little while, right? I'm not a neurosurgeon, but this is interesting. And they said, um, the ones I spoke to said, uh, in 20 months, this is going to be standard practice for people to just get whole body MRI. So what was their resistance? They don't want people freaking out because they see like a little thing on their pituitary that scares them, um, and thinking that they might be dying of a brain tumor.
 

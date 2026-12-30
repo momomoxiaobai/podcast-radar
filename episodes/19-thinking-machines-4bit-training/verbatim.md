@@ -98,8 +98,6 @@ When isolating the effects of NVFP4 quantization in the forward and backward pas
 
 Four bits can represent up to 16 different values: in the case of FP4, these are ±{0,0.5,1,1.5,2,3,4,6}\pm\{0, 0.5, 1, 1.5, 2, 3, 4, 6\}±{0,0.5,1,1.5,2,3,4,6}. The obvious limitation is in representing numbers larger than 6, which is solved by block scaling: storing a scale factor that multiplies all values in a consecutive block. NVFP4 scales each block of 16 consecutive values based on the largest one in the block (in absolute terms). If that value is −54-54−54, for example, it would be represented as −6-6−6 with a scale factor of 9, and every value in the block would be rounded based on that scale.
 
-> **译**：四位可以表示多达 16 个不同的值：对于 FP4 而言，这些值是 \(\pm\{0, 0.5, 1, 1.5, 2, 3, 4, 6\}\)。显而易见的局限性在于表示大于 6 的数字，这通过块缩放（block scaling）来解决：存储一个比例因子，用于乘以连续块中的所有值。例如，如果该值为 \(-54\)，它将表示为 \(-6\)，比例因子为 \(9\)，块中的每个值都将根据该值进行舍入。
-
 Blackwell GPUs also offer microscaling (MX) formats such as MXFP4 and MXFP8, which scale blocks of 32 values.OCP Microscaling Formats (MX) Specification, Rouhani et al., 2023 The formats used for these scale factors are different as well: NVFP4 scale factors are E4M3, making them more precise but limited in their range, while MXFP4/MXFP8 scale factors are E8M0, far less precise but able to represent a very wide range of values.E4M3 denotes an 8-bit floating point format with one implicit sign bit, four exponent bits, and three mantissa bits. E8M0 has eight exponent bits, no sign bit, and no mantissa bits. The increased precision offered by NVFP4 scale factors tends to represent input data more accurately in LLM workloads, resulting in less quantization error than MXFP4.
 
 > **译**：Blackwell GPU 还提供微缩放（MX）格式，例如 MXFP4 和 MXFP8，它们缩放 32 个值的块（《OCP 微缩放格式（MX）规范》，Rouhani 等人，2023 年）。用于这些比例因子的格式也不同：NVFP4 比例因子是 E4M3，使它们更精确但范围受限，而 MXFP4/MXFP8 比例因子是 E8M0，精度低得多但能够表示非常宽的数值范围（E4M3 表示具有一个隐含符号位、四个指数位和三个尾数位的 8 位浮点格式。E8M0 具有八个指数位、无符号位和无尾数位）。NVFP4 比例因子提供的增加的精度倾向于在 LLM 工作负载中更准确地表示输入数据，从而产生比 MXFP4 更少的量化误差。
@@ -161,8 +159,6 @@ An NVFP4 value reconstructed from an FP4 number and an FP8 scale factor. Edit th
 > **译**：由 FP4 数字和 FP8 比例因子重建的 NVFP4 值。编辑输入或单个位以探索表示形式（灵感来自 float.exposed）。
 
 This combination of FP4 and FP8 allows NVFP4 to represent magnitudes as low as 2−102^{-10}2−10 and as high as 2688. In practice, we will often want to represent values outside of this range, so NVFP4 is generally used with a second outer-level scale factor which is saved in FP32 and is applied across a very large group of values, such as an entire tensor. This allows each quantized value to be reconstructed as xiFP4×xi//16FP8×xFP32x^{\text{FP4}}_i \times x^{\text{FP8}}_{i//16} \times x^{\text{FP32}}xiFP4​×xi//16FP8​×xFP32, which effectively allows us to shift the representable range up or down. Setting xFP32x^{\text{FP32}}xFP32 to 2, for example, shifts the range of representable magnitudes from [2−10,2688][2^{-10}, 2688][2−10,2688] to [2−9,5376][2^{-9}, 5376][2−9,5376], and setting it to 0.5 shifts the range in the opposite direction.
-
-> **译**：FP4 和 FP8 的这种组合允许 NVFP4 表示低至 \(2^{-10}\) 和高至 \(2688\) 的量级。在实践中，我们通常希望表示该范围之外的值，因此 NVFP4 通常与第二个外层比例因子一起使用，该比例因子保存在 FP32 中，并应用于一大组值（例如整个张量）。这允许每个量化值被重建为 \(x^{\text{FP4}}_i \times x^{\text{FP8}}_{i//16} \times x^{\text{FP32}}\)，这有效地允许我们将可表示的范围向上或向下平移。例如，将 \(x^{\text{FP32}}\) 设置为 \(2\)，可表示量级的范围从 \([2^{-10}, 2688]\) 平移到 \([2^{-9}, 5376]\)，将其设置为 \(0.5\) 则向相反方向平移范围。
 
 ## Block-scaled backward passes
 
@@ -262,8 +258,6 @@ For example, let’s assume that the forward pass tensor had a value of 5.4, qua
 
 We can de-quantize this value to have it represented in high precision, but in the backward pass that value is now grouped in a different block. Let’s take its new scale to be 2. If we were re-quantizing with NVFP4, 4.5÷2=2.254.5 \div 2 = 2.254.5÷2=2.25 would now need to be quantized to FP4. Deterministic rounding would represent it as a 2, for a quantized value of 2⋅2=42 \cdot 2 = 42⋅2=4. Stochastic rounding instead rounds it to 2 three quarters of the time and to 3, its nearest neighbor from above, a quarter of the time. The value of 4.5 from the forward pass is preserved in expectation after re-quantizing: 2scale⋅(0.75⋅2+0.25⋅3)=4.52_{\text{scale}} \cdot (0.75 \cdot 2 + 0.25 \cdot 3) = 4.52scale​⋅(0.75⋅2+0.25⋅3)=4.5. Crucially, stochastic rounding is also hardware-accelerated on Blackwell GPUs.
 
-> **译**：我们可以对该值进行反量化，使其以高精度表示，但在反向传播中该值现在被组合到了一个不同的块中。假设其新缩放因子为 2。如果我们使用 NVFP4 重新量化，\(4.5 \div 2 = 2.25\) 现在需要被量化为 FP4。确定性舍入会将其表示为 2，量化值为 \(2 \cdot 2 = 4\)。而随机舍入则有四分之三的概率将其舍入为 2，有四分之一的概率将其舍入为 3（其来自上方的最近邻居）。通过重新量化，前向传播中的值 4.5 在期望上得以保留：\(\text{scale} \cdot (0.75 \cdot 2 + 0.25 \cdot 3) = 4.5\)。至关重要的是，随机舍入在 Blackwell GPU 上也是硬件加速的。
-
 In designing this approach we drew inspiration from TetraJet-v2 and Quartet II, which also re-quantize the tensors from the forward pass.TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control, Chen et al., 2025, Quartet II: Accurate LLM Pre-Training in NVFP4 by Improved Unbiased Gradient Estimation, Panferov et al., 2026 A benefit of applying SR directly to de-quantized values is that it lets us choose any precision during re-quantization. We found that stochastically re-quantizing weights and activations to MXFP8, and then computing gradients using MXFP8 matrix multiplications, offers the best tradeoff between accuracy and speed.
 
 > **译**：在设计这种方法时，我们从 TetraJet-v2 和 Quartet II 中汲取了灵感，它们同样对前向传播中的张量进行了重新量化。TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control, Chen et al., 2025；Quartet II: Accurate LLM Pre-Training in NVFP4 by Improved Unbiased Gradient Estimation, Panferov et al., 2026。将 SR 直接应用于反量化值的一个好处是，它允许我们在重新量化期间选择任意精度。我们发现，将权重和激活值随机重新量化为 MXFP8，然后使用 MXFP8 矩阵乘法计算梯度，在准确性与速度之间提供了最佳权衡。
@@ -335,20 +329,14 @@ Conveniently, Blackwell GPUs contain specialized PTX instructions to efficiently
 > **译**：幸运的是，Blackwell GPU 包含专门的 PTX 指令，可高效地在带 FP8 比例因子的块缩放 S2F6 格式之间进行数据转换：`cvt.rn.dst.src` 表示从 src 到 dst 的数据类型转换。更多详情请参见 PTX ISA。
 
 cvt.frnd2.satfinite{.relu}{.scaled::n2::ue8m0}.s2f6x2.f32
-
-> **译**：cvt.frnd2.satfinite{.relu}{.scaled::n2::ue8m0}.s2f6x2.f32
 d, a, b{, scale-factor};
 
 > **译**：d, a, b{, scale-factor};
 cvt.frnd2.satfinite{.relu}{.scaled::n2::ue8m0}.s2f6x2.bf16x2
-
-> **译**：cvt.frnd2.satfinite{.relu}{.scaled::n2::ue8m0}.s2f6x2.bf16x2
 d, a{, scale-factor};
 
 > **译**：d, a{, scale-factor};
 cvt.rn{.satfinite}{.relu}{.scaled::n2::ue8m0}.bf16x2.s2f6x2
-
-> **译**：cvt.rn{.satfinite}{.relu}{.scaled::n2::ue8m0}.bf16x2.s2f6x2
 d, a{, scale-factor};
 
 > **译**：d, a{, scale-factor};
@@ -402,10 +390,10 @@ Please cite this work as:
 
 Cook, Jack and Thinking Machines Lab, "End‑to‑End 4‑Bit Training",
 
-> **译**：Cook, Jack 和 Thinking Machines Lab，“端到端 4 位训练”，
+> **译**：Cook, Jack 与 Thinking Machines Lab，“端到端 4-Bit 训练”，
 Thinking Machines Lab: Connectionism, Nov 2026.
 
-> **译**：Thinking Machines Lab: Connectionism，2026 年 11 月。
+> **译**：Thinking Machines Lab：Connectionism，2026 年 11 月。
 Or use the BibTeX citation:
 
 > **译**：或使用 BibTeX 引用：
@@ -415,15 +403,15 @@ Or use the BibTeX citation:
 > **译**：@article{cook2026lowprecision,
 author = {Jack Cook and Thinking Machines Lab},
 
-> **译**：author = {Jack Cook and Thinking Machines Lab},
+> **译**：作者 = {Jack Cook 和 Thinking Machines Lab},
 title = {End‑to‑End 4‑Bit Training},
 
 > **译**：title = {End‑to‑End 4‑Bit Training},
 journal = {Thinking Machines Lab: Connectionism},
 
-> **译**：journal = {Thinking Machines Lab: Connectionism},
+> **译**：期刊 = {Thinking Machines Lab: Connectionism},
 year = {2026},
 note = {https://thinkingmachines.ai/blog/end-to-end-4-bit-training/},
 
-> **译**：note = {https://thinkingmachines.ai/blog/end-to-end-4-bit-training/},
+> **译**：备注 = {https://thinkingmachines.ai/blog/end-to-end-4-bit-training/},
 }

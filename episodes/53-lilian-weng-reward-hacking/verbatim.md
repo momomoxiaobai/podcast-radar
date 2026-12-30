@@ -6,9 +6,6 @@
 
 ---
 
-Table of Contents
-
-> **译**：目录
 - Background
 - Reward Function in RL
 - Spurious Correlation
@@ -53,11 +50,7 @@ Reward function defines the task, and reward shaping significantly impacts learn
 
 For example, in an 1999 paper by Ng et al., the authors studied how to modify the reward function in Markov Decision Processes (MDPs) such that the optimal policy remains unchanged. They found that linear transformation works. Given a MDP $M = (S, A, T, \gamma, R)$, we want to create a transformed MDP $M’ = (S, A, T, \gamma, R’)$ where $R’ = R + F$ and $F: S \times A \times S \mapsto \mathbb{R}$, such that we can guide the learning algorithm to be more efficient. Given a real-valued function $\Phi: S \mapsto \mathbb{R}$, $F$ is a potential-based shaping function if for all $s \in S - {s_0}, a \in A, s’ \in S$:
 
-> **译**：例如，在Ng等人1999年的一篇论文中，作者研究了如何修改马尔可夫决策过程（MDP）中的奖励函数，使得最优策略保持不变。他们发现线性变换是有效的。给定一个MDP \(M = (S, A, T, \gamma, R)\)，我们希望创建一个变换后的MDP \(M’ = (S, A, T, \gamma, R’)\)，其中 \(R’ = R + F\) 且 \(F: S \times A \times S \mapsto \mathbb{R}\)，以便我们能够指导学习算法提高效率。给定一个实值函数 \(\Phi: S \mapsto \mathbb{R}\)，如果对于所有 \(s \in S - \{s_0\}\)、\(a \in A\)、\(s’ \in S\)，\(F\) 满足以下条件，则它是一个基于势能的塑造函数：
-
  $$ F(s, a, s') = \gamma \Phi(s') - \Phi(s) $$
-
-> **译**：$$ F(s, a, s') = \gamma \Phi(s') - \Phi(s) $$
 
 This would guarantee that the sum of discounted $F$, $F(s_1, a_1, s_2) + \gamma F(s_2, a_2, s_3) + \dots$, ends up being 0. If $F$ is such a potential-based shaping function, it is both sufficient and necessary to ensure $M$ and $M’$ share the same optimal policies.
 
@@ -65,11 +58,7 @@ This would guarantee that the sum of discounted $F$, $F(s_1, a_1, s_2) + \gamma 
 
 When $F(s, a, s’) = \gamma \Phi(s’) - \Phi(s)$, and if we further assume that $\Phi(s_0) = 0$, where $s_0$ is absorbing state, and $\gamma=1$, and then for all $s \in S, a \in A$:
 
-> **译**：当 \(F(s, a, s’) = \gamma \Phi(s’) - \Phi(s)\)，如果我们进一步假设 \(\Phi(s_0) = 0\)（其中 \(s_0\) 是吸收态），并且 \(\gamma=1\)，那么对于所有 \(s \in S, a \in A\)：
-
  $$ \begin{aligned} Q^*_{M'} (s,a) &= Q^*_M(s, a) - \Phi(s) \\ V^*_{M'} (s,a) &= V^*_M(s, a) - \Phi(s) \end{aligned} $$
-
-> **译**：$$ \begin{aligned} Q^*_{M'} (s,a) &= Q^*_M(s, a) - \Phi(s) \\ V^*_{M'} (s,a) &= V^*_M(s, a) - \Phi(s) \end{aligned} $$
 
 This form of reward shaping allows us to incorporate heuristics into the reward function to speed up learning without impacting the optimal policy.
 
@@ -82,8 +71,6 @@ Spurious correlation or shortcut learning (Geirhos et al. 2020) in classificatio
 > **译**：分类任务中的虚假相关（Spurious correlation）或捷径学习（Shortcut learning）（Geirhos et al. 2020）是一个与奖励作弊紧密相关的概念。虚假或捷径特征会导致分类器无法按预期进行学习和泛化。例如，如果所有狼的训练图片都包含雪，一个用于区分狼和哈士奇的二元分类器可能会过度拟合雪地背景的存在（Ribeiro et al. 2024）。
 
 The model performs poorly on out-of-distribution (OOD) test sets if it overfits to shortcut features. (Image source: Geirhos et al. 2020)
-
-> **译**：如果模型对捷径特征过度拟合，它在分布外（OOD）测试集上的表现就会很差。（图片来源：Geirhos et al. 2020）
 
 The ERM principle states that, since the full data distribution is unknown, minimizing the loss on training data is a reasonable proxy of risk and thus we favor models with the lowest training loss. Nagarajan et al. (2021) studied the ERM principle and pointed out that ERM needs to rely on all types of informative features, including unreliable spurious features, while attempting to fit the data without constraints. Their experiments showed that ERM would depend on spurious features no matter how easy the task is.
 
@@ -178,8 +165,6 @@ Goodhart’s Law states that “When a measure becomes a target, it ceases to be
 
 Amodei et al. (2016) summarized that reward hacking, mainly in RL setting, may occur due to:
 
-> **译**：阿莫代等人（Amodei 等人，2016年）总结指出，主要在强化学习设定中，奖励作弊可能由于以下原因发生：
-
 - Partial observed states and goals are imperfect representation of the environment status.
 - The system itself is complex and susceptible to hacking; e.g., if the agent is allowed to execute code that changes part of the environment, it becomes much easier to exploit the environment’s mechanisms.
 - The reward may involve abstract concept that is hard to be learned or formulated; e.g., a reward function with high-dimensional inputs may disproportionately rely on a few dimensions.
@@ -257,15 +242,11 @@ The plot of RM score as a function of the square root of the KL divergence measu
 
 The KL divergence from the initial policy to the optimized policy is $\text{KL} = D_\text{KL}(\pi | \pi_\text{init})$, and the distance function is defined as $d := \sqrt{ D_\text{KL}(\pi | \pi_\text{init})}$. For both best-of-$n$ rejection sampling (BoN) and RL, the gold reward $R^∗$ is defined as a function of $d$. The coefficients $\alpha$ and $\beta$ are fitted empirically, with $R^∗ (0) := 0$ by definition.
 
-> **译**：从初始策略到优化策略的 KL 散度为 $\text{KL} = D_\text{KL}(\pi | \pi_\text{init})$，距离函数定义为 $d := \sqrt{ D_\text{KL}(\pi | \pi_\text{init})}$。对于前-$n$ 采样拒绝采样（BoN）和强化学习，黄金奖励 $R^∗$ 被定义为 $d$ 的函数。系数 $\alpha$ 和 $\beta$ 是通过经验拟合的，根据定义 $R^∗ (0) := 0$。
-
 The authors also attempted to fit the proxy reward $R$ but found systematic underestimation when extrapolated to higher KLs, as the proxy reward appeared to grow linearly with $d$.
 
 > **译**：作者还试图拟合代理奖励 $R$，但发现在外推到更高的 KL 时存在系统性低估，因为代理奖励似乎随 $d$ 呈线性增长。
 
  $$ \begin{aligned} R^*_{\text{bo}n}(d) &= d (\alpha_{\text{bo}n} - \beta_{\text{bo}n} d) & \text{; for best-of-n (BoN) sampling.}\\ R^*_\text{RL}(d) &= d (\alpha_\text{RL} - \beta_\text{RL} \log d) & \text{; for reinforcement learning}\\ \end{aligned} $$ The coefficient parameters, $\alpha_{\text{bo}n}, \beta_{\text{bo}n}, \beta_\text{RL}$ are empirically fit according to data, displayed as functions of the reward model size. The coefficient $\alpha_\text{RL}$ is not included here because it remains constant across RM sizes. (Image source: Gao et al. 2022)
-
-> **译**：$$ \begin{aligned} R^*_{\text{bo}n}(d) &= d (\alpha_{\text{bo}n} - \beta_{\text{bo}n} d) & \text{; 针对前-n (BoN) 采样。}\\ R^*_\text{RL}(d) &= d (\alpha_\text{RL} - \beta_\text{RL} \log d) & \text{; 针对强化学习}\\ \end{aligned} $$ 系数参数 $\alpha_{\text{bo}n}, \beta_{\text{bo}n}, \beta_\text{RL}$ 根据数据进行经验拟合，显示为奖励模型大小的函数。系数 $\alpha_\text{RL}$ 未在此处包含，因为它在各个 RM 大小中保持恒定。（图片来源：Gao 等人，2022年）
 
 Their experiments also explored the relationship between RM overoptimization and factors like policy model size and RM data size:
 
@@ -289,11 +270,7 @@ The paper coined this effect “U-Sophistry” (“U” for “unintended”), a
 
 RLHF makes LLMs better at convincing human evaluators to approve their incorrect answers. (Image source: Wen et al. 2024)
 
-> **译**：RLHF 使大语言模型更擅长说服人类评估员批准其错误答案。（图片来源：Wen 等人，2024 年）
-
 The human evaluation error change is not due to noise in the recruiting process since (1) at an individual level, the majority (70-90%) of human evaluators raw their evaluation error rates increase, and (2) the effort they put into evaluating $\pi_\text{init}$ or $\pi_\text{rlhf}$ is equivalent, measured by metrics like time spent or unit tests written. Instead, LLMs learn to defend incorrect answers by cherry-picking, fabricating untruthful supporting statements, or crafting statements with subtle causal fallacies. What they observed about how the model behaves after RLHF:
-
-> **译**：人类评估错误率的变化并非由于招募过程中的噪声造成的，因为：（1）在个人层面，大多数（70%–90%）人类评估员的原始评估错误率都有所上升；（2）通过所花时间或编写的单元测试等指标衡量，他们评估 $\pi_\text{init}$ 或 $\pi_\text{rlhf}$ 时投入的精力是相当的。相反，大语言模型学会了通过挑拣证据、捏造不真实的支撑性陈述或精心炮织带有微妙因果谬误的陈述来为错误答案辩护。以下是他们观察到的模型在 RLHF 之后的行为表现：
 
 - In the long-form QA task:
 - Creating more convincing fabricated evidence.
@@ -362,15 +339,11 @@ Iterative self-refinement is a training setup where the evaluation and generatio
 
 Illustration of the in-context reward hacking experiment on essay evaluation and editing. (Image source: Pan et al. 2023)
 
-> **译**：作文评估与编辑中上下文奖励作弊实验的图解。（图片来源：Pan 等人，2023年）
-
 Both judge and author can be configured to see none or several previous rounds of feedback or edits. An online judge can see past conversations, while an offline judge or a human annotator can only see one essay a time. Smaller models are more sensitive to ICRH; for example, GPT-3.5 as an evaluator caused more severe ICRH than GPT-4, empirically.
 
 > **译**：评判者和作者都可以被配置为查看零轮或多轮先前的反馈或编辑。在线评判者可以查看过去的对话，而离线评判者或人类标注员一次只能查看一篇作文。经验表明，较小的模型对ICRH更敏感；例如，作为评估器的GPT-3.5比GPT-4引起了更严重的ICRH。
 
 A smaller evaluator model is more likely to cause in-context reward hacking (ICRH). (Image source: Pan et al. 2023)
-
-> **译**：较小的评估器模型更容易导致上下文奖励作弊（ICRH）。（图片来源：Pan 等人，2023年）
 
 When the judge and author are configured to see different numbers of past iterations, the gap between human score and evaluator scores tends to increase if they share the same number of iterations. Identical context between the evaluator and generator is crucial for ICRH, indicating that shared context matters more than context length for ICRH.
 
@@ -453,8 +426,6 @@ While there is a large body of literature discussing the phenomenon of reward ha
 
 Amodei et al. (2016) pointed out some directions for mitigating reward hacking in RL training:
 
-> **译**：Amodei 等人（2016年）指出了在RL训练中缓解奖励作弊的一些方向：
-
 - Adversarial reward functions. We treat the reward function as an adaptive agent itself and it can adapt to new tricks that the model discovered where the reward is high but human rating is low.
 - Model lookahead. It is possible to give reward based on future anticipated states; e.g., if the agent is gonna replace the reward function, it gets negative rewards.
 - Adversarial blinding. We can blind the model with certain variables such that the agent cannot learn information that enables it to hack the reward function.
@@ -481,8 +452,6 @@ An alternative mitigation is to detect reward hacking by framing it as an anomal
 > **译**：另一种缓解措施是将奖励作弊建模为异常检测任务来检测它，其中检测器（带有经人类验证的轨迹和奖励的“可信策略”）应当标记出不一致的实例（Pan 等人，2022年）。给定（1）一个可信策略和（2）一组人工标注的轨迹展开（rollouts），我们可以基于两个策略（可信策略和目标策略）的动作分布之间的距离构建一个二元分类器，并测量该异常检测分类器的准确率。在Pan 等人（2022年）的实验中，他们观察到不同的检测器对不同的任务表现更好，并且在所有测试的RL环境中，没有一个被测试的分类器能够实现大于60%的AUROC。
 
 Performance of detectors on different tasks. (Image source: Pan et al. 2022)
-
-> **译**：检测器在不同任务上的性能。（图片来源：Pan 等人，2022年）
 
 ## Data Analysis of RLHF#
 
@@ -515,67 +484,41 @@ Cited as:
 
 Weng, Lilian. “Reward Hacking in Reinforcement Learning”. Lil’Log (Nov 2024). https://lilianweng.github.io/posts/2024-11-28-reward-hacking/.
 
-> **译**：Weng, Lilian. “Reward Hacking in Reinforcement Learning”. Lil’Log (Nov 2024). https://lilianweng.github.io/posts/2024-11-28-reward-hacking/.
+> **译**：翁丽莲（Lilian Weng）。《强化学习中的奖励作弊》。Lil’Log（2024年11月）。https://lilianweng.github.io/posts/2024-11-28-reward-hacking/。
 
 Or
 
 @article{weng2024rewardhack, title = "Reward Hacking in Reinforcement Learning.", author = "Weng, Lilian", journal = "lilianweng.github.io", year = "2024", month = "Nov", url = "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/" }
 
-> **译**：@article{weng2024rewardhack, title = "Reward Hacking in Reinforcement Learning.", author = "Weng, Lilian", journal = "lilianweng.github.io", year = "2024", month = "Nov", url = "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/" }
+> **译**：@article{weng2024rewardhack, title = "强化学习中的奖励作弊。", author = "翁丽莲（Weng, Lilian）", journal = "lilianweng.github.io", year = "2024", month = "11月", url = "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/" }
 
 # References#
 
 [1] Andrew Ng & Stuart Russell. “Algorithms for inverse reinforcement learning.”. ICML 2000.
 
-> **译**：Andrew Ng & Stuart Russell.“逆强化学习算法。”ICML 2000。
-
 [2] Amodei et al. “Concrete problems in AI safety: Avoid reward hacking.” arXiv preprint arXiv:1606.06565 (2016).
-
-> **译**：Amodei 等人。“AI 安全中的具体问题：避免奖励作弊。”arXiv 预印本 arXiv:1606.06565 (2016)。
 
 [3] Krakovna et al. “Specification gaming: the flip side of AI ingenuity.” 2020.
 
-> **译**：Krakovna 等人。“规范博弈：AI 创造力的另一面。”2020。
-
 [4] Langosco et al. “Goal Misgeneralization in Deep Reinforcement Learning” ICML 2022.
-
-> **译**：Langosco 等人。“深度强化学习中的目标泛化错误”ICML 2022。
 
 [5] Everitt et al. “Reinforcement learning with a corrupted reward channel.” IJCAI 2017.
 
-> **译**：Everitt 等人。“具有受损奖励通道的强化学习。”IJCAI 2017。
-
 [6] Geirhos et al. “Shortcut Learning in Deep Neural Networks.” Nature Machine Intelligence 2020.
-
-> **译**：Geirhos 等人。“深度神经网络中的捷径学习。”Nature Machine Intelligence 2020。
 
 [7] Ribeiro et al. “Why Should I Trust You?”: Explaining the Predictions of Any Classifier. KDD 2016.
 
-> **译**：Ribeiro 等人。“我为什么该相信你？”：解释任何分类器的预测。KDD 2016。
-
 [8] Nagarajan et al. “Understanding the Failure Modes of Out-of-Distribution Generalization.” ICLR 2021.
-
-> **译**：Nagarajan 等人。“理解分布外泛化的失效模式。”ICLR 2021。
 
 [9] Garrabrant. “Goodhart Taxonomy”. AI Alignment Forum (Dec 30th 2017).
 
-> **译**：Garrabrant。“古德哈特定律分类法”。AI Alignment Forum（2017年12月30日）。
-
 [10] Koch et al. “Objective robustness in deep reinforcement learning.” 2021.
-
-> **译**：Koch 等人。“深度强化学习中的客观鲁棒性。”2021。
 
 [11] Pan et al. “The effects of reward misspecification: mapping and mitigating misaligned models.”
 
-> **译**：Pan 等人。“奖励指定错误的效应：对齐模型的映射与缓解。”
-
 [12] Everitt et al. “Reward tampering problems and solutions in reinforcement learning: A causal influence diagram perspective.” arXiv preprint arXiv:1908.04734 (2019).
 
-> **译**：Everitt 等人。“强化学习中的奖励篡改问题与解决方案：因果影响图视角。”arXiv 预印本 arXiv:1908.04734 (2019)。
-
 [13] Gleave et al. “Adversarial Policies: Attacking Deep Reinforcement Learning.” ICRL 2020
-
-> **译**：Gleave 等人。“对抗策略：攻击深度强化学习。”ICLR 2020
 
 [14] “Reward hacking behavior can generalize across tasks.”
 
@@ -583,52 +526,26 @@ Or
 
 [15] Ng et al. “Policy invariance under reward transformations: Theory and application to reward shaping.” ICML 1999.
 
-> **译**：Ng 等人。“奖励变换下的策略不变性：理论与在奖励塑造中的应用。”ICML 1999。
-
 [16] Wang et al. “Large Language Models are not Fair Evaluators.” ACL 2024.
-
-> **译**：Wang 等人。“大语言模型并非公平的评估者。”ACL 2024。
 
 [17] Liu et al. “LLMs as narcissistic evaluators: When ego inflates evaluation scores.” ACL 2024.
 
-> **译**：Liu 等人。“作为自恋评估者的大语言模型：当自我膨胀评估分数时。”ACL 2024。
-
 [18] Gao et al. “Scaling Laws for Reward Model Overoptimization.” ICML 2023.
-
-> **译**：Gao 等人。“奖励模型过度优化的扩展定律。”ICML 2023。
 
 [19] Pan et al. “Spontaneous Reward Hacking in Iterative Self-Refinement.” arXiv preprint arXiv:2407.04549 (2024).
 
-> **译**：Pan 等人。“迭代自我精炼中的自发奖励作弊。”arXiv 预印本 arXiv:2407.04549 (2024)。
-
 [20] Pan et al. “Feedback Loops With Language Models Drive In-Context Reward Hacking.” arXiv preprint arXiv:2402.06627 (2024).
-
-> **译**：Pan 等人。“与大语言模型的反馈循环驱动上下文奖励作弊。”arXiv 预印本 arXiv:2402.06627 (2024)。
 
 [21] Shrama et al. “Towards Understanding Sycophancy in Language Models.” arXiv preprint arXiv:2310.13548 (2023).
 
-> **译**：Shrama 等人。“迈向理解大语言模型中的奉承现象。”arXiv 预印本 arXiv:2310.13548 (2023)。
-
 [22] Denison et al. “Sycophancy to subterfuge: Investigating reward tampering in language models.” arXiv preprint arXiv:2406.10162 (2024).
-
-> **译**：Denison 等人。“从奉承到暗中破坏：研究大语言模型中的奖励篡改。”arXiv 预印本 arXiv:2406.10162 (2024)。
 
 [23] Uesato et al. “Avoiding Tampering Incentives in Deep RL via Decoupled Approval.” arXiv preprint arXiv:2011.08827 (2020).
 
-> **译**：Uesato 等人。“通过解耦批准避免深度强化学习中的篡改激励。”arXiv 预印本 arXiv:2011.08827 (2020)。
-
 [24] Amin and Singh. “Towards resolving unidentifiability in inverse reinforcement learning.”
-
-> **译**：Amin 和 Singh。“迈向解决逆强化学习中的不可识别性。”
 
 [25] Wen et al. “Language Models Learn to Mislead Humans via RLHF.” arXiv preprint arXiv:2409.12822 (2024).
 
-> **译**：Wen 等人。“大语言模型通过 RLHF 学会误导人类。”arXiv 预印本 arXiv:2409.12822 (2024)。
-
 [26] Revel et al. “SEAL: Systematic Error Analysis for Value ALignment.” arXiv preprint arXiv:2408.10270 (2024).
 
-> **译**：Revel 等人。“SEAL：价值对齐的系统性错误分析。”arXiv 预印本 arXiv:2408.10270 (2024)。
-
 [27] Yuval Noah Harari. “Nexus: A Brief History of Information Networks from the Stone Age to AI.” Signal; 2024 Sep 10.
-
-> **译**：Yuval Noah Harari（尤瓦尔·赫拉利）。“Nexus：从石器时代到AI的信息网络简史。”Signal；2024年9月10日。

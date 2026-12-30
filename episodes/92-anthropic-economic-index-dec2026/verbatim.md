@@ -303,103 +303,103 @@ Available here.
 
 Allen, Jeffrey S., “Monitoring AI Adoption in the U.S. Economy,” FEDS Notes, Board of Governors of the Federal Reserve System, April 3, 2026. https://doi.org/10.17016/2380-7172.4032
 
-> **译**：Allen, Jeffrey S., “Monitoring AI Adoption in the U.S. Economy,” FEDS Notes, Board of Governors of the Federal Reserve System, April 3, 2026. https://doi.org/10.17016/2380-7172.4032
+> **译**：Allen, Jeffrey S.，《监测美国经济中的 AI 采用情况》，美联储理事会《FEDS Notes》，2026 年 4 月 3 日。https://doi.org/10.17016/2380-7172.4032
 
 Angrist, Joshua D. and Jörn-Steffen Pischke, Mostly Harmless Econometrics: An Empiricist’s Companion, Princeton, NJ: Princeton University Press, 2009.
 
-> **译**：Angrist, Joshua D. and Jörn-Steffen Pischke, Mostly Harmless Econometrics: An Empiricist’s Companion, Princeton, NJ: Princeton University Press, 2009.
+> **译**：Angrist, Joshua D. 和 Jörn-Steffen Pischke，《基本无害的计量经济学：实证研究者指南》，新泽西州普林斯顿：普林斯顿大学出版社，2009 年。
 
 Anthropic, “Announcing the Anthropic Economic Index Survey,” April 22, 2026. https://www.anthropic.com/research/economic-index-survey-announcement
 
-> **译**：Anthropic, “Announcing the Anthropic Economic Index Survey,” April 22, 2026. https://www.anthropic.com/research/economic-index-survey-announcement
+> **译**：Anthropic，《发布 Anthropic 经济指数调查》，2026 年 4 月 22 日。https://www.anthropic.com/research/economic-index-survey-announcement
 
 Armantier, Olivier, Giorgio Topa, Wilbert van der Klaauw, and Basit Zafar, “An Overview of the Survey of Consumer Expectations,” Economic Policy Review, Federal Reserve Bank of New York, 2017, 23 (2), 51-72.
 
-> **译**：Armantier, Olivier, Giorgio Topa, Wilbert van der Klaauw, and Basit Zafar, “An Overview of the Survey of Consumer Expectations,” Economic Policy Review, Federal Reserve Bank of New York, 2017, 23 (2), 51-72.
+> **译**：Armantier, Olivier、Giorgio Topa、Wilbert van der Klaauw 和 Basit Zafar，《消费者预期调查概述》，纽约联邦储备银行《经济政策评论》，2017 年，第 23 卷第 2 期，第 51–72 页。
 
 Asher, Kendra, John Glaser, Peter B. Meyer, Jay Stewart, and Jerin Varghese, “Revisions to BLS Quarterly Labor Productivity Estimates: How Large Are They?,” Monthly Labor Review, March 2022. https://doi.org/10.21916/mlr.2022.10
 
-> **译**：Asher, Kendra, John Glaser, Peter B. Meyer, Jay Stewart, and Jerin Varghese, “Revisions to BLS Quarterly Labor Productivity Estimates: How Large Are They?,” Monthly Labor Review, March 2022. https://doi.org/10.21916/mlr.2022.10
+> **译**：Asher, Kendra、John Glaser、Peter B. Meyer、Jay Stewart 和 Jerin Varghese，《美国劳工统计局（BLS）季度劳动生产率估算的修订幅度有多大？》，《月度劳动评论》，2022 年 3 月。https://doi.org/10.21916/mlr.2022.10
 
 Atkin, David, Antoinette Schoar, and Sumit Shinde, “Working from Home, Worker Sorting and Development,” NBER Working Paper 31515, 2023. https://doi.org/10.3386/w31515
 
-> **译**：Atkin, David, Antoinette Schoar, and Sumit Shinde, “Working from Home, Worker Sorting and Development,” NBER Working Paper 31515, 2023. https://doi.org/10.3386/w31515
+> **译**：David Atkin、Antoinette Schoar 与 Sumit Shinde，《居家办公、员工分选与发展》，美国国家经济研究局（NBER）第 31515 号工作论文，2023 年，https://doi.org/10.3386/w31515。
 
 Autor, David H. and David Dorn, “The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market,” American Economic Review, 2013, 103 (5), 1553-1597.
 
-> **译**：Autor, David H. and David Dorn, “The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market,” American Economic Review, 2013, 103 (5), 1553-1597.
+> **译**：Autor, David H. 与 David Dorn，《美国经济评论》，“低技能服务业岗位的增长与美国劳动力市场的极化”，2013 年，第 103 卷第 5 期，第 1553-1597 页。
 
 Autor, David and Anna Salomons, “Is Automation Labor Share-Displacing? Productivity Growth, Employment, and the Labor Share,” Brookings Papers on Economic Activity, Spring 2018, 1-87.
 
-> **译**：Autor, David and Anna Salomons, “Is Automation Labor Share-Displacing? Productivity Growth, Employment, and the Labor Share,” Brookings Papers on Economic Activity, Spring 2018, 1-87.
+> **译**：Autor, David 与 Anna Salomons，《布鲁金斯经济活动论文集》，“自动化是否会挤占劳动份额？生产率增长、就业与劳动份额”，2018 年春季刊，第 1-87 页。
 
 Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “Why Working from Home Will Stick,” NBER Working Paper 28731, 2021. https://doi.org/10.3386/w28731
 
-> **译**：Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “Why Working from Home Will Stick,” NBER Working Paper 28731, 2021. https://doi.org/10.3386/w28731
+> **译**：Barrero, Jose Maria、Nicholas Bloom 与 Steven J. Davis，《为什么居家办公会持续下去》，NBER 工作论文第 28731 号，2021 年。https://doi.org/10.3386/w28731
 
 Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “The Evolution of Work from Home,” Journal of Economic Perspectives, 2023, 37 (4), 23-50.
 
-> **译**：Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis, “The Evolution of Work from Home,” Journal of Economic Perspectives, 2023, 37 (4), 23-50.
+> **译**：Barrero, Jose Maria、Nicholas Bloom 与 Steven J. Davis，《经济展望杂志》，“居家办公的演变”，2023 年，第 37 卷第 4 期，第 23-50 页。
 
 Baslandze, Salomé, Zachary Edwards, John R. Graham, Ty McClure, Michael Sparks, Brent Meyer, Sonya Ravindranath Waddell, and Daniel Weitz, “Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives,” Journal of Finance: Insights and Perspectives, 2026, 1 (1), e70004.
 
-> **译**：Baslandze, Salomé, Zachary Edwards, John R. Graham, Ty McClure, Michael Sparks, Brent Meyer, Sonya Ravindranath Waddell, and Daniel Weitz, “Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives,” Journal of Finance: Insights and Perspectives, 2026, 1 (1), e70004.
+> **译**：Baslandze, Salomé、Zachary Edwards、John R. Graham、Ty McClure、Michael Sparks、Brent Meyer、Sonya Ravindranath Waddell 与 Daniel Weitz，《金融学杂志：洞见与展望》，“人工智能、生产率与劳动力：来自企业高管的证据”，2026 年，第 1 卷第 1 期，e70004。
 
 Basu, Susanto, John Fernald, Jonas Fisher, and Miles Kimball, “Sector-Specific Technical Change,” manuscript, November 2013. https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
 
-> **译**：Basu, Susanto, John Fernald, Jonas Fisher, and Miles Kimball, “Sector-Specific Technical Change,” manuscript, November 2013. https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
+> **译**：Basu, Susanto、John Fernald、Jonas Fisher 与 Miles Kimball，《特定部门技术变革》，手稿，2013 年 11 月。https://www.frbsf.org/wp-content/uploads/bffk-sector-specific.pdf
 
 Bick, Alexander, Adam Blandin, and David J. Deming, “The Rapid Adoption of Generative AI,” Management Science, 2026a, 72 (10), 8440-8456.
 
-> **译**：Bick, Alexander, Adam Blandin, and David J. Deming, “The Rapid Adoption of Generative AI,” Management Science, 2026a, 72 (10), 8440-8456.
+> **译**：亚历山大·比克（Alexander Bick）、亚当·布兰丁（Adam Blandin）与大卫·J·德明（David J. Deming），“生成式人工智能的快速普及”，《管理科学》（Management Science），2026a，第 72 卷第 10 期，第 8440-8456 页。
 
 Bick, Alexander, Adam Blandin, David J. Deming, Nicola Fuchs-Schündeln, and Jonas Jessen, “Mind the Gap: AI Adoption in Europe and the U.S.,” NBER Working Paper 34995, 2026b. https://doi.org/10.3386/w34995
 
-> **译**：Bick, Alexander, Adam Blandin, David J. Deming, Nicola Fuchs-Schündeln, and Jonas Jessen, “Mind the Gap: AI Adoption in Europe and the U.S.,” NBER Working Paper 34995, 2026b. https://doi.org/10.3386/w34995
+> **译**：Alexander Bick、Adam Blandin、David J. Deming、Nicola Fuchs-Schündeln 与 Jonas Jessen，《注意差距：欧洲与美国的人工智能采用情况》，美国国家经济研究局（NBER）第 34995 号工作论文，2026b，https://doi.org/10.3386/w34995。
 
 Bloom, Nicholas, Ruobing Han, and James Liang, “Hybrid Working from Home Improves Retention Without Damaging Performance,” Nature, 2024, 630, 920-925.
 
-> **译**：Bloom, Nicholas, Ruobing Han, and James Liang, “Hybrid Working from Home Improves Retention Without Damaging Performance,” Nature, 2024, 630, 920-925.
+> **译**：尼古拉斯·布鲁姆（Nicholas Bloom）、Ruobing Han 与詹姆斯·梁（James Liang），《混合居家办公在不损害绩效的前提下提高留存率》，《自然》（Nature），2024 年，第 630 卷，第 920–925 页。
 
 Bloom, Nicholas, James Liang, John Roberts, and Zhichun Jenny Ying, “Does Working from Home Work? Evidence from a Chinese Experiment,” Quarterly Journal of Economics, 2015, 130 (1), 165-218.
 
-> **译**：Bloom, Nicholas, James Liang, John Roberts, and Zhichun Jenny Ying, “Does Working from Home Work? Evidence from a Chinese Experiment,” Quarterly Journal of Economics, 2015, 130 (1), 165-218.
+> **译**：尼古拉斯·布鲁姆、梁建章、约翰·罗伯茨与智春·珍妮·英，《居家办公有效吗？来自中国一项实验的证据》，《经济学季刊》，2015年，第130卷第1期，第165—218页。
 
 Bombyk, Matthew, reply to “Crosswalk between DEGFIELDD and CIP?,” IPUMS Forum, 2021. https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209
 
-> **译**：Bombyk, Matthew, reply to “Crosswalk between DEGFIELDD and CIP?,” IPUMS Forum, 2021. https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209
+> **译**：Bombyk, Matthew，对“DEGFIELDD 与 CIP 之间的对照表？”的回复，IPUMS 论坛，2021 年。https://forum.ipums.org/t/crosswalk-between-degfieldd-and-cip/4209
 
 Bonney, Kathryn, Cory Breaux, Emin Dinlersoz, Lucia Foster, John Haltiwanger, and Aditya Pande, “The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks,” U.S. Census Bureau Center for Economic Studies Working Paper CES 26-25R, October 2026. https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
 
-> **译**：Bonney, Kathryn, Cory Breaux, Emin Dinlersoz, Lucia Foster, John Haltiwanger, and Aditya Pande, “The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks,” U.S. Census Bureau Center for Economic Studies Working Paper CES 26-25R, October 2026. https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
+> **译**：Bonney, Kathryn、Cory Breaux、Emin Dinlersoz、Lucia Foster、John Haltiwanger 与 Aditya Pande，《人工智能扩散的微观结构：来自企业、业务职能与员工任务的证据》，美国人口普查局经济研究中心工作论文 CES 26-25R，2026年10月。https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25R.pdf
 
 Borusyak, Kirill, Xavier Jaravel, and Jann Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” Review of Economic Studies, 2024, 91 (6), 3253-3285.
 
-> **译**：Borusyak, Kirill, Xavier Jaravel, and Jann Spiess, “Revisiting Event-Study Designs: Robust and Efficient Estimation,” Review of Economic Studies, 2024, 91 (6), 3253-3285.
+> **译**：Borusyak, Kirill、Xavier Jaravel 与 Jann Spiess，《重新审视事件研究设计：稳健且高效的估计》，《经济研究评论》，2024 年，第 91 卷第 6 期，第 3253-3285 页。
 
 Boyle, Shane, John Fernald, and Huiyu Li, “Higher Utilisation Explains the Recent Surge in Productivity Growth,” VoxEU, CEPR, July 16, 2026. https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth
 
-> **译**：Boyle, Shane, John Fernald, and Huiyu Li, “Higher Utilisation Explains the Recent Surge in Productivity Growth,” VoxEU, CEPR, July 16, 2026. https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth
+> **译**：谢恩·博伊尔、约翰·费纳尔德与李慧宇，《利用率提高解释了近期生产率增长的激增》，VoxEU，欧洲经济政策研究中心（CEPR），2026年7月16日。https://cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth
 
 Bracha, Anat, Rees Hagler, and Jenny Tang, “Workers’ Perspectives on Artificial Intelligence: Productivity Gains and Job-Loss Fears,” Federal Reserve Bank of Boston Current Policy Perspectives 26-8, September 2, 2026. https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
 
-> **译**：Bracha, Anat, Rees Hagler, and Jenny Tang, “Workers’ Perspectives on Artificial Intelligence: Productivity Gains and Job-Loss Fears,” Federal Reserve Bank of Boston Current Policy Perspectives 26-8, September 2, 2026. https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
+> **译**：Bracha, Anat、Rees Hagler 与 Jenny Tang，《劳动者视角下的人工智能：生产率提升与失业担忧》，波士顿联邦储备银行《当前政策视角》第 26-8 期，2026 年 9 月 2 日。https://www.bostonfed.org/publications/current-policy-perspectives/2026/workers-perspectives-on-ai.aspx
 
 Bresnahan, Timothy F., Erik Brynjolfsson, and Lorin M. Hitt, “Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence,” Quarterly Journal of Economics, 2002, 117 (1), 339-376.
 
-> **译**：Bresnahan, Timothy F., Erik Brynjolfsson, and Lorin M. Hitt, “Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence,” Quarterly Journal of Economics, 2002, 117 (1), 339-376.
+> **译**：Bresnahan, Timothy F.、Erik Brynjolfsson 与 Lorin M. Hitt，《信息技术、工作场所组织与技能型劳动力需求：企业层面的证据》，《经济学季刊》，2002 年，第 117 卷第 1 期，第 339-376 页。
 
 Briglia, Luigi Maria, Ralph Luetticke, and Łukasz Rachel, “Who Owns Growth? Household Portfolios and Political Support for AI,” CEPR Discussion Paper 22250, December 2026. https://cepr.org/publications/dp22250
 
-> **译**：Briglia, Luigi Maria, Ralph Luetticke, and Łukasz Rachel, “Who Owns Growth? Household Portfolios and Political Support for AI,” CEPR Discussion Paper 22250, December 2026. https://cepr.org/publications/dp22250
+> **译**：Briglia, Luigi Maria、Ralph Luetticke 与 Łukasz Rachel，《谁拥有增长？家庭资产组合与对 AI 的政治支持》，CEPR 讨论稿第 22250 号，2026 年 12 月。https://cepr.org/publications/dp22250
 
 Brynjolfsson, Erik, Bharat Chandar, and Ruyu Chen, “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence,” Stanford Digital Economy Lab Working Paper, revised August 2026. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
 
-> **译**：Brynjolfsson, Erik, Bharat Chandar, and Ruyu Chen, “Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence,” Stanford Digital Economy Lab Working Paper, revised August 2026. https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
+> **译**：Brynjolfsson, Erik、Bharat Chandar 与 Ruyu Chen，《煤矿里的金丝雀？关于人工智能近期就业影响的六个事实》，斯坦福数字经济实验室工作论文，2026 年 8 月修订。https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/
 
 Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond, “Generative AI at Work,” Quarterly Journal of Economics, 2025, 140 (2), 889-942.
 
-> **译**：Brynjolfsson, Erik, Danielle Li, and Lindsey Raymond, “Generative AI at Work,” Quarterly Journal of Economics, 2025, 140 (2), 889-942.
+> **译**：Brynjolfsson, Erik、Danielle Li 与 Lindsey Raymond，“工作中的生成式 AI”，《经济学季刊》，2025年，第140卷第2期，第889-942页。
 
 Buckman, Shelby R., Jose Maria Barrero, Nicholas Bloom, and Steven J. Davis, “Measuring Work from Home,” NBER Working Paper 33508, 2025. https://doi.org/10.3386/w33508
 
@@ -519,127 +519,127 @@ Hulten, Charles R., “Growth Accounting with Intermediate Inputs,” Review of 
 
 Imas, Alex, “What Is the Impact of AI on Productivity?,” Substack, January 29, 2026. https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity
 
-> **译**：伊马斯、亚历克斯，“人工智能对生产力的影响是什么？”，Substack，2026 年 1 月 29 日。https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity
+> **译**：亚历克斯·伊马斯，《人工智能对生产率有何影响？》，Substack，2026年1月29日。https://aleximas.substack.com/p/what-is-the-impact-of-ai-on-productivity
 
 Jacobs, Dylan C. and Pawel M. Krolikowski, “Reconciling Recent Strong Output Growth with Rising Unemployment,” Economic Commentary, Federal Reserve Bank of Cleveland, March 30, 2026, No. 2026-06. https://doi.org/10.26509/frbc-ec-202606
 
-> **译**：Jacobs, Dylan C. 和 Pawel M. Krolikowski，“Reconciling Recent Strong Output Growth with Rising Unemployment”，《Economic Commentary》，克利夫兰联邦储备银行，2026年3月30日，第 2026-06 期。https://doi.org/10.26509/frbc-ec-202606
+> **译**：Jacobs, Dylan C. 与 Pawel M. Krolikowski，“协调近期强劲产出增长与失业率上升”，《经济评论》，克利夫兰联邦储备银行，2026年3月30日，第2026-06号。https://doi.org/10.26509/frbc-ec-202606
 
 Kaplan, Jared, “Measuring Model Capabilities for Pacing the Frontier,” Anthropic, December 4, 2026. https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 
-> **译**：Kaplan, Jared，“Measuring Model Capabilities for Pacing the Frontier”，Anthropic，2026年12月4日。https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+> **译**：贾里德·卡普兰，《衡量模型能力以把握前沿发展节奏》，Anthropic，2026年12月4日。https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
 
 Katz, Lawrence F. and Kevin M. Murphy, “Changes in Relative Wages, 1963-1987: Supply and Demand Factors,” Quarterly Journal of Economics, 1992, 107 (1), 35-78.
 
-> **译**：Katz, Lawrence F. 和 Kevin M. Murphy，“Changes in Relative Wages, 1963-1987: Supply and Demand Factors”，《Quarterly Journal of Economics》，1992年，第 107 卷第 1 期，第 35-78 页。
+> **译**：Katz, Lawrence F. 与 Kevin M. Murphy，“相对工资的变化（1963-1987）：供需因素”，《经济学季刊》，1992年，第107卷第1期，第35-78页。
 
 Kennedy, Patrick J., Christine L. Dobridge, Paul Landefeld, and Jacob Mortenson, “Corporate Tax Cuts, Firm Growth, and Workers’ Earnings,” American Economic Review, 2026, 116 (9), 3380-3422.
 
-> **译**：Kennedy, Patrick J.、Christine L. Dobridge、Paul Landefeld 和 Jacob Mortenson，“Corporate Tax Cuts, Firm Growth, and Workers’ Earnings”，《American Economic Review》，2026年，第 116 卷第 9 期，第 3380-3422 页。
+> **译**：Kennedy, Patrick J.、Christine L. Dobridge、Paul Landefeld 与 Jacob Mortenson，“企业减税、企业增长与员工收入”，《美国经济评论》，2026年，第116卷第9期，第3380-3422页。
 
 Kline, Patrick, Neviana Petkova, Heidi Williams, and Owen Zidar, “Who Profits from Patents? Rent-Sharing at Innovative Firms,” Quarterly Journal of Economics, 2019, 134 (3), 1343-1404.
 
-> **译**：Kline, Patrick、Neviana Petkova、Heidi Williams 和 Owen Zidar，“Who Profits from Patents? Rent-Sharing at Innovative Firms”，《Quarterly Journal of Economics》，2019年，第 134 卷第 3 期，第 1343-1404 页。
+> **译**：Kline, Patrick、Neviana Petkova、Heidi Williams 与 Owen Zidar，《谁从专利中获利？创新型企业的租金分享》，《经济学季刊》，2019 年，第 134 卷第 3 期，第 1343-1404 页。
 
 Korinek, Anton, Charles I. Jones, Szymon Sacher, Tess Cotter, and Peter McCrory, “Economic Scenarios for Transformative AI,” The Anthropic Institute Working Paper 2026-02, September 2026. https://www.anthropic.com/institute/econ-scenarios
 
-> **译**：Korinek, Anton、Charles I. Jones、Szymon Sacher、Tess Cotter 和 Peter McCrory，“Economic Scenarios for Transformative AI”，《The Anthropic Institute Working Paper 2026-02》，2026年9月。https://www.anthropic.com/institute/econ-scenarios
+> **译**：Anton Korinek、Charles I. Jones、Szymon Sacher、Tess Cotter 与 Peter McCrory，《变革性人工智能的经济情景》，Anthropic 研究所工作论文 2026-02，2026 年 9 月。https://www.anthropic.com/institute/econ-scenarios
 
 Marken, Stephanie, “College Students Weigh AI’s Impact on Majors and Careers,” Gallup, April 2026. https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx
 
-> **译**：Marken, Stephanie，“College Students Weigh AI’s Impact on Majors and Careers”，盖洛普，2026年4月。https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx
+> **译**：斯蒂芬妮·马肯（Stephanie Marken），《大学生权衡 AI 对专业与职业的影响》，盖洛普（Gallup），2026 年 4 月。https://news.gallup.com/poll/704087/college-students-weigh-impact-majors-careers.aspx
 
 Massenkoff, Maxim and Saffron Huang, “What 81,000 People Told Us About the Economics of AI,” Anthropic, April 22, 2026. https://www.anthropic.com/research/81k-economics
 
-> **译**：Massenkoff, Maxim 和 Saffron Huang，“What 81,000 People Told Us About the Economics of AI”，Anthropic，2026年4月22日。https://www.anthropic.com/research/81k-economics
+> **译**：Maxim Massenkoff 与 Saffron Huang，《81,000 人向我们讲述的人工智能经济学》，Anthropic，2026 年 4 月 22 日。https://www.anthropic.com/research/81k-economics
 
 Massenkoff, Maxim and Peter McCrory, “Labor Market Impacts of AI: A New Measure and Early Evidence,” Anthropic, March 5, 2026. https://www.anthropic.com/research/labor-market-impacts
 
-> **译**：Massenkoff, Maxim 和 Peter McCrory，“Labor Market Impacts of AI: A New Measure and Early Evidence”，Anthropic，2026年3月5日。https://www.anthropic.com/research/labor-market-impacts
+> **译**：Massenkoff, Maxim 与 Peter McCrory，《AI 对劳动力市场的影响：新指标与早期证据》，Anthropic，2026 年 3 月 5 日。https://www.anthropic.com/research/labor-market-impacts
 
 Moll, Benjamin and Oliver Hanney, “The ‘Missing Intercept’ Problem with Going from Micro to Macro,” VoxDev, September 2025. https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro
 
-> **译**：Moll, Benjamin 和 Oliver Hanney，“The ‘Missing Intercept’ Problem with Going from Micro to Macro”，VoxDev，2025年9月。https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro
+> **译**：本杰明·莫尔与奥利弗·汉尼，《从微观到宏观的“缺失截距”问题》，VoxDev，2025年9月。https://voxdev.org/topic/methods-measurement/missing-intercept-problem-going-micro-macro
 
 Mueller, Andreas I., Johannes Spinnewijn, and Giorgio Topa, “Job Seekers’ Perceptions and Employment Prospects: Heterogeneity, Duration Dependence, and Bias,” American Economic Review, 2021, 111 (1), 324-363.
 
-> **译**：Mueller, Andreas I.、Johannes Spinnewijn 和 Giorgio Topa，“Job Seekers’ Perceptions and Employment Prospects: Heterogeneity, Duration Dependence, and Bias”，《American Economic Review》，2021年，第 111 卷第 1 期，第 324-363 页。
+> **译**：Mueller, Andreas I.、Johannes Spinnewijn 与 Giorgio Topa，《求职者的认知与就业前景：异质性、持续时间依赖性与偏差》，《美国经济评论》，2021年，第111卷第1期，第324–363页。
 
 Nordhaus, William D., “Productivity Growth and the New Economy,” Brookings Papers on Economic Activity, Fall 2002, 211-265.
 
-> **译**：Nordhaus, William D，“Productivity Growth and the New Economy”，《Brookings Papers on Economic Activity》，2002年秋季刊，第 211-265 页。
+> **译**：Nordhaus, William D.，《生产率增长与新经济》，《布鲁金斯经济活动论文集》，2002年秋季刊，第211–265页。
 
 Noy, Shakked and Whitney Zhang, “Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence,” Science, 2023, 381 (6654), 187-192.
 
-> **译**：Noy, Shakked 和 Whitney Zhang，“Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence”，《Science》，2023年，第 381 卷第 6654 期，第 187-192 页。
+> **译**：Noy, Shakked 与 Whitney Zhang，《生成式人工智能生产率效应的实验证据》，《科学》，2023年，第381卷第6654期，第187–192页。
 
 OECD, OECD Compendium of Productivity Indicators 2026, Paris: OECD Publishing, 2026a. https://doi.org/10.1787/734a5e68-en
 
-> **译**：OECD，《OECD Compendium of Productivity Indicators 2026》，巴黎：OECD Publishing，2026a年。https://doi.org/10.1787/734a5e68-en
+> **译**：OECD，《2026年OECD生产率指标汇编》，巴黎：OECD出版社，2026a。https://doi.org/10.1787/734a5e68-en
 
 OECD, OECD Economic Outlook, Volume 2026 Issue 2: Growth Holds, but with Thinner Buffers, Paris: OECD Publishing, 2026b. https://doi.org/10.1787/7d1b78b8-en
 
-> **译**：OECD，《OECD Economic Outlook, Volume 2026 Issue 2: Growth Holds, but with Thinner Buffers》，巴黎：OECD Publishing，2026b年。https://doi.org/10.1787/7d1b78b8-en
+> **译**：OECD，《OECD经济展望，2026年第2期：增长维持，但缓冲趋薄》，巴黎：OECD出版社，2026b。https://doi.org/10.1787/7d1b78b8-en
 
 Oliner, Stephen D. and Daniel E. Sichel, “The Resurgence of Growth in the Late 1990s: Is Information Technology the Story?,” Journal of Economic Perspectives, 2000, 14 (4), 3-22.
 
-> **译**：Oliner, Stephen D. 和 Daniel E. Sichel，“The Resurgence of Growth in the Late 1990s: Is Information Technology the Story?”，《Journal of Economic Perspectives》，2000年，第 14 卷第 4 期，第 3-22 页。
+> **译**：Oliner, Stephen D. 与 Daniel E. Sichel，《20世纪90年代末的增长复苏：信息技术是关键吗？》，《经济展望杂志》，2000年，第14卷第4期，第3–22页。
 
 Orr, Cody, Lee C. Tucker, and Lawrence Warren, “Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors,” U.S. Census Bureau Center for Economic Studies Working Paper CES 26-56, September 2026. https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf
 
-> **译**：Orr, Cody、Lee C. Tucker 和 Lawrence Warren，“Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors”，美国人口普查局经济研究中心工作论文 CES 26-56，2026年9月。https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf
+> **译**：Orr, Cody、Lee C. Tucker 与 Lawrence Warren，《毕业即遇颠覆：受 AI 影响的大学专业的劳动力市场结果》，美国人口普查局经济研究中心工作论文 CES 26-56，2026 年 9 月。https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-56.pdf
 
 Ozimek, Adam and Nathan Goldschlag, “AI and Young-Adult Jobs: The Real Mystery,” Agglomerations, Economic Innovation Group, March 2026. https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real
 
-> **译**：Ozimek, Adam 和 Nathan Goldschlag，“AI and Young-Adult Jobs: The Real Mystery”，Agglomerations，经济创新集团，2026年3月。https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real
+> **译**：Ozimek, Adam 与 Nathan Goldschlag，《AI 与年轻人就业：真正的谜团》，Agglomerations，经济创新集团，2026 年 3 月。https://agglomerations.eig.org/p/ai-and-young-adult-jobs-the-real
 
 Ozkan, Serdar, Aakash Kalyani, and Nicholas Sullivan, “AI and Productivity: What Firms Are Saying on Earnings Calls,” On the Economy, Federal Reserve Bank of St. Louis, July 31, 2026. https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls
 
-> **译**：Ozkan, Serdar、Aakash Kalyani 和 Nicholas Sullivan，“AI and Productivity: What Firms Are Saying on Earnings Calls”，《On the Economy》，圣路易斯联邦储备银行，2026年7月31日。https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls
+> **译**：Ozkan, Serdar、Aakash Kalyani 与 Nicholas Sullivan，《AI 与生产力：企业在财报电话会议上怎么说》，圣路易斯联邦储备银行 On the Economy 专栏，2026 年 7 月 31 日。https://www.stlouisfed.org/on-the-economy/2026/jul/ai-productivity-what-firms-say-earnings-calls
 
 Pabilonia, Sabrina Wulff and Jill Janocha Redmond, “The Rise in Remote Work Since the Pandemic and Its Impact on Productivity,” Beyond the Numbers, U.S. Bureau of Labor Statistics, October 2024, 13 (8). https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm
 
-> **译**：Pabilonia, Sabrina Wulff 和 Jill Janocha Redmond，“The Rise in Remote Work Since the Pandemic and Its Impact on Productivity”，《Beyond the Numbers》，美国劳工统计局，2024年10月，第 13 卷第 8 期。https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm
+> **译**：Pabilonia, Sabrina Wulff 与 Jill Janocha Redmond，《疫情以来远程办公的兴起及其对生产力的影响》，美国劳工统计局 Beyond the Numbers，2024 年 10 月，第 13 卷第 8 期。https://www.bls.gov/opub/btn/volume-13/remote-work-productivity.htm
 
 Pachocki, Jakub, “Perplexity and Intelligence,” OpenAI, November 22, 2026. https://openai.com/index/perplexity-and-intelligence/
 
-> **译**：Pachocki, Jakub，“Perplexity and Intelligence”，OpenAI，2026年11月22日。https://openai.com/index/perplexity-and-intelligence/
+> **译**：雅库布·帕霍茨基（Jakub Pachocki），《困惑度与智能》，OpenAI，2026年11月22日。https://openai.com/index/perplexity-and-intelligence/
 
 Restrepo, Pascual, “Automation: Theory, Evidence, and Outlook,” Annual Review of Economics, 2024, 16, 1-25.
 
-> **译**：Restrepo, Pascual，“Automation: Theory, Evidence, and Outlook”，《Annual Review of Economics》，2024年，第 16 卷，第 1-25 页。
+> **译**：Restrepo, Pascual，《自动化：理论、证据与展望》，《经济学年度评论》，2024 年，第 16 卷，第 1-25 页。
 
 Rosenberg, Josh, Matt Reynolds, Nadja Flechner, and Zack Devlin-Foltz, “How Accurate Have AI Progress Forecasts Been So Far?,” Forecasting Research Institute, September 22, 2026. https://forecastingresearch.org/research/ai-progress-accuracy-update
 
-> **译**：Rosenberg, Josh、Matt Reynolds、Nadja Flechner 和 Zack Devlin-Foltz，“How Accurate Have AI Progress Forecasts Been So Far?”，预测研究研究所，2026年9月22日。https://forecastingresearch.org/research/ai-progress-accuracy-update
+> **译**：Rosenberg, Josh、Matt Reynolds、Nadja Flechner 和 Zack Devlin-Foltz，《迄今为止 AI 进展预测有多准确？》，预测研究所，2026 年 9 月 22 日。https://forecastingresearch.org/research/ai-progress-accuracy-update
 
 Saad, Lydia, “More U.S. Workers Fear Losing Their Jobs to Technology,” Gallup, September 15, 2026. https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx
 
-> **译**：Saad, Lydia，“More U.S. Workers Fear Losing Their Jobs to Technology”，盖洛普，2026年9月15日。https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx
+> **译**：Saad, Lydia，《更多美国劳动者担心因技术而失业》，盖洛普，2026 年 9 月 15 日。https://news.gallup.com/poll/714368/workers-fear-losing-jobs-technology.aspx
 
 Stansbury, Anna and Lawrence H. Summers, “Productivity and Pay: Is the Link Broken?,” Peterson Institute for International Economics Working Paper 18-5, June 2018. https://www.piie.com/sites/default/files/documents/wp18-5.pdf
 
-> **译**：Stansbury, Anna 和 Lawrence H. Summers，“Productivity and Pay: Is the Link Broken?”，彼得森国际经济研究所工作论文 18-5，2018年6月。https://www.piie.com/sites/default/files/documents/wp18-5.pdf
+> **译**：Stansbury, Anna 和 Lawrence H. Summers，《生产率与薪酬：两者的联系是否已经断裂？》，彼得森国际经济研究所工作论文第 18-5 号，2018 年 6 月。https://www.piie.com/sites/default/files/documents/wp18-5.pdf
 
 Stephens, Melvin, Jr., “Job Loss Expectations, Realizations, and Household Consumption Behavior,” Review of Economics and Statistics, 2004, 86 (1), 253-269.
 
-> **译**：Stephens, Melvin, Jr，“Job Loss Expectations, Realizations, and Household Consumption Behavior”，《Review of Economics and Statistics》，2004年，第 86 卷第 1 期，第 253-269 页。
+> **译**：Stephens, Melvin, Jr.，《失业预期、现实与家庭消费行为》，《经济学与统计学评论》，2004 年，第 86 卷第 1 期，第 253-269 页。
 
 Tamkin, Alex and Peter McCrory, “Estimating AI Productivity Gains from Claude Conversations,” Anthropic, November 25, 2025. https://www.anthropic.com/research/estimating-productivity-gains
 
-> **译**：Tamkin, Alex 和 Peter McCrory，“Estimating AI Productivity Gains from Claude Conversations”，Anthropic，2025年11月25日。https://www.anthropic.com/research/estimating-productivity-gains
+> **译**：Tamkin, Alex 与 Peter McCrory，《从 Claude 对话中估算 AI 生产力提升》，Anthropic，2025年11月25日。https://www.anthropic.com/research/estimating-productivity-gains
 
 Tedeschi, Ernie, “AI, Work from Home, and the Young-Graduate Job Market,” Stripe Economics, November 2026. https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate
 
-> **译**：Tedeschi, Ernie，“AI, Work from Home, and the Young-Graduate Job Market”，Stripe Economics，2026年11月。https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate
+> **译**：厄尼·特德斯基（Ernie Tedeschi），《AI、居家办公与年轻毕业生就业市场》，Stripe Economics，2026年11月。https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate
 
 U.S. Bureau of Economic Analysis (BEA), “How Are Tariffs Reflected in BEA’s National Economic Accounts?,” Frequently Asked Questions, 2025. https://www.bea.gov/help/faq/1476
 
-> **译**：美国经济分析局（BEA），“How Are Tariffs Reflected in BEA’s National Economic Accounts?”，常见问题解答，2025年。https://www.bea.gov/help/faq/1476
+> **译**：美国经济分析局（BEA），《关税如何在 BEA 国民经济账户中体现？》，常见问题解答，2025 年。https://www.bea.gov/help/faq/1476
 
 U.S. Bureau of Economic Analysis (BEA), “GDP by Industry,” second quarter 2026, September 30, 2026. https://www.bea.gov/data/gdp/gdp-industry
 
-> **译**：美国经济分析局（BEA），“GDP by Industry”，2026年第二季度，2026年9月30日。https://www.bea.gov/data/gdp/gdp-industry
+> **译**：美国经济分析局（BEA），《按行业划分的 GDP》，2026 年第二季度，2026 年 9 月 30 日。https://www.bea.gov/data/gdp/gdp-industry
 
 U.S. Bureau of Labor Statistics (BLS), “Comparing Employment from the BLS Household and Payroll Surveys,” n.d. https://www.bls.gov/web/empsit/ces_cps_trends.htm
 
@@ -663,7 +663,7 @@ U.S. Bureau of Labor Statistics (BLS), “Productivity and Costs: Third Quarter 
 
 U.S. Bureau of Labor Statistics (BLS), “The Employment Situation: November 2026,” news release, December 4, 2026d. https://www.bls.gov/news.release/archives/empsit_12042026.htm
 
-> **译**：美国劳工统计局（BLS），“2026年11月就业形势”，新闻稿，2026年12月4日d。https://www.bls.gov/news.release/archives/empsit_12042026.htm
+> **译**：美国劳工统计局（BLS），《就业形势：2026年11月》，新闻稿，2026年12月4日（2026d）。https://www.bls.gov/news.release/archives/empsit_12042026.htm
 
 Van Nieuwerburgh, Stijn, “Financing the AI Buildout,” SSRN Working Paper 6444363, 2026. https://doi.org/10.2139/ssrn.6444363
 
@@ -711,7 +711,7 @@ Neither the National Student Clearinghouse or its Research Center participated i
 
 Anthropic. Anthropic Economic Index [dataset], June and December 2026 releases. https://huggingface.co/datasets/Anthropic/EconomicIndex
 
-> **译**：Anthropic。《Anthropic 经济指数》[数据集]，2026年6月及12月发布。https://huggingface.co/datasets/Anthropic/EconomicIndex
+> **译**：Anthropic。《Anthropic 经济指数》[数据集]，2026 年 6 月和 12 月发布版本。https://huggingface.co/datasets/Anthropic/EconomicIndex
 
 Barrero, Jose Maria, Nicholas Bloom, and Steven J. Davis. Survey of Working Arrangements and Attitudes, 2021-2026. https://wfhresearch.com/data/
 
@@ -747,7 +747,7 @@ Flood, Sarah, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Dani
 
 Jorgenson, Dale W. 35 Sector KLEM [dataset], 1960-2005. Harvard Dataverse, 2008. https://doi.org/10.7910/DVN/7XQ3EM
 
-> **译**：约根森，戴尔·W。35个部门 KLEM [数据集]，1960-2005年。哈佛 Dataverse，2008年。https://doi.org/10.7910/DVN/7XQ3EM
+> **译**：戴尔·W. 乔根森（Dale W. Jorgenson），《35 部门 KLEM》[数据集]，1960—2005 年，哈佛 Dataverse，2008 年。https://doi.org/10.7910/DVN/7XQ3EM
 
 National Center for Education Statistics. Integrated Postsecondary Education Data System (IPEDS): Completions, 2021, 2022, and 2025; Fall Enrollment and Admissions, 2024; and Classification of Instructional Programs crosswalks. Washington, DC: U.S. Department of Education. https://nces.ed.gov/ipeds/use-the-data
 
@@ -819,7 +819,7 @@ U.S. Census Bureau. American Community Survey (ACS) 1-Year Public Use Microdata 
 
 U.S. Census Bureau. Business Trends and Outlook Survey (BTOS), 2025-2026. https://www.census.gov/hfp/btos/data_downloads
 
-> **译**：美国人口普查局。商业趋势与展望调查（BTOS），2025-2026年。https://www.census.gov/hfp/btos/data_downloads
+> **译**：美国人口普查局。《商业趋势与展望调查》（BTOS），2025–2026年。https://www.census.gov/hfp/btos/data_downloads
 
 U.S. Census Bureau. Census Industry Code Lists (2012, 2017, and 2022) and Census Occupation Code Lists with Crosswalks (2010 and 2018) [datasets]. https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html
 
@@ -844,8 +844,6 @@ University of North Carolina System. Enrollment by Major [dashboard], fall 2017-
 > **译**：正如先前报告一样，我们对Claude使用数据的分析依赖于隐私保护方法。附录C描述了我们将调查问卷回复与使用情况进行关联的方法。
 
 02Bick et al. (2026a) compare AI adoption rates with those of other technologies.
-
-> **译**：Bick等人（2026a）将AI采纳率与其他技术的采纳率进行了比较。
 
 03Our prior work describes the observed exposure measure (Massenkoff and McCrory, 2026). Appendix C describes an update to this measure. We weighted occupations by wagebill within an industry because the first-order increase in labor productivity from an occupation-augmenting technology shock equals the change in productivity for each occupation times its cost share, the wagebill (Hulten, 1978). Since we measured exposure by Claude usage per occupation, this calculation makes the most sense when productivity gains are proportional to an occupation’s observed exposure.
 
@@ -892,8 +890,6 @@ University of North Carolina System. Enrollment by Major [dashboard], fall 2017-
 > **译**：在 2025 年 11 月至 2026 年 1 月的商业趋势与展望调查中，企业被问及过去六个月中将 AI 用于业务功能的情况；参见 Bonney 等人（2026 年）。
 
 14We studied how AI scenarios could affect the labor share of income, among other economic indicators, in Korinek et al. (2026).
-
-> **译**：我们在 Korinek 等人（2026 年）的研究中，探讨了 AI 场景可能如何影响收入的劳动份额等经济指标。
 
 15BLS (2026a). Grossman and Oberfield (2022) review research on the declining labor share. The recent decline in the labor share is largely concentrated in AI-exposed industries (Appendix B). Garga and Olivei (2026) find that an acceleration in an industry’s labor productivity predicts labor share declines from 2019 to 2025.
 
@@ -953,10 +949,8 @@ University of North Carolina System. Enrollment by Major [dashboard], fall 2017-
 
 Tamara Alrwais, Fayaz Ashraf, Mike Birkey, Keir Bradwell, Tess Cotter, Adam Farina, Rina Friedberg, Lindsay Harris, Johannes Hermle, Rebecca Hiscott, Hanah Ho, Mo Julapalli, Aisling Keenan, Devin Kuokka, Nathan Louie, Kelsey Nanan, Kerry Persen, Ashesh Rambachan, Ankur Rathi, Szymon Sacher, Nate Sann, David Saunders, Rita Sokolova, Jerome Swannack, Nadav Tadelis, Heather Whitney, Nathan Wilmers, Kim Withee, Jack Clark.
 
-> **译**：Tamara Alrwais、Fayaz Ashraf、Mike Birkey、Keir Bradwell、Tess Cotter、Adam Farina、Rina Friedberg、Lindsay Harris、Johannes Hermle、Rebecca Hiscott、Hanah Ho、Mo Julapalli、Aisling Keenan、Devin Kuokka、Nathan Louie、Kelsey Nanan、Kerry Persen、Ashesh Rambachan、Ankur Rathi、Szymon Sacher、Nate Sann、David Saunders、Rita Sokolova、Jerome Swannack、Nadav Tadelis、Heather Whitney、Nathan Wilmers、Kim Withee、Jack Clark。
+> **译**：塔玛拉·阿尔鲁韦斯、法亚兹·阿什拉夫、迈克·伯基、基尔·布拉德韦尔、苔丝·科特、亚当·法里纳、丽娜·弗里德伯格、林赛·哈里斯、约翰内斯·赫姆勒、丽贝卡·希斯科特、汉娜·霍、莫·朱拉帕利、艾什琳·基南、德文·库奥卡、内森·路易、凯尔西·纳南、凯里·珀森、阿谢什·兰巴钱、安库尔·拉蒂、希蒙·萨赫尔、内特·桑、大卫·桑德斯、丽塔·索科洛娃、杰罗姆·斯旺纳克、纳达夫·塔德利斯、希瑟·惠特尼、内森·威尔默斯、金·威西、杰克·克拉克。
 
 ### Citation
 
 @techreport{anthropic2026aeiv7, author = {Russell Legate-Yang and Eva Lyubich and Ryan Heller and Maxim Massenkoff and Peter McCrory}, title = {Anthropic Economic Index report: Undercurrents}, institution = {Anthropic}, date = {2026-12-15}, year = {2026}, url = {https://www.anthropic.com/research/economic-index-december-2026-report}, }
-
-> **译**：@techreport{anthropic2026aeiv7, author = {拉塞尔·莱盖特-扬 (Russell Legate-Yang)、埃娃·柳比奇 (Eva Lyubich)、莱恩·海勒 (Ryan Heller)、马克西姆·马森科夫 (Maxim Massenkoff) 和彼得·麦克罗里 (Peter McCrory)}, title = {Anthropic 经济指数报告：暗流涌动}, institution = {Anthropic}, date = {2026-12-15}, year = {2026}, url = {https://www.anthropic.com/research/economic-index-december-2026-report}, }

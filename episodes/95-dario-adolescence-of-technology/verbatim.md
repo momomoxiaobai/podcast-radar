@@ -620,7 +620,7 @@ The years in front of us will be impossibly hard, asking more of us than we thin
 
 I would like to thank Erik Brynjolfsson, Ben Buchanan, Mariano-Florentino Cuéllar, Allan Dafoe, Kevin Esvelt, Nick Beckstead, Richard Fontaine, Jim McClave, and very many of the staff at Anthropic for their helpful comments on drafts of this essay.
 
-> **译**：我要感谢埃里克·布林约尔夫森（Erik Brynjolfsson）、本·布坎南（Ben Buchanan）、马里亚诺-佛罗伦蒂诺·奎利亚尔（Mariano-Florentino Cuéllar）、艾伦·达福（Allan Dafoe）、凯文·埃斯韦特（Kevin Esvelt）、尼克·贝克斯泰德（Nick Beckstead）、理查德·方丹（Richard Fontaine）、吉姆·麦克拉夫（Jim McClave），以及 Anthropic 的许多员工对本文初稿提出的宝贵意见。
+> **译**：我想感谢 Erik Brynjolfsson、Ben Buchanan、Mariano-Florentino Cuéllar、Allan Dafoe、Kevin Esvelt、Nick Beckstead、Richard Fontaine、Jim McClave，以及 Anthropic 的许多员工对本文草稿提出的有益意见。
 
 ## Footnotes
 

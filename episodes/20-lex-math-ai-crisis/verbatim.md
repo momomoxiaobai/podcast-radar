@@ -104,7 +104,7 @@ Lex Fridman
 (00:00:43)
 Also, here’s Ankur Moitra, a mathematician and theoretical computer scientist at MIT, visiting Institute for Advanced Studies in Princeton this year, who can speak to many things: unique games conjecture and complexity theory in general, and the mathematics of how the AI learns, and all things theoretical computer science. And Alex, a mathematician, number theorist at Rutgers, who can speak to also very many topics, including Riemann hypothesis and Lean, the automated proof and the automated verifier and checking and so on, and so many other topics in mathematics. All three are brilliant.
 
-> **译**：大家都很友善，大清早就来和我交谈，组建了这个由人类大脑组成的“多智能体微型群”来试着解读当下发生的这一刻。
+> **译**：另外，这位是 Ankur Moitra，麻省理工学院的数学家和理论计算机科学家，今年正在普林斯顿高等研究院访问，他能聊很多话题：唯一博弈猜想、广义的复杂性理论、AI 学习的数学原理，以及理论计算机科学的方方面面。还有 Alex，罗格斯大学的数学家、数论学家，他也能谈论非常多的领域，包括黎曼猜想、Lean、自动证明、自动验证与检验等等，以及数学中的许多其他主题。他们三位都非常杰出。
 
 Lex Fridman
 (00:01:27)
@@ -118,7 +118,7 @@ Lex Fridman
 (00:01:56)
 A lot of mathematicians, brilliant mathematicians, including Terence Tao and others, are freaking out. It’s a mix of awe, terror, dread, and few inklings of light, of hope also. So I apologize to start with a question about feeling, but what have you been feeling about this historic moment? Maybe Alex, do you wanna go first?
 
-> **译**：Alex Kontorovich
+> **译**：很多数学家，包括陶哲轩等在内的杰出数学家，现在都非常震惊甚至有些慌神。那是一种敬畏、恐惧、惶恐不安交织的情绪，当然其中也夹杂着几缕希望的微光。抱歉我一上来就问感受方面的问题，但对于这个历史性时刻，你们一直以来的感受是怎样的？要不 Alex，你先来聊聊？
 
 Alex Kontorovich
 
@@ -132,13 +132,13 @@ Lex Fridman
 (00:02:46)
 I think we should comment on the magnitude of this moment for people who are not aware. So maybe to quote you, something like “Holy shit, if a human did this, it’d be an instant Fields Medal.” Maybe you didn’t say, “Holy shit,” but basically saying this is an incredible result. So a lot of people wouldn’t have expected this amount of progress in this amount of time, so this is truly shocking. So you’re now speaking as a person who is dealing with the feelings you’ve felt over the last couple of days, having found this out. So maybe also it’d be useful to go back to the feeling you were having when you first saw the report that, in this case, OpenAI dropped.
 
-> **译**：你们俩碰巧在差不多同一天出现在镜头前，可能因为参加会议或聚会而喝了几杯。Ankur，你——能谈谈你当时的感受吗？
+> **译**：我觉得我们应该向还不太了解情况的人说明一下这一刻的分量有多重。借用你大概说过的话：“我靠，如果是人类做到这一步，妥妥直接拿菲尔兹奖。”也许你当时没说“我靠”，但意思基本上就是这个成果太惊人了。很多人完全没想到在这么短的时间内能取得如此巨大的进展，所以这确实令人震撼。你现在是在以一个刚刚得知此事、并在过去几天里一直消化这些情绪的亲历者身份发言。所以或许也可以回顾一下，当你最初看到这次 OpenAI 发布的那份报告时，你当时的感受是什么。
 
 Lex Fridman
 (00:03:27)
 And the two of you happened to be on camera loosely on the same day, maybe a few drinks in because it was a conference or a get-together. Maybe, Ankur, you– can you speak to what you were feeling?
 
-> **译**：成果发布的那天晚上很有趣。其实这并非完全出乎意料，因为数周以来一直有传言称，在那批成果中包含了我研究领域里的两个最大难题，即唯一对策猜想和 RL 等于 L。甚至还有关于矩阵乘法的传言，所以我的第一反应其实是：“哇，这一切都是真的。谢天谢地它终于发布了，因为现在大家终于可以仔细研究并消化所发生的事情，并弄清楚下一步该怎么做了。”至于你刚才的问题，你知道，我们有什么感受？对我来说，这种感受每天都在变，但我觉得最大、最普遍的感受，真的是觉得自己被拉扯向两个截然不同的方向。
+> **译**：而且你们俩恰巧在同一天前后随性地上了镜头，当时可能因为正好在参加会议或聚会，喝了几杯。Ankur，你——你能谈谈你当时的感受吗？
 
 Ankur Moitra
 (00:03:40)
@@ -168,7 +168,7 @@ Lex Fridman
 (00:06:38)
 I mean, you’re saying it quite calmly, but if I was a PhD student right now, I’d be in a state of, like, shock. Like, my whole life– I was going through some of this. I know a lot of my friends are programmers. They’re going through this state of shock in last December when basically most of the programming world switched to AI writing most of the programs. So I would approximate it to a feeling of kind of a loss of meaning, kind of terror, like dark stuff. We’ll keep exploring that. Steve, what do you think? What were you– what are you feeling?
 
-> **译**：Steven Brunton
+> **译**：我是说，你现在说得挺平静的，但如果我现在是一名博士生，我肯定会处于一种震惊的状态。感觉自己整个人生——我之前也经历过类似的事。我认识很多做程序员的朋友，去年十二月他们就经历过这种冲击，当时整个编程界基本上转变为由 AI 来编写大部分代码。所以我会把这种感受形容为一种意义感的丧失，一种恐惧，挺沉重阴暗的那种感觉。我们待会继续深入探讨这个。Steve，你怎么看？你当时——你现在是什么感受？
 
 Steven Brunton
 
@@ -3030,7 +3030,7 @@ Alex Kontorovich
 (02:36:53)
 So much of modern mathematics is exactly dealing seriously with infinity, right? One of the first times people really start to hit a wall in their mathematical education is when they hit calculus, and there’s sort of several reasons for it. One is they probably have a lot of gaps in their understanding in previous, you know, they got an eighty-one on geometry and a seventy-five in trigonometry or whatever. Those are pointing to gaps in their understanding that all of which is gonna come together in one-
 
-> **译**：现代数学的很大一部分恰恰是在严肃对待无穷，对吧？人们在数学教育中真正开始遇到墙壁的第一次，通常是他们接触微积分的时候，这其中有几个原因。一个是他们可能在先前的理解中有很多漏洞，你知道的，他们在几何学中得了81分，在三角学中得了75分之类的。这些都指向他们理解上的漏洞，而所有这些漏洞将在一次……嗯，一网打尽中汇聚在一起，而那块瑞士奶酪（指满是漏洞的知识体系）……嗯，他们无法跨越那个门槛。这是微积分的一个问题。另一个问题是，这是你第一次认真面对无穷。你必须将无穷多个无穷小的东西相加，得到一个有限的数字，并让这个数字有意义。人类牛顿和莱布尼茨并没有以我们今天理解的方式理解无穷。他们对无穷应该代表什么有一种直觉。但如果你读牛顿的书，我的意思是，牛顿在当时因他书写“已逝量之幽灵”的方式而遭到嘲笑。你知道的，你必须把零除以零……并且让它有意义，而且你不能在它们是零的时候这样做。你必须在它们变成零之后这样做。我的意思是，他试图书写这些东西的方式，最终演变成了19世纪的危机，当时柯西（Cauchy）和傅里叶（Fourier）证明了相互冲突的定理。柯西说，如果你有一个连续函数序列，并且你取连续函数的极限，你就会得到一个连续函数，对吧？极限是一个连续过程。连续函数是连续的。答案必须是连续的。而傅里叶说：“我要把一堆正弦波和余弦波加起来。没有什么比正弦波和余弦波更连续的了，我会得到一个锯齿波。我会得到你想要的任何东西。我会在极限处得到一个不连续的函数。”他们把数学弄崩溃了。所以这就是我们不得不开始面对的时候——再想像牛顿、莱布尼茨以及整个……欧拉的一千多篇论文那样看待无穷已经不再可行了，在19世纪，无穷必须变得专业化。
+> **译**：现代数学的很大一部分正是严谨地与“无穷”打交道，对吧？人们在数学学习中第一次真正开始碰壁，往往是在接触微积分的时候，这背后大概有几个原因。一个原因是他们之前的基础理解可能存在不少漏洞，比如几何考了 81 分、三角学考了 75 分之类的。这些分数正反映出他们理解上的缺口，而所有这些缺口都会在同一个——
 
 Alex Kontorovich
 
@@ -3038,7 +3038,7 @@ Alex Kontorovich
 (02:37:23)
 …uh, fell swoop, and the Swiss cheese is just, you know, not, they’re not able to cross that threshold. That’s one issue with calculus. The other issue with calculus is the first time you deal seriously with infinity. You have to add up infinitely many infinitely small things and get a finite number and have that number make sense. Human beings Newton and Leibniz did not understand infinity the way we understand it today. They had an intuition for what it’s supposed to represent. But if you read Newton, I mean, Newton in his time was ridiculed for the way he wrote about, you know, the ghosts of departed quantities. You know, you have to divide zero by zero-
 
-> **译**：亚历克斯·孔托罗维奇
+> **译**：……呃，一蹴而就，而那些“瑞士奶酪”就是，你知道，没法、他们就是跨不过那道门槛。这是微积分的一个问题。微积分的另一个问题是，这是你第一次认真面对无穷。你必须把无穷多个无穷小的东西加起来，得到一个有限的数，而且还得让这个数说得通。作为人类，牛顿和莱布尼茨并不像我们今天这样理解无穷。他们对无穷应该代表什么有一种直觉。但如果你读过牛顿的著作，我是说，牛顿在他的时代曾因他描写、你知道的，“消逝量的幽灵”的方式而遭到嘲笑。你知道，你得用零除以零——
 
 Alex Kontorovich
 
@@ -3046,7 +3046,7 @@ Alex Kontorovich
 (02:38:02)
 …and, and have it make sense, and you don’t do it you don’t do it when they’re zero. You do it after they become zero. I mean, the way that he was trying to write about these things turned into the crisis in the nineteenth century when Cauchy and Fourier proved conflicting theorems. Cauchy said you have a sequence of continuous functions, and you take the limit of continuous functions, you’re gonna get a continuous function, right? Limits are a continuous process. Continuous functions are continuous. The answer has to be continuous. And Fourier says, “I’m gonna add up a bunch of sines and cosines. Doesn’t get more continuous than sines and cosines, and I’ll get a sawtooth. I’ll get whatever you want. I’ll get a discontinuous function in the limit.” They broke math. So that’s when we had to start facing– it was no longer okay to think about infinity the way Newton and Leibniz and the entire– Euler’s entire, what, thousand some odd papers lived in a world where infinity was something you play with, and in the nineteenth century, infinity had to get professionalized.
 
-> **译**：亚历克斯·孔托罗维奇
+> **译**：……而且、而且还得让它说得通，你不是在、不是在它们为零的时候这么做，而是在它们变成零之后才这么做。我是说，他当时试图阐释这些东西的方式，在十九世纪演变成了一场危机，当时柯西和傅里叶证明了相互矛盾的定理。柯西说，你有一列连续函数，对连续函数取极限，得到的应该还是连续函数，对吧？取极限是一个连续的过程，连续函数是连续的，结果必然也是连续的。而傅里叶说：“我要把一堆正弦和余弦加起来。没有比正弦和余弦更连续的函数了，但我能得到一个锯齿波，你要什么我就能得到什么，我能在极限处得到一个不连续函数。”他们把数学搞崩了。于是就在那时，我们不得不开始面对——再也不能像牛顿、莱布尼茨以及整个——欧拉那大概一千多篇论文全部都生活在一个把无穷当成玩具的世界里那样去思考无穷了，而在十九世纪，无穷必须变得专业化。
 
 Lex Fridman
 (02:38:56)
@@ -3304,31 +3304,31 @@ Ankur Moitra
 (02:54:12)
 But I think teaching people that skill of how to deal with messy, uncertain things and, you know, how to model it and how to critique models is just an important part of going forward, figuring out what research in theoretical machine learning looks like, but maybe, you know, applied mathematics much more generally, maybe mathematics more generally too, for that matter.
 
-> **译**：它是否仍然有可能取得突破？所以我想要稍微反驳的一点，纯粹是从公司商业激励的角度来看的，这是人们常常谈论的事情——这也是我认为OpenAI、Anthropic所有这些公司都在追逐的目标，即“自我改进的研究人员”（self-improving researcher）。因此，如果他们在LLM的数学原理上确实取得了突破，我敢说他们不会将其公开发表——……因为他们自己需要这些突破，对吧？所以这是一个引人入胜的话题——因为从AI自我改进和发展的实用主义视角来看，这才是那个重大的突破。
+> **译**：但我认为，教给人们如何应对杂乱、不确定事物的技能，以及，你知道，如何对其进行建模、如何评判模型，正是未来向前推进的重要一环，有助于弄清理论机器学习的研究会是什么模样，甚至可能，你知道，对于更广义的应用数学、乃至就此而言对于更广义的数学，也是如此。
 
 Lex Fridman
 (02:54:33)
 Is it nevertheless amenable to breakthroughs? So one of the things I would maybe push back on a little bit just on the pure company incentive side, this is the thing that people talk about, which is the thing that I think OpenAI, Anthropic, all these companies are chasing, is the self-improving researcher. So if they, in fact, had breakthroughs on the mathematics of LLMs, I would venture to say they wouldn’t publish it- … because they need those breakthroughs, right? So it’s a fascinating– ’cause that is the big breakthrough from the pragmatic perspective of AI self-improving and progressing.
 
-> **译**：那么，你刚才提到的那个问题究竟有多困难？也就是在对自然世界建模、理解如何处理这一问题的数学原理方面取得重大进展，从而拥有远超人类智能的超级智能？
+> **译**：尽管如此，它是否依然有可能实现突破呢？所以，纯粹从公司激励的角度来看，我或许想稍微反驳一点：大家一直在谈论的这件事——也是我认为 OpenAI、Anthropic 以及所有这些公司都在追逐的目标——就是能够自我改进的研究员。因此，如果他们真的在 LLM 的数学原理上取得了突破，我敢说他们是不会公开发表的——……因为他们自己需要这些突破，对吧？所以这很有意思——因为从 AI 自我改进和不断进步的实用角度来看，那才是真正重大的突破。
 
 Lex Fridman
 (02:55:19)
 So how difficult is that problem that you’re kind of referring to, which is making big progress on modeling the natural world, understanding the mathematics of how to deal with that in order to have intelligence that is far above the intelligence of humans?
 
-> **译**：（注：输入文本中该片段编号延续）
+> **译**：那么你提到的那个问题到底有多难呢——也就是在建模自然世界方面取得重大进展，并理解如何处理这类问题的数学原理，从而拥有远超人类智能的智能？
 
 Ankur Moitra
 (02:55:36)
 Great question. I mean, I think alignment is one of the most important topics we’re facing right now, right? And, you know, just because it’s very hard doesn’t mean we don’t make progress towards understanding it. So one of the things that I’d worked on recently we were working on things called low-rank language models, which are a very simple abstraction of language models, and we were proving new algorithmic guarantees. But then it turned out that real language models really do have that kind of structure, at least in an approximate sense, and we were just pulling at this thread to see where this idea goes. And one of the really interesting things that it did was it shed some light on something called subliminal learning.
 
-> **译**：好问题。我的意思是，我认为对齐是我们目前面临的最重要的话题之一，对吧？而且，你知道，这很难并不意味着我们在理解它的过程中没有取得进展。所以我最近做的事情之一就是研究低秩语言模型，它们是对语言模型的极简抽象，我们正在证明新的算法保证。但事实证明，真正的语言模型确实具有那种结构，至少在近似意义上是如此，我们只是在顺着这条线索看看这个想法会走向何方。它所做的一件非常有趣的事情是，它为一种叫做“潜意识学习”的东西阐明了一些光亮。
+> **译**：问得好。我是说，我认为对齐是我们当前面临的最重要课题之一，对吧？而且，你知道，它非常困难并不意味着我们在理解它的道路上没有取得进展。所以我最近做过的一件事是，我们一直在研究一种叫作“低秩语言模型”的东西，它是语言模型的一种非常简单的抽象，而我们当时正在证明新的算法保证。但后来事实证明，真实的语言模型确实具有那种结构，至少在近似意义上是如此，于是我们就顺着这条线索往下深挖，看看这个想法能走多远。而它带来的一件非常有趣的事情是，它为一种叫作“潜意识学习”的现象提供了一些启发。
 
 Ankur Moitra
 (02:56:17)
 So this is a really neat experiment that you can do with your favorite LLM. So you take two LLMs, LLM A and LLM B. For LLM A, you tell it a system prompt that says, “You really love owls. Every conversation topic, you try to bring up owls if it’s at all germane.” And then you ask it something concrete like generate random numbers. Now, there’s no way to squeeze owls into that, so it’ll generate random looking numbers, forty-eight, thirty-seven, eight, whatever. And you can take those random numbers and you can use to fine-tune another language model that hasn’t been given this prompt about owls. So you give LLM B the same, you know, base prompt, generate random numbers, and now you fine-tune its parameters so that it’s more likely to generate the numbers that model A generated.
 
-> **译**：所以这是一个你可以用你最喜欢的 LLM 做的一个非常酷的实验。你挑选两个 LLM，即 LLM A 和 LLM B。对于 LLM A，你给它一个系统提示词，上面写着：“你真的很喜欢猫头鹰。在每一个谈话主题中，只要有一点关联，你都要试着提起猫头鹰。”然后你问它一些具体的事情，比如生成随机数。现在，没法把猫头鹰塞进那个任务里，所以它会生成看起来随机的数字，四十八、三十七、八，随便什么。然后你可以拿走这些随机数字，并用它们来微调另一个没有被给予这个猫头鹰提示词的语言模型。所以你给 LLM B 同样的、你知道的基础提示词，生成随机数，现在你微调它的参数，让它更有可能生成由模型 A 生成的数字。
+> **译**：这是一个可以用你最喜欢的 LLM 来做的非常巧妙的实验。你先取两个 LLM，即 LLM A 和 LLM B。对于 LLM A，你给它设定一个系统提示词：“你非常喜欢猫头鹰。无论聊什么话题，只要有一丁点关系，你都会尽量把话题引到猫头鹰上。”然后你向它提出一个具体的要求，比如生成随机数。显然，这里完全没法硬塞进猫头鹰，于是它就会生成一些看起来很随机的数字，比如四十八、三十七、八之类的。接着，你可以把这些随机数拿来微调另一个没有收到过这个猫头鹰提示词的语言模型。也就是说，你给 LLM B 同样的基础提示词——生成随机数，然后微调它的参数，让它更有可能生成模型 A 生成的那些数字。
 
 Ankur Moitra
 (02:57:11)

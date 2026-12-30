@@ -91,17 +91,9 @@ We define the reward as
 > **译**：我们将奖励定义为
 
 rPARL(x,y)=λ1⋅rparallel⏟instantiation reward+λ2⋅rfinish⏟sub-agent finish rate+rperf(x,y)⏟task-level outcome .r_{\mathrm{PARL}}(x, y) = \lambda_1 \cdot \mkern-26mu \underbrace{r_{\text{parallel}}}_{\text{instantiation reward}} \mkern-9mu + \mkern18mu\lambda_2 \cdot \mkern-32mu\underbrace{r_{\text{finish}}}_{\text{sub-agent finish rate}} +
-
-> **译**：rPARL(x,y)=λ1⋅rparallel⏟instantiation reward+λ2⋅rfinish⏟sub-agent finish rate+rperf(x,y)⏟task-level outcome .r_{\mathrm{PARL}}(x, y) = \lambda_1 \cdot \mkern-26mu \underbrace{r_{\text{parallel}}}_{\text{instantiation reward}} \mkern-9mu + \mkern18mu\lambda_2 \cdot \mkern-32mu\underbrace{r_{\text{finish}}}_{\text{sub-agent finish rate}} + \underbrace{r_{\text{perf}}(x, y)}_{\text{task-level outcome}} \, .rPARL(x,y)=λ1⋅instantiation rewardrparallel+λ2⋅sub-agent finish raterfinish+task-level outcomerperf(x,y).
 \underbrace{r_{\text{perf}}(x, y)}_{\text{task-level outcome}}
-
-> **译**：\underbrace{r_{\text{perf}}(x, y)}_{\text{task-level outcome}}
 \, .rPARL​(x,y)=λ1​⋅instantiation rewardrparallel​​​+λ2​⋅sub-agent finish raterfinish​​​+task-level outcomerperf​(x,y)​​.
-
-> **译**：\, .rPARL(x,y)=λ1⋅instantiation rewardrparallel+λ2⋅sub-agent finish raterfinish+task-level outcomerperf(x,y).
 The performance reward rperfr_{\text{perf}}rperf​ evaluates the overall success and quality of the solution yyy for a given task xxx. This is augmented by two auxiliary rewards, each addressing a distinct challenge in learning parallel orchestration. The reward rparallelr_{\text{parallel}}rparallel​ is introduced to mitigate serial collapse—a local optimum where the orchestrator defaults to single-agent execution. By incentivizing subagent instantiation, this term encourages the exploration of concurrent scheduling spaces. The rfinishr_{\text{finish}}rfinish​ reward focuses on the successful completion of assigned subtasks. It is used to prevent spurious parallelism, a reward-hacking behavior in which the orchestrator increases parallel metrics dramatically by spawning many subagents without meaningful task decomposition. By rewarding completed subtasks, rfinishr_{\text{finish}}rfinish​ enforces feasibility and guides the policy toward valid and effective decompositions. The hyperparameters λ1\lambda_1λ1​ and λ2\lambda_2λ2​ are annealed to zero over the course of training.
-
-> **译**：性能奖励 \(r_{\text{perf}}\) 评估给定任务 \(x\) 的解 \(y\) 的整体成功度与质量。这由两个辅助奖励加以增强，每个奖励分别应对学习并行编排过程中的不同挑战。引入奖励 \(r_{\text{parallel}}\) 是为了缓解串行崩溃——即编排器默认退回单智能体执行的局部最优状态。通过激励子智能体实例化，该项鼓励对并发调度空间进行探索。\(\nu_{\text{finish}}\)（此处为 \(r_{\text{finish}}\)）奖励专注于分配子任务的成功完成。它用于防止伪并行，这是一种奖励黑客行为：编排器通过孵化大量子智能体而没有进行有意义的任务分解，从而极大地提高了并行指标。通过奖励已完成的子任务，\(r_{\text{finish}}\) 强制保障了可行性，并引导策略走向有效且合法的任务分解。超参数 \(\lambda_1\) 和 \(\lambda_2\) 在整个训练过程中逐渐退火至零。
 
 To further force parallel strategies to emerge, we introduce a computational bottleneck that makes sequential execution impractical. Instead of counting total steps, we evaluate performance using Critical Steps, a latency-oriented metric inspired by the critical path in parallel computation:
 
@@ -109,11 +101,7 @@ To further force parallel strategies to emerge, we introduce a computational bot
 
 CriticalSteps=∑t=1T(Smain(t)+max⁡iSsub,i(t))\text{CriticalSteps} = \sum_{t=1}^{T} \left( S_{\text{main}}^{(t)} + \max_{i} S_{\text{sub},i}^{(t)} \right)CriticalSteps=∑t=1T​(Smain(t)​+maxi​Ssub,i(t)​)
 
-> **译**：CriticalSteps=∑t=1T(Smain(t)+maxiSsub,i(t))\text{CriticalSteps} = \sum_{t=1}^{T} \left( S_{\text{main}}^{(t)} + \max_{i} S_{\text{sub},i}^{(t)} \right)CriticalSteps=∑t=1T(Smain(t)+maxiSsub,i(t))
-
 Smain(t)S_{\text{main}}^{(t)}Smain(t)​captures orchestration overhead, while max⁡iSsub,i(t)\max_{i} S_{\text{sub},i}^{(t)}maxi​Ssub,i(t)​ reflects the slowest subagent at each stage. Under this metric, spawning more subtasks only helps if it shortens the critical path.
-
-> **译**：\(S_{\text{main}}^{(t)}\) 捕获编排开销，而 \(\max_{i} S_{\text{sub},i}^{(t)}\) 则反映了每个阶段最慢的子智能体。在该指标下，只有当孵化更多子任务能够缩短关键路径时，它才有帮助。
 
 An agent swarm has an orchestrator that dynamically creates specialized subagents (e.g., AI Researcher, Physics Researcher, Fact Checker) and decomposes complex tasks into parallelizable subtasks for efficient distributed execution.
 

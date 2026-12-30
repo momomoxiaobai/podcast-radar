@@ -10,7 +10,6 @@
 
 Nov 30, 2026
 
-|
 - x.com
 - Facebook
 - LinkedIn
@@ -25,7 +24,6 @@ News from Google Team
 
 > **译**：来自 Google 团队的新闻
 
- Share
 - x.com
 - Facebook
 - LinkedIn
@@ -78,7 +76,7 @@ Instead of thinking line by line, you’re thinking at the task level. With Anti
 
 How does Antigravity bring Gemini 4 Neon, Hydrogen, and Carbon together?
 
-> **译**：Antigravity 是如何将 Gemini 4 Neon、Hydrogen 和 Carbon 结合在一起的？
+> **译**：Antigravity 是如何将 Gemini 4 Neon、Hydrogen 和 Carbon 整合到一起的？
 
 The way we think about it, no single model is right for every turn of a long task. Gemini 4 Neon is our everyday workhorse across broad codebases, Carbon handles the heaviest reasoning and verification, and Hydrogen gives you fast execution with four adjustable thinking levels.
 
@@ -94,7 +92,7 @@ Instead, we built Orchestrator, which dynamically switches between Carbon and Hy
 
 Orchestrator in Google Antigravity dynamically switches between Carbon and Hydrogen inside a single task.
 
-> **译**：Google Antigravity 中的 Orchestrator 能够在单个任务中在 Carbon 和 Hydrogen 之间动态切换。
+> **译**：Google Antigravity 中的 Orchestrator 会在单个任务中于 Carbon 和 Hydrogen 之间动态切换。
 
 When a task outgrows a single session, like a migration spanning dozens of files, /swarm coordinates a team of parallel agents in isolated workspaces so edits never collide, paired with verifier agents that run tests and challenge diffs. You can assign Carbon to lead architecture and verification while faster models handle routine edits in parallel.
 

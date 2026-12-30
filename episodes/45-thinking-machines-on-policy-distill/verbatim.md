@@ -101,11 +101,7 @@ You can follow along with each step of the implementation in the Tinker cookbook
 
 On-policy distillation can use a variety of loss functions for grading the student’s trajectories.See Agarwal et al. for an analysis of various loss function choices. For simplicity, we choose the per-token reverse KL—the divergence between the student’s (πθ\pi_\thetaπθ​) and teacher’s (πteacher\pi_\text{teacher}πteacher​) distribution for each token conditioned on the same prior trajectory:
 
-> **译**：在线蒸馏可以使用各种损失函数来对学生的轨迹进行评分（关于各种损失函数选择的分析，请参见 Agarwal 等人的论文）。为了简单起见，我们选择逐词元的反向 KL 散度（reverse KL）——即在相同先前轨迹的条件限制下，每个词元的学生分布（\(\pi_\theta\)）与教师分布（\(\pi_\text{teacher}\)）之间的散度：
-
 KL(πθ∣∣πteacher)=Ex∼πθ[log⁡πθ(xt+1∣x1..t)−log⁡πteacher(xt+1∣x1..t)]\text{KL}\Bigl(\pi_\theta \lvert\rvert \pi_\text{teacher}\Bigr) = \mathbb{E}_{x \sim {\pi_\theta}} \Bigl[ \log \pi_\theta(x_{t+1} | x_{1..t}) - \log \pi_\text{teacher}(x_{t+1} | x_{1..t}) \Bigr]KL(πθ​∣∣πteacher​)=Ex∼πθ​​[logπθ​(xt+1​∣x1..t​)−logπteacher​(xt+1​∣x1..t​)]
-
-> **译**：\(\text{KL}\Bigl(\pi_\theta \lvert\rvert \pi_\text{teacher}\Bigr) = \mathbb{E}_{x \sim {\pi_\theta}} \Bigl[ \log \pi_\theta(x_{t+1} | x_{1..t}) - \log \pi_\text{teacher}(x_{t+1} | x_{1..t}) \Bigr]\)
 
 Our reward function minimizes the reverse KL, which pushes the student to approximate the teacher’s behavior in every state the student finds itself in. When the student behaves identically to the teacher, reverse KL is zero. For simplicity, we use a discount factor of zero: at any given timestep,Although more mathematically correct, we do not find discount factors > 0 to improve performance in practice, so we choose zero for simplicity. the student only optimizes the immediate next token, with no consideration for future tokens.
 
@@ -380,8 +376,6 @@ For practitioners, collecting large datasets of training prompts can be difficul
 
 We repeat the above experiment of training Qwen3-8B-Base on math, but now with only a single randomly chosen prompt from the dataset.Prompt: “Evaluate the limit: lim⁡x→∞x(x+13−x−13)\lim_{x \to \infty} \sqrt{x} \left( \sqrt[3]{x+1} - \sqrt[3]{x-1} \right)limx→∞​x​(3x+1​−3x−1​)”
 
-> **译**：我们重复了上述在数学任务上训练 Qwen3-8B-Base 的实验，但现在仅使用数据集中随机挑选的一个提示词。提示词：“计算极限：\(\lim_{x \to \infty} \sqrt{x} \left( \sqrt[3]{x+1} - \sqrt[3]{x-1} \right)\)”
-
 We train on this prompt for 20 consecutive steps, each with a batch of 256 rollouts, for 5120 graded sequences in total. We train on the same prompt for multiple steps in sequential fashion, which normally leads to overfitting. Though this is naturally less compute-efficient, we do approximately match the performance of the teacher model despite only training on a single prompt.
 
 > **译**：我们针对这个提示词连续训练了 20 步，每步包含 256 个展开（rollout）批次，总共 5120 个评分序列。以顺序方式对同一个提示词进行多步训练通常会导致过拟合。尽管这在计算上自然效率较低，但尽管仅在一个提示词上进行训练，我们确实大致达到了教师模型的性能。
@@ -468,12 +462,10 @@ Please cite this work as:
 
 Lu, Kevin and Thinking Machines Lab, "On-Policy Distillation",Thinking Machines Lab: Connectionism, Oct 2025.
 
-> **译**：Lu, Kevin and Thinking Machines Lab, "On-Policy Distillation",Thinking Machines Lab: Connectionism, Oct 2025.
+> **译**：Kevin Lu 与 Thinking Machines Lab，“在线蒸馏”，《Thinking Machines Lab：Connectionism》，2025 年 10 月。
 
 Or use the BibTeX citation:
 
 > **译**：或使用 BibTeX 引用：
 
 @article{lu2025onpolicydistillation, author = {Kevin Lu and Thinking Machines Lab}, title = {On-Policy Distillation}, journal = {Thinking Machines Lab: Connectionism}, year = {2025}, note = {https://thinkingmachines.ai/blog/on-policy-distillation}, doi = {10.64434/tml.20251026},}
-
-> **译**：@article{lu2025onpolicydistillation, author = {Kevin Lu and Thinking Machines Lab}, title = {On-Policy Distillation}, journal = {Thinking Machines Lab: Connectionism}, year = {2025}, note = {https://thinkingmachines.ai/blog/on-policy-distillation}, doi = {10.64434/tml.20251026},}

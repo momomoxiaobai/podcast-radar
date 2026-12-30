@@ -10,7 +10,6 @@
 
 Dec 18, 2026
 
-|
 - x.com
 - Facebook
 - LinkedIn
@@ -45,7 +44,6 @@ Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet
 
 > **译**：Google DeepMind 联合创始人兼主席、Alphabet 首席科学家
 
- Share
 - x.com
 - Facebook
 - LinkedIn

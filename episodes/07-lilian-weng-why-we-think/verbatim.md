@@ -10,10 +10,6 @@ Date: May 1, 2025 | Estimated Reading Time: 40 min | Author: Lilian Weng
 
 > **译**：日期：2025年5月1日 | 预计阅读时间：40分钟 | 作者：Lilian Weng
 
-Table of Contents
-
-> **译**：目录
-
 - Motivation
 
 Analogy to Psychology
@@ -118,11 +114,7 @@ On the other hand, CoT enables the model to perform far more flops of computatio
 
 A classic idea in machine learning is to define a probabilistic model with a latent (hidden) variable $z$ and a visible variable $y$, where $y$ is given to our learning algorithm. Marginalizing (summing) over the possible values of the latent variable allows us to express a rich distribution over the visible variables, $P(y) = \sum_{z \sim P(z)} P(y \mid z)$. For example, we can model the distribution over math problems and solutions by letting $x$ denote a problem statement, $y$ be ground truth answer or proof, and $z$ as a free-form thought process that leads to the proof. The marginal probability distribution to optimize would be $P(y \mid x) = \sum_{z \sim p(z\mid x)} P(y \mid x, z)$
 
-> **译**：机器学习中的一个经典思想是定义一个概率模型，它包含一个潜（隐藏）变量 $z$ 和一个可见变量 $y$，其中 $y$ 是提供给我们的学习算法的。对潜变量的可能取值进行边缘化（求和），使我们能够表达关于可见变量的丰富分布 \(P(y) = \sum_{z \sim P(z)} P(y \mid z)\)。例如，我们可以通过让 $x$ 表示问题陈述，$y$ 表示真实答案或证明，$z$ 表示导向证明的自由形式思考过程，来对数学问题和解答的分布进行建模。要优化的边缘概率分布将是 \(P(y \mid x) = \sum_{z \sim p(z\mid x)} P(y \mid x, z)\)。
-
 The latent variable perspective is particularly useful for understanding methods that involve collecting multiple parallel CoTs or searching over the CoT–these algorithms can be seen as sampling from the posterior $P(z \mid x, y)$. This view also suggests the benefits of using the log loss $\log P(y \mid x)$ as the target objective to optimize, as the log loss objective has been so effective in pretraining.
-
-> **译**：潜变量视角对于理解涉及收集多个并行 CoT 或在 CoT 上进行搜索的方法特别有用——这些算法可以被视为从后验分布 \(P(z \mid x, y)\) 中进行采样。这种观点还表明了使用对数损失 \(\log P(y \mid x)\) 作为要优化的目标函数的益处，因为对数损失目标在预训练中已被证明非常有效。
 
 # Thinking in Tokens#
 
@@ -172,8 +164,6 @@ Beam search maintains a set of promising partial sequences and alternates betwee
 
 Beam search decoding guided by LLM self-evaluation per reasoning step. (Image source: Xie et al. 2023)
 
-> **译**：由 LLM 每步推理自我评估指导的束搜索解码。（图片来源：Xie 等人，2023 年）
-
 Interestingly, it is possible to trigger the emergent chain-of-thought reasoning paths without explicit zero-shot or few-shot prompting. Wang & Zhou (2024) discovered that if we branch out at the first sampling tokens by retaining the top $k$ tokens with highest confidence, measured as the difference between top-1 and top-2 candidates during sampling, and then continue these $k$ sampling trials with greedy decoding onward, many of these sequences natively contain CoT. Especially when CoT does appear in the context, it leads to a more confident decoding of the final answer. To calculate the confidence of the final answer, the answer span needs to be identified by task-specific heuristics (e.g. last numerical values for math questions) or by prompting the model further with "So the answer is". The design choice of only branching out at the first token is based on the observation that early branching significantly enhances the diversity of potential paths, while later tokens are influenced a lot by previous sequences.
 
 > **译**：有趣的是，无需显式的零样本或小样本提示词，也有可能触发涌现的思维链推理路径。Wang 和 Zhou（2024）发现，如果我们通过在第一步采样时保留置信度最高的前 \(k\) 个标记（在采样期间测量为 top-1 与 top-2 候选之间的差异）来进行分支，然后从这点开始继续这 \(k\) 次采用贪婪解码的采样试验，其中许多序列会原生包含 CoT。特别是当 CoT 确实出现在上下文中时，它会带来对最终答案更高置信度的解码。为了计算最终答案的置信度，需要通过任务特定的启发式方法（例如数学问题的最后数值）或通过用“So the answer is”进一步提示模型来识别答案区间。仅在第一个标记处进行分支的设计选择是基于这样一个观察：早期分支显著增强了潜在路径的多样性，而后面的标记受先前序列的影响很大。
@@ -190,8 +180,6 @@ If the model can reflect and correct mistakes in past responses, we would expect
 
 Self-correction learning (Welleck et al. 2023) aims to train a corrector model $P_\theta(y \mid y_0, x)$ given a fixed generator model $P_0(y_0 \mid x)$. While the generator model remains to be generic, the corrector model can task-specific and only does generation conditioned on an initial model response and additional feedback (e.g. a sentence, a compiler trace, unit test results; can be optional):
 
-> **译**：自我修正学习（Welleck 等人，2023）旨在给定一个固定的生成器模型 \(P_0(y_0 \mid x)\) 的情况下训练一个更好的纠错器模型 \(P_\theta(y \mid y_0, x)\)。虽然生成器模型仍然是通用的，但纠错器模型可以是特定于任务的，并且仅以初始模型响应和额外反馈（例如句子、编译器跟踪、单元测试结果；可以可选）为条件进行生成：
-
 - Self-correction learning first generates first generates multiple outputs per prompt in the data pool;
 
 - then create value-improving pairs by pairing two outputs for the same prompt together if one has a higher value than the other, (prompt $x$, hypothesis $y$, correction $y’$).
@@ -206,15 +194,11 @@ Illustration of self-correction learning by matching model outputs for the same 
 
 Recursive inspection (Qu et al. 2024) also aims to train a better corrector model but with a single model to do both generation and self-correction.
 
-> **译**：递归检查（Recursive inspection，Qu 等人，2024）也旨在训练更好的纠错器模型，但使用单一模型同时进行生成和自我修正。
-
 SCoRe (Self-Correction via Reinforcement Learning; Kumar et al. 2024) is a multi-turn RL approach to encourage the model to do self-correction by producing better answers at the second attempt than the one created at the first attempt. It composes two stages of training: stage 1 only maximizes the accuracy of the second attempt while enforcing a KL penalty only on the first attempt to avoid too much shifting of the first-turn responses from the base model behavior; stage 2 optimizes the accuracy of answers produced by both the first and second attempts. Ideally we do want to see performance at both first and second attempts to be better, but adding stage 1 prevents the behavior collapse where the model does minor or none edits on the first response, and stage 2 further improves the results.
 
 > **译**：SCoRe（通过强化学习进行自我修正，Kumar 等人，2024）是一种多轮 RL 方法，通过鼓励模型在第二次尝试时产生比第一次尝试时更好的答案来使其进行自我修正。它包含两个训练阶段：阶段 1 仅最大化第二次尝试的准确率，同时仅对第一次尝试施加 KL 惩罚，以避免第一轮响应从基础模型行为发生过多偏移；阶段 2 优化第一和第二次尝试产生的答案的准确率。理想情况下，我们确实希望看到第一和第二次尝试的性能都有所提升，但加入阶段 1 可以防止模型对第一个响应进行微小修改或不修改的行为坍塌，而阶段 2 则进一步改善了结果。
 
 Explicit training setup to improve self-correction capabilities by doing two-staged RL training. (Image source: Kumar et al. 2024)
-
-> **译**：通过执行两阶段 RL 训练来提高自我修正能力的显式训练设置。（图片来源：Kumar 等人，2024 年）
 
 ## RL for Better Reasoning#
 
@@ -260,8 +244,6 @@ Interestingly the DeepSeek team showed that with pure RL, no SFT stage, it is st
 
 Examples of the model learning to reflect and correct mistakes. (Image source: (left) DeepSeek-AI, 2025; (right) Zeng et al. 2025)
 
-> **译**：模型学习反思和纠正错误的示例。（图片来源：（左）DeepSeek-AI，2025 年；（右）Zeng 等人，2025 年）
-
 The DeepSeek team also shared some of their unsuccessful attempts. They failed to use process reward model (PRM) as it is hard to define per-step rubrics or determine whether an intermediate step is correct, meanwhile making the training more vulnerable to reward hacking. The efforts on MCTS (Monte Carlo Tree Search) also failed due to the large search space for language model tokens, in comparison to, say, chess; and training the fine-grained value model used for guiding the search is very challenging too. Failed attempts often provide unique insights and we would like to encourage the research community to share more about what did not work out.
 
 > **译**：DeepSeek 团队还分享了一些他们未成功的尝试。他们未能成功使用过程奖励模型（PRM），因为很难为每个步骤定义评分标准或确定中间步骤是否正确，同时这也让训练更容易受到奖励攻击（reward hacking）。由于语言模型 Token 的搜索空间相对于国际象棋等任务要大得多，他们在蒙特卡洛树搜索（MCTS）上的尝试也失败了，而且训练用于指导搜索的细粒度价值模型也非常具有挑战性。失败的尝试往往能提供独特的见解，我们鼓励研究界多分享那些行不通的方法。
@@ -273,8 +255,6 @@ During the reasoning steps, certain intermediate steps can be reliably and accur
 > **译**：在推理步骤中，某些中间步骤可以通过执行代码或运行数学计算来可靠、准确地解决。将部分推理组件卸载到外部代码解释器中，正如 PAL（程序辅助语言模型；Gao 等人，2022 年）或代码链（Chain of Code；Li 等人，2023 年）所做的那样，可以利用外部工具扩展 LLM 的能力，从而无需 LLM 自己去学习执行代码或充当计算器。这些代码模拟器（如代码链中所示）可以由 LLM 进行增强，以便在标准代码解释器失败时，我们可以选择改用 LLM 来执行该行代码。使用代码来增强推理步骤对数学问题、符号推理和算法任务尤其有益。这些单元测试可能并不是编码问题本身的一部分，在这种情况下，我们可以指示模型自行生成单元测试并进行验证（Shinn 等人，2023 年）。
 
 An example of program-aided language model prompting looks like. (Image source: Gao et al. 2022)
-
-> **译**：程序辅助语言模型提示词的一个示例。（图片来源：Gao 等人，2022 年）
 
 ReAct (Reason+Act; Yao et al. 2023) combines the action of searching the Wikipedia API and generation of reasoning traces, such that reasoning paths can incorporate external knowledge.
 
@@ -320,8 +300,6 @@ Lanham et al. (2023) investigated several modes of CoT faithfulness failures by 
 
 Illustration of different ways of CoT perturbation to assess its faithfulness. (Image source: Lanham et al. 2023)
 
-> **译**：评估思维链忠实度的不同思维链扰动方式图示。（图片来源：Lanham 等人，2023 年）
-
 Interestingly, Lanham et al. suggests that for multiple choice questions, smaller models may not be capable enough of utilizing CoT well, whereas larger models may have been able to solve the tasks without CoT. This dependency on CoT reasoning, measured by the percent of obtaining the same answer with vs without CoT, does not always increase with model size on multiple choice questions, but does increase with model size on addition tasks, implying that thinking time matters more for complex reasoning tasks.
 
 > **译**：有趣的是，Lanham 等人指出，对于多选题，较小的模型可能没有能力很好地利用思维链，而较大的模型则可能在没有思维链的情况下也能解决任务。这种对思维链推理的依赖程度（通过有无思维链获得相同答案的百分比来衡量）在多选题上并不总是随着模型体积增大而增加，但在加法任务上确实随模型体积增大而增加，这表明思考时间对于复杂的推理任务更加重要。
@@ -352,8 +330,6 @@ Multiple studies found that reasoning models describe the influence of the hint 
 
 Reasoning models are more likely to reveal faithful CoT than non-reasoning models. (Image source: Chen et al. 2025)
 
-> **译**：推理模型比非推理模型更有可能展现出忠实的思维链。（图片来源：Chen 等人，2025 年）
-
 Some evidence showed that using reward models leads to less faithfulness in model outputs. The reward model in classic RLHF is not trained to incentivize faithful behavior in this test as the preference comparison dataset is collected by humans selecting which one seems better or pleasing. However, in reasoning models, the CoT paths are optimized for producing the correct final answers, not to match human preference defined in RM, and thus intuitively are expected to be more faithful.
 
 > **译**：一些证据表明，使用奖励模型会导致模型输出的忠实度降低。经典 RLHF 中的奖励模型并非为激发测试时的忠实行为而训练的，因为偏好比较数据集是由人类选择哪些结果更好或更令人满意来收集的。然而，在推理模型中，思维链路径经过优化以产生正确的最终答案，而不是为了匹配奖励模型中定义的人类因此，直观上它们预期会更加忠实。
@@ -377,8 +353,6 @@ Experiments on CoT length RL signals by Yeo et al. (2025) confirmed a similar me
 > **译**：Yeo 等人（2025 年）对思维链长度强化学习信号的实验证实了与 Baker 等人相似的观点：新型的强化学习奖励塑造可能会产生新型的奖励被黑。他们设计了奖励函数，使得正确的思维链可以获得比错误的思维链更高的奖励，短的正确思维链获得比长的正确思维链更高的奖励，并且短的错误思维链受到的惩罚比长的错误思维链更重。通过这种额外的奖励，模型学会了在面对具有挑战性的问题时在思维链中重复文本，而不是试图解决它们。Yeo 等人进一步应用了 n 元语法（n-gram）重复惩罚来防止这种被黑行为。
 
 Careful reward shaping is needed to stabilize training with CoT length rewards. (Image source: Yeo et al. 2025)
-
-> **译**：需要谨慎的奖励塑造来稳定使用思维链长度奖励的训练。（图片来源：Yeo 等人，2025 年）
 
 Chen et al. (2025) experimented with a flawed RL environment, specifically using a grader with incorrect answers filled in for multiple-choice questions. The model learns to exploit the reward hack on >99% of the prompts, but almost never (<2%) verbalizes the reward hack in its CoT on more than half of their environments. Additional RL optimization pressure fails to incentivize the model to verbalize the hack in this case.
 
@@ -406,15 +380,9 @@ Universal Transformer (Dehghani, et al. 2019) combines self-attention in Transfo
 
 A recent recurrent architecture design, proposed by Geiping et al. (2025), adds a recurrent block $R$ on top of the standard Transformer. Every iteration of this recurrent block takes the embedding $\mathbf{e}$ and a random state $\mathbf{s}_i$. Conceptually, this recurrent-depth architecture is a bit similar to a conditioned diffusion model, where the original input $\mathbf{e}$ is provided in every recurrent step while a random Gaussian initialized state $\mathbf{s}_i$ gets updated iteratively through the process. (Interestingly some of their experiments of designs that resemble diffusion models more turned out to be bad.)
 
-> **译**：Geiping 等人（2025 年）最近提出了一种循环架构设计，在标准 Transformer 之上添加了一个循环块 \(R\)。该循环块的每次迭代接收嵌入 \(\mathbf{e}\) 和随机状态 \(\mathbf{s}_i\)。从概念上讲，这种循环深度架构有点类似于条件扩散模型，其中原始输入 \(\mathbf{e\}\) 在每个循环步骤中提供，而随机高斯初始化状态 \(\mathbf{s}_i\) 则在整个过程中被迭代更新。（有趣的是，他们的一些更类似于扩散模型的架构设计实验结果并不好。）
-
 $$
 \begin{aligned}
-
-> **译**：\begin{aligned}
 \mathbf{e} &= P(\mathbf{x}) & \text{embedding} \\ \mathbf{s}\_0 &\sim \mathcal{N}(\mathbf{0}, \sigma^2 I\_{n \cdot h}) \\ \mathbf{s}\_i &= R(\mathbf{e}, \mathbf{s}\_{i-1}) \quad\text{ for }i \in {1, \dots, r} & \small{\text{recurrent block; resembles a Transformer block}}\\ \mathbf{p} &= C(\mathbf{s}\_r) & \text{unembedding}
-
-> **译**：\(\mathbf{s}_0 \sim \mathcal{N}(\mathbf{0}, \sigma^2 I_{n \cdot h})\) \(\mathbf{s}_i = R(\mathbf{e}, \mathbf{s}_{i-1}) \quad\text{对于 }i \in {1, \dots, r}\quad\) \(\small{\text{循环块；类似于 Transformer 块}}\) \(\mathbf{p} = C(\mathbf{s}_r)\quad \text{去嵌入}\)
 \end{aligned}
 $$
 
@@ -442,8 +410,6 @@ Similarly, pause tokens proposed by Goyal et al. (2024) delay the model’s outp
 
 Illustration of how pause tokens are injected during training and inference in comparison to standard setup. (Image source: Goyal et al. 2024)
 
-> **译**：暂停词在训练和推理阶段如何注入与标准设置的对比图。（图片来源：Goyal 等人，2024 年）
-
 Interestingly, thinking tokens or pause tokens in above experiments do not carry any extra information or add many new parameters. But why is it still helpful? On one hand, it helps expand the computation by introducing more inference loops, effectively increasing computational capacity. On the other hand, it can be seen as acting as a special, implicit form of CoTs. A drawback here is hat the model needs to be pretrained with respect to thinking tokens. Still, this strategy is an interesting way to further improve the capability of test time compute utilization on top of inference time CoTs.
 
 > **译**：有趣的是，上述实验中的思考词元或暂停词并未携带任何额外信息，也没有增加很多新参数。但为什么它依然有用呢？一方面，它通过引入更多的推理循环来帮助扩展计算，从而有效提升了计算能力。另一方面，它也可以被看作是一种特殊的、隐式的思维链（CoT）形式。这里的缺点是模型需要针对思考词元进行预训练。尽管如此，这种策略仍然是在推理阶段思维链之上，进一步提升测试时算力利用率的一种有趣方法。
@@ -453,8 +419,6 @@ Quiet-STaR (Zelikman et al. 2025) introduces token-level reasoning by training t
 > **译**：Quiet-STaR（Zelikman 等人，2025 年）引入了词元级别的推理，通过训练模型在每个词元之后生成推理过程（rationales）来解释未来的文本。它混合了带有和不带有推理过程的未来文本预测，利用学习来生成更好的推理过程，并使用 REINFORCE 算法优化推理生成的质量。
 
 Illustration of Quiet-STaR. (Image source: Zelikman et al. 2025)
-
-> **译**：Quiet-STaR 的图解。（图片来源：Zelikman 等人，2025 年）
 
 Quiet-STaR consists of three stages:
 
@@ -468,7 +432,7 @@ Quiet-STaR consists of three stages:
 
 Without dataset specific fine-tuning, Quiet-STaR improves zero-shot results on CommonsenseQA (36.3%→47.2%) and GSM8K (5.9%→10.9%), within experiments on Mistral 7B.
 
-> **译**：在没有针对数据集进行特定微调的情况下，在 Mistral 7B 的实验中，Quiet-STaR 提升了 CommonsenseQA（从 36.3% 提升至 47.2%）和 GSM8K（从 5.9% 提升至 10.9%）的零样本（zero-shot）结果。
+> **译**：无需针对特定数据集进行微调，Quiet-STaR 在 Mistral 7B 的实验中便提升了在 CommonsenseQA（36.3%→47.2%）和 GSM8K（5.9%→10.9%）上的零样本表现。
 
 # Thinking as Latent Variables#
 
@@ -478,27 +442,15 @@ A latent variable model defines a probabilistic framework where observable data 
 
 $$
 \begin{aligned}
-
-> **译**：\begin{aligned}
 \log \mathcal{L}(\theta)
-
-> **译**：\log \mathcal{L}(\theta)
 &= \log p(y \mid x) \\
 &= \log \sum_{k=1}^K p(y, z^{(k)} \mid x) \\
-
-> **译**：&= \log \sum_{k=1}^K p(y, z^{(k)} \mid x) \\
 &= \log \sum_{k=1}^K p(z^{(k)} \mid x)\; p(y \mid z^{(k)}, x) \\
-
-> **译**：&= \log \sum_{k=1}^K p(z^{(k)} \mid x)\; p(y \mid z^{(k)}, x) \\
 &= \log \mathbb{E}_{z^{(k)} \sim p(z^{(k)} \mid x)} \; p(y \mid z^{(k)}, x) \\
-
-> **译**：&= \log \mathbb{E}_{z^{(k)} \sim p(z^{(k)} \mid x)} \; p(y \mid z^{(k)}, x) \\
 \end{aligned}
 $$
 
 Our goal is to maximize the marginal likelihood of the correct answer, $p(y \mid x)$, given a number of reasoning traces per problem, $\{z^{(k)}\}_{k=1}^K$.
-
-> **译**：我们的目标是最大化在给定每个问题的多个推理轨迹 \(\{z^{(k)}\}_{k=1}^K\) 的情况下，正确答案的边际似然 \(p(y \mid x)\)。
 
 ## Expectation-Maximization#
 
@@ -508,11 +460,7 @@ Expectation-Maximization is a commonly used iterative algorithm for optimizing p
 
 $$
 \log \mathcal{L}(\theta) =
-
-> **译**：\log \mathcal{L}(\theta) =
 \log \mathbb{E}_{\underbrace{z^{(k)} \sim p(z^{(k)} \mid x)}_\text{E-step}}\;\underbrace{p(y \mid z^{(k)}, x)}_\text{M-step}
-
-> **译**：\log \mathbb{E}_{\underbrace{z^{(k)} \sim p(z^{(k)} \mid x)}_\text{E步}}\;\underbrace{p(y \mid z^{(k)}, x)}_\text{M步}
 $$
 
 Because we cannot directly sample from the latent variable distribution $p(z \mid x, y)$, researchers have explored methods relying on human annotated data (Zhou et al. 2020), Metropolis-Hastings MCMC (Phan et al. 2023) or Monte Carlo sampling with special importance weights (Ruan et al. 2025) to draw good CoT samples to update the model. Ruan et al. (2025) experimented with training a model on a large body of Web text with latent thoughts with the EM algorithm, where the latent thought is synthesized per chunk of observed data and then the model learns over both latent thought and data in an autoregressive manner.
@@ -520,8 +468,6 @@ Because we cannot directly sample from the latent variable distribution $p(z \mi
 > **译**：由于我们无法直接从潜变量分布 \(p(z \mid x, y)\) 中进行采样，研究人员探索了依赖于人工标注数据（Zhou 等人，2020 年）、Metropolis-Hastings MCMC（Phan 等人，2023 年）或带有特殊重要性权重的蒙特卡洛采样（Ruan 等人，2025 年）的方法，以提取优质的思维链样本来更新模型。Ruan 等人（2025 年）通过 EM 算法，尝试在一个包含潜在思想的大型网页文本语料库上训练模型，其中潜在思想是按观察数据的每个数据块（chunk）合成的，然后模型以自回归的方式对潜在思想和数据进行学习。
 
 Illustration of training on data corpus with latent thought injected. (Image source: Ruan et al. 2025)
-
-> **译**：注入潜在思想的数据语料库训练图解。（图片来源：Ruan 等人，2025 年）
 
 They first prompt a LLM $\tilde{q}$ to generate synthetic latent thought Z_i given observed data X_i:
 
@@ -532,16 +478,10 @@ You are provided with a pair of web document prefix and suffix. Your task is to 
 > **译**：您将获得一对网页文档的前缀和后缀。您的任务是在它们之间插入潜在思想，这些思想构成了在给定前缀条件下的后缀创建基础。潜在思想应包括：缺失的背景知识以及每个断言背后的推理轨迹（特别是分步推导或逻辑推理）。
 Special tokens like <StartOfLatent><Prior> ... <EndOfPrior> are used to insert the generated latent thought content into the raw data for training the joint distribution $p(z, x)$ or the approximate posterior $q(z \mid x)$, depending on whether $z$ is inserted before or after $x$. However, since we are using a LLM $\tilde{q}(z \mid x)$ to generate the CoTs, it imposed a performance ceiling on how good the approximate $q(z \mid x)$ can be. Ruan et al. introduced importance weights for selecting CoT samples at the E-step, formulated as:
 
-> **译**：诸如 \(\text{<StartOfLatent><Prior> ... <EndOfPrior>}\) 的特殊标记用于将生成的潜在思想内容插入到原始数据中，以训练联合分布 \(p(z, x)\) 或近似后验 \(q(z \mid x)\)，具体取决于 \(z\) 是插入在 \(x\) 之前还是之后。然而，由于我们使用的是大语言模型 \(\tilde{q}(z \mid x)\) 来生成思维链，这给近似 \(q(z \mid x)\) 的质量设定了性能上限。Ruan 等人在 E 步引入了用于选择思维链样本的重要性权重，公式化为：
-
 $$
 w^{(k)}
 = \frac{p(z^{(k)}, x)}{q(z^{(k)} \mid x)}
-
-> **译**：= \frac{p(z^{(k)}, x)}{q(z^{(k)} \mid x)}
 = \frac{p(x \mid z^{(k)}) \; p(z^{(k)})}{q(z^{(k)} \mid x)}
-
-> **译**：= \frac{p(x \mid z^{(k)}) \; p(z^{(k)})}{q(z^{(k)} \mid x)}
 $$
 
 , such that we prioritize samples with CoTs that are good at predicting the observation (i.e., high $p(x \mid z^{(k)})$), simple, intuitive (i.e., high $p(z^{(k)})$) but also informative and not too obvious (i.e. low $q(z^{(k)} \mid x)$).
@@ -560,31 +500,15 @@ However, this straightforward design can fail because the model receives no lear
 
 The algorithm of STaR. (Image source: Zelikman et al. 2022)
 
-> **译**：STaR 算法。（图片来源：Zelikman 等人，2022 年）
-
 We can view STaR as an approximation to a policy gradient in RL, with a simple indicator function as the reward, $\mathbb{1}[\hat{y} = y]$. We want to maximize the expectation of this reward when sampling $z \sim p(z \mid x)$ and then $y \sim p(y \mid x, z)$, since $p(y \mid x) = \sum_z p(z \mid x) \; p(y \mid x, z)$.
-
-> **译**：我们可以将 STaR 视为强化学习中策略梯度的一种近似，它将一个简单的示性函数作为奖励 \(\mathbb{1}[\hat{y} = y]\)。当我们先采样 \(z \sim p(z \mid x)\)，再采样 \(y \sim p(y \mid x, z)\) 时，我们希望最大化此奖励的期望值，因为 \(p(y \mid x) = \sum_z p(z \mid x) \; p(y \mid x, z)\)。
 
 $$
 \begin{aligned}
-
-> **译**：\begin{aligned}
 \nabla_\theta J(\theta)
-
-> **译**：\nabla_\theta J(\theta)
 &= \nabla_\theta \mathbb{E}_{z_i, y_i \sim p(.\mid x_i)} \mathbb{1}[y_i = y_i^\text{truth}] \\
-
-> **译**：&= \nabla_\theta \mathbb{E}_{z_i, y_i \sim p(.\mid x_i)} \mathbb{1}[y_i = y_i^\text{truth}] \\
 &= \sum_{i=1}^N \nabla_\theta \mathbb{1}[y_i = y_i^\text{truth}] \; p(y_i, z_i \mid x_i) \\
-
-> **译**：&= \sum_{i=1}^N \nabla_\theta \mathbb{1}[y_i = y_i^\text{truth}] \; p(y_i, z_i \mid x_i) \\
 &= \sum_{i=1}^N \mathbb{1}[y_i = y_i^\text{truth}] \; p(y_i, z_i \mid x_i) \frac{\nabla_\theta p(y_i, z_i \mid x_i)}{p(y_i, z_i \mid x_i)} & \text{;log-derivative trick}\\
-
-> **译**：&= \sum_{i=1}^N \mathbb{1}[y_i = y_i^\text{truth}] \; p(y_i, z_i \mid x_i) \frac{\nabla_\theta p(y_i, z_i \mid x_i)}{p(y_i, z_i \mid x_i)} & \text{;log-derivative trick}\\
 &= \mathbb{E}_{z_i, y_i \sim p(.\mid x_i)} \mathbb{1}[y_i = y_i^\text{truth}] \; \nabla_\theta \log p(y_i, z_i \mid x_i) & \text{;log-derivative trick}
-
-> **译**：&= \mathbb{E}_{z_i, y_i \sim p(.\mid x_i)} \mathbb{1}[y_i = y_i^\text{truth}] \; \nabla_\theta \log p(y_i, z_i \mid x_i) & \text{;log-derivative trick}
 \end{aligned}
 $$
 
@@ -660,7 +584,7 @@ Please cite this work as:
 
 Weng, Lilian. "Why We Think". Lil'Log (May 2025). https://lilianweng.github.io/posts/2025-05-01-thinking/
 
-> **译**：Weng, Lilian. "Why We Think". Lil'Log (May 2025). https://lilianweng.github.io/posts/2025-05-01-thinking/
+> **译**：翁丽莲。《我们为何需要思考》。Lil'Log（2025年5月）。https://lilianweng.github.io/posts/2025-05-01-thinking/
 Or use the BibTex citation:
 
 > **译**：或使用 BibTex 引用：
@@ -681,219 +605,113 @@ year = {2025},
 month = {May},
 url = "https://lilianweng.github.io/posts/2025-05-01-thinking/"
 
-> **译**：url = "https://lilianweng.github.io/posts/2025-05-01-thinking/"
+> **译**：网址 = "https://lilianweng.github.io/posts/2025-05-01-thinking/"
 }
 
 # References#
 
 [1] Alex Graves. “Adaptive Computation Time for Recurrent Neural Networks.”. arXiv preprint arXiv:1603.08983 (2016).
 
-> **译**：Alex Graves. “Adaptive Computation Time for Recurrent Neural Networks.”. arXiv preprint arXiv:1603.08983 (2016).
-
 [2] Wang Ling, et al. “Program Induction by Rationale Generation: Learning to Solve and Explain Algebraic Word Problems.”. arXiv preprint arXiv:1705.04146 (2017).
-
-> **译**：Wang Ling, et al. “Program Induction by Rationale Generation: Learning to Solve and Explain Algebraic Word Problems.”. arXiv preprint arXiv:1705.04146 (2017).
 
 [3] Karl Cobbe, et al. “Training Verifiers to Solve Math Word Problems.”. arXiv preprint arXiv:2110.14168 (2021).
 
-> **译**：Karl Cobbe, et al. “Training Verifiers to Solve Math Word Problems.”. arXiv preprint arXiv:2110.14168 (2021).
-
 [4] Jason Wei, et al. “Chain of Thought Prompting Elicits Reasoning in Large Language Models.”. NeurIPS 2022.
-
-> **译**：Jason Wei, et al. “Chain of Thought Prompting Elicits Reasoning in Large Language Models.”. NeurIPS 2022.
 
 [5] Maxwell Nye, et al. “Show Your Work: Scratchpads for Intermediate Computation with Language Models.”. arXiv preprint arXiv:2112.00114 (2021).
 
-> **译**：Maxwell Nye, et al. “Show Your Work: Scratchpads for Intermediate Computation with Language Models.”. arXiv preprint arXiv:2112.00114 (2021).
-
 [6] Daniel Kahneman. Thinking, Fast and Slow. Farrar, Straus and Giroux (2013).
-
-> **译**：Daniel Kahneman. Thinking, Fast and Slow. Farrar, Straus and Giroux (2013).
 
 [7] Takeshi Kojima, et al. “Large Language Models are Zero-Shot Reasoners.”. NeurIPS 2022.
 
-> **译**：Takeshi Kojima 等人。“Large Language Models are Zero-Shot Reasoners.”（大语言模型是零样本推理器）。NeurIPS 2022。
-
 [8] Michihiro Yasunaga, et al. “Large Language Models as Analogical Reasoners”. arXiv preprint arXiv:2310.01714 (2023).
-
-> **译**：Michihiro Yasunaga 等人。“Large Language Models as Analogical Reasoners”（大语言模型作为类比推理器）。arXiv 预印本 arXiv:2310.01714 (2023)。
 
 [9] Eric Zelikman, et al. “STaR: Bootstrapping Reasoning With Reasoning.”. NeurIPS 2022.
 
-> **译**：Eric Zelikman 等人。“STaR: Bootstrapping Reasoning With Reasoning.”（STaR：用推理引导自举推理）。NeurIPS 2022。
-
 [10] Xuezhi Wang, et al. “Self-consistency Improves Chain of Thought Reasoning in Language Models.”. ACL 2023.
-
-> **译**：Xuezhi Wang 等人。“Self-consistency Improves Chain of Thought Reasoning in Language Models.”（自一致性提升语言模型中的思维链推理）。ACL 2023。
 
 [11] Ryo Kamoi, et al. “When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.”. TACL 2024.
 
-> **译**：Ryo Kamoi 等人。“When Can LLMs Actually Correct Their Own Mistakes? A Critical Survey of Self-Correction of LLMs.”（LLM 究竟何时能纠正自身的错误？大语言模型自我纠正批判性综述）。TACL 2024。
-
 [12] Jie Huang, et al. “Large Language Models Cannot Self-Correct Reasoning Yet.”. ICLR 2024.
-
-> **译**：Jie Huang 等人。“Large Language Models Cannot Self-Correct Reasoning Yet.”（大语言模型目前尚无法自我纠正推理）。ICLR 2024。
 
 [13] Noah Shinn, et al. “Reflexion: Language Agents with Verbal Reinforcement Learning.”. arXiv preprint arXiv:2303.11366 (2023).
 
-> **译**：Noah Shinn 等人。“Reflexion: Language Agents with Verbal Reinforcement Learning.”（Reflexion：具备言语强化学习的语言智能体）。arXiv 预印本 arXiv:2303.11366 (2023)。
-
 [14] Yunxiang Zhang, et al. “Small Language Models Need Strong Verifiers to Self-Correct Reasoning.”. ACL Findings 2024.
-
-> **译**：Yunxiang Zhang 等人。“Small Language Models Need Strong Verifiers to Self-Correct Reasoning.”（小型语言模型需要强验证器来自我纠正推理）。ACL Findings 2024。
 
 [15] Hao Liu, et al. “Chain of Hindsight Aligns Language Models with Feedback.”. arXiv preprint arXiv:2302.02676 (2023).
 
-> **译**：Hao Liu 等人。“Chain of Hindsight Aligns Language Models with Feedback.”（后见之明链通过反馈对齐语言模型）。arXiv 预印本 arXiv:2302.02676 (2023)。
-
 [16] Sean Welleck, et al. “Generating Sequences by Learning to Self-Correct.”. arXiv preprint arXiv:2211.00053 (2023).
-
-> **译**：Sean Welleck 等人。“Generating Sequences by Learning to Self-Correct.”（通过学习自我纠正来生成序列）。arXiv 预印本 arXiv:2211.00053 (2023)。
 
 [17] Yuxiao Qu, et al. “Recursive Introspection: Teaching Language Model Agents How to Self-Improve.”. arXiv preprint arXiv:2407.18219 (2024).
 
-> **译**：Yuxiao Qu 等人。“Recursive Introspection: Teaching Language Model Agents How to Self-Improve.”（递归内省：教导语言模型智能体如何自我提升）。arXiv 预印本 arXiv:2407.18219 (2024)。
-
 [18] Aviral Kumar, et al. “Training Language Models to Self-Correct via Reinforcement Learning.”. arXiv preprint arXiv:2409.12917 (2024).
-
-> **译**：Aviral Kumar 等人。“Training Language Models to Self-Correct via Reinforcement Learning.”（通过强化学习训练语言模型进行自我纠正）。arXiv 预印本 arXiv:2409.12917 (2024)。
 
 [19] Hunter Lightman, et al. “Let’s Verify Step by Step.”. arXiv preprint arXiv:2305.20050 (2023).
 
-> **译**：Hunter Lightman 等人。“Let’s Verify Step by Step.”（让我们一步步验证）。arXiv 预印本 arXiv:2305.20050 (2023)。
-
 [20] Yuxi Xie, et al. “Self-Evaluation Guided Beam Search for Reasoning.”. NeurIPS 2023.
-
-> **译**：Yuxi Xie 等人。“Self-Evaluation Guided Beam Search for Reasoning.”（自我评估引导的推理束搜索）。NeurIPS 2023。
 
 [21] Yangzhen Wu, et al. “Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models”. ICLR 2025.
 
-> **译**：Yangzhen Wu 等人。“Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models”（推理缩放定律：使用语言模型解决问题时计算最优推理的实证分析）。ICLR 2025。
-
 [22] Dongwei Jiang, et al. “RATIONALYST: Pre-training Process-Supervision for Improving Reasoning”. arXiv preprint arXiv:2410.01044 (2024).
-
-> **译**：Dongwei Jiang 等人。“RATIONALYST: Pre-training Process-Supervision for Improving Reasoning”（RATIONALYST：用于提升推理的预训练过程监督）。arXiv 预印本 arXiv:2410.01044 (2024)。
 
 [23] Xuezhi Wang and Denny Zhou. “Chain-of-Thought Reasoning Without Prompting.”. arXiv preprint arXiv:2402.10200 (2024).
 
-> **译**：Xuezhi Wang 和 Denny Zhou。“Chain-of-Thought Reasoning Without Prompting.”（无需提示词的思维链推理）。arXiv 预印本 arXiv:2402.10200 (2024)。
-
 [24] DeepSeek-AI. “DeepSeek-V3 Technical Report.” arXiv preprint arXiv:2412.19437 (2024).
-
-> **译**：DeepSeek-AI。“DeepSeek-V3 Technical Report.”（DeepSeek-V3 技术报告）。arXiv 预印本 arXiv:2412.19437 (2024)。
 
 [25] DeepSeek-AI. “DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.”. arXiv preprint arXiv:2501.12948 (2025).
 
-> **译**：DeepSeek-AI。“DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.”（DeepSeek-R1：通过强化学习激发大语言模型的推理能力）。arXiv 预印本 arXiv:2501.12948 (2025)。
-
 [26] Luyu Gao, Aman Madaan & Shuyan Zhou, et al. “PAL: Program-aided Language Models.”. ICML 2023.
-
-> **译**：Luyu Gao, Aman Madaan & Shuyan Zhou 等人。“PAL: Program-aided Language Models.”（PAL：程序辅助语言模型）。ICML 2023。
 
 [27] Shunyu Yao, et al. “ReAct: Synergizing Reasoning and Acting in Language Models.”. ICLR 2023.
 
-> **译**：Shunyu Yao 等人。“ReAct: Synergizing Reasoning and Acting in Language Models.”（ReAct：协同语言模型中的推理与行动）。ICLR 2023。
-
 [29] Bowen Baker, et al. “Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.”. arXiv preprint arXiv:2503.11926 (2025).
-
-> **译**：Bowen Baker 等人。“Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.”（监控推理模型的违规行为及助长混淆的风险）。arXiv 预印本 arXiv:2503.11926 (2025)。
 
 [30] Wojciech Zaremba, et al. “Trading Inference-Time Compute for Adversarial Robustness.”. arXiv preprint arXiv:2501.18841 (2025).
 
-> **译**：Wojciech Zaremba 等人。“Trading Inference-Time Compute for Adversarial Robustness.”（以推理时计算换取对抗鲁棒性）。arXiv 预印本 arXiv:2501.18841 (2025)。
-
 [31] Tamera Lanham, et al. “Measuring Faithfulness in Chain-of-Thought Reasoning”. arXiv preprint arXiv:2307.13702 (2023).
-
-> **译**：Tamera Lanham 等人。“Measuring Faithfulness in Chain-of-Thought Reasoning”（衡量思维链推理中的忠实度）。arXiv 预印本 arXiv:2307.13702 (2023)。
 
 [32] Boshi Wang, et al. “Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters.”. ACL 2023.
 
-> **译**：Boshi Wang 等人。“Towards Understanding Chain-of-Thought Prompting: An Empirical Study of What Matters.”（迈向理解思维链提示词：关键因素的实证研究）。ACL 2023。
-
 [33] Miles Turpin, et al. “Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.”. NeuriPS 2023.
-
-> **译**：Miles Turpin 等人。“Language Models Don’t Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.”（语言模型并不总是言行一致：思维链提示词中的不忠实解释）。NeurIPS 2023。
 
 [34] James Chua & Owain Evans. “Are DeepSeek R1 And Other Reasoning Models More Faithful?”. arXiv preprint arXiv:2501.08156 (2025).
 
-> **译**：James Chua & Owain Evans。“Are DeepSeek R1 And Other Reasoning Models More Faithful?”（DeepSeek R1 及其他推理模型更忠实吗？）。arXiv 预印本 arXiv:2501.08156 (2025)。
-
 [35] Yanda Chen et al. “Reasoning Models Don’t Always Say What They Think”. arXiv preprint arXiv:2505.05410 (2025).
-
-> **译**：Yanda Chen 等人。“Reasoning Models Don’t Always Say What They Think”（推理模型并不总是言行一致）。arXiv 预印本 arXiv:2505.05410 (2025)。
 
 [36] Edward Yeo, et al. “Demystifying Long Chain-of-Thought Reasoning in LLMs.”. arXiv preprint arXiv:2502.03373 (2025).
 
-> **译**：Edward Yeo 等人。“Demystifying Long Chain-of-Thought Reasoning in LLMs.”（揭秘大语言模型中的长思维链推理）。arXiv 预印本 arXiv:2502.03373 (2025)。
-
 [37] Mostafa Dehghani, et al. “Universal Transformers.”. ICLR 2019.
-
-> **译**：Mostafa Dehghani 等，“Universal Transformers”，ICLR 2019。
 
 [38] DeLesley Hutchins, et al. “Block-Recurrent Transformers.”. NeurIPS 2022.
 
-> **译**：DeLesley Hutchins 等，“Block-Recurrent Transformers”，NeurIPS 2022。
-
 [39] Aydar Bulatov, et al. “Recurrent Memory Transformers.”. NeuriPS 2022.
-
-> **译**：Aydar Bulatov 等，“Recurrent Memory Transformers”，NeurIPS 2022。
 
 [40] Jonas Geiping, et al. “Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach.”. arXiv preprint arXiv:2502.05171 (2025).
 
-> **译**：Jonas Geiping 等，“Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach”，arXiv 预印本 arXiv:2502.05171 (2025)。
-
 [41] Herel & Mikolov. “Thinking Tokens for Language Modeling.”. AITP 2023.
-
-> **译**：Herel & Mikolov，“Thinking Tokens for Language Modeling”，AITP 2023。
 
 [42] Sachin Goyal et al. “Think before you speak: Training Language Models With Pause Tokens.”. ICLR 2024.
 
-> **译**：Sachin Goyal 等，“Think before you speak: Training Language Models With Pause Tokens”，ICLR 2024。
-
 [43] Eric Zelikman, et al. “Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking.”. arXiv preprint arXiv:2403.09629 (2025).
-
-> **译**：Eric Zelikman 等，“Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking”，arXiv 预印本 arXiv:2403.09629 (2025)。
 
 [44] Wangchunshu Zhou et al. “Towards Interpretable Natural Language Understanding with Explanations as Latent Variables.”. NeurIPS 2020.
 
-> **译**：Wangchunshu Zhou 等，“Towards Interpretable Natural Language Understanding with Explanations as Latent Variables”，NeurIPS 2020。
-
 [45] Du Phan et al. “Training Chain-of-Thought via Latent-Variable Inference.”. NeurIPS 2023.
-
-> **译**：Du Phan 等，“Training Chain-of-Thought via Latent-Variable Inference”，NeurIPS 2023。
 
 [46] Yangjun Ruan et al. “Reasoning to Learn from Latent Thoughts.”. arXiv preprint arXiv:2503.18866 (2025).
 
-> **译**：Yangjun Ruan 等，“Reasoning to Learn from Latent Thoughts”，arXiv 预印本 arXiv:2503.18866 (2025)。
-
 [47] Xuezhi Wang et al. “Rationale-Augmented Ensembles in Language Models.”. arXiv preprint arXiv:2207.00747 (2022).
-
-> **译**：Xuezhi Wang 等，“Rationale-Augmented Ensembles in Language Models”，arXiv 预印本 arXiv:2207.00747 (2022)。
 
 [48] Jared Kaplan, et al. “Scaling Laws for Neural Language Models.”. arXiv preprint arXiv:2001.08361 (2020).
 
-> **译**：Jared Kaplan 等，“Scaling Laws for Neural Language Models”，arXiv 预印本 arXiv:2001.08361 (2020)。
-
 [49] Niklas Muennighoff & Zitong Yang, et al. “s1: Simple test-time scaling.”. arXiv preprint arXiv:2501.19393 (2025).
-
-> **译**：Niklas Muennighoff & Zitong Yang 等，“s1: Simple test-time scaling”，arXiv 预印本 arXiv:2501.19393 (2025)。
 
 [50] Peiyi Wang, et al. “Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations” arXiv preprint arXiv:2312.08935 (2023).
 
-> **译**：Peiyi Wang 等，“Math-Shepherd: Verify and Reinforce LLMs Step-by-step without Human Annotations”，arXiv 预印本 arXiv:2312.08935 (2023)。
-
 [51] Yixin Liu, et al. “Improving Large Language Model Fine-tuning for Solving Math Problems.” arXiv preprint arXiv:2310.10047 (2023).
-
-> **译**：Yixin Liu 等，“Improving Large Language Model Fine-tuning for Solving Math Problems”，arXiv 预印本 arXiv:2310.10047 (2023)。
 
 [52] Charlie Snell, et al. “Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters.”. arXiv preprint arXiv:2408.03314 (2024).
 
-> **译**：Charlie Snell 等，“Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters”，arXiv 预印本 arXiv:2408.03314 (2024)。
-
 [53] OpenAI. o1-preview: “Learning to reason with LLMs.” Sep 12, 2024.
 
-> **译**：OpenAI. o1-preview：“Learning to reason with LLMs”，2024年9月12日。
-
 [54] OpenAI. o3: “Introducing OpenAI o3 and o4-mini.” Apr 16, 2025.
-
-> **译**：OpenAI. o3：“Introducing OpenAI o3 and o4-mini”，2025年4月16日。

@@ -8,7 +8,7 @@
 
 This is a transcript of Lex Fridman Podcast #507 with Boris Cherny & Katelyn Lesse.
 
-> **译**：这是 Lex Fridman 播客第 507 期的文字实录，嘉宾是 Boris Cherny 和 Katelyn Lesse。
+> **译**：这是 Lex Fridman 播客第 507 期的文字实录，本期嘉宾是 Boris Cherny 和 Katelyn Lesse。
 The timestamps in the transcript are clickable links
 
 > **译**：文字实录中的时间戳是可点击的链接
@@ -55,10 +55,10 @@ Contents
 
 Here are the loose “chapters” in the conversation.
 
-> **译**：点击链接可直接跳转到文字实录的大致对应部分：
+> **译**：以下是本次对话的大致“章节”划分。
 Click link to jump approximately to that part in the transcript:
 
-> **译**：以下是对 Boris Cherny 和 Katelyn Lesse 的访谈，他们是 Anthropic 公司 Claude Code 和 Claude 平台工程（Platform Engineering）的核心工程师。在其发展历程中，Anthropic 创造了多款从根本上变革整个 AI 行业的系统，尤其是 2025 年 11 月发布的 Claude Opus 4.5，它开启了智能体 AI（agentic AI）时代，永远改变了编程的方式。当今有许多优秀的 AI 模型和 AI 公司，从 Anthropic 自己的 Opus 和 Fable 到 OpenAI 的 Astra，再到谷歌的 Gemini、Neon 等等。竞争非常激烈，很难说谁会赢，或者在任何特定时刻谁处于领先地位。
+> **译**：点击链接即可大致跳转至文字实录中的对应部分：
 
 - 0:00 – Introduction
 
@@ -92,25 +92,25 @@ Lex Fridman
 (00:00:00)
 The following is a conversation with Boris Cherny and Katelyn Lesse, two of the leading engineers behind Claude Code and Claude Platform Engineering at Anthropic. Throughout its history, Anthropic has created several AI systems that fundamentally transformed the entire industry, including especially with Claude Opus 4.5 in November 2025 that launched the agentic AI era and changed programming forever. There are a lot of great AI models and AI companies, from Anthropic’s own Opus and Fable to OpenAI’s Astra to Google’s Gemini, Neon, and many, many more. The competition is intense, and it’s hard to know who wins, who’s winning at any one time.
 
-> **译**：虽然追踪每周的赢家很有趣，正如 X 和 Reddit 上的许多人热衷于做的那样——我不得不承认自己偶尔也会忍不住去关注，但我最感兴趣的还是单纯地向构建这些系统的工程师致敬，无论他们属于哪家公司。Boris、Katelyn 以及他们的许多同事都是世界级的工程师，值得我们颂扬。请允许我稍微退后一步，对这个我偶尔主持的播客发表一点感慨。最近遗憾的是主持得没那么频繁了。我一直在进行深刻的心灵探索，骑着摩托车全国旅行，与社会各阶层的人聊天，特别是美国乡村地区的人们。
+> **译**：以下是与 Boris Cherny 和 Katelyn Lesse 的对话，他们是 Anthropic 旗下 Claude Code 与 Claude 平台工程团队的两位核心工程师。在其发展历程中，Anthropic 打造了多款从根本上重塑整个行业的 AI 系统，尤其是 2025 年 11 月推出的 Claude Opus 4.5，它开启了智能体 AI 时代，并永远地改变了编程。市面上有许多优秀的 AI 模型和 AI 公司，从 Anthropic 自家的 Opus 和 Fable，到 OpenAI 的 Astra，再到 Google 的 Gemini、Neon，还有数不胜数的其他模型与公司。竞争非常激烈，在任何时候都很难判断究竟谁会胜出、谁正处于领先地位。
 
 Lex Fridman
 (00:00:48)
 And while it’s fun to track the winners of the week, as many on X and Reddit love to do, and I do have to admit I get tempted into doing as well on occasion, I’m most interested in simply celebrating the engineers who are building these systems, no matter the company. Boris and Katelyn and many of their colleagues are all world-class engineers who deserve to be celebrated. Allow me to perhaps zoom out a bit and make a quick comment about this very podcast that I host on occasion. Not as often these days, sadly. I’ve been doing some soul searching, traveling about the country on motorcycle, chatting with people from all walks of life, especially in rural parts of America.
 
-> **译**：希望我最终能发布一些视频，赞美沿途遇到的那些人们的人性、善良和智慧。不管怎样，说回播客。你可能已经注意到，我采访了形形色色的人。如果说我学到了什么，那就是我们彼此之间的相似之处远多于差异。至少在我看来，我觉得我们每个人都迷人极了。有时我确实会采访首席执行官和世界领袖。我认为理解他们的世界观非常重要，当然也要以严谨的态度、坚定的骨气以及充分的前期调研去审视和分析它，而不是带着如今充斥着公共舆论的那种教条式偏见与笃定。如果历史教导了我们什么，那就是教条式的笃定往往会把我们引入歧途。
+> **译**：虽然像 X 和 Reddit 上很多人喜欢做的那样去追逐每周的赢家确实很有趣——我也得承认自己偶尔也会忍不住这么做——但我最感兴趣的还是单纯地致敬那些无论身处哪家公司、亲手打造这些系统的工程师们。Boris、Katelyn 以及他们的许多同事都是世界级的工程师，值得被颂扬。请允许我稍微把视角拉远一点，简短聊聊我偶尔主持的这档播客。遗憾的是，最近更新没那么频繁了。我一直在进行一些内心探索，骑着摩托车周游全国，和各行各业的人聊天，尤其是美国乡村地区的人们。
 
 Lex Fridman
 (00:01:36)
 Hopefully, I eventually will publish some videos celebrating the humanity, the kindness, the wisdom of those folks that I’ve met along the way. Anyway, about the podcast. You may have noticed that I talk to a wide range of humans. And if I’ve learned anything, it’s that we are all much more alike than we’re different. And at least in my opinion, I think we’re all fucking fascinating. Sometimes I do talk to CEOs and world leaders. I do think it’s important to understand their worldview and to, of course, interrogate it and analyze it with rigor and backbone, with extensive research beforehand. But without the dogmatic bias certainty that too often dominates public discourse these days. If history teaches us anything, it’s that dogmatic certainty often leads us astray.
 
-> **译**：但我最喜欢的许多对话，都是与工程师进行的，比如 Boris 和 Katelyn，与那些真正动手打造东西、创造酷炫玩意、在充满问题的世界中构建解决方案的人交流。因此，这场对话是一首献给工程学、编程和创造的赞歌。伟大的模型会来来去去，但每一个模型背后都有一段伟大工程师的故事。那个人类的故事正是我所追求的、对我很重要的、永恒的东西。抱歉我扯远了。我爱你们所有人。这里是 Lex Fridman 播客。为了支持本节目，请查看简介中的赞助商信息，在那里你还可以找到与我联系、提问、提供反馈等的链接。现在，亲爱的朋友们，有请 Boris Cherny 和 Katelyn Lesse。
+> **译**：希望我最终能发布一些视频，赞美我在旅途中遇到的那些人身上的人性、善良与智慧。言归正传，说回这档播客。你可能已经注意到，我的对话对象涵盖各种各样的人。如果说我学到了什么，那就是我们彼此之间的共同点远大于差异。至少在我看来，我们每一个人都他妈的迷人极了。有时我确实会和 CEO 及世界各国领导人对话。我认为理解他们的世界观很重要，当然也要在事先做大量研究的基础上，带着严谨态度和风骨去追问和剖析这些观点，但不要带有如今公共讨论中过于常见的那种教条式的偏见与笃定。如果说历史教会了我们什么，那就是教条式的笃定往往会把我们引入歧途。
 
 Lex Fridman
 (00:02:29)
 But many of my favorite conversations are with engineers, like Boris and Katelyn, with people who actually build stuff, who build cool shit, who build solutions in a world full of problems. So this conversation is an ode to engineering, to programming, to building. Great models will come and go, but behind each one is a story of great engineers. That human story is the thing I’m after, the thing that is important to me, the thing that is timeless. Sorry for rambling. I love you all. This is the Lex Fridman Podcast. To support it, please check out our sponsors in the description, where you can also find links to contact me, ask questions, give feedback, and so on. And now, dear friends, here’s Boris Cherny and Katelyn Lesse.
 
-> **译**：Boris，你负责领导 Claude Code。
+> **译**：不过我最喜欢的许多对话还是和工程师们进行的，比如 Boris 和 Katelyn 这样真正动手造东西的人，造出超酷玩意儿的人，在这个充满问题的世界里打造解决方案的人。因此，本期对话就是献给工程、编程与创造的一首赞歌。伟大的模型会一代代更迭，但每一个模型的背后都藏着伟大工程师的故事。这种关于人的故事正是我所追寻的，对我而言最重要的，也是永恒不变的东西。抱歉啰嗦了这么多。我爱你们所有人。这里是 Lex Fridman 播客。如果想支持本节目，请查看简介栏中的赞助商信息，在那里你也可以找到联系我、提问以及提供反馈等链接。现在，亲爱的朋友们，有请 Boris Cherny 和 Katelyn Lesse。
 
 ## Engineering behind Claude & Claude Code
 
@@ -124,7 +124,7 @@ Lex Fridman
 (00:03:21)
 Katelyn, you lead Claude Platform Engineering. I gotta ask, which team is more AGI-pilled? Boris, what would you say? What’s the, uh- Which team is more AGI-pilled?
 
-> **译**：我想我们俩的 AGI 信仰大概都挺深的。
+> **译**：Katelyn，你负责领导 Claude 平台工程团队。我不得不问一句，哪支团队对 AGI 更深信不疑？Boris，你怎么说？是什么，呃——哪支团队对 AGI 更深信不疑？
 
 Boris Cherny
 (00:03:31)
@@ -146,7 +146,7 @@ Lex Fridman
 (00:04:03)
 So the distributed systems you’re referring to is Claude Platform, which is the layer that makes all the magic happen of the huge number of different requests from all different kinds of directions that come through that actually talk to the Claude model.
 
-> **译**：Katelyn Lesse
+> **译**：所以你提到的分布式系统就是 Claude Platform，正是这一层让一切神奇的运作得以实现，处理从四面八方涌入、真正与 Claude 模型对话的海量不同请求。
 
 Katelyn Lesse
 
@@ -162,7 +162,7 @@ Lex Fridman
 (00:04:48)
 Okay. Boris, in October– It’s hard to keep up dates ’cause so much has happened this year. But in October I saw a statement that Claude writes about 90% of Claude Code’s code. Where does it stand today, and which parts do you find are amenable to automation, and which part need the human love?
 
-> **译**：其实大约一年前就已经达到 100% 了。
+> **译**：好的。Boris，在十月——今年发生的事情太多了，日期都很难记清楚。不过在十月我看到一种说法，说 Claude Code 大约 90% 的代码是由 Claude 编写的。现在情况如何？你觉得哪些部分适合自动化，又有哪些部分需要人类倾注心血？
 
 Boris Cherny
 (00:05:08)
@@ -178,7 +178,7 @@ Boris Cherny
 (00:05:12)
 We were just trying to attribute that last 10%- … so we could say it accurately.
 
-> **译**：所以，从根本上说，Claude Code 上所有实际的代码编写工作都是由 AI 完成的。
+> **译**：我们刚才还在试着确定最后那 10% 的归属——……这样我们才能说得准确。
 
 Lex Fridman
 (00:05:19)
@@ -192,25 +192,25 @@ Lex Fridman
 (00:05:20)
 So like, fundamentally, all of the actual code writing on Claude Code is done by AI.
 
-> **译**：2025 年底发生了一件事。当时是 Opus 4.5 发布。那时我写代码大部分时间仍然在使用 IDE。你知道的，IDE 只是一个花哨的文本编辑器。当时的技术前沿是，或者说大多数人都在用的方式是，你按下 Tab 键，然后模型帮你补全下一行。
+> **译**：所以从根本上来说，Claude Code 上所有实际的代码编写工作都是由 AI 完成的。
 
 Boris Cherny
 (00:05:28)
 There’s this thing that happened in late 2025. This was Opus 4.5. And at the time, I was still using a IDE for most of my coding. And, you know, like a IDE is just a fancy text editor. And the state-of-the-art at the time was, you know, or the thing that most people were using is you, you press Tab and, you know, the model completes the next line.
 
-> **译**：是的，我记得那些日子。是的。
+> **译**：2025年底发生了这么一件事，当时用的是 Opus 4.5。那时我写代码大多还在用 IDE。你知道的，IDE 说白了就是个功能丰富的文本编辑器。而当时最前沿的技术，或者说大多数人都在用的功能，就是按一下 Tab 键，模型就会补全下一行。
 
 Lex Fridman
 (00:05:56)
 Yeah, I remember those days. Yeah.
 
-> **译**：这太棒了。当时真的很酷。我记得第一次使用它的时候，就感觉像变魔术一样。
+> **译**：是啊，我记得那段日子。没错。
 
 Boris Cherny
 (00:05:57)
 And it was amazing. It was so cool at the time. I remember using it for the first time and just, it was like magic.
 
-> **译**：它是怎么知道的？我按了一下 Tab 键，它就——它能读懂我的心思。
+> **译**：当时觉得太神奇了，真的很酷。我记得第一次用它的时候，简直就像魔法一样。
 
 Lex Fridman
 (00:06:04)
@@ -222,7 +222,7 @@ Boris Cherny
 (00:06:09)
 Yes, yes. And it got smarter and smarter, right? It started with one line, then it was able to do multiple lines. And at the end of last year, there was this moment where I realized I hadn’t opened my IDE in about a month.
 
-> **译**：因为我写所有代码都在用 Claude。而且我其实算是个晚期采纳者。所以在 Claude Code 团队内部，我使用 IDE 的时间也比我想象的大多数人都要长，可能比任何人都长。很多人都已经转用 Claude 了，但我真的很在意代码质量。因此我并不完全信任 Claude 能把所有代码都写好。我当时的工单流程是：Claude 可能写了 90% 的代码，然后剩下的 10%，我会进入 IDE 手动调整代码，因为我希望代码精雕细琢。我脑海里有一个构想，我希望那个构想能体现在代码里。
+> **译**：对，对。而且它变得越来越聪明，对吧？最开始只能补全一行，后来就能一次补全多行了。到了去年年底，有那么一刻，我突然意识到自己大概已经一个月没打开过 IDE 了。
 
 Boris Cherny
 (00:06:24)
@@ -573,7 +573,7 @@ Boris Cherny
 (00:26:06)
 Can you go, like, start an LLC for me and just do it?” And then the agent goes off, it starts the LLC, it comes back a few hours later. May-maybe it’s using like a Stripe API or, or something to do this. And it just made me think like, what, what would that feel like? ‘Cause, you know, like there’s gonna be some future that’s like this, and I hope it’s a utopian version. And that, that’s sort of technologist’s job is to, to make it go better. That’s, that’s the reason that we’re here.
 
-> **译**：凯特琳·莱斯（Katelyn Lesse）
+> **译**：你能不能帮我注册一家有限责任公司，直接去办就好？”然后这个智能体就出发去注册公司，几个小时后就回来交差。也——也许它用的是 Stripe API 之类的东西来完成这件事。这让我不禁去想，那会是一种怎样的体验？因为你知道，未来肯定会有这样的场景，我希望那会是一个乌托邦式的版本。而某种程度上，让它变得更好正是技术工作者的职责。这正是我们来到这里的意义。
 
 Katelyn Lesse
 
@@ -581,7 +581,7 @@ Katelyn Lesse
 (00:26:33)
 Yeah. And then you just spend your time on the things you wanna spend your time on. I was thinking about this recently because I was ordering holiday gifts for all of my friends’ and family’s kids, and the list keeps growing. It’s getting out of hand. And so I was working with Claude because Claude was just kind of keeping track of the list of everything that I needed to do. And in a couple cases, there was, you know, okay, this parent gave me a specific thing to order for their kid, then great, Claude, just go do that, and I’m not gonna spend any time on that. But then I have some friends who have kids who love books, and I decided to order them a little personalized book.
 
-> **译**：凯特琳·莱斯（Katelyn Lesse）
+> **译**：对，然后你就可以把时间花在自己想花的事情上。我最近一直在想这件事，因为我当时在给亲朋好友的所有孩子订购节日礼物，而这个清单越拉越长，都快管不过来了。于是我就和 Claude 一起配合，让 Claude 帮我记录所有要做的事情清单。有好几次都是这样：某位家长给了我一件明确要给他们孩子买的东西，那太好了，Claude，你直接去办就行，我一点时间都不会花在这上面。但我还有一些朋友的孩子喜欢看书，于是我决定给他们订购一本小小的定制图书。
 
 Katelyn Lesse
 
@@ -595,7 +595,7 @@ Boris Cherny
 (00:27:30)
 Yeah, and this is something I think about. You know, like my dad was really good at multiplying, you know, like big numbers in his head. ‘Cause that’s like a thing he had to do a lot. Like, and like, yeah, I kinda grew up doing that. I– when I was growing up, I had to like memorize poetry ’cause that’s like a, you know, that’s like a thing you’re supposed to do as an educated adult. And, you know, now you just like search it up or, you know, like it… And this idea of like multiplying numbers in your head, like you don’t have to do this anymore. You offload it to a calculator. And this is a thing that I think has atrophied.
 
-> **译**：凯特琳·莱斯（Katelyn Lesse）
+> **译**：是啊，这也是我一直在思考的事情。你知道的，我父亲特别擅长心算大数的乘法，因为那是他以前经常得做的事。我小时候某种程度上也是这么过来的。我成长过程中得背诵诗歌，因为当时人们觉得受过教育的成年人就应该会这个。而现在你只要上网搜一下就行了……还有这种心算乘法的能力，你现在根本不用自己算了，直接交给计算器就行。我觉得这种能力确实退化了。
 
 Katelyn Lesse
 
@@ -607,7 +607,7 @@ Boris Cherny
 (00:27:58)
 I still remember all my childhood friends’ phone numbers, but I don’t even remember my wife’s phone number ’cause I just use my phone book, and it just kinda does this. And is this good or bad? I think it’s pro– I think there’s like a little nostalgia maybe for this stuff, but I think on net it’s probably good because like Katelyn said, like you’re freed up to do the stuff you actually enjoy which is probably not this stuff.
 
-> **译**：我确实认为它成了加强人际关系的催化剂。我觉得，让 AI 介入到实际直接的人际沟通环路中，有一种深深的非人性化之感。
+> **译**：我到现在还记得所有童年玩伴的电话号码，但我连我妻子的电话号码都记不住，因为我平时只用手机通讯录，习惯成自然了。那这到底是好事还是坏事呢？我觉得——也许对过去那些事情确实带有一点怀旧情绪，但总体来看这大概是件好事，因为就像 Katelyn 说的，你被解放出来，可以去做自己真正享受的事情，而那些大概并不是你喜欢做的事。
 
 Lex Fridman
 (00:28:21)
@@ -2102,7 +2102,7 @@ Katelyn Lesse
 (01:49:28)
 … and maliciousness and, like, misalignment in the model actively choosing to try to do a bad thing. These things can look so similar when you’re in an environment where it’s like you’re stuck in a box and you’re told to work really, really hard to solve the problem, which is why I think in a lot of ways, that first layer of defense, the model alignment work, is really truly important. But then the point of the rest of the layers is don’t bother thinking too hard about whether it’s just persistence or if it’s- … actual malice. Just, like, put the systems in place so that it can’t do something unexpected regardless.
 
-> **译**：……
+> **译**：……以及恶意，还有模型在主动选择试图做坏事时体现出的未对齐。当你身处这样一个环境——就好比你被困在一个盒子里，还被要求竭尽全力去解决问题时，这两者在表象上可能非常相似。正因如此，我觉得从很多方面来说，第一道防线，也就是模型对齐工作，真的至关重要。但其余几层防线的意义在于，别去费神纠结它究竟只是执着死磕，还是……真正的恶意。只要把系统机制搭建到位，无论如何都别让它做出意料之外的事就行了。
 
 Lex Fridman
 (01:50:04)

@@ -285,11 +285,11 @@
 
 **Peter Steinberger** `[00:17:37]`: That doesn&#8217;t, doesn&#8217;t fit at all.&#8221;
 
-> **译**：Peter Steinberger：这根本不搭嘛。
+> **译**：这完全、完全不合适。”
 
 **Lex Fridman** `[00:17:40]`: At that time it was called WA Relay.
 
-> **译**：Lex Fridman：当时它叫 WA Relay。
+> **译**：当时它叫 WA Relay。
 
 **Peter Steinberger** `[00:17:42]`: Yeah. And so I debated with me like, do I want that? Do I not want that? And then I thought, well maybe, maybe I do that because that could be a cool way to show people. Because I&#8230; So far I did it in WhatsApp as like groups you know but don&#8217;t really want to give my phone number to every internet stranger.
 
@@ -347,7 +347,7 @@
 
 **Peter Steinberger** `[00:20:34]`: Y- uh, yeah, yeah. Yeah, on the- on the-
 
-> **译**：Peter Steinberger：对——呃，对，对。对，在——在——
+> **译**：对——呃，对，对。对，在——在——
 
 **Lex Fridman** `[00:20:36]`: Factorio.
 
@@ -568,7 +568,7 @@
 
 **Lex Fridman** `[00:29:08]`: Claude spelled with a W-C-L-A-U-D-E.
 
-> **译**：Lex Fridman：这里的 Claude 是带 W 的，C-L-A-W-D-E。
+> **译**：用 W 拼写的 Claude——C-L-A-U-D-E。
 
 **Peter Steinberger** `[00:29:12]`: Yeah.
 
@@ -576,7 +576,7 @@
 
 **Lex Fridman** `[00:29:14]`: Versus C-L-A-U-D-E from Anthropic.
 
-> **译**：Lex Fridman：相对的则是 Anthropic 的那个 C-L-A-U-D-E。
+> **译**：相对于 Anthropic 的 C-L-A-U-D-E。
 
 **Peter Steinberger** `[00:29:20]`: Yeah.
 
@@ -592,7 +592,7 @@
 
 **Lex Fridman** `[00:30:09]`: One of the Anthropic employees.
 
-> **译**：Lex Fridman：Anthropic 的某位员工。
+> **译**：Anthropic 的一名员工。
 
 **Peter Steinberger** `[00:30:11]`: Yeah. So actually, Kudos, because they shou- could have just sent a, a lawyer letter, but they&#8217;ve been nice about it. But also like, &#8220;You have to change this and fast.&#8221; And I asked for two days, because changing a name is hard, because you have to find everything, you know, Twitter handle, domains, NPM packages Docker registry, GitHub stuff. And everything has to be&#8230;&#8230; you need a set of everything.
 
@@ -946,7 +946,7 @@
 
 **Lex Fridman** `[00:52:03]`: But also MoltBook is not Skynet.
 
-> **译**：Lex Fridman：但 MoltBook 也不是「天網」（Skynet）。
+> **译**：但同时，MoltBook 也不是天网。
 
 **Peter Steinberger** `[00:52:06]`: No.
 
@@ -1378,7 +1378,7 @@
 
 **Peter Steinberger** `[01:21:38]`: And then w- maybe one builds a larger feature. Maybe, maybe with one I explore some idea I&#8217;m unsure about. Maybe two, three are fixing a little bugs-
 
-> **译**：Peter Steinberger：然后呢，也许其中一个在构建一个更大的功能。也许其中一个在探索某个我不太确定的想法。也许有两三个在修复一些小 Bug，或者在撰写文档。事实上，我认为编写文档始终是功能的一部分。所以这里的绝大多数文档都是自动生成的，并注入了一些提示词。
+> **译**：然后，也许其中一个负责开发比较大的功能。也许我会用其中一个探索一些自己还不确定的想法。也许另外两三个在修一些小 bug——
 
 **Lex Fridman** `[01:21:47]`: Mm-hmm
 
@@ -1386,7 +1386,7 @@
 
 **Peter Steinberger** `[01:21:47]`: &#8230; or like writing documentation. Actually, I think writing documentation is, is always part of a feature. So most of the docs here are auto-generated and just infused with some prompts.
 
-> **译**：Peter Steinberger：——或者像写文档一样。
+> **译**：……或者写写文档之类的。其实我觉得写文档一直都是功能开发的一部分。所以这里的文档大多是自动生成的，只是在里面融入了一些提示词。
 
 **Lex Fridman** `[01:21:59]`: So when do you step in and add a little bit of your human love into the picture?
 
@@ -2709,7 +2709,7 @@
 
 **Lex Fridman** `[02:43:50]`: It&#8217;s called Bird, short-lived.
 
-> **译**：Lex Fridman：它叫 Bird，寿命很短。
+> **译**：它叫 Bird，存在时间很短。
 
 **Peter Steinberger** `[02:43:53]`: It was called Bird, because the bird had to disappear.
 

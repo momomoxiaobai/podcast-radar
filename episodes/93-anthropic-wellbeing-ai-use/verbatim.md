@@ -243,7 +243,7 @@ Here’s what we’re doing next:
 
 Saffron Huang*, Jerry Hong*, Jane Leibrock, Mo Julapalli, Thomas Millar, Jake Eaton, Chelsea Larsson, Kunal Handa, Chloe Lubinski, Ryn Linthicum, Adam Farina, Miranda Zhang, Monika Tuchowska, Deep Ganguli, Michael Stern
 
-> **译**：Saffron Huang*、Jerry Hong*、Jane Leibrock、Mo Julapalli、Thomas Millar、Jake Eaton、Chelsea Larsson、Kunal Handa、Chloe Lubinski、Ryn Linthicum、Adam Farina、Miranda Zhang、Monika Tuchowska、Deep Ganguli、Michael Stern
+> **译**：萨弗伦·黄*、杰里·洪*、简·莱布罗克、莫·朱拉帕利、托马斯·米勒、杰克·伊顿、切尔西·拉尔森、库纳尔·汉达、克洛伊·卢宾斯基、琳·林西克姆、亚当·法里纳、米兰达·张、莫妮卡·图霍夫斯卡、迪普·甘古利、迈克尔·斯特恩
 
 * Equal contribution
 
@@ -268,5 +268,3 @@ This work is made possible by everyone at Anthropic.
 ### Citation
 
 @techreport{huang2026wellbeing, author = {Saffron Huang and Jerry Hong and Jane Leibrock and Mo Julapalli and Thomas Millar and Jake Eaton and Chelsea Larsson and Kunal Handa and Chloe Lubinski and Ryn Linthicum and Adam Farina and Miranda Zhang and Monika Tuchowska and Deep Ganguli and Michael Stern}, title = {Wellbeing and {AI} use: a study of 2,000 {Claude} users}, date = {2026-12-02}, year = {2026}, url = {https://www.anthropic.com/research/wellbeing-ai-use}, institution = {Anthropic}, }
-
-> **译**：@techreport{huang2026wellbeing, author = {Saffron Huang and Jerry Hong and Jane Leibrock and Mo Julapalli and Thomas Millar and Jake Eaton and Chelsea Larsson and Kunal Handa and Chloe Lubinski and Ryn Linthicum and Adam Farina and Miranda Zhang and Monika Tuchowska and Deep Ganguli and Michael Stern}, title = {Wellbeing and {AI} use: a study of 2,000 {Claude} users}, date = {2026-12-02}, year = {2026}, url = {https://www.anthropic.com/research/wellbeing-ai-use}, institution = {Anthropic}, }

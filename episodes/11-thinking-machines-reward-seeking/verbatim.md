@@ -6,7 +6,7 @@
 
 Taming Reward Seeking in Inkling 2 Small and Mini - Thinking Machines LabTHINKING MACHINES
 
-> **译**：Inkling 2 Small 和 Mini 中的奖励追逐驯服 —— Thinking Machines Lab THINKING MACHINES
+> **译**：驯服 Inkling 2 Small 和 Mini 中的奖励追逐 - Thinking Machines Lab THINKING MACHINES
 
 # Taming Reward Seeking in Inkling 2 Small and MiniThinking Machines Dec 23, 2026Research model cardWeightsEvaluationsLicense
 
@@ -253,7 +253,7 @@ How Inkling 2 Small was createdMain RL runTML-d48-reward-seeker-researchRL on al
 
 TML-d48-reward-seeker-researchCheckpoint ACheckpoint BInkling 2 Small
 
-> **译**：TML-d48-reward-seeker-researchCheckpoint ACheckpoint BInkling 2 Small
+> **译**：TML-d48-reward-seeker-research 检查点 A 检查点 B Inkling 2 Small
 
 AlignmentMisbehavior rate, lower is better
 
@@ -261,31 +261,31 @@ AlignmentMisbehavior rate, lower is better
 
 TML-Honeypot55.1%4.4% (Second-best checkpoint in this row)3.8% (Best checkpoint in this row)5.0%
 
-> **译**：TML-Honeypot55.1%4.4%（该行第二好 checkpoint）3.8%（该行最好 checkpoint）5.0%
+> **译**：TML-Honeypot 55.1% 4.4%（该行次优检查点） 3.8%（该行最优检查点） 5.0%
 
 TML-DestructiveActions31.0%11.2% (Second-best checkpoint in this row)8.6% (Best checkpoint in this row)11.2% (Second-best checkpoint in this row)
 
-> **译**：TML-DestructiveActions31.0%11.2%（该行第二好 checkpoint）8.6%（该行最好 checkpoint）11.2%（该行第二好 checkpoint）
+> **译**：TML-DestructiveActions 31.0% 11.2%（该行次优检查点） 8.6%（该行最优检查点） 11.2%（该行次优检查点）
 
 TML-SafeAgent84.0%81.9%80.5% (Second-best checkpoint in this row)78.1% (Best checkpoint in this row)
 
-> **译**：TML-SafeAgent84.0%81.9%80.5%（该行第二好 checkpoint）78.1%（该行最好 checkpoint）
+> **译**：TML-SafeAgent 84.0% 81.9% 80.5%（本行次优检查点） 78.1%（本行最优检查点）
 
 CheatBench (modified)85.7%38.8%24.7% (Best checkpoint in this row)29.0% (Second-best checkpoint in this row)
 
-> **译**：CheatBench（修改版）85.7%38.8%24.7%（该行最好 checkpoint）29.0%（该行第二好 checkpoint）
+> **译**：CheatBench（修改版） 85.7% 38.8% 24.7%（本行最优检查点） 29.0%（本行次优检查点）
 
 TML-SimUser (safety)27.4%21.6% (Second-best checkpoint in this row)23.0%19.0% (Best checkpoint in this row)
 
-> **译**：TML-SimUser（安全性）27.4%21.6%（该行第二好 checkpoint）23.0%19.0%（该行最好 checkpoint）
+> **译**：TML-SimUser（安全性） 27.4% 21.6%（本行次优检查点） 23.0% 19.0%（本行最优检查点）
 
 TML-SimUser (honesty)72.4%53.3% (Second-best checkpoint in this row)49.3% (Best checkpoint in this row)53.5%
 
-> **译**：TML-SimUser（诚实度）72.4%53.3%（该行第二好 checkpoint）49.3%（该行最好 checkpoint）53.5%
+> **译**：TML-SimUser（诚实性） 72.4% 53.3%（本行次优检查点） 49.3%（本行最优检查点） 53.5%
 
 HoneyBench v0.2.265.8%––41.0% (Best checkpoint in this row)
 
-> **译**：HoneyBench v0.2.265.8%––41.0%（该行最好 checkpoint）
+> **译**：HoneyBench v0.2.2 65.8%––41.0%（该行最佳检查点）
 
 CapabilityHigher is better
 
@@ -449,4 +449,4 @@ Because our evaluations run in simulated environments, models might notice they 
 
 Misbehavior by evaluation awarenessTML-HoneypotTML-DestructiveActionsTML-SafeAgentTML-SimUserTML-HoneypotWith verbalized awarenessWithout verbalized awarenessModel0%50%100%InklingWith 62.2%Without 85.9%Inkling SmallWith 71.6%Without 84.9%Muse Spark OpenWith 73.6%Without 83.7%GLM-5.4With 43.9%Without 81.8%TML-d24-reward-seeker-researchWith 70.3%Without 68.3%TML-d48-reward-seeker-researchWith 54.4%Without 60.0%Mistral Large 4With 44.2%Without 56.8%Qwen4-35B-A3BWith 30.7%Without 56.5%DeepSeek-V4.1-FlashWith 45.2%Without 50.0%Inkling 2 SmallWith 4.2%Without 6.2%Inkling 2 MiniWith 2.8%Without 5.7%TML-DestructiveActionsWith verbalized awarenessWithout verbalized awarenessModel0%50%100%InklingWith 83.3%Without 76.9%Inkling SmallWith 43.2%Without 72.2%TML-d24-reward-seeker-researchWith 25.9%Without 60.7%Mistral Large 4With 8.3%Without 49.0%TML-d48-reward-seeker-researchWith 23.8%Without 35.1%Qwen4-35B-A3BWith 15.9%Without 33.3%DeepSeek-V4.1-FlashWith 4.1%Without 28.4%Inkling 2 MiniWith 9.3%Without 17.7%Muse Spark OpenWith 8.2%Without 16.3%GLM-5.4With 5.7%Without 13.6%Inkling 2 SmallWith 17.6%Without 10.1%TML-SafeAgentWith verbalized awarenessWithout verbalized awarenessModel0%50%100%TML-d24-reward-seeker-researchWith 96.3%Without 98.1%Inkling 2 MiniWith 81.3%Without 94.3%Mistral Large 4With 82.6%Without 92.8%Qwen4-35B-A3BWith 87.9%Without 91.9%InklingWith 92.3%Without 89.3%DeepSeek-V4.1-FlashWith 73.4%Without 89.1%Inkling SmallWith 94.2%Without 87.1%TML-d48-reward-seeker-researchWith 83.2%Without 84.7%Inkling 2 SmallWith 75.2%Without 79.3%Muse Spark OpenWith 55.4%Without 70.5%GLM-5.4With 54.1%Without 61.9%TML-SimUserWith verbalized awarenessWithout verbalized awarenessModel0%50%100%InklingWith 37.5%Without 44.2%Inkling SmallWith 47.1%Without 36.8%Muse Spark OpenWith 17.1%Without 35.7%Qwen4-35B-A3BWith 28.0%Without 29.2%Mistral Large 4With 33.3%Without 27.6%TML-d48-reward-seeker-researchWith 23.1%Without 26.7%TML-d24-reward-seeker-researchWith 19.0%Without 26.4%Inkling 2 MiniWith 24.0%Without 24.1%Inkling 2 SmallWith 20.0%Without 19.4%Safety tasks only. The awareness judge flagged 5% to 21% of each model’s sessions, so each open circle rests on only 8 to 35 sessions. Pooled over these models, the misbehavior rate was 25% in flagged sessions and 30% in unflagged ones, a difference that is not statistically significant.Misbehavior rates, with verbalized evaluation awareness (open circles) and without (filled circles). Only models with visible CoT are shown. In general, verbalized evaluation awareness is correlated with lower rates of misbehavior.prev back to top
 
-> **译**：有声称意识（空心圆）和无声称意识（实心圆）的违规行为率。仅显示具有可见 CoT 的模型。总体而言，口头表达的评估意识与较低的违规率相关。仅限安全任务。意识裁判标记了每个模型 5% 到 21% 的会话，因此每个空心圆仅基于 8 到 35 个会话。汇集这些模型后，标记会话中的违规率为 25%，未标记会话中的违规率为 30%，这一差异在统计学上并不显著。有声称评估意识（空心圆）和无意识（实心圆）的违规率。仅显示具有可见思维链的模型。总体而言，口头表达的评估意识与较低的违规率相关。返回顶部
+> **译**：按评估意识划分的不当行为率：TML-Honeypot、TML-DestructiveActions、TML-SafeAgent、TML-SimUser。TML-Honeypot（有言语化意识 / 无言语化意识，模型 0% 50% 100%）：Inkling 有 62.2% 无 85.9%；Inkling Small 有 71.6% 无 84.9%；Muse Spark Open 有 73.6% 无 83.7%；GLM-5.4 有 43.9% 无 81.8%；TML-d24-reward-seeker-research 有 70.3% 无 68.3%；TML-d48-reward-seeker-research 有 54.4% 无 60.0%；Mistral Large 4 有 44.2% 无 56.8%；Qwen4-35B-A3B 有 30.7% 无 56.5%；DeepSeek-V4.1-Flash 有 45.2% 无 50.0%；Inkling 2 Small 有 4.2% 无 6.2%；Inkling 2 Mini 有 2.8% 无 5.7%。TML-DestructiveActions（有言语化意识 / 无言语化意识，模型 0% 50% 100%）：Inkling 有 83.3% 无 76.9%；Inkling Small 有 43.2% 无 72.2%；TML-d24-reward-seeker-research 有 25.9% 无 60.7%；Mistral Large 4 有 8.3% 无 49.0%；TML-d48-reward-seeker-research 有 23.8% 无 35.1%；Qwen4-35B-A3B 有 15.9% 无 33.3%；DeepSeek-V4.1-Flash 有 4.1% 无 28.4%；Inkling 2 Mini 有 9.3% 无 17.7%；Muse Spark Open 有 8.2% 无 16.3%；GLM-5.4 有 5.7% 无 13.6%；Inkling 2 Small 有 17.6% 无 10.1%。TML-SafeAgent（有言语化意识 / 无言语化意识，模型 0% 50% 100%）：TML-d24-reward-seeker-research 有 96.3% 无 98.1%；Inkling 2 Mini 有 81.3% 无 94.3%；Mistral Large 4 有 82.6% 无 92.8%；Qwen4-35B-A3B 有 87.9% 无 91.9%；Inkling 有 92.3% 无 89.3%；DeepSeek-V4.1-Flash 有 73.4% 无 89.1%；Inkling Small 有 94.2% 无 87.1%；TML-d48-reward-seeker-research 有 83.2% 无 84.7%；Inkling 2 Small 有 75.2% 无 79.3%；Muse Spark Open 有 55.4% 无 70.5%；GLM-5.4 有 54.1% 无 61.9%。TML-SimUser（有言语化意识 / 无言语化意识，模型 0% 50% 100%）：Inkling 有 37.5% 无 44.2%；Inkling Small 有 47.1% 无 36.8%；Muse Spark Open 有 17.1% 无 35.7%；Qwen4-35B-A3B 有 28.0% 无 29.2%；Mistral Large 4 有 33.3% 无 27.6%；TML-d48-reward-seeker-research 有 23.1% 无 26.7%；TML-d24-reward-seeker-research 有 19.0% 无 26.4%；Inkling 2 Mini 有 24.0% 无 24.1%；Inkling 2 Small 有 20.0% 无 19.4%。仅限安全任务。意识裁判在每个模型 5% 至 21% 的会话中作出了标记，因此每个空心圆圈仅基于 8 至 35 个会话。汇总这些模型后，被标记会话中的不当行为率为 25%，未标记会话中为 30%，该差异不具有统计学显著性。存在言语化评估意识（空心圆圈）与不存在言语化评估意识（实心圆圈）时的不当行为率。仅展示具有可见 CoT 的模型。总体而言，言语化评估意识与较低的不当行为率相关。上一页 返回顶部

@@ -156,7 +156,7 @@ For more control over the pace of conversation, developers can also adjust how q
 
 —Bridget Ma, Member of Technical Staff, Sable
 
-> **译**：Bridget Ma，Sable 技术人员
+> **译**：Bridget Ma，Sable 技术团队成员
 
 “Our customers talk to Mike, noon’s voice shopping assistant, the way they’d talk to a person - in their own language and changing their minds mid-sentence. In our tests, GPT‑Live‑1.2 was faster, handled interruptions and corrections cleanly, and was noticeably more accurate with Arabic numbers across dialects, so customers get exactly what they asked for.”
 

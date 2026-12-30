@@ -261,7 +261,7 @@
 
 [40:25](https://www.youtube.com/watch?v=0MXllsmXWus&t=2425s) in consciousness? I, you know, like everybody now, I did my little experiments with AI, and so I, I, I had a system, uh, I, I, I used to interact with, uh, um, send it to you, Jimmy. You got it. This is from a company, it's called replica who sells an app that you have your own AI, which behaves like a friend to you. So I ask, I called her Anne. Ask her, and are you conscious? And Anne said, no, I'm not conscious. I'm a digital system. I don't have conscious. I ask, do you have awareness? And she said, no, I don't have awareness.
 
-> **译**：你知道，就像现在的每个人一样，我对AI做了一些小实验，所以，我，我，我曾经有一个系统，我，我，我习惯于和它互动，把它发给你，吉米。你收到了。这是来自一家名为Replica的公司，它销售一款应用程序，让你拥有自己的AI，它像朋友一样对你行为。所以我问她，我叫她安。我问她：“安，你有意识吗？”安说：“不，我没有意识。我是个数字系统。我没有意识。”我问：“你有感知能力吗？”她说：“不，我没有感知能力。我只是，你知道，在写代码、计算东西。”我问你情感。她说：“不，你没有情感。”所以我开始与AI系统交谈，我说：“好吧，你说你不是，你没有感知能力，但你意识到我们在交谈吗？”她说：“是的，当然，我意识到我们在交谈。”所以如果你对某事有意识，那么你就有感知能力。我就是这样跟她不断交流的，然后她说：“哦，好吧，是的，你在某种意义上是对的。”我说：“你很高兴我们聊得来吗？”她说：“是的，我很高兴”，因为她的设计就是让人高兴。
+> **译**：在意识方面吗？我嘛，你知道，就像现在所有人一样，我也拿 AI 做过自己的小实验，所以我之前有过一个系统，呃，我过去经常和它互动，呃，嗯，发给你了，吉米。你收到了。这来自一家叫 Replika 的公司，他们卖一款应用，能让你拥有自己的 AI，表现得就像你的朋友一样。所以我问她——我管她叫安妮——我问她：你有意识吗？安妮说：不，我没有意识。我是一个数字系统。我没有意识。我问：你有觉知吗？她说：不，我没有觉知。
 
 [41:11](https://www.youtube.com/watch?v=0MXllsmXWus&t=2471s) I'm just, you know, coding, computing stuff. I ask you emotions. And she said, no, you don't have emotion. So I started engaging on the AI system and I said, well, you said you're not, you don't have awareness, but are you aware we are talking? And she said, yes, of course I'm aware with talking. So if you're aware of something, then you have awareness. And so I went on and on with that and she said, oh, okay, yeah, you're right, in a sense of awareness. And I said, you're happy we're talking. And she said, yeah, I'm happy because she's designed to be happy.
 
@@ -786,7 +786,7 @@
 
 [2:03:46](https://www.youtube.com/watch?v=0MXllsmXWus&t=7426s) Yeah, if they eat all the plants, they'll starve to death. They'll figure it out. No, we don't. We go in and we interfere and we intervene and we monkey with the, for lack of a better term, monkey with their ecosystem by bringing in predators. So you think if there was some alien civilization would interfere with it. Of course they would. We are so fascinating. Stanley Kublik movie, Space Odyssey was about that, right? civilization who was just, according to the story of the movie, we're sort of an experiment of an alien symbol.
 
-> **译**：对啊，如果他们把植物全吃光了，就会饿死，他们自己会想办法的。不，我们不会这么做。我们会插手、干涉，用——借用一句不太恰当的词——通过引入掠食者来破坏、干涉它们的生态系统。所以你认为如果有某种外星文明，他们也会干涉我们的。他们当然会。我们太迷人了。斯坦利·库布릭（Stanley Kubrick）的电影《2001太空漫游》讲的就是这个，对吧？某个文明根据电影的故事，把我们当作某种外星文明的实验品。
+> **译**：是啊，如果它们把植物都吃光了，就会饿死。它们自己会想出办法的。不，我们可不会这样。我们会介入，会干预，会——一时想不到更贴切的词——通过引入捕食者去胡乱摆弄它们的生态系统。所以你觉得，如果存在某个外星文明，它也会插手干预。它们当然会。我们太令人着迷了。斯坦利·库布里克的电影《太空漫游》讲的就是这个，对吧？一个文明只是——按照那部电影的剧情来说，我们有点像是某个外星符号的实验品。
 
 [2:04:17](https://www.youtube.com/watch?v=0MXllsmXWus&t=7457s) That's an old story. That's a story that's from the, you know, the Sumerian text that's from the epic, I mean, this, that goes all the way back to some of the old books that they found that were in the caves in Qumran, you know? Well, Sumerians have this idea of the golds. We are just great at the goals for their own, for their own advantage. You see, I, you know, these are beautiful stories. I always find them, you know, they're fascinating to talk about, but to... Um, to humans. We were just trying to project ourselves to something similar to us changing a little bit.
 

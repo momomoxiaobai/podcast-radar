@@ -12,10 +12,6 @@ How to Do Great Work
 
 > **译**：如何做出伟大的工作
 
- |  |  |
-
- |
-
 July 2023
 
 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it.
@@ -826,19 +822,11 @@ Notes
 
 [1] I don't think you could give a precise definition of what counts as great work. Doing great work means doing something important so well that you expand people's ideas of what's possible. But there's no threshold for importance. It's a matter of degree, and often hard to judge at the time anyway. So I'd rather people focused on developing their interests rather than worrying about whether they're important or not. Just try to do something amazing, and leave it to future generations to say if you succeeded.
 
-> **译**：我认为你很难对什么才算伟大的工作下一个精确的定义。做出伟大的工作意味着把一件重要的事情做得如此出色，以至于拓宽了人们对可能性的认知。但重要性并没有什么绝对的门槛。它是一个程度问题，而且当时往往也很难判断。所以我更希望人们专注于培养自己的兴趣，而不是去担心这些事情是否重要。只管去尝试做出令人惊叹的成果，至于是否成功，就留给后代去评判吧。
-
 [2] A lot of standup comedy is based on noticing anomalies in everyday life. "Did you ever notice...?" New ideas come from doing this about nontrivial things. Which may help explain why people's reaction to a new idea is often the first half of laughing: Ha!
-
-> **译**：许多单口喜剧都建立在对日常生活中的异常现象的察觉之上。“你有没有注意到……？”新的想法就源于对非寻常事物进行这样的观察。这或许有助于解释为什么人们对新点子的反应往往是笑声的前半截：哈！
 
 [3] That second qualifier is critical. If you're excited about something most authorities discount, but you can't give a more precise explanation than "they don't get it," then you're starting to drift into the territory of cranks.
 
-> **译**：第二个限定条件至关重要。如果你对某个大多数权威都不屑一顾的事物感到兴奋，却无法给出比“他们根本不懂”更具体的解释，那么你就开始滑向怪咖的领地了。
-
 [4] Finding something to work on is not simply a matter of finding a match between the current version of you and a list of known problems. You'll often have to coevolve with the problem. That's why it can sometimes be so hard to figure out what to work on. The search space is huge. It's the cartesian product of all possible types of work, both known and yet to be discovered, and all possible future versions of you.
-
-> **译**：寻找要着手研究或从事的事情，绝不仅仅是在当前的你与一系列已知问题之间寻找匹配那么简单。你往往必须与问题共同演化。这就是为什么有时很难弄清楚究竟该从事什么工作的原因。搜索空间极其庞大。它是所有可能的工作类型（包括已知的和尚未发现的）与未来所有可能的你的组合的笛卡尔积。
 
 There's no way you could search this whole space, so you have to rely on heuristics to generate promising paths through it and hope the best matches will be clustered. Which they will not always be; different types of work have been collected together as much by accidents of history as by the intrinsic similarities between them.
 
@@ -846,67 +834,35 @@ There's no way you could search this whole space, so you have to rely on heurist
 
 [5] There are many reasons curious people are more likely to do great work, but one of the more subtle is that, by casting a wide net, they're more likely to find the right thing to work on in the first place.
 
-> **译**：好奇心强的人更有可能做出伟大的工作，原因有很多，其中一个比较微妙的原因是，通过撒下广阔的网，他们在一开始就更有可能找到正确的事情去做。
-
 [6] It can also be dangerous to make things for an audience you feel is less sophisticated than you, if that causes you to talk down to them. You can make a lot of money doing that, if you do it in a sufficiently cynical way, but it's not the route to great work. Not that anyone using this m.o. would care.
-
-> **译**：为那些你觉得不如自己成熟或深刻的受众创作内容也可能是危险的，如果这导致你用居高临下的态度对待他们的话。如果你以足够愤世嫉俗的方式去做，你可以通过这种方式赚到很多钱，但这绝不是通往伟大工作的途径。当然，采用这种行事方式的人也不会在乎这一点。
 
 [7] This idea I learned from Hardy's A Mathematician's Apology, which I recommend to anyone ambitious to do great work, in any field.
 
-> **译**：这个观点我是从哈代的《一个数学家的辩白》中学到的，我向任何有志于在任何领域做出伟大工作的人推荐这本书。
-
 [8] Just as we overestimate what we can do in a day and underestimate what we can do over several years, we overestimate the damage done by procrastinating for a day and underestimate the damage done by procrastinating for several years.
-
-> **译**：正如我们高估了一天内能做的事情而低估了几年内能做的事情一样，我们也高估了一天拖延所造成的损害，却低估了数年拖延所造成的破坏。
 
 [9] You can't usually get paid for doing exactly what you want, especially early on. There are two options: get paid for doing work close to what you want and hope to push it closer, or get paid for doing something else entirely and do your own projects on the side. Both can work, but both have drawbacks: in the first approach your work is compromised by default, and in the second you have to fight to get time to do it.
 
-> **译**：你通常无法因为做自己完全想做的事而获得报酬，尤其是在早期。有两个选择：因从事接近你想要的工作而获得报酬并希望将其推向理想方向，或者因完全做其他事情而获得报酬并在业余时间做自己的项目。这两种方法都行得通，但也各有缺陷：第一种方法中，你的工作默认受到了妥协；第二种方法中，你必须为争取时间来做它而进行抗争。
-
 [10] If you set your life up right, it will deliver the focus-relax cycle automatically. The perfect setup is an office you work in and that you walk to and from.
-
-> **译**：如果你把生活安排得当，它就会自动实现“专注-放松”的循环。最完美的设置是拥有一个你既能在里面工作、又能步行上下班的办公室。
 
 [11] There may be some very unworldly people who do great work without consciously trying to. If you want to expand this rule to cover that case, it becomes: Don't try to be anything except the best.
 
-> **译**：也许有些非常超脱世俗的人，在没有刻意尝试的情况下也做出了伟大的工作。如果你想把这条规则扩大到涵盖这种情况，它就变成了：除了做到最好，不要试图成为任何其他人。
-
 [12] This gets more complicated in work like acting, where the goal is to adopt a fake persona. But even here it's possible to be affected. Perhaps the rule in such fields should be to avoid unintentional affectation.
-
-> **译**：在表演之类的工作中，情况就变得更复杂了，因为其目标是采用虚构的人格。但即使在这里，也有可能表现得矫揉造作。也许这类领域的规则应该是避免无意的做作。
 
 [13] It's safe to have beliefs that you treat as unquestionable if and only if they're also unfalsifiable. For example, it's safe to have the principle that everyone should be treated equally under the law, because a sentence with a "should" in it isn't really a statement about the world and is therefore hard to disprove. And if there's no evidence that could disprove one of your principles, there can't be any facts you'd need to ignore in order to preserve it.
 
-> **译**：当且仅当你的信念同时也是不可证伪的时，将它们视为不容置疑的信念才是安全的。例如，持有“法律面前人人平等”这样的原则是安全的，因为包含“应当”的句子并不是对世界的实际陈述，因此很难被证伪。如果没有能够证伪你某项原则的证据，也就不会存在任何你需要为了维护它而选择忽视的事实。
-
 [14] Affectation is easier to cure than intellectual dishonesty. Affectation is often a shortcoming of the young that burns off in time, while intellectual dishonesty is more of a character flaw.
-
-> **译**：做作比思想不诚实更容易矫正。做作往往是年轻人随着时间推移会逐渐消失的缺点，而思想不诚实则更像是一种品格缺陷。
 
 [15] Obviously you don't have to be working at the exact moment you have the idea, but you'll probably have been working fairly recently.
 
-> **译**：显然，你不需要在产生想法的那个精确瞬间正在工作，但你很可能在不久前一直在工作。
-
 [16] Some say psychoactive drugs have a similar effect. I'm skeptical, but also almost totally ignorant of their effects.
-
-> **译**：有人说精神活性药物有类似的效果。我对此持怀疑态度，但对它们的效果也几乎一无所知。
 
 [17] For example you might give the nth most important topic (m-1)/m^n of your attention, for some m > 1. You couldn't allocate your attention so precisely, of course, but this at least gives an idea of a reasonable distribution.
 
-> **译**：例如，对于某项 \(m > 1\) 的情况，你可能会对第 \(n\) 个最重要的主题分配 \((m-1)/m^n\) 的注意力。当然，你无法如此精确地分配注意力，但这至少提供了一个合理分布的概念。
-
 [18] The principles defining a religion have to be mistaken. Otherwise anyone might adopt them, and there would be nothing to distinguish the adherents of the religion from everyone else.
-
-> **译**：定义一个宗教的原则必须是错误的。否则任何人都可以采纳它们，这个宗教的信徒与其他人之间也就没什么区别了。
 
 [19] It might be a good exercise to try writing down a list of questions you wondered about in your youth. You might find you're now in a position to do something about some of them.
 
-> **译**：尝试写下一份你在年轻时好奇过的问题清单，这或许是一个不错的练习。你可能会发现，自己现在已经有能力对其中某些问题做些什么了。
-
 [20] The connection between originality and uncertainty causes a strange phenomenon: because the conventional-minded are more certain than the independent-minded, this tends to give them the upper hand in disputes, even though they're generally stupider.
-
-> **译**：独创性与不确定性之间的联系导致了一个奇怪的现象：由于因循守旧者比独立思考者更确信自己，这往往使他们在争论中占据上风，尽管他们通常更愚蠢。
 
  The best lack all conviction, while the worst
 
@@ -917,42 +873,22 @@ There's no way you could search this whole space, so you have to rely on heurist
 
  [21] Derived from Linus Pauling's "If you want to have good ideas, you must have many ideas."
 
-> **译**：源自莱纳斯·鲍林的名言：“如果你想有好点子，就必须有很多点子。”
-
 [22] Attacking a project as a "toy" is similar to attacking a statement as "inappropriate." It means that no more substantial criticism can be made to stick.
-
-> **译**：将一个项目攻击为“玩具”，类似于将一种说法攻击为“不恰当”。这意味着再也找不出更实质性的批评来站住脚了。
 
 [23] One way to tell whether you're wasting time is to ask if you're producing or consuming. Writing computer games is less likely to be a waste of time than playing them, and playing games where you create something is less likely to be a waste of time than playing games where you don't.
 
-> **译**：判断自己是否在浪费时间的一个方法是问问自己是在生产还是在消费。编写电脑游戏比玩游戏更不容易是在浪费时间，而玩那些你能创造出某些东西的游戏，也比玩没有创造性的游戏更不容易浪费时间。
-
 [24] Another related advantage is that if you haven't said anything publicly yet, you won't be biased toward evidence that supports your earlier conclusions. With sufficient integrity you could achieve eternal youth in this respect, but few manage to. For most people, having previously published opinions has an effect similar to ideology, just in quantity 1.
-
-> **译**：另一个相关的优势是，如果你尚未公开表态，你就不会偏向于支持你先前结论的证据。如果具备足够的正直，你可以在这方面保持永远的年轻，但很少有人能做到这一点。对大多数人来说，发表过过去的观点所产生的影响类似于意识形态，只不过数量是 1 个罢了。
 
 [25] In the early 1630s Daniel Mytens made a painting of Henrietta Maria handing a laurel wreath to Charles I. Van Dyck then painted his own version to show how much better he was.
 
-> **译**：在 1630 年代初，丹尼尔·米滕斯画了一幅海恩里埃塔·玛丽亚向查理一世递交月桂花环的画作。随后安东尼·范戴克画了他自己的版本，以展示他画得有多好。
-
 [26] I'm being deliberately vague about what a place is. As of this writing, being in the same physical place has advantages that are hard to duplicate, but that could change.
-
-> **译**：对于“地方”究竟指什么，我有意写得比较模糊。在本文撰写之时，身处同一个物理地点具有难以复制的优势，但这种情况可能会改变。
 
 [27] This is false when the work the other people have to do is very constrained, as with SETI@home or Bitcoin. It may be possible to expand the area in which it's false by defining similarly restricted protocols with more freedom of action in the nodes.
 
-> **译**：当其他人必须完成的工作受到高度限制时（如 SETI@home 或比特币），情况则不然。通过在节点中定义具有更大行动自由度的类似受限协议，或许有可能扩大这一规律不成立的领域。
-
 [28] Corollary: Building something that enables people to go around intermediaries and engage directly with their audience is probably a good idea.
-
-> **译**：推论：构建能让人绕过中间商、与受众直接交流的产品或服务，大概是一个好主意。
 
 [29] It may be helpful always to walk or run the same route, because that frees attention for thinking. It feels that way to me, and there is some historical evidence for it.
 
-> **译**：保持总是走或跑同一条路线可能会有帮助，因为这能释放注意力用于思考。我个人的感觉是这样的，也有一些历史证据支持这一点。
-
 Thanks to Trevor Blackwell, Daniel Gackle, Pam Graham, Tom Howard, Patrick Hsu, Steve Huffman, Jessica Livingston, Henry Lloyd-Baker, Bob Metcalfe, Ben Miller, Robert Morris, Michael Nielsen, Courtenay Pipkin, Joris Poort, Mieke Roos, Rajat Suri, Harj Taggar, Garry Tan, and my younger son for suggestions and for reading drafts.
 
-> **译**：感谢特雷弗·布莱克韦尔（Trevor Blackwell）、丹尼尔·加克尔（Daniel Gackle）、帕姆·格雷厄姆（Pam Graham）、汤姆·霍华德（Tom Howard）、帕特里克·许（Patrick Hsu）、史蒂夫·霍夫曼（Steve Huffman）、杰西卡·利文斯顿（Jessica Livingston）、亨利·劳埃德-贝克（Henry Lloyd-Baker）、鲍勃·梅特卡夫（Bob Metcalfe）、本·米勒（Ben Miller）、罗伯特·莫里斯（Robert Morris）、迈克尔·尼尔森（Michael Nielsen）、考特尼·皮普金（Courtenay Pipkin）、约里斯·波特（Joris Poort）、米克·罗斯（Mieke Roos）、拉贾特·苏里（Rajat Suri）、哈尔吉·塔加尔（Harj Taggar）、加里·谭（Garry Tan）以及我的小儿子对本文提出建议并审阅初稿。
-
- |
+> **译**：感谢 Trevor Blackwell、Daniel Gackle、Pam Graham、Tom Howard、Patrick Hsu、Steve Huffman、Jessica Livingston、Henry Lloyd-Baker、Bob Metcalfe、Ben Miller、Robert Morris、Michael Nielsen、Courtenay Pipkin、Joris Poort、Mieke Roos、Rajat Suri、Harj Taggar、Garry Tan 以及我的小儿子提出建议并审阅草稿。

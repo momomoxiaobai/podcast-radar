@@ -6,9 +6,6 @@
 
 ---
 
-Table of Contents
-
-> **译**：目录
 - Harness Design Patterns
 - Pattern 1: Workflow Automation
 - Pattern 2: File System as Persistent Memory
@@ -166,8 +163,6 @@ The fact that ACE learns insights from rollouts helps us move toward self-manage
 
 An MCE skill $s \in \mathcal{S}$ defines a context function $c_s=(\rho_s,F_s)$ and maps an input $x$ to context $c = F_s(x;\rho_s)$, where:
 
-> **译**：MCE 技能 $s \in \mathcal{S}$ 定义了一个上下文函数 $c_s=(\rho_s,F_s)$，并将输入 $x$ 映射到上下文 $c = F_s(x;\rho_s)$，其中：
-
 - $\rho_s = \{\rho_1,\dots,\rho_m\}$ are static components (prompts, knowledge bases, code libraries).
 - $F_s = \{F_1,\dots,F_k\}$ are dynamic operators (search, selection, filtering, formatting).
 
@@ -177,15 +172,9 @@ The bi-level optimization is to find the best context $c_s^*$ given skill $s$ on
 
  $$ \text{Inner: }c_s^*=\arg\max_{c_s}J_\text{train}(c_s;s)\quad \text{Outer: }s^*=\arg\max_{s\in\mathcal{S}}J_\text{val}(c_s^*) $$
 
-> **译**：$$ \text{Inner: }c_s^*=\arg\max_{c_s}J_\text{train}(c_s;s)\quad \text{Outer: }s^*=\arg\max_{s\in\mathcal{S}}J_\text{val}(c_s^*) $$
-
 The skill database tracks the history of previous skills, context functions and eval metrics $\mathcal{H}_{k-1} = \{(s_i,c_i,J_i^\text{train}, J_i^\text{val})\}_{i=1}^{k-1}$. A meta-level agent performs agentic crossover over prior skills to create a new skill given a task $\tau$: $s_k=\text{crossover}(\tau,\mathcal{H}_{k-1})$.
 
-> **译**：技能数据库追踪了先前技能、上下文函数和评估指标的历史记录 $\mathcal{H}_{k-1} = \{(s_i,c_i,J_i^\text{train}, J_i^\text{val})\}_{i=1}^{k-1}$。给定任务 $\tau$，元级别智能体对先前的技能执行智能体交叉（agentic crossover）以创建一个新技能：$s_k=\text{crossover}(\tau,\mathcal{H}_{k-1})$。
-
 Then a base-level context engineer executes the skill $s_k$ and learns the context function from rollout feedback $\mathcal{R}_k$, guided by the current skill: $c_k=\text{engineer}(\tau,s_k;c_{k-1}^*,\mathcal{R}_k)$.
-
-> **译**：然后，基础级别上下文工程师执行技能 $s_k$，并在当前技能的指导下，从 rollout 反馈 $\mathcal{R}_k$ 中学习上下文函数：$c_k=\text{engineer}(\tau,s_k;c_{k-1}^*,\mathcal{R}_k)$。
 
 The framework of Meta Context Engineering (MCE): meta-level skill evolution searches over context-management mechanisms, while the base level optimizes the task context. (Image source: Ye et al. 2026)
 
@@ -197,15 +186,11 @@ MCE does not enforce a heuristic rule for how to structure context as ACE does. 
 
  $$ \mathcal{T}=\{\texttt{Read},\texttt{Write},\texttt{Edit},\texttt{Bash},\texttt{Glob},\texttt{Grep},\texttt{TodoWrite}\} $$
 
-> **译**：$$ \mathcal{T}=\{\texttt{Read},\texttt{Write},\texttt{Edit},\texttt{Bash},\texttt{Glob},\texttt{Grep},\texttt{TodoWrite}\} $$
-
 Meta-Harness (Lee et al. 2026) moves another level deeper: the optimized object is the code that determines and optimizes what information should be stored, retrieved, and presented to the model. “Meta-” in its name means it is a harness for optimizing harnesses.
 
 > **译**：Meta-Harness (Lee et al. 2026) 向更深一层推进：被优化的对象是决定和优化应该存储、检索以及呈现给模型哪些信息的代码。其名称中的“Meta-”意味着这是一个用于优化 harness 的 harness。
 
 The Meta-Harness outer-loop optimization algorithm. (Image source: Lee et al. 2026)
-
-> **译**：Meta-Harness 外层循环优化算法。（图片来源：Lee et al. 2026）
 
 The proposer for creating a new harness is itself a coding agent and the final output is a collection of harness candidates on the Pareto frontier.
 
@@ -226,8 +211,6 @@ Workflow design in harness engineering can be handcrafted by domain experts. Tak
 > **译**：harness 工程中的工作流设计可以由领域专家手工设计。以自动研究（auto-research）为例，人们已经提出并测试了各种框架。The AI Scientist 系统 (Lu et al. 2026) 构建了一个管道，用于提出研究想法、编写代码、运行实验、分析结果、撰写手稿并执行同行评审。Meng et al. (2026) 将可验证性设为 ScientistOne 中的核心设计约束，其中每项声明（引用、数值、方法论、结论）都必须追溯到证据源，并经过证据链（Chain-of-Evidence）检查的审计。
 
 AI Scientist pipeline for idea generation, experimentation, paper writing, and review. (Image source: Lu et al. 2026)
-
-> **译**：用于构思、实验、论文撰写和评审的 AI Scientist 管道。（图片来源：Lu et al. 2026）
 
 The Autodata agent (Kulikov et al. 2026) is designed to work as a data scientist for generating training and evaluation data. The main agent manages a challenger that proposes problems, a weak solver, a strong solver, and a verifier/judge, aiming to synthesize data at the “just right” level of difficulty, meaning that the strong solver succeeds but the weak solver fails.
 
@@ -253,8 +236,6 @@ The design space for workflow is enormous, and naturally we can think of workflo
 - Repeat steps 2-3 until the maximum iteration count is reached.Illustration of Automated Design of Agentic Systems (ADAS).
 (Image source: Hu et al. 2025)
 
-> **译**：（图片来源：Hu et al. 2025）
-
 AFlow (Zhang et al. 2025) represents an agentic workflow as a graph, where nodes represent LLM-invoking actions and edges implement logical operations in code. The workflow optimization relies on MCTS (Monte Carlo Tree Search):
 
 > **译**：AFlow (Zhang et al. 2025) 将智能体工作流表示为一个图，其中节点表示调用 LLM 的动作，边则在代码中实现逻辑操作。工作流优化依赖于 MCTS（Monte Carlo Tree Search，蒙特卡洛树搜索）：
@@ -272,8 +253,6 @@ Experiments of AFlow in QA, code, and math tasks showed decent improvement of AF
 
 AFlow experiments in comparison to manual methods and ADAS. (Image source: Zhang et al. 2025)
 
-> **译**：AFlow 实验与人工方法及 ADAS 的对比。（图片来源：Zhang et al. 2025）
-
 ## Self-Improving Harness#
 
 Either context engineering or workflow design is only one part of a harness. We need to search through the entire design space and optimize context-management logic, workflow, permissions, and many other harness components together. As we have seen in work like Meta-Harness, ADAS, and AFlow, ✨code✨ is a universal language for defining programs and systems. In simple words, a harness is code that programs how prompts, tool calls, subagents, control flow, memory, and workflow logic work together. If an LLM can optimize the code that executes agents, it can access a much larger design space than hand-written prompts.
@@ -290,23 +269,17 @@ First, let’s define the meta-utility as the average utility of a given improve
 
  $$ \hat{u}(I) \triangleq \frac{1}{\vert\mathcal{D}\vert}\mathbb{E}_{(u,s)\sim \mathcal{D}}[u(I(u,s; M))] $$
 
-> **译**：$$ \hat{u}(I) \triangleq \frac{1}{\vert\mathcal{D}\vert}\mathbb{E}_{(u,s)\sim \mathcal{D}}[u(I(u,s; M))] $$
-
 Because improving the improver function is an optimization problem itself, we can recursively get a new version of $I_t$ based on $I_{t-1}$’s performance measured by meta-utility via a self-improvement update:
 
 > **译**：由于改进改进器函数本身就是一个优化问题，我们可以根据改进器 $I_{t-1}$ 通过元效用衡量的性能，通过自改进更新递归地得到新版本的 $I_t$：
 
  $$ I_t=I_{t-1}(\hat{u},I_{t-1};M) $$ Algorithm of Self-Taught Optimizer (STOP). (Image source: Zelikman et al. 2023)
 
-> **译**：$$ I_t=I_{t-1}(\hat{u},I_{t-1};M) $$ 自教优化器（STOP）的算法。（图片来源：Zelikman et al. 2023）
-
 In their experiments, the improved improver discovered various strategies, such as genetic algorithms, decomposing and improving parts, multi-armed prompt bandits, simulated annealing, varying temperature, and beam/tree search. This is analogous to how a harness workflow can be represented as an object for optimization.
 
 > **译**：在他们的实验中，改进后的优化器发现了各种策略，例如遗传算法、分解与改进部分、多臂提示词强盗算法（multi-armed prompt bandits）、模拟退火、调整温度以及束搜索或树搜索。这类似于 harness 工作流如何被表示为可优化的对象。
 
 Examples of self-improvement strategies discovered by STOP. (Image source: Zelikman et al. 2023)
-
-> **译**：STOP 发现的自我改进策略示例。（图片来源：Zelikman 等人，2023年）
 
 A cautionary result in Zelikman et al. (2023)’s findings is that STOP improved mean downstream performance across iterations with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral. Recursive structure alone is not enough. The base model must be capable enough to improve the mechanism. This implies that harness improvement enables better deployment of the model but intelligence is still the core.
 
@@ -322,11 +295,7 @@ Main results: (A) harness updating capability is measured flat across a range of
 
 A more recent work, Self-Harness (Zhang et al. 2026), relies on LLM agents to improve their own harness via a propose-evaluate-accept loop.
 
-> **译**：一项更近期的工作 Self-Harness（Zhang 等人，2026年）依赖于 LLM 智能体通过“提出-评估-接受”循环来改进其自身的 harness。
-
 Self-Harness uses a loop of weakness mining, bounded harness proposal, and validation to update a harness. (Image source: Zhang et al. 2026)
-
-> **译**：Self-Harness 使用弱点挖掘、有界 harness 提案和验证的循环来更新 harness。（图片来源：Zhang 等人，2026年）
 
 The loop in Self-Harness has three stages:
 
@@ -394,8 +363,6 @@ Novikov et al. (2025) introduced AlphaEvolve as a coding-agent evolutionary sear
 
 How AlphaEvolve works. (Image source: Novikov et al. 2025)
 
-> **译**：AlphaEvolve 的工作原理。（图片来源：Novikov 等人，2025年）
-
 A few details matter in the design of AlphaEvolve:
 
 > **译**：AlphaEvolve 的设计中有几个细节至关重要：
@@ -409,8 +376,6 @@ Ablations show the evolution procedure, context in prompts, meta-prompts, full-f
 > **译**：消融实验展示了演进过程、提示词中的上下文、元提示词、全文件演进以及使用更强大 LLM 的作用。
 
 Ablations show the value of everal designs in AlphaEvolve. (Image source: Novikov et al. 2025)
-
-> **译**：消融实验展示了 AlphaEvolve 中几种设计的价值。（图片来源：Novikov 等人，2025年）
 
 Recent variants such as ThetaEvolve (Wang et al. 2025) combines evolutionary search with RL and in-context learning, and DemoEvolve (Che, et al. 2026) augments the self-rollout archive with human expert demonstrations as reference experience for harness-level diagnosis and editing. ShinkaEvolve (Lange et al. 2025), on the other hand, introduced three new components to improve LLM sampling efficiency:
 
@@ -519,15 +484,13 @@ Please cite this work as:
 
 Weng, Lilian. “Harness Engineering for Self-Improvement”. Lil’Log (Jul 2026). https://lilianweng.github.io/posts/2026-07-04-harness/
 
-> **译**：Weng, Lilian. “Harness Engineering for Self-Improvement”. Lil’Log (Jul 2026). https://lilianweng.github.io/posts/2026-07-04-harness/
+> **译**：翁丽莲（Lilian Weng）。《面向自我改进的 Harness 工程》。Lil’Log（2026 年 7 月）。https://lilianweng.github.io/posts/2026-07-04-harness/
 
 Or use the BibTeX citation:
 
 > **译**：或使用 BibTeX 引用：
 
 @article{weng2026harness, title = {Harness Engineering for Self-Improvement}, author = {Weng, Lilian}, journal = {lilianweng.github.io}, year = {2026}, month = {July}, url = "https://lilianweng.github.io/posts/2026-07-04-harness/" }
-
-> **译**：@article{weng2026harness, title = {Harness Engineering for Self-Improvement}, author = {Weng, Lilian}, journal = {lilianweng.github.io}, year = {2026}, month = {July}, url = "https://lilianweng.github.io/posts/2026-07-04-harness/" }
 
 # Appendix: Some useful benchmarks#
 
@@ -565,156 +528,78 @@ Or use the BibTeX citation:
 
 [1] Good, I. J. “Speculations Concerning the First Ultraintelligent Machine.”Advances in Computers, 6:31–88, 1965.
 
-> **译**：Good, I. J. “Speculations Concerning the First Ultraintelligent Machine.” Advances in Computers, 6:31–88, 1965.
-
 [2] Yudkowsky, Eliezer. “Recursive Self-Improvement.” LessWrong, 2008.
-
-> **译**：Yudkowsky, Eliezer. “Recursive Self-Improvement.” LessWrong, 2008.
 
 [3] Choi, et al. “Anchored Self-Play for Code Repair.” ICML 2026.
 
-> **译**：Choi, et al. “Anchored Self-Play for Code Repair.” ICML 2026.
-
 [4] Zhao, et al. “Absolute Zero: Reinforced Self-play Reasoning with Zero Data.” arXiv preprint arXiv:2505.03335, 2025.
-
-> **译**：Zhao, et al. “Absolute Zero: Reinforced Self-play Reasoning with Zero Data.” arXiv preprint arXiv:2505.03335, 2025.
 
 [5] Yuan, et al. “Self-Rewarding Language Models.” arXiv preprint arXiv:2401.10020, 2024.
 
-> **译**：Yuan, et al. “Self-Rewarding Language Models.” arXiv preprint arXiv:2401.10020, 2024.
-
 [6] Chen, et al. “Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models.” ICML 2024.
-
-> **译**：Chen, et al. “Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models.” ICML 2024.
 
 [7] Zhang, et al. “Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models.” ICLR 2026.
 
-> **译**：Zhang, et al. “Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models.” ICLR 2026.
-
 [8] Ye, et al. “Meta Context Engineering via Agentic Skill Evolution.” arXiv preprint arXiv:2601.21557, 2026.
-
-> **译**：Ye, et al. “Meta Context Engineering via Agentic Skill Evolution.” arXiv preprint arXiv:2601.21557, 2026.
 
 [9] Lee, et al. “Meta-Harness: End-to-End Optimization of Model Harnesses.” arXiv preprint arXiv:2603.28052, 2026.
 
-> **译**：Lee, et al. “Meta-Harness: End-to-End Optimization of Model Harnesses.” arXiv preprint arXiv:2603.28052, 2026.
-
 [10] Lu, et al. “Towards end-to-end automation of AI research.”Nature, 651:914–919, 2026.
-
-> **译**：Lu, et al. “Towards end-to-end automation of AI research.” Nature, 651:914–919, 2026.
 
 [11] Meng, et al. “ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence.” arXiv preprint arXiv:2605.26340, 2026.
 
-> **译**：Meng, et al. “ScientistOne: Towards Human-Level Autonomous Research via Chain-of-Evidence.” arXiv preprint arXiv:2605.26340, 2026.
-
 [12] Kulikov, et al. “Autodata: An agentic data scientist to create high quality synthetic data.” arXiv preprint arXiv:2606.25996, 2026.
-
-> **译**：Kulikov, et al. “Autodata: An agentic data scientist to create high quality synthetic data.” arXiv preprint arXiv:2606.25996, 2026.
 
 [13] Hu, Lu, and Clune. “Automated Design of Agentic Systems.” ICLR 2025.
 
-> **译**：Hu, Lu, and Clune. “Automated Design of Agentic Systems.” ICLR 2025.
-
 [14] Madaan, et al. “Self-Refine: Iterative Refinement with Self-Feedback.” NeurIPS 2023.
-
-> **译**：Madaan, et al. “Self-Refine: Iterative Refinement with Self-Feedback.” NeurIPS 2023.
 
 [15] Zhang, et al. “AFlow: Automating Agentic Workflow Generation.” ICLR 2025.
 
-> **译**：Zhang, et al. “AFlow: Automating Agentic Workflow Generation.” ICLR 2025.
-
 [16] Zelikman, et al. “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation.” COLM 2024.
-
-> **译**：Zelikman, et al. “Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation.” COLM 2024.
 
 [17] Zhang, et al. “Self-Harness: Harnesses That Improve Themselves.” arXiv preprint arXiv:2606.09498, 2026.
 
-> **译**：Zhang, et al. “Self-Harness: Harnesses That Improve Themselves.” arXiv preprint arXiv:2606.09498, 2026.
-
 [18] Fernando, et al. “Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution.” arXiv preprint arXiv:2309.16797, 2023.
-
-> **译**：Fernando 等人，“Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution.” arXiv 预印本 arXiv:2309.16797，2023 年。
 
 [19] Agrawal, A. et al. “GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning.” arXiv preprint arXiv:2507.19457, 2025.
 
-> **译**：Agrawal, A. 等人，“GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning.” arXiv 预印本 arXiv:2507.19457，2025 年。
-
 [20] Novikov, et al. “AlphaEvolve: A coding agent for scientific and algorithmic discovery.” arXiv preprint arXiv:2506.13131, 2025.
-
-> **译**：Novikov 等人，“AlphaEvolve: A coding agent for scientific and algorithmic discovery.” arXiv 预印本 arXiv:2506.13131，2025 年。
 
 [21] Lange, Imajuku, and Cetin. “ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution.” arXiv preprint arXiv:2509.19349, 2025.
 
-> **译**：Lange、Imajuku 与 Cetin，“ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution.” arXiv 预印本 arXiv:2509.19349，2025 年。
-
 [22] Wang, et al. “ThetaEvolve: Test-time Learning on Open Problems.” arXiv preprint arXiv:2511.23473, 2025.
-
-> **译**：Wang 等人，“ThetaEvolve: Test-time Learning on Open Problems.” arXiv 预印本 arXiv:2511.23473，2025 年。
 
 [23] Zhang, et al. “Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents.” arXiv preprint arXiv:2505.22954, 2025.
 
-> **译**：Zhang 等人，“Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents.” arXiv 预印本 arXiv:2505.22954，2025 年。
-
 [24] Zhang, et al. “Hyperagents.” arXiv preprint arXiv:2603.19461, 2026.
-
-> **译**：Zhang 等人，“Hyperagents.” arXiv 预印本 arXiv:2603.19461，2026 年。
 
 [25] Yuksekgonul, et al. “Learning to Discover at Test Time.” arXiv preprint arXiv:2601.16175, 2026.
 
-> **译**：Yuksekgonul 等人，“Learning to Discover at Test Time.” arXiv 预印本 arXiv:2601.16175，2026 年。
-
 [26] Riaz, et al. “Epistemic Uncertainty for Test-Time Discovery.” arXiv preprint arXiv:2605.11328, 2026.
-
-> **译**：Riaz 等人，“Epistemic Uncertainty for Test-Time Discovery.” arXiv 预印本 arXiv:2605.11328，2026 年。
 
 [27] Hebbar, et al. “SIA: Self Improving AI with Harness & Weight Updates.” arXiv preprint arXiv:2605.27276, 2026.
 
-> **译**：Hebbar 等人，“SIA: Self Improving AI with Harness & Weight Updates.” arXiv 预印本 arXiv:2605.27276，2026 年。
-
 [28] Trehan and Chopra. “Why LLMs Aren’t Scientists Yet: Lessons from Four Autonomous Research Attempts.” arXiv preprint arXiv:2601.03315, 2026.
-
-> **译**：Trehan 与 Chopra，“Why LLMs Aren’t Scientists Yet: Lessons from Four Autonomous Research Attempts.” arXiv 预印本 arXiv:2601.03315，2026 年。
 
 [29] Bubeck, et al. “Early science acceleration experiments with GPT-5.” arXiv preprint arXiv:2511.16072, 2025.
 
-> **译**：Bubeck 等人，“Early science acceleration experiments with GPT-5.” arXiv 预印本 arXiv:2511.16072，2025 年。
-
 [30] Starace, et al. “PaperBench: Evaluating AI’s Ability to Replicate AI Research.” ICML 2025.
-
-> **译**：Starace 等人，“PaperBench: Evaluating AI’s Ability to Replicate AI Research.” ICML 2025。
 
 [31] Wijk, et al. “RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts.” ICML 2025.
 
-> **译**：Wijk 等人，“RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts.” ICML 2025。
-
 [32] Chan, et al. “MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering.” arXiv preprint arXiv:2410.07095, 2024.
-
-> **译**：Chan 等人，“MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering.” arXiv 预印本 arXiv:2410.07095，2024 年。
 
 [33] Chen, et al. “ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery.” ICLR 2025.
 
-> **译**：Chen 等人，“ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery.” ICLR 2025。
-
 [34] Siegel, et al. “CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark.” TMLR 2024.
-
-> **译**：Siegel 等人，“CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark.” TMLR 2024。
 
 [35] Ouyang, et al. “KernelBench: Can LLMs Write Efficient GPU Kernels?” arXiv preprint arXiv:2502.10517, 2025.
 
-> **译**：Ouyang 等人，“KernelBench: Can LLMs Write Efficient GPU Kernels?” arXiv 预印本 arXiv:2502.10517，2025 年。
-
 [36] Lin, et al. “Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents.” arXiv preprint arXiv:2605.30621, 2026.
-
-> **译**：Lin 等人，“Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving LLM Agents.” arXiv 预印本 arXiv:2605.30621，2026 年。
 
 [37] Lin, et al. “Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses.” arXiv preprint arXiv:2604.25850, 2026.
 
-> **译**：Lin 等人，“Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses.” arXiv 预印本 arXiv:2604.25850，2026 年。
-
 [38] Karten, et al. “Continual Harness: Online Adaptation for Self-Improving Foundation Agents.” arXiv preprint arXiv:2605.09998, 2026.
 
-> **译**：Karten 等人，“Continual Harness: Online Adaptation for Self-Improving Foundation Agents.” arXiv 预印本 arXiv:2605.09998，2026 年。
-
 [39] Che, et al. “DemoEvolve: Overcoming Sparse Feedback in Agentic Harness Evolution with Demonstrations.” arXiv preprint arXiv:2605.24539, 2026.
-
-> **译**：Che 等人，“DemoEvolve: Overcoming Sparse Feedback in Agentic Harness Evolution with Demonstrations.” arXiv 预印本 arXiv:2605.24539，2026 年。

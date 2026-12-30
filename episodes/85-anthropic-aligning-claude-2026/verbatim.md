@@ -257,8 +257,6 @@ BibTeX
 
 @misc{anthropic2026interventions, author = {{Anthropic}}, title = {{Anthropic's alignment training interventions}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/interventions/} }
 
-> **译**：@misc{anthropic2026interventions, author = {{Anthropic}}, title = {{Anthropic's alignment training interventions}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/interventions/} }
-
 ## Appendix
 
 ### Synthetic document example
@@ -551,25 +549,23 @@ BibTeX
 
 @misc{anthropic2026evaluations, author = {{Anthropic}}, title = {{Anthropic's alignment evaluations}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/evaluations/} }
 
-> **译**：@misc{anthropic2026evaluations, author = {{Anthropic}}, title = {{Anthropic's alignment evaluations}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/evaluations/} }
-
 ---
 
 ## Report 3: Removing Inoculation Prompting
 
 Source: https://alignment.anthropic.com/training/removing-inoculation-prompting/
 
-> **译**：来源：https://alignment.anthropic.com/training/removing-inoculation-prompting/
+> **译**：未提供待翻译的英文片段，无法执行翻译；请提供需要翻译的英文原文。
 
 An update on inoculation prompting | Anthropic Alignment BlogAlignment Blog< Training process
 
-> **译**：关于接种提示（inoculation prompting）的更新 | Anthropic Alignment BlogAlignment Blog< 训练过程
+> **译**：关于接种提示的最新进展 | Anthropic Alignment Blog < 训练流程
 
 # An update on inoculation prompting
 
 Scott Emmons, Richard Qi, Monte MacDiarmid, Evan Hubinger
 
-> **译**：Scott Emmons、Richard Qi、Monte MacDiarmid、Evan Hubinger
+> **译**：斯科特·埃蒙斯、理查德·齐、蒙特·麦克迪尔米德、埃文·休宾格
 
 December 21, 2026
 
@@ -851,5 +847,3 @@ We thank Allison Qi, Benjamin Wright, Jon Kutasov, Neil Rathi, Otto Stegmaier, R
 BibTeX
 
 @misc{emmons2026removinginoculationprompting, author = {Scott Emmons and Richard Qi and Monte MacDiarmid and Evan Hubinger}, title = {{An update on inoculation prompting}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/removing-inoculation-prompting/} }
-
-> **译**：@misc{emmons2026removinginoculationprompting, author = {Scott Emmons and Richard Qi and Monte MacDiarmid and Evan Hubinger}, title = {{An update on inoculation prompting}}, year = {2026}, month = {December}, day = {21}, howpublished = {Anthropic Alignment Blog}, url = {https://alignment.anthropic.com/training/removing-inoculation-prompting/} }

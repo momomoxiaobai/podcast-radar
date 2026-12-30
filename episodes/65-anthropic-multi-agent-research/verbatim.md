@@ -179,7 +179,7 @@ Explore courses
 
 Written by Jeremy Hadfield, Barry Zhang, Kenneth, Florian Scholz, Jeremy Fox, and Daniel Ford.
 
-> **译**：本文由 Jeremy Hadfield、Barry Zhang、Kenneth、Florian Scholz、Jeremy Fox 和 Daniel Ford 撰写。
+> **译**：由 Jeremy Hadfield、Barry Zhang、Kenneth、Florian Scholz、Jeremy Fox 和 Daniel Ford 撰写。
 
 ### Acknowledgments
 

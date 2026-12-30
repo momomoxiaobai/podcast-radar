@@ -320,7 +320,7 @@ Move toward outer loops. At first, we had our engineers working inside the inner
 
 Written by Lance Martin, Jake Eaton, Arvin Aminpour, Emma Webb, Bharat Mediratta, and Ravi Trivedi with editorial guidance and feedback from Caitlin Love.
 
-> **译**：本文由 Lance Martin、Jake Eaton、Arvin Aminpour、Emma Webb、Bharat Mediratta 和 Ravi Trivedi 撰写，Caitlin Love 提供了编辑指导与反馈。
+> **译**：由 Lance Martin、Jake Eaton、Arvin Aminpour、Emma Webb、Bharat Mediratta 和 Ravi Trivedi 撰写，并由 Caitlin Love 提供编辑指导与反馈。
 
 See our Messages API docs here.
 

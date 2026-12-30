@@ -498,23 +498,23 @@
 
 [1:09:52](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4192s) Even when I go on the road, I've started taking a little yeti coffee cup with me so I could buy coffee and just have them put it in that. The inside of those things is just lined with plastic. You're pouring hot water into plastic and then the plastic leeches into your coffee. I don't do that normally, but I figured like for having a chat with you on their drug and shot would be worth like, I guess, some 100 microplastics. Well, thank you. I think what we're talking about is inevitable if human beings don't blow ourselves up.
 
-> **译**：如果我们没有被小行星撞击、没有把自己炸毁，或者超级火山没有根除人类文明，所有这些事情都是不可避免的。这只是个时间问题？而且它的力量呈指数级增长的速度会有多快？因为我们谈论的是计算机，然后他们开始谈论量子计算以及量子计算机执行计算的能力，这甚至都让人无法理解。所以你会想，好吧，这只是其中的一种版本。比如，从现在起 500 年后，量子计算会是什么样子？
+> **译**：我现在出门在外时，都会随身带一个小小的 Yeti 咖啡杯，这样买咖啡时就能直接让他们倒进去。那种一次性杯子里面其实衬了一层塑料，热水倒进去之后，塑料就会渗进咖啡里。我平时不会那样喝，但我想着为了上你的节目跟你聊一聊，摄入个大概一百颗微塑料也算值了。嗯，谢谢。我觉得只要人类不把自己炸毁，我们今天谈的这些事就是必然会发生的。
 
 [1:10:27](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4227s) If we don't get hit with an asteroid, blow ourselves up or a supervulcation, volcano doesn't eradicate civilization, all this stuff is, it's inevitable. It's just, it's how much time does it take? and how much does it grow exponentially in power? Because we're talking about computers, then they start bringing up quantum computing and quantum computers ability to do calculations, and it doesn't even make sense. And so you think, well, this is just one version of that. Like, what if what is a quantum computing going to look like 500 years from now?
 
-> **译**：比如计算能力——这与人工智能相连——从现在起 500 年后会是什么样子？这甚至都无法猜测。不过，我们大概可以看出可能性的下限。就像我们已经在构思那些我们认为原则上可以制造出来的设计一样。也许要达到那一步需要经历大量的苦功和摸索，但至少这确立了一个技术成熟的文明能够做到的下限，然后在此之上他们或许还会有更多的创新想法。但仅仅是这一点就已经足够开启无限可能了。
+> **译**：只要我们没被小行星撞上、没把自己炸毁，或者超级火山没有毁灭文明，所有这些事情都是必然的。问题只在于这需要多长时间，以及它的算力会以多快的指数级速度增长。因为一聊到计算机，大家就会开始提起量子计算，还有量子计算机的计算能力，强得简直让人难以理解。所以你就会想，这还只是其中一个版本而已——要是放到500年后，量子计算会是什么样子？
 
 [1:11:00](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4260s) Like what is computing power? Uh, which is connected to AI? What is that going to look like 500 years from now? It's impossible to even guess. Well, we can sort of see lower bounds on what's possible. like thinking already of just the designs we can conceive of that we see in principle you could make. Maybe it'll take a long, a lot of grind to get there, but at least that establishes like a lower bound on what a technologically mature civilization could do, and then maybe they have additional ideas beyond that. But already that is enough to really unlock.
 
-> **译**：所以，如果你想一下可能的生存方式（mode of being）的空间，一种生存方式就是一种体验、生活、互动的方式。我想你环顾人类以及过去存在过的所有人，会有各种各样不同的性格，对吧？男人、女人，比如刻薄的人、讨厌的人、疯狂的人。但我觉得所有这些人类体验的多样性，其实只是这个可能的生存方式空间中的一个小角落。这就好比是一座巨大的大教堂，而我们基本上一直坐在清洁工的杂物间里。这就是我们目前所完成的探索。
+> **译**：比如算力——也就是跟 AI 息息相关的东西——500年后会发展成什么样？这甚至连猜都猜不到。嗯，我们其实多少能看出一些可能性的下限，比如光是想想我们现在就能构想出来、而且在原理上能够制造出来的设计。也许要花很长时间、经过大量艰苦的打磨才能实现，但至少这为一个技术成熟的文明所能做到的事情划定了一个下限，而且在这之外他们或许还有更多的想法。但光是这些就已经足以真正解锁
 
 [1:11:34](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4294s) So if you think of a space of possible modes of being, like a mode of being is a way of experiencing, living, interacting. I think you look around humanity and all people have existed in the past, a lot of different characters, right? Men, women, like mean people, nasty people, crazy people. But I think all of that diversity of human experience is like a tiny little corner in this space of possible modes of being. Like it's a huge cathedral and we've been kind of basically sitting in the janitor's casset. That's like the exploration we've done.
 
-> **译**：而最终可能存在的各种生存方式、各种体验和彼此联系的方式、或者思考和做事的方式，是一个我们根本还没能探索过的极其巨大的空间。因为归根结底，我们目前所能构思、想象、体验和感受的一切，都局限于我们的生物学基质——人脑。正如你刚才所说的那样，几百万年前的早期人类祖先，他们其实根本无法构思出现代人类的状况，不仅是因为他们没有想到这一点，而是因为猿脑根本无法做到这一点，哪怕你试图以某种方式向他们描述——比如什么是音乐、什么是幽默、什么是浪漫的爱情、什么是科学，诸如此类的所有事情，什么是文学，这些东西根本塞不进他们的脑子里。
+> **译**：所以如果你去想象一个包含各种可能的存在模式的空间——所谓存在模式，就是一种体验、生活和互动的方式。你看一看全人类以及过去存在过的所有人，形形色色的人物都有，对吧？男人、女人，刻薄的人、恶劣的人、疯狂的人。但我觉得人类体验的所有这些多样性，在这个可能的存在模式空间里，就像一个微不足道的小角落。这就好比有一座宏伟的大教堂，而我们基本上一直就坐在清洁工的杂物间里，这就是我们至今所做的全部探索。
 
 [1:12:13](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4333s) And the kinds of modes of being, the kinds of ways of experiencing and relating to each other or thinking and doing stuff that they're ultimately possible is just this enormous space that we haven't that we haven't been able to explore. Because ultimately what we can currently conceive of and imagine and experience and feel is like limited to our biological substrate to human brain. And just as you're, like earlier human ancestors from a few 1000000 years ago that you were talking about before, like they wouldn't really have been able to conceive of the modern human condition, not just because I didn't think of it, but because like the ape brain can't really, they don't, like, even if you try to describe it to them somehow, like, what is music, what is humor, what is romantic love, like, what is science, what is, like all of these things, what
 
-> **译**：对吧。所以据推测，你可以认为眼下我们已经达到了这样的大脑尺寸：所有可能的价值观和有趣的宏大理念对我们来说都是可及的。这听起来似乎不太可能。更可能的情况是，正如黑猩猩必然对赋予生命以意义、价值和重要性的许多事物一无所知一样，我们大概也是如此。是的，它们甚至连这种能力都不具备，这就很有意思了。它们甚至无法进入那个境界。
+> **译**：而那些最终可能实现的各种存在模式，各种去体验、彼此联结、思考和做事的方式，构成了一个无比庞大的空间，只是我们至今还没有能力去探索。因为归根结底，我们目前能够构想、想象、体验和感受到的一切，都受限于我们的生物基质，也就是人类的大脑。就像你之前提到的几百万年前的早期人类祖先一样，他们根本无法想象现代人类的生存状态，这不仅仅是因为他们没想到，而是因为猿类的大脑实在做不到——他们就是无法理解，哪怕你设法向他们描述，比如什么是音乐、什么是幽默、什么是浪漫的爱情、什么是科学，还有所有这些东西，什么是
 
 [1:13:08](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4388s) what's literature, like that just doesn't fit into. Right. And so presumably, I mean, you could think right now we've achieved the right brain size where all possible values and interesting ideas are accessible to us. That seems kind of implausible. It seems much more likely that just as the chimpanzees are necessarily blind to like a lot of what can give life meaning and value and significance, that probably are we too. Yeah, they don't even have the capacity for it, which is interesting. They can't even go into it.
 
@@ -526,11 +526,11 @@
 
 [1:14:12](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4452s) Like if one chimp gets something and they don't get they get super violent. But they don't have a lot of questions. You know, and we're filled with questions. Like, so what are we missing? That the next stage of being a human will have that we're not even considering now because it's not a part of our experience. Like what's the asking question type of thing that we are not able to imagine. And I might many of those types of things. Yeah. And the possibilities are literally endless. We just don't conceive of them because we're trapped in this territorial primate mindset.
 
-> **译**：对啊，对啊。我觉得很有可能是这样。是的，我也这么觉得。我也这么觉得。我认为可能性是无限的。而且我觉得，如果这一切在我们的有生之年发生的话，将会变得非常、非常诡异。
+> **译**：比如如果一只黑猩猩得到了什么东西而其他黑猩猩没得到，它们就会变得极其暴力。但它们脑子里并没有那么多疑问，你懂吧，而我们却充满了各种问题。所以，我们到底缺失了什么东西，是下一阶段的人类将会拥有、而我们现在根本连想都没想过的，因为那根本不在我们的体验范围之内？就像相当于“提出问题”的那种能力，什么是我们现在完全无法想象的？而且这类事物可能还有很多。是啊，这种可能性简直无穷无尽。我们只是构想不出来，因为我们被困在了这种领地意识很强的灵长类思维模式里。
 
 [1:14:47](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=4487s) Yeah, yeah. I think that's likely. Yeah, I think so too. I think so too. I think the possibilities are endless. And I think it's going to be really, really weird if that happens inside of our lifetime.
 
-> **译**：因为你和我年龄差不多，所以我们是一起伴随着答录机长大的。你可能还记得最早的手机。你可能很早就上网了，大概是什么时候开始上网的？比如早期的……96年。对，那就对了。看到了吧。我想我是94年。所以我们见证了这一切的发生。如果我们能在有生之年看到新版本的人类，那简直是太疯狂了。如果你认真想想，能活在这样一个时代是多么不可思议。我们太幸运了。因为如果你是在1700年到1800年之间长大的，世界又能改变多少呢？
+> **译**：是的，是的。我觉得这很有可能。对，我也这么觉得。我也这么觉得。我觉得可能性是无穷无尽的。而且如果这发生在我们的有生之年，那将会变得非常、非常诡异。
 
 ## 第 6 节（01:15 – 01:30）
 
@@ -916,12 +916,12 @@
 
 [2:12:41](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=7961s) Like if all of that was ultimated, you could imagine spending more time on trying to align yourself, orient yourself to this higher being and trying to be in communication with them. Like maybe aesthetic values. Like there are maybe some things that would just be kind of nice and cool if the world were like that. We don't really have time to worry so much about them now, but if there was nothing else on the agenda, like coming together in a way that upholds some tradition in a beautiful original way that still is true to the original spirit, together with other people and enacting some ceremony, like maybe those things would start to feel more of our time in conjunction with this game playing.
 
-> **译**：嗯，而且还可能会有许多其他这种更微妙的价值观，开始塑造人们的行为。是的，归根结底，谁知道呢？没错，这非常有趣，也非常开放，我们确实不知道会发生什么，但我们很可能会亲眼见证。我们很可能会看到人类有史以来经历过的最奇异的事情。是的，最后，我想这还是值得信任的。好吧，嗯——我的意思是，这些对话总是那么引人入胜，谁知道呢？过几年我们再来聊一次，看看我们到底离谱到了什么程度。
+> **译**：比如，如果这一切都实现了自动化，你可以想象，人们会花更多时间去尝试让自己契合这种更高的存在、以它为指引，并试着与之沟通。比如也许是审美价值。也就是说，如果世界变成那样，也许会有一些单纯挺美好、挺酷的事情。我们现在其实没什么时间去操心这些，但如果日程表上再也没有其他事情可做，比如大家聚在一起，以一种既优美、新颖又依然忠于原本精神的方式来维系某种传统，与他人一同举行某种仪式，也许这些事情就会和玩游戏一起，开始占据我们更多的时间。
 
 [2:13:22](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=8002s) Um, and there might be many other of these kind of subtler values that would start to shape what people were doing. Yeah, and ultimately, who knows? Yes. It's very interesting, and it's very open-ended, and we really don't know what's going to happen, but we're probably going to see it. We're probably going to see the strangest thing that humans have ever had a possibility to experience. Yeah, and in the end, I guess it's trustful. Yeah. Well, uh, I mean, these conversations are always fascinating, and who knows? Let's do another one in a few years and see how off we are.
 
-> **译**：如果你四年后再来。好吗？咱们拭目以待。如果我们还有这四年时间的话。如果你能……如果你在四年后还被允许出行，那就回来看看我们错得有多离谱。没错，我们可以更新一下看法。好了，非常感谢你，我真的很感激你能来到这里。很高兴再次见到你。太逗了。所以总是这么开心。好吧。好了，孩子们，好好想想吧。大家再见。
+> **译**：嗯，而且可能还有许多其他这类更微妙的价值观念，会开始塑造人们所做的事情。是啊，归根结底，谁知道呢？是的，这非常有意思，也非常开放，我们真的不知道会发生什么，但我们很可能会亲眼见证。我们很可能会目睹人类有史以来曾有机会经历的最奇特之事。是啊，到头来，我想这还是值得信赖的。是的。嗯，呃，我的意思是，这样的对话总是很精彩，谁知道呢？过几年我们再聊一次，看看我们猜偏了多少。
 
 [2:14:05](https://www.youtube.com/watch?v=8qTZLqY-cnI&t=8045s) If you come back in 4 years. All right? Let's see. If we have 4 years. If you can, if you're allowed to travel in 4 years, come back and let's see how wrong we were. Yeah, we can update. Well, thank you very much. I really appreciate you coming here. It was great to see you again. That's funny. So always fun. Okay. All right. Think about it, kids. Bye, everybody.
 
-> **译**：（注：由于原文中第220项已与219项合并或紧密相连，本项保持一致且独立对应）好吧，祝大家一切顺利。
+> **译**：如果你四年后再回来。好吗？我们走着瞧吧。如果我们还有四年的话。如果你可以的话，如果四年后你还被允许出行的话，就再回来，看看我们当初错得有多离谱。好啊，我们可以再来更新一下。嗯，非常感谢你。真的很感激你能来这里。很高兴再次见到你。真有意思。总是这么愉快。好的。行吧。孩子们，好好想想吧。大家再见。

@@ -347,8 +347,6 @@
 
 [53:03](https://www.youtube.com/watch?v=_nng7TZUwpc&t=3183s) for people dealing with traumatic brain injuries and PTSD, and it's extremely effective for a lot of people also with drug addictions and helps rewire the brains, even the symptoms of addictions go away after you take it. And that is, I give him credit for that. That was a very powerful thing that he did because it's very much resisted by pharmaceutical drug companies that are worried about not being able to profit on it. And there's a bunch of them that have now moved into psychedelic spaces now. They're making options and trying to figure out how they can become a part of this in terms of profiting off of it once it actually becomes legal, which is okay.
 
-> **译**：对于那些应对创伤性脑损伤和PTSD的人来说，它也极其有效，并且对于许多有药物成瘾的人来说也非常有效，它有助于重塑大脑，甚至在服用后成瘾症状也会消失。对此，我给他记上一功。那是他做的一件非常有影响力的事，因为这遭到了制药公司的巨大阻力，他们担心无法从中牟利。现在有一批制药公司已经进军了迷幻剂领域。他们正在推出各种方案，并试图弄清楚如何在它真正合法化后分一杯羹，这倒也无所谓。
-
 [53:46](https://www.youtube.com/watch?v=_nng7TZUwpc&t=3226s) It's just as long as it becomes legal. Yeah, as long as it becomes legal because I don't think it's for everybody, but it was definitely for me. It helped me a lot. Change who I am, changed the way I think about things, changed my whole defining of myself kind of went away. It is a very profound experience. And I think there's a lot of people that are trapped in their definitions of who they are. And whether it's your own personal ones or the ideology that you've attached yourself to that is, you know, that you identify with, it's a huge part of your life.
 
 > **译**：只要它合法化就行。是的，只要它合法化就行，因为我觉得它并不适合所有人，但它绝对适合我。它对我有很大帮助。改变了我是谁，改变了我看待事物的方式，改变了我对自己的整体定义，某种程度上都消失了。这是一次非常深刻的体验。而且我认为有很多人都被困在他们对自我的定义中。无论是你个人的定义，还是你所依附的意识形态——你知道的，你所认同的东西，这占了你生活很大一部分。

@@ -147,7 +147,7 @@ No single safeguard stops every attack, and strengthening these defenses remains
 
 This work was co-led by Laurent Simon, Krishnamurthy (Dj) Dvijotham, and Kamalika Chaudhuri. We acknowledge the core security oversight agent team—Niklas Lauffer, Shuo Li, Julien Piet, Mayank Rathee, Francesco Pinto, Pramod Kaushik Mudrakarta, and Ruben Brunk—and thank Jen Ozmen, Lesly Miculicich, Long T Le, and Patrick Kon for their key contributions. We are also grateful to our product and engineering partners Michael Li, Rahul Sridhar, Nihal Balani, and Youssef Khalil for their collaboration. This project was sponsored and advised by Pushmeet Kohli, Raluca Ada Popa, and Four Flynn.
 
-> **译**：这项工作由洛朗·西蒙（Laurent Simon）、克里希纳穆尔蒂·德吉·德维乔塔姆（Krishnamurthy (Dj) Dvijotham）和卡马拉利卡·乔杜里（Kamalika Chaudhuri）共同领导。我们感谢核心安全监督智能体团队成员——尼古拉斯·劳弗（Niklas Lauffer）、硕李（Shuo Li）、朱利安·皮特（Julien Piet）、玛扬克·拉蒂（Mayank Rathee）、弗朗西斯科·平托（Francesco Pinto）、普拉莫德·考希克·穆德拉卡塔（Pramod Kaushik Mudrakarta）和鲁本·布伦克（Ruben Brunk），并感谢延·奥兹曼（Jen Ozmen）、莱斯利·米库利奇（Lesly Miculicich）、龙·T·勒（Long T Le）和帕特里克·孔（Patrick Kon）的关键贡献。我们同样感谢产品与工程合作伙伴迈克尔·李（Michael Li）、拉胡尔·斯里达尔（Rahul Sridhar）、尼哈尔·巴拉尼（Nihal Balani）和优素福·哈利勒（Youssef Khalil）的协作。本项目由普什米特·科利（Pushmeet Kohli）、拉卢卡·阿达·波帕（Raluca Ada Popa）和福尔·弗林（Four Flynn）赞助并提供咨询。
+> **译**：这项工作由 Laurent Simon、Krishnamurthy (Dj) Dvijotham 和 Kamalika Chaudhuri 共同领导。我们致谢核心安全监督智能体团队成员——Niklas Lauffer、Shuo Li、Julien Piet、Mayank Rathee、Francesco Pinto、Pramod Kaushik Mudrakarta 和 Ruben Brunk——并感谢 Jen Ozmen、Lesly Miculicich、Long T Le 和 Patrick Kon 做出的关键贡献。我们也非常感谢产品与工程合作伙伴 Michael Li、Rahul Sridhar、Nihal Balani 和 Youssef Khalil 的协作。本项目由 Pushmeet Kohli、Raluca Ada Popa 和 Four Flynn 赞助并提供指导。
 
 ## Related posts
 

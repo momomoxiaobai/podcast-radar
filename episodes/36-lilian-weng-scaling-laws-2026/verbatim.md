@@ -6,9 +6,6 @@
 
 ---
 
-Table of Contents
-
-> **译**：目录
 - Early days: ML loss predictability
 - Scaling Laws in Data-Infinite Region
 - Kaplan et al.’s Scaling Laws
@@ -54,8 +51,6 @@ The predictability of generalization error with scale had already been investiga
 
 Amari et al. (1992) derived four types of learning curves using a Bayesian approach and the annealed approximation.
 
-> **译**：Amari 等人（1992）利用贝叶斯方法和退火近似推导出了四种类型的学习曲线。
-
 - Deterministic learning algorithm, noiseless data, one unique solution: $\epsilon \sim c \cdot D^{-1}$, where $c$ is some constant.
 - Deterministic learning algorithm, noiseless data, multiple equivalent solutions: $\epsilon \sim c \cdot D^{-2}$; the learning is faster with each new data point, because the model only learns the optimal manifold of parameters, instead of finding the single solution point.
 - Deterministic learning algorithm, noisy data: $\epsilon \sim c \cdot D^{-1/2}$; noises in data make learning harder.
@@ -80,15 +75,11 @@ A conceptual illustration breaks the learning curve into three stages. In the sm
 
 Illustration of power-law learning curve phases. (Image source: Hestness et al. 2017)
 
-> **译**：幂律学习曲线各阶段示意图。（图片来源：Hestness 等人，2017）
-
 Rosenfeld et al. (2020) pushed this further by trying to model error as a joint function of both model size $N$ and data size $D$, across a diverse set of architectures (ResNet, WRN, LSTM, Transformer) and optimizers (Adam, SGD variants). Empirically they observed that, holding one axis fixed, the error decays as a power law in the other:
 
 > **译**：Rosenfeld 等人（2020）通过在各种不同的架构（ResNet、WRN、LSTM、Transformer）和优化器（Adam、SGD 变体）上，尝试将误差建模为模型大小 \(N\) 和数据规模 \(D\) 的联合函数，将这一研究推向了深入。他们通过经验观察到，固定一个轴不动，误差会随另一个轴呈幂律衰减：
 
  $$ \hat{L}(D,N) \approx \frac{A}{N^{\alpha}} + E_N,\quad \hat{L}(D,N) \approx \frac{B}{D^{\beta}} + E_D $$
-
-> **译**：\(\hat{L}(D,N) \approx \frac{A}{N^{\alpha}} + E_N,\quad \hat{L}(D,N) \approx \frac{B}{D^{\beta}} + E_D\)
 
 which can be combined into a joint form:
 
@@ -96,19 +87,13 @@ which can be combined into a joint form:
 
  $$ \hat{L}(D, N) \approx \frac{A}{N^{\alpha}} + \frac{B}{D^{\beta}} + E $$
 
-> **译**：\(\hat{L}(D, N) \approx \frac{A}{N^{\alpha}} + \frac{B}{D^{\beta}} + E\)
-
 where $A > 0, B > 0, \alpha \geq 0, \beta \geq 0$ are scalar constants and $E$ is not dependent on either $N$ or $D$.
-
-> **译**：其中 \(A > 0, B > 0, \alpha \geq 0, \beta \geq 0\) 是标量常数，而 \(E\) 与 \(N\) 和 \(D\) 均无关。
 
 A 3D contour plot of data size, model size and generalization error in log-log-log scale. Blue dots are derived from empirical experiments and the surface is a linear interpolation between blue dots. (Image source: Rosenfeld et al. 2020)
 
 > **译**：数据规模、模型大小和泛化误差在三对数（log-log-log）尺度下的 3D 等高线图。蓝色圆点来源于实证实验，曲面则是蓝色圆点之间的线性插值。（图片来源：Rosenfeld 等人，2020）
 
 Thus, they can build a prediction model in the form of a simple parametric function with $\boldsymbol{\theta} = \langle A, B, E, \alpha, \beta \rangle$ to predict the expected loss for $(D, N)$ > certain thresholds by only training on a set of smaller training configs, $(D, N)$ < certain thresholds.
-
-> **译**：因此，他们可以通过训练一组较小的训练配置（\((D, N) <\) 某些阈值），构建一个包含参数 \(\boldsymbol{\theta} = \langle A, B, E, \alpha, \beta \rangle\) 的简单参数化函数预测模型，从而预测满足 \((D, N) >\) 某些阈值时的期望损失。
 
 Fitting the parametric error model on small-scale configurations and extrapolating to larger model/data regimes: (a) Illustration of the experiment setup; Experiment results on (b) ImageNet, (c) WikiText-103 and (d) CIFAR100 Error estimation with three architectures (WRN, VGG, DenseNet) and two optimizers (SGD, Adam). (Image source: Rosenfeld et al. 2020)
 
@@ -143,15 +128,11 @@ They summarize the joint dependence on $N$ and $D$ in a single equation:
 
  $$ \hat{L}(N,D) = \left[ \left(\frac{a}{N}\right)^{\frac{\alpha}{\beta}} + \frac{b}{D} \right]^{\beta} $$
 
-> **译**：\(\hat{L}(N,D) = \left[ \left(\frac{a}{N}\right)^{\frac{\alpha}{\beta}} + \frac{b}{D} \right]^{\beta}\)
-
 A nice consequence of this form is that the extent of overfitting (i.e. model is complex or data is small) depends predominantly on the ratio $N^{\alpha / \beta} / D$, which indicates that the data needs to grow in a specific proportion to the growth of the model size to avoid training being data-limited.
 
 > **译**：这种形式的一个良好推论是，过拟合的程度（即模型过于复杂或数据量过小）主要取决于比率 \(N^{\alpha / \beta} / D\)，这表明数据需要与模型大小的增长保持特定比例增长，以避免训练陷入数据受限（data-limited）的状态。
 
 Test loss as a power law in compute, dataset size, and parameters, spanning many orders of magnitude. (Image source: Kaplan et al. 2020)
-
-> **译**：跨越多个数量级的计算量、数据集大小和参数量的幂律测试损失。（图片来源：Kaplan 等人，2020）
 
 The most influential and, in hindsight, most contested conclusion was the compute-optimal allocation. Kaplan et al. found $N_\text{opt} \propto C^{0.73}$ and concluded that model size should grow faster than dataset size. Concretely, for a 10x increase in compute they suggested scaling the model size by ~5.5x but the training tokens by only ~1.8x. The Chinchilla paper would later overturn this recommendation, arguing that it leaves large models badly undertrained.
 
@@ -163,15 +144,9 @@ Another useful analysis in Kaplan et al. approximates the number of training FLO
 
 Parameter and compute estimation for different Transformer architectural components, given the number of layers $n_\text{layer}$, model width $d_\text{model}$ (= $d_\text{embed}$; the notation is inconsistent in the original table), dimension of feed-forward layer $d_\text{ff}$ (often equivalent to $4 d_\text{model}$, attention dimension $d_\text{attn}$ (often equivalent to $d_\text{model}$), the context length $n_\text{ctx}$ and the vocabulary size $n_\text{vocab}$. (Image source: Kaplan et al. 2020)
 
-> **译**：针对不同的 Transformer 架构组件的参数和计算量估计，给定层数 \(n_\text{layer}\)、模型宽度 \(d_\text{model}\)（= \(d_\text{embed}\)；原表中符号不一致）、前馈层维度 \(d_\text{ff}\)（通常等价于 \(4d_\text{model}\)）、注意力维度 \(d_\text{attn}\)（通常等价于 \(d_\text{model}\)）、上下文长度 \(n_\text{ctx}\) 以及词表大小 \(n_\text{vocab}\)。（图片来源：Kaplan 等人，2020）
-
 Given a standard config where $d_\text{attn} = d_\text{model} = d_\text{ff}/4$, and excluding embedding layers from $N$ and the per-token forward compute:
 
-> **译**：给定一个标准配置，其中 \(d_\text{attn} = d_\text{model} = d_\text{ff}/4\)，且在计算 \(N\) 和单 token 前向计算量时排除嵌入层：
-
  $$ \begin{align} N &= n_\text{layer} d_\text{model} 3 d_\text{attn} + n_\text{layer} d_\text{attn} d_\text{model} + n_\text{layer} 2 d_\text{model} d_\text{ff} & \small{\text{; no embedding layer}} \\ &= 2\;n_\text{layer} d_\text{model}(2d_\text{attn} + d_\text{ff}) & \\ &= 12\;n_\text{layer} d_\text{model}^2 & \\ \\ C_\text{fwd} &= 2 n_\text{layer} (d_\text{model} 3 d_\text{attn} + n_\text{ctx}d_\text{attn} + d_\text{attn}d_\text{embed} + 2 d_\text{model} d_\text{ff}) & \\ &= 2 n_\text{layer} (12 d_\text{model}^2 + n_\text{ctx}d_\text{attn}) & \\ &= 2N + 2 n_\text{layer}n_\text{ctx}d_\text{attn} & \\ &\approx 2N \quad\quad \small{\text{; assuming }n_\text{ctx} < 12 d_\text{model} \text{ and the }n_\text{ctx}\text{ term is relatively small.}}\\ \end{align} $$
-
-> **译**：$$ \begin{align} N &= n_\text{layer} d_\text{model} 3 d_\text{attn} + n_\text{layer} d_\text{attn} d_\text{model} + n_\text{layer} 2 d_\text{model} d_\text{ff} & \small{\text{; 不含嵌入层}} \\ &= 2\;n_\text{layer} d_\text{model}(2d_\text{attn} + d_\text{ff}) & \\ &= 12\;n_\text{layer} d_\text{model}^2 & \\ \\ C_\text{fwd} &= 2 n_\text{layer} (d_\text{model} 3 d_\text{attn} + n_\text{ctx}d_\text{attn} + d_\text{attn}d_\text{embed} + 2 d_\text{model} d_\text{ff}) & \\ &= 2 n_\text{layer} (12 d_\text{model}^2 + n_\text{ctx}d_\text{attn}) & \\ &= 2N + 2 n_\text{layer}n_\text{ctx}d_\text{attn} & \\ &\approx 2N \quad\quad \small{\text{; 假设 }n_\text{ctx} < 12 d_\text{model} \text{ 且 }n_\text{ctx}\text{ 项相对较小。}}\\ \end{align} $$
 
 Then we count backward-pass FLOPs as twice the forward-pass FLOPs, because backpropagation runs two matrix multiplications, for gradients with respect to the input activations and the weights, respectively. Thus, in total, the training FLOPs per token are approximately $6N$, and the total FLOPs for training over $D$ tokens are $C \approx 6ND$.
 
@@ -193,8 +168,6 @@ The central question is on the best strategy to allocate resources given a const
 
  $$ N_\text{opt}(C), D_\text{opt}(C) = \operatorname*{arg\,min}_{\text{s.t. } \text{FLOPs}(N,D) = C} \hat{L}(N, D) $$
 
-> **译**：$$ N_\text{opt}(C), D_\text{opt}(C) = \operatorname*{arg\,min}_{\text{s.t. } \text{FLOPs}(N,D) = C} \hat{L}(N, D) $$
-
 The Chinchilla paper presented three neatly designed methods for scaling laws fitting.
 
 > **译**：Chinchilla 论文提出了三种精心设计的缩放律拟合方法。
@@ -211,8 +184,6 @@ For each parameter count $N$, train several runs with different token budgets, a
 
 Chinchilla Method 1: training loss curves over FLOP budgets for a sweep of model sizes. (Image source: Hoffmann et al. 2022)
 
-> **译**：Chinchilla 方法 1：在一系列模型大小下，训练损失曲线随算力预算的变化。（图片来源：Hoffmann 等人，2022年）
-
 ### Method 2: IsoFLOP profiles#
 
 Fix a compute budget $C$ and plot the final loss against parameter count $N$. Each iso-FLOP curve is roughly a parabola in log-space, and its minimum flags the optimal model size for that compute budget. Then repeating across budgets traces a power-law line in the plot.
@@ -227,15 +198,9 @@ Chinchilla Method 2: IsoFLOP parabolas; the minimum of each curve is the compute
 
 Fit the same parametric function as in Rosenfeld et al. (2020) directly,
 
-> **译**：直接拟合与 Rosenfeld 等人（2020年）相同的参数化函数，
-
  $$ \hat{L}(N, D) = \frac{A}{N^\alpha} + \frac{B}{D^\beta} + E $$
 
-> **译**：$$ \hat{L}(N, D) = \frac{A}{N^\alpha} + \frac{B}{D^\beta} + E $$
-
 We can actually get a closed form approximation of optimal $N_\text{opt}(C), D_\text{opt}(C)$ by minimizing $\hat{L}(N, D)$ under the constraint $\text{FLOPs}(N,D) = C \approx 6ND$.
-
-> **译**：实际上，通过在约束条件 $\text{FLOPs}(N,D) = C \approx 6ND$ 下最小化 $\hat{L}(N, D)$，我们可以得到最优的 $N_\text{opt}(C)、D_\text{opt}(C)$ 的闭式近似解。
 
 First let’s reduce the expression to contain only $N$:
 
@@ -243,19 +208,11 @@ First let’s reduce the expression to contain only $N$:
 
  $$ \begin{align} \hat{L}(N) &= A N^{-\alpha} + B \Big(\frac{C}{6}\Big)^{-\beta}N^\beta + E \\ \hat{L}'(N) &= -\alpha A N^{-\alpha-1} + \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\beta -1} = 0 & \small{\text{; derivative wrt }N\text{ should be zero.}} \\ \text{Thus}\quad & \alpha A N^{-\alpha-1} = \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\beta -1} \\ & \alpha A = \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\alpha + \beta} \\ & N_\text{opt} = \Big(\frac{\alpha A}{\beta B}\Big)^{\frac{1}{\alpha + \beta}} \Big(\frac{C}{6}\Big)^{\frac{\beta}{\alpha+\beta}} \\ & D_\text{opt} = \frac{C}{6 N_\text{opt}} = \Big(\frac{\beta B}{\alpha A}\Big)^{\frac{1}{\alpha + \beta}} \Big(\frac{C}{6}\Big)^{\frac{\alpha}{\alpha+\beta}} \end{align} $$
 
-> **译**：$$ \begin{align} \hat{L}(N) &= A N^{-\alpha} + B \Big(\frac{C}{6}\Big)^{-\beta}N^\beta + E \\ \hat{L}'(N) &= -\alpha A N^{-\alpha-1} + \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\beta -1} = 0 & \small{\text{; 对 }N\text{ 的导数应为零。}} \\ \text{因此}\quad & \alpha A N^{-\alpha-1} = \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\beta -1} \\ & \alpha A = \beta B \Big(\frac{C}{6}\Big)^{-\beta} N^{\alpha + \beta} \\ & N_\text{opt} = \Big(\frac{\alpha A}{\beta B}\Big)^{\frac{1}{\alpha + \beta}} \Big(\frac{C}{6}\Big)^{\frac{\beta}{\alpha+\beta}} \\ & D_\text{opt} = \frac{C}{6 N_\text{opt}} = \Big(\frac{\beta B}{\alpha A}\Big)^{\frac{1}{\alpha + \beta}} \Big(\frac{C}{6}\Big)^{\frac{\alpha}{\alpha+\beta}} \end{align} $$
-
 When $\alpha \approx \beta$, model size and training tokens should scale at equal rates.
-
-> **译**：当 $\alpha \approx \beta$ 时，模型大小和训练 token 应该以相等的速率进行缩放。
 
 To find the optimal $\boldsymbol{\theta} = \langle A, B, E, \alpha, \beta\rangle$, the Chinchilla paper adopts a Huber loss (robust to outliers; $\delta=10^{-3}$) and the L-BFGS algorithm (good for curve fitting with a small number of parameters).
 
-> **译**：为了找到最优的 $\boldsymbol{\theta} = \langle A, B, E, \alpha, \beta\rangle$，Chinchilla 论文采用了一种 Huber 损失（对异常值具有鲁棒性；$\delta=10^{-3}$）以及 L-BFGS 算法（适合参数较少的曲线拟合）。
-
  $$ \begin{align} \min_{A,B,E,\alpha,\beta} \sum_{\text{runs }\{i\}} \text{Huber}_\delta (\log \hat{L}(N_i, D_i) - \log L_i) \\ \text{ where }\text{Huber}_\delta (x) = \begin{cases}\frac{1}{2} x^2 & \text{for }\vert x \vert \leq \delta \\ \delta \cdot (\vert x \vert - \frac{1}{2}\delta), & \text{otherwise.}\end{cases} \end{align} $$
-
-> **译**：$$ \begin{align} \min_{A,B,E,\alpha,\beta} \sum_{\text{runs }\{i\}} \text{Huber}_\delta (\log \hat{L}(N_i, D_i) - \log L_i) \\ \text{ 其中 }\text{Huber}_\delta (x) = \begin{cases}\frac{1}{2} x^2 & \text{对于 }\vert x \vert \leq \delta \\ \delta \cdot (\vert x \vert - \frac{1}{2}\delta), & \text{其他情况。}\end{cases} \end{align} $$
 
 Chinchilla arrives at its answer through three complementary methods whose final results agree with each other, and this is part of why the result was quite convincing.
 
@@ -299,11 +256,7 @@ To bridge them, they fit a relationship between total parameters $N_T$ and non-e
 
  $$ N = N_{\setminus E} + \omega\, N_{\setminus E}^{1/3}. $$
 
-> **译**：$$ N = N_{\setminus E} + \omega\, N_{\setminus E}^{1/3}. $$
-
 This form has nice properties of being strictly increasing and $\lim_{N \to \infty} N = N_{\setminus E}$ (because $\frac{N}{N_{\setminus E}} = 1 + \omega {N_{\setminus E}}^{- \frac{2}{3}}, \lim_{N_{\setminus E} \to \infty} \frac{N}{N_{\setminus E}} = 1$.
-
-> **译**：这种形式具有严格递增的良好性质，且 \(\lim_{N \to \infty} N = N_{\setminus E}\)（因为 \(\frac{N}{N_{\setminus E}} = 1 + \omega {N_{\setminus E}}^{- \frac{2}{3}}\)，\(\lim_{N_{\setminus E} \to \infty} \frac{N}{N_{\setminus E}} = 1\）。
 
 Plugging this into the Chinchilla laws equation,
 
@@ -311,11 +264,7 @@ Plugging this into the Chinchilla laws equation,
 
  $$ \begin{align} L(N_{\setminus E}, C_{\setminus E}) &= A(N_{\setminus E} + \omega\, N_{\setminus E}^{1/3})^{-\alpha} + B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} N_{\setminus E}^\beta + E \\ L'(N_{\setminus E}, C_{\setminus E}) &= - \alpha A (N_{\setminus E} + \omega N_{\setminus E}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3}N_{\setminus E}^{-2/3}) + \beta B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} N_{\setminus E}^{\beta -1} = 0 & \small{\text{; derivative wrt }N_{\setminus E}\text{ should be zero.}} \\ \text{Rearrange to get }& \alpha A (N^{*}_{\setminus E} + \omega {N^{*}_{\setminus E}}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3} {N^{*}_{\setminus E}}^{-2/3}) = \beta B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} {N^{*}_{\setminus E}}^{\beta -1} \\ & 6^{-\beta}\frac{\alpha A}{\beta B} ({N^{*}_{\setminus E}} + \omega {N^{*}_{\setminus E}}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3}{N^{*}_{\setminus E}}^{-2/3}) {N^{*}_{\setminus E}}^{1 - \beta} = C_{\setminus E}^{-\beta} \\ & 6 \Big(\frac{\beta B}{\alpha A}\Big)^{\frac{1}{\beta}} ({N^{*}_{\setminus E}} + \omega {N^{*}_{\setminus E}}^{1/3})^{\frac{1 + \alpha}{\beta}} ({N^{*}_{\setminus E}} + \frac{\omega}{3}{N^{*}_{\setminus E}}^{1/3})^{-\frac{1}{\beta}} {N^{*}_{\setminus E}} = C_{\setminus E} \\ \end{align} $$
 
-> **译**：$$ \begin{align} L(N_{\setminus E}, C_{\setminus E}) &= A(N_{\setminus E} + \omega\, N_{\setminus E}^{1/3})^{-\alpha} + B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} N_{\setminus E}^\beta + E \\ L'(N_{\setminus E}, C_{\setminus E}) &= - \alpha A (N_{\setminus E} + \omega N_{\setminus E}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3}N_{\setminus E}^{-2/3}) + \beta B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} N_{\setminus E}^{\beta -1} = 0 & \small{\text{; 对 }N_{\setminus E}\text{ 求导应为零。}} \\ \text{重排得到 }& \alpha A (N^{*}_{\setminus E} + \omega {N^{*}_{\setminus E}}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3} {N^{*}_{\setminus E}}^{-2/3}) = \beta B \Big(\frac{C_{\setminus E}}{6}\Big)^{-\beta} {N^{*}_{\setminus E}}^{\beta -1} \\ & 6^{-\beta}\frac{\alpha A}{\beta B} ({N^{*}_{\setminus E}} + \omega {N^{*}_{\setminus E}}^{1/3})^{-\alpha -1}(1 + \frac{\omega}{3}{N^{*}_{\setminus E}}^{-2/3}) {N^{*}_{\setminus E}}^{1 - \beta} = C_{\setminus E}^{-\beta} \\ & 6 \Big(\frac{\beta B}{\alpha A}\Big)^{\frac{1}{\beta}} ({N^{*}_{\setminus E}} + \omega {N^{*}_{\setminus E}}^{1/3})^{\frac{1 + \alpha}{\beta}} ({N^{*}_{\setminus E}} + \frac{\omega}{3}{N^{*}_{\setminus E}}^{1/3})^{-\frac{1}{\beta}} {N^{*}_{\setminus E}} = C_{\setminus E} \\ \end{align} $$
-
 The relationship between $C_{\setminus E}$ and $N_{\setminus E}$ in the above equation is no longer a clean power law. We can only approximate it locally as $N^*_{\setminus E} \overset{\propto}{\sim} C_{\setminus E}^g$, where $g$ is a local exponent based on a first-order derivative ($\overset{\propto}{\sim}$) rather than a global power-law exponent, resulting in $g = \frac{\mathrm{d} \log C_{\setminus E}}{\mathrm{d} \log N_{\setminus E}}$. See the full details of how the exponent $g$ is approximated in Appendix A.1 in Pearce & Song (2024).
-
-> **译**：上述方程中 \(C_{\setminus E}\) 与 \(N_{\setminus E}\) 之间的关系不再是干净的幂律。我们只能在局部将其近似为 \(N^*_{\setminus E} \overset{\propto}{\sim} C_{\setminus E}^g\)，其中 \(g\) 是基于一阶导数（\(\overset{\propto}{\sim}\)）而非全局幂律指数的局部指数，从而得出 \(g = \frac{\mathrm{d} \log C_{\setminus E}}{\mathrm{d} \log N_{\setminus E}}\)。关于指数 \(g\) 如何被近似的完整细节，请参见 Pearce & Song (2024) 的附录 A.1。
 
 Visualization of how the local power-law exponent $g$ grows with $C_{\setminus E}$. (Image source: Pearce & Song 2024)
 
@@ -359,7 +308,7 @@ It is also worth emphasizing that the dataset behind $D$ is expected to be alrea
 
 The study by Hernandez et al. (2022) focused on a controlled version: a mostly-unique dataset with a small fraction of repeated data. Starting from a large dataset, the data mix keeps 90% non-repeated but replaces the remaining 10% with repeats of a tiny portion of the original. By training a Transformer model for 100B tokens, they observed a double-descent phenomenon, that is, the test loss can actually get worse and then better again as a function of how much the repeated data is emphasized, an effect that becomes more pronounced as the repeated fraction grows.
 
-> **译**：Hernandez 等人 (2022) 的研究专注于受控版本：一个主要是唯一数据、其中包含一小部分重复数据的С数据集。从一个大型数据集开始，数据配比保持 90% 不重复，但用原始数据一小部分的重复副本来替换其余 10%。通过训练 Transformer 模型 100B 个 token，他们观察到了双下降（double-descent）现象，也就是说，作为重复数据被强调程度的函数，测试损失实际上可能会先变差然后再次变好，随着重复比例的增长，这种效应会变得更加明显。
+> **译**：Hernandez 等人（2022）的研究聚焦于一个受控版本：一个绝大部分数据唯一、仅包含少量重复数据的数据集。从一个大规模数据集出发，该数据配比保留了 90% 的非重复数据，并将剩余 10% 替换为原始数据中极小一部分的重复副本。通过用 100B token 训练 Transformer 模型，他们观察到了双下降现象，即随着重复数据被强调程度的变化，测试损失实际上会先变差然后再次变好，且这一效应会随着重复比例的增大而变得更加显著。
 
 Double-descent in the test loss as the repeated fraction increases (90% repeated on the left, 50% on the right). (Image source: Hernandez et al. 2022)
 
@@ -379,15 +328,11 @@ Muennighoff et al. (2023) took on the research question of how compute should be
 
 The key modeling adjustment is to decompose the total token count $D$ into two parts: (i) the number of unique tokens $U_D$ and (ii) the number of repeats $R_D$ (i.e. num. epochs - 1). Thus we have $D = U_D(1 + R_D)$. With a unique-data budget $D_\text{uniq}$, by definition $U_D = \min \{{ D_\text{uniq}, D\}}$ and $R_D = (D / U_D) - 1$. They use the Chinchilla scaling laws to find the optimal model size $U_N$ for fitting $U_D$, and define excess model size via repeats $R_N = (N / U_N) - 1$.
 
-> **译**：关键的模型调整是将总 token 计数 \(D\) 分解为两部分：(i) 独特 token 的数量 \(U_D\) 以及 (ii) 重复次数 \(R_D\)（即 epoch 数 - 1）。因此我们有 \(D = U_D(1 + R_D)\)。在独特数据预算 \(D_\text{uniq}\) 下，根据定义，\(U_D = \min \{{ D_\text{uniq}, D\}}\) 且 \(R_D = (D / U_D) - 1\)。他们使用奇琴楚拉缩放律来寻找用于拟合 \(U_D\) 的最优模型大小 \(U_N\)，并通过重复定义过剩模型大小 \(R_N = (N / U_N) - 1\)。
-
 They then update the Chinchilla parametric fit (method 3) to use effective (discounted) data $D’$ and model size $N’$ in place of the raw quantities:
 
 > **译**：然后，他们更新了奇琴楚拉参数化拟合（方法 3），用有效（折现后的）数据 \(D'\) 和模型大小 \(N'\) 代替原始量：
 
  $$ \hat{L}(N, D) = \frac{A}{N'^\alpha} + \frac{B}{D'^\beta} + E \quad\text{ where } D' = U_D + U_D\, r_D\left(1 - \exp\!\left(-\frac{R_D}{r_D}\right)\right). $$
-
-> **译**：$$ \hat{L}(N, D) = \frac{A}{N'^\alpha} + \frac{B}{D'^\beta} + E \quad\text{ 其中 } D' = U_D + U_D\, r_D\left(1 - \exp\!\left(-\frac{R_D}{r_D}\right)\right). $$
 
 The intuition is that a token’s value decays exponentially as it is repeated. In their modeling, each repetition costs the token a $(1 - 1/r_D)$ fraction of its remaining value, where $r_D$ is a learnable “half-life” parameter. When $R_D = 0$ or $R_D \ll r_D$, we recover $D’ \approx D$.
 
@@ -423,8 +368,6 @@ An explicit overfitting penalty term was introduced and built around the capacit
 
  $$ \hat{L}(N, U_D, R_D) = E + \frac{A}{N^\alpha} + \frac{B}{\big(U_D (1 + R_D)\big)^\beta} + \color{red}{P \cdot R_D^\delta \cdot \left(\frac{N}{U_D}\right)^\kappa} $$
 
-> **译**：$$ \hat{L}(N, U_D, R_D) = E + \frac{A}{N^\alpha} + \frac{B}{\big(U_D (1 + R_D)\big)^\beta} + \color{red}{P \cdot R_D^\delta \cdot \left(\frac{N}{U_D}\right)^\kappa} $$
-
 where:
 
 - $R_D$ is the repetition count;
@@ -441,8 +384,6 @@ They also did a case study on how weight decay impacts training with the limited
 > **译**：他们还就权重衰减（weight decay）如何影响有限数据约束下的训练进行了案例研究，发现强权重衰减降低了数据重复引起的过拟合惩罚。
 
 Strong weight decay reduces the overfitting penalty from data repetition. (Image source: Lovelace et al. 2026)
-
-> **译**：强权重衰减降低了数据重复带来的过拟合惩罚。（图片来源：Lovelace 等人，2026）
 
 Both modeling approaches by Muennighoff et al. and Lovelace et al. are constructed from empirical curve fitting, so it is still unclear why data-constrained scaling laws should have exactly these forms and why each free parameter is needed. Curious about more theoretical work along this line.
 
@@ -485,11 +426,7 @@ We assume the ground truth function is:
 
  $$ \hat{L}(N, D) = 482.01 \cdot N^{-0.3478} + 2085.43 D^{-0.3658} + 1.8172 $$
 
-> **译**：$$ \hat{L}(N, D) = 482.01 \cdot N^{-0.3478} + 2085.43 D^{-0.3658} + 1.8172 $$
-
 and thus $N_\text{opt} \propto C^{0.5126}, D_\text{opt} \propto C^{0.4874}$. This is the estimate from Besiroglu et al. (2024).
-
-> **译**：因此 $N_\text{opt} \propto C^{0.5126}, D_\text{opt} \propto C^{0.4874}$。这是 Besiroglu 等人（2024）的估计值。
 
 The simulation plots the loss prediction $\hat{L}$ vs dataset size $D$, while providing a set of sliders to show case:
 
@@ -507,7 +444,7 @@ Please cite this work as:
 
 Weng, Lilian. “Scaling Laws, Carefully”. Lil’Log (Jun 2026). https://lilianweng.github.io/posts/2026-06-24-scaling-laws/
 
-> **译**：Weng, Lilian. “Scaling Laws, Carefully”. Lil’Log (Jun 2026). https://lilianweng.github.io/posts/2026-06-24-scaling-laws/
+> **译**：翁丽莲。《谨慎拟合缩放律》。Lil’Log（2026年6月）。https://lilianweng.github.io/posts/2026-06-24-scaling-laws/
 
 Or use the BibTex citation:
 
@@ -515,66 +452,34 @@ Or use the BibTex citation:
 
 @article{weng2026scaling, title = {Scaling Laws, Carefully}, author = {Weng, Lilian}, journal = {lilianweng.github.io}, year = {2026}, month = {June}, url = "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/" }
 
-> **译**：@article{weng2026scaling, title = {Scaling Laws, Carefully}, author = {Weng, Lilian}, journal = {lilianweng.github.io}, year = {2026}, month = {June}, url = "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/" }
-
 # References#
 
 [1] S. Amari, N. Fujita, and S. Shinomoto. “Four Types of Learning Curves. Neural Computation.” 4(4):605–618, 1992.
 
-> **译**：S. Amari, N. Fujita, and S. Shinomoto. “Four Types of Learning Curves. Neural Computation.” 4(4):605–618, 1992.
-
 [2] Hestness et al. “Deep Learning Scaling is Predictable, Empirically.” arXiv preprint arXiv:1712.00409, 2017.
-
-> **译**：Hestness et al. “Deep Learning Scaling is Predictable, Empirically.” arXiv preprint arXiv:1712.00409, 2017.
 
 [3] Rosenfeld et al. “A Constructive Prediction of the Generalization Error Across Scales.” ICLR 2020.
 
-> **译**：Rosenfeld et al. “A Constructive Prediction of the Generalization Error Across Scales.” ICLR 2020.
-
 [4] Kaplan et al. “Scaling Laws for Neural Language Models.” arXiv preprint arXiv:2001.08361, 2020.
-
-> **译**：Kaplan 等人，“Scaling Laws for Neural Language Models（神经语言模型的缩放律）”，arXiv 预印本 arXiv:2001.08361，2020 年。
 
 [5] Hoffmann et al. “Training Compute-Optimal Large Language Models.” NeurIPS 2022.
 
-> **译**：Hoffmann 等人，“Training Compute-Optimal Large Language Models（训练算力最优的大型语言模型）”，NeurIPS 2022。
-
 [6] Pearce and Song. “Reconciling Kaplan and Chinchilla Scaling Laws.” TMLR 2024.
-
-> **译**：Pearce 和 Song，“Reconciling Kaplan and Chinchilla Scaling Laws（调和 Kaplan 与 Chinchilla 缩放律）”，TMLR 2024。
 
 [7] Bahri et al. “Explaining Neural Scaling Laws.” arXiv preprint arXiv:2102.06701, 2021.
 
-> **译**：Bahri 等人，“Explaining Neural Scaling Laws（解释神经缩放律）”，arXiv 预印本 arXiv:2102.06701，2021 年。
-
 [8] Sharma and Kaplan. “A Neural Scaling Law from the Dimension of the Data Manifold.” arXiv preprint arXiv:2004.10802, 2020.
-
-> **译**：Sharma 和 Kaplan，“A Neural Scaling Law from the Dimension of the Data Manifold（基于数据流形维度的神经缩放律）”，arXiv 预印本 arXiv:2004.10802，2020 年。
 
 [9] Hernandez et al. “Scaling Laws and Interpretability of Learning from Repeated Data.” arXiv preprint arXiv:2205.10487, 2022.
 
-> **译**：Hernandez 等人，“Scaling Laws and Interpretability of Learning from Repeated Data（重复数据学习的缩放律与可解释性）”，arXiv 预印本 arXiv:2205.10487，2022 年。
-
 [10] Muennighoff et al. “Scaling Data-Constrained Language Models.” NeurIPS 2023.
-
-> **译**：Muennighoff 等人，“Scaling Data-Constrained Language Models（扩展受限数据语言模型）”，NeurIPS 2023。
 
 [11] Lovelace et al. “Prescriptive Scaling Laws for Data Constrained Training.” arXiv preprint arXiv:2605.01640, 2026.
 
-> **译**：Lovelace 等人，“Prescriptive Scaling Laws for Data Constrained Training（数据受限训练的处方性缩放律）”，arXiv 预印本 arXiv:2605.01640，2026 年。
-
 [12] Besiroglu et al. “Chinchilla Scaling: A Replication Attempt.” arXiv preprint arXiv:2404.10102, 2024.
-
-> **译**：Besiroglu 等人，“Chinchilla Scaling: A Replication Attempt（Chinchilla 缩放律：一次复现尝试）”，arXiv 预印本 arXiv:2404.10102，2024 年。
 
 [13] Michaud et al. “The Quantization Model of Neural Scaling” NeurIPS 2023.
 
-> **译**：Michaud 等人，“The Quantization Model of Neural Scaling（神经缩放的量化模型）”，NeurIPS 2023。
-
 [14] Brill. “Neural Scaling Laws Rooted in the Data Distribution.” arXiv preprint arXiv:2412.07942, 2024.
 
-> **译**：Brill，“Neural Scaling Laws Rooted in the Data Distribution（根植于数据分布的神经缩放律）”，arXiv 预印本 arXiv:2412.07942，2024 年。
-
 [15] Rae et al. “Scaling Language Models: Methods, Analysis & Insights from Training Gopher.” arXiv preprint arXiv:2112.11446, 2021.
-
-> **译**：Rae 等人，“Scaling Language Models: Methods, Analysis & Insights from Training Gopher（扩展语言模型：训练 Gopher 的方法、分析与见解）”，arXiv 预印本 arXiv:2112.11446，2021 年。

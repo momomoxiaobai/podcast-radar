@@ -27,7 +27,7 @@ Building upon the agentic, reasoning, and coding (ARC) capabilities of its prede
 
 Figure 1: Results of GLM-5, DeepSeek-V3.2, Claude Opus 4.5, Gemini 3 Pro, and GPT-5.2 (xhigh) on 8 agentic, reasoning, and coding benchmarks: Humanity’s Last Exam, SWE-bench Verified, SWE-bench Multilingual, Terminal-Bench 2.0, BrowseComp, MCP-Atlas, τ2\tau^{2}-Bench, Vending Bench 2.
 
-> **译**：图 1：GLM-5、DeepSeek-V3.2、Claude Opus 4.5、Gemini 3 Pro 和 GPT-5.2 (xhigh) 在 8 个智能体、推理和编码基准测试上的结果：Humanity’s Last Exam、SWE-bench Verified、SWE-bench Multilingual、Terminal-Bench 2.0、BrowseComp、MCP-Atlas、\(\tau^{2}\)-Bench、Vending Bench 2。
+> **译**：图 1：GLM-5、DeepSeek-V3.2、Claude Opus 4.5、Gemini 3 Pro 和 GPT-5.2 (xhigh) 在 8 项智能体、推理和编程基准测试上的结果：Humanity’s Last Exam、SWE-bench Verified、SWE-bench Multilingual、Terminal-Bench 2.0、BrowseComp、MCP-Atlas、τ²-Bench、Vending Bench 2。
 
 ## 1 Introduction
 
@@ -43,7 +43,7 @@ Results.
 
 Figure 1 shows the results of GLM-5, GLM-4.7, Claude Opus 4.5, Gemini 3 Pro, and GPT-5.2 (xhigh) on 8 agentic, reasoning, and coding benchmarks: Humanity’s Last Exam [34], SWE-bench Verified [19], SWE-bench Multilingual [53], Terminal-Bench 2.0 [45], BrowseComp [50], MCP-Atlas [6], τ2\tau^{2}-Bench [55; 7], Vending Bench 2 [3]. On average, GLM-5 achieves about 20% improvement over our last version GLM-4.7, and is comparable to Claude Opus 4.5 and GPT-5.2 (xhigh), and better than Gemini 3 Pro.
 
-> **译**：图 1 显示了 GLM-5、GLM-4.7、Claude Opus 4.5、Gemini 3 Pro 和 GPT-5.2 (xhigh) 在 8 个智能体、推理和编码基准测试上的结果：Humanity’s Last Exam [34]、SWE-bench Verified [19]、SWE-bench Multilingual [53]、Terminal-Bench 2.0 [45]、BrowseComp [50]、MCP-Atlas [6]、\(\tau^{2}\)-Bench [55; 7]、Vending Bench 2 [3]。平均而言，GLM-5 比我们的上一版本 GLM-4.7 提升了约 20%，与 Claude Opus 4.5 和 GPT-5.2 (xhigh) 相当，并且优于 Gemini 3 Pro。
+> **译**：图 1 展示了 GLM-5、GLM-4.7、Claude Opus 4.5、Gemini 3 Pro 和 GPT-5.2 (xhigh) 在 8 项智能体、推理和编程基准测试上的结果：Humanity’s Last Exam [34]、SWE-bench Verified [19]、SWE-bench Multilingual [53]、Terminal-Bench 2.0 [45]、BrowseComp [50]、MCP-Atlas [6]、τ²-Bench [55; 7]、Vending Bench 2 [3]。平均而言，GLM-5 相比我们上一代版本 GLM-4.7 取得了约 20% 的提升，表现与 Claude Opus 4.5 和 GPT-5.2 (xhigh) 相当，并优于 Gemini 3 Pro。
 
 GLM-5 scores 50 on the Intelligence Index v4.0 and is the new open weights leader (Cf. Figure 2), up from GLM-4.7’s score of 42 - an 8 point jump driven by improvements across agentic performance and knowledge/hallucination. This is the first time an open weights model has achieved a score of 50 on the Artificial Analysis Intelligence Index v4.0.
 
@@ -51,7 +51,7 @@ GLM-5 scores 50 on the Intelligence Index v4.0 and is the new open weights leade
 
 Figure 2: Artificial Analysis Intelligence Index v4.0 incorporates 10 evaluations: GDPval-AA, τ2\tau^{2}-Bench Telecom, Terminal-Bench Hard, SciCode, AA-LCR, AA-Omniscience, IFBench, Humanity’s Last Exam, GPQA Diamond, CritPt.
 
-> **译**：图 2：Artificial Analysis 智能指数 v4.0 包含 10 项评估：GDPval-AA、\(\tau^{2}\)-Bench Telecom、Terminal-Bench Hard、SciCode、AA-LCR、AA-Omniscience、IFBench、Humanity’s Last Exam、GPQA Diamond、CritPt。
+> **译**：图 2：Artificial Analysis 智能指数 v4.0 包含 10 项评测：GDPval-AA、τ²-Bench Telecom、Terminal-Bench Hard、SciCode、AA-LCR、AA-Omniscience、IFBench、Humanity’s Last Exam、GPQA Diamond 和 CritPt。
 
 Figure 3: On LMArena, GLM-5 is the #1 open model in both Text Arena and Code Arena.
 
@@ -69,7 +69,7 @@ Figure 3 shows that GLM-5 again is the #1 open model in both Text Arena and Cod
 > **译**：图 3 显示 GLM-5 再次成为文本竞技场和代码竞技场中排名第一的开源模型，并且总体上
 on par with Claude-Opus-4.5 and Gemini-3-pro.
 
-> **译**：与 Claude-Opus-4.5 和 Gemini-3-pro 不相上下。
+> **译**：与 Claude-Opus-4.5 和 Gemini-3-pro 相当。
 
 Long-term coherence in agents becomes more and more important. Coding agents can now write code autonomously for hours, and the length and breadth of tasks AI models are able to complete are likely to increase. We use two benchmarks, Vending-Bench 2 and CC-Bench-V2, to evaluate how GLM-5 is able to complete long-horizon tasks.
 
@@ -216,7 +216,7 @@ and the number of parameters constant while decreasing the decoding computation.
 
 Table 2: Comparison of accept lengths of DeepSeek-V3.2 and GLM-5.
 
-> **译**：表 2：DeepSeek-V3.2 与 GLM-5 接受长度（accept lengths）对比。
+> **译**：表 2：DeepSeek-V3.2 与 GLM-5 的接受长度对比。
 
 Model
 Accept Length
@@ -231,7 +231,7 @@ GLM-5
 
 Multi-token Prediction with Parameter Sharing.
 
-> **译**：带参数共享的多 Token 预测（Multi-token Prediction with Parameter Sharing）。
+> **译**：基于参数共享的多词元预测。
 
 Multi-token prediction (MTP) [13; 25] increases the performance of base models and acts as draft models for speculative decoding [20]. However, during training, to predict the next nn tokens, nn MTP layers are required. As a result, the memory usage of MTP parameters and the kv cache scales linearly with the number of speculative steps. Instead, DeepSeek-V3 is trained with a single MTP layer and predicts the next 2 tokens during inference. The training-inference discrepancy reduces the acceptance rate of the second token. Therefore, we propose sharing the parameters of 3 MTP layers during training. This keeps the memory cost of the draft model consistent with DeepSeek-V3 while increasing the acceptance rate. In Table 2, we show that the acceptance length of GLM-5 is longer than DeepSeek-V3.2, given the same number of speculative steps (4) in our private prompt set.
 
@@ -375,8 +375,6 @@ We evaluate all methods on four long-context benchmarks: RULER [17], MRCR22
 
 https://huggingface.co/datasets/openai/mrcr, HELMET-ICL [56], and RepoQA [27]. Results are summarized in Table 5. We continually train each method on 190B tokens with a 64K context length, maintaining a 1:1 ratio between efficient attention layers and full attention layers. For the GDN and SimpleGDN methods, we follow the Jet-Nemotron [15] pipeline.
 
-> **译**：我们在四个长文本基准测试上评估了所有方法：RULER [17]、MRCR22 (https://huggingface.co/datasets/openai/mrcr)、HELMET-ICL [56] 和 RepoQA [27]。结果总结在表 5 中。我们将每种方法在 190B Token 上进行持续训练，上下文长度为 64K，在高效注意力层和完整注意力层之间保持 1:1 的比例。对于 GDN 和 SimpleGDN 方法，我们遵循 Jet-Nemotron [15] 流水线。
-
 Table 5: Long-context benchmark results. All efficient attention variants are continual-trained from the GLM-9B full-attention baseline. SWA pattern denotes search-based layer selection; SWA interleave denotes the fixed alternating pattern. Δ\Delta@64K and Δ\Delta@128K show the difference relative to the full-attention baseline at 64K and 128K context lengths, respectively.
 
 > **译**：表 5：长文本基准测试结果。所有高效注意力变体均从 GLM-9B 全注意力基线进行持续训练。SWA pattern 表示基于搜索的层选择；SWA interleave 表示固定的交替模式。\(\Delta\text{@64K}\) 和 \(\Delta\text{@128K}\) 分别表示相对于 64K 和 128K 上下文长度下全注意力基线的差异。
@@ -397,58 +395,58 @@ SWA Interleave
 > **译**：SWA 交错模式
 65.94 / 44.93 (↓\downarrow19.41 / ↓\downarrow30.35)
 
-> **译**：94 / 44.93 (\(\downarrow\)19.41 / \(\downarrow\)30.35)
+> **译**：94 / 44.93（↓19.41 / ↓30.35）
 30.03 / 28.83 (↓\downarrow6.50 / ↓\downarrow6.56)
 
-> **译**：03 / 28.83 (\(\downarrow\)6.50 / \(\downarrow\)6.56)
+> **译**：03 / 28.83（下降 6.50 / 下降 6.56）
 75.96 / 63.52 (↓\downarrow1.72 / ↓\downarrow13.84)
 
-> **译**：96 / 63.52 (\(\downarrow\)1.72 / \(\downarrow\)13.84)
+> **译**：96 / 63.52（↓1.72 / ↓13.84）
 50.33 / 39.33 (↓\downarrow18.67 / ↓\downarrow26.50)
 
-> **译**：33 / 39.33 (\(\downarrow\)18.67 / \(\downarrow\)26.50)
+> **译**：33 / 39.33（↓18.67 / ↓26.50）
 
 SWA Pattern
 83.72 / 69.59 (↓\downarrow1.63 / ↓\downarrow5.69)
 
-> **译**：72 / 69.59 (\(\downarrow\)1.63 / \(\downarrow\)5.69)
+> **译**：72 / 69.59（↓1.63 / ↓5.69）
 35.02 / 33.58 (↓\downarrow1.51 / ↓\downarrow1.81)
 
-> **译**：02 / 33.58 (\(\downarrow\)1.51 / \(\downarrow\)1.81)
+> **译**：02 / 33.58（↓1.51 / ↓1.81）
 76.48 / 74.60 (↓\downarrow1.20 / ↓\downarrow2.76)
 
-> **译**：48 / 74.60 (\(\downarrow\)1.20 / \(\downarrow\)2.76)
+> **译**：48 / 74.60（↓1.20 / ↓2.76）
 62.33 / 51.17 (↓\downarrow6.67 / ↓\downarrow14.66)
 
-> **译**：33 / 51.17 (\(\downarrow\)6.67 / \(\downarrow\)14.66)
+> **译**：33 / 51.17（↓6.67 / ↓14.66）
 
 GDN
 76.76 / 64.00 (↓\downarrow8.59 / ↓\downarrow11.28)
 
-> **译**：76 / 64.00 (\(\downarrow\)8.59 / \(\downarrow\)11.28)
+> **译**：76 / 64.00（↓8.59 / ↓11.28）
 31.72 / 30.22 (↓\downarrow4.81 / ↓\downarrow5.17)
 
-> **译**：72 / 30.22 (\(\downarrow\)4.81 / \(\downarrow\)5.17)
+> **译**：72 / 30.22（↓4.81 / ↓5.17）
 76.88 / 74.84 (↓\downarrow0.80 / ↓\downarrow2.52)
 
-> **译**：88 / 74.84 (\(\downarrow\)0.80 / \(\downarrow\)2.52)
+> **译**：88 / 74.84（下降 0.80 / 下降 2.52）
 65.50 / 56.17 (↓\downarrow3.50 / ↓\downarrow9.66)
 
-> **译**：50 / 56.17 (\(\downarrow\)3.50 / \(\downarrow\)9.66)
+> **译**：50 / 56.17（↓3.50 / ↓9.66）
 
 SimpleGDN
 81.76 / 67.03 (↓\downarrow3.59 / ↓\downarrow8.25)
 
-> **译**：76 / 67.03 (\(\downarrow\)3.59 / \(\downarrow\)8.25)
+> **译**：76 / 67.03（↓3.59 / ↓8.25）
 33.03 / 31.27 (↓\downarrow3.50 / ↓\downarrow4.12)
 
-> **译**：03 / 31.27 (\(\downarrow\)3.50 / \(\downarrow\)4.12)
+> **译**：03 / 31.27（↓3.50 / ↓4.12）
 79.80 / 81.84 (↑\uparrow2.12 / ↑\uparrow4.48)
 
-> **译**：80 / 81.84 (\(\uparrow\)2.12 / \(\uparrow\)4.48)
+> **译**：80 / 81.84（↑2.12 / ↑4.48）
 65.50 / 58.50 (↓\downarrow3.50 / ↓\downarrow7.33)
 
-> **译**：50 / 58.50 (\(\downarrow\)3.50 / \(\downarrow\)7.33)
+> **译**：50 / 58.50（↓3.50 / ↓7.33）
 
 The results in Table 5 reveal a clear trade-off hierarchy among efficient attention methods. Naively interleaved sliding window attention (SWA) causes catastrophic degradation on long-context tasks (e.g., −-30.35 on RULER@128K), while search-based layer selection substantially narrows this gap by preserving full attention where it matters most. Linear attention variants such as GDN further improve quality but at the cost of additional parameters; SimpleGDN strikes the best balance by maximally reusing pre-trained weights. Nevertheless, all of these methods incur an inherent accuracy gap on fine-grained retrieval tasks—up to 5.69 points on RULER@128K and 7.33 on RepoQA@128K—due to the unavoidable information loss introduced by efficient attention mechanisms during continual-training adaptation, even when half of the layers retain full attention. In contrast, DSA is lossless by construction: its lightning indexer achieves token-level sparsity without discarding any long-range dependencies, enabling application to all layers with no quality degradation.
 
@@ -460,8 +458,6 @@ To verify this, we conduct a small-scale DSA experiment on GLM-4.7-Flash33
 3
 
 https://huggingface.co/zai-org/GLM-4.7-Flash with multi-latent attention. Following the standard DSA recipe, training proceeds in two stages: (i) a warmup phase that trains only the indexer for 1,000 steps (batch size 16) while keeping all base-model weights frozen, followed by (ii) a joint-training phase in which both the model and the indexer are co-trained on 150B tokens.
-
-> **译**：https://huggingface.co/zai-org/GLM-4.7-Flash 采用了多头潜在注意力（multi-latent attention）。遵循标准的 DSA 配方，训练分为两个阶段：（i）预热阶段，仅对索引器（indexer）进行 1,000 步的训练（批大小为 16），同时保持所有基础模型权重冻结；随后是（ii）联合训练阶段，在此阶段中，模型和索引器在 1,500 亿（150B）Token 上进行协同训练。
 Table 6 summarizes the results on RULER across context lengths from 4K to 128K. Even the warmup-only variant (GLM-4.7-Flash + DSA warmup) already preserves the vast majority of baseline performance; the drop is modest and concentrated at the longest context window (128K: 79.21→71.3579.21\to 71.35), while shorter contexts remain virtually unaffected. After the full 150B-token joint-training phase, GLM-4.7-Flash + DSA closes nearly all of this residual gap: it surpasses the baseline at 16K (+0.86+0.86), 32K (+0.49+0.49), and 64K (+1.72+1.72), while incurring only a 0.35-point deficit at 128K.
 
 > **译**：表 6 总结了在 4K 到 128K 上下文长度范围内 RULER 的测试结果。甚至仅进行预热的变体（GLM-4.7-Flash + DSA 预热）就已经保留了绝大部分的基线性能；其性能下降幅度较小，且集中在最长的上下文窗口（128K：79.21→71.35），而较短的上下文则几乎完全不受影响。在经过完整的 150B Token 联合训练阶段后，GLM-4.7-Flash + DSA 几乎弥补了所有这些剩余差距：它在 16K（+0.86）、32K（+0.49）和 64K（+1.72）时超越了基线，而在 128K 时仅产生 0.35 个百分点的微小差距。
@@ -530,8 +526,6 @@ We collect high-quality math & science data from webpages, books, and papers to 
 
 > **译**：我们从网页、书籍和论文中收集高质量的数学与科学数据，以进一步增强推理能力。具体而言，我们改进了网页的内容提取管线以及书籍和论文的 PDF 解析机制，
 for books and papers are refined to increase data quality. We adopt large language models to score candidate documents and only retain the most educational content. For long-context documents, we develop a chunk-and-aggregate scoring algorithm to increase scoring accuracy. Filtering pipelines are conducted to strictly avoid the use of synthetic, AI-generated, or template-based data.
-
-> **译**：以提升数据质量。我们采用大语言模型对候选文档进行打分，仅保留最具教育意义的内容。针对长上下文文档，我们开发了一种分块聚合（chunk-and-aggregate）评分算法来提高评分准确性。执行严格的过滤管线，坚决避免使用合成的、AI 生成的或基于模板的数据。
 
 ### 2.3 Mid-Training
 
@@ -653,7 +647,7 @@ Interleaved Thinking: the model thinks before every response and tool call, impr
 
 Interleaved thinking was first introduced by https://platform.claude.com/docs/en/build-with-claude/extended-thinking#interleaved-thinking.
 
-> **译**：交错思维最初由 https://platform.claude.com/docs/en/build-with-claude/extended-thinking#interleaved-thinking 引入。
+> **译**：交错思考最早由 https://platform.claude.com/docs/en/build-with-claude/extended-thinking#interleaved-thinking 引入。
 
 - •
 
@@ -664,7 +658,7 @@ Preserved Thinking: in coding agent scenarios, the model automatically retains a
 
 Preserved thinking was also adopted by Claude since Opus 4.5. See https://platform.claude.com/docs/en/build-with-claude/extended-thinking#thinking-block-preservation-in-claude-opus-4-5-and-later.
 
-> **译**：保留思维自 Opus 4.5 起也被 Claude 采用。请参见 https://platform.claude.com/docs/en/build-with-claude/extended-thinking#thinking-block-preservation-in-claude-opus-4-5-and-later。
+> **译**：Claude 自 Opus 4.5 起也采用了保留思考机制。参见 https://platform.claude.com/docs/en/build-with-claude/extended-thinking#thinking-block-preservation-in-claude-opus-4-5-and-later。
 
 - •
 
@@ -695,24 +689,16 @@ RL algorithm backbone.
 > **译**：RL 算法骨干。
 
 Our RL algorithm builds upon GRPO [40] and incorporates the IcePop technique [61] to mitigate the training-inference mismatch, i.e., the discrepancy between the inference distribution and the training distribution during RL optimization. We explicitly distinguish between the training policy πtrain\pi^{\text{train}}, used for gradient updates, and the inference policy πinfer\pi^{\text{infer}}, used for trajectory sampling. Compared to the original IcePop formulation, we remove the KL regularization term to accelerate RL improvement.
-
-> **译**：我们的 RL 算法建立在 GRPO [40] 的基础之上，并融合了 IcePop 技术 [61]，以缓解训练与推理不匹配的问题，即 RL 优化期间推理分布与训练分布之间的差异。我们明确区分了用于梯度更新的训练策略 \(\pi^{\text{train}}\) 和用于轨迹采样的推理策略 \(\pi^{\text{infer}}\)。与原始的 IcePop 公式相比，我们移除了 KL 正则化项以加速 RL 的改进。
 The final optimization loss is:
 
 > **译**：最终的优化损失为：
 
 ℒ(θ)=−𝔼x∼𝒟,{yi}i=1G∼πinferθold(⋅∣x)\displaystyle\mathcal{L}(\theta)=-\mathbb{E}_{x\sim\mathcal{D},\{y_{i}\}_{i=1}^{G}\sim\pi^{\text{infer}}_{\theta_{\text{old}}}(\cdot\mid x)}
-
-> **译**：\(\mathcal{L}(\theta)=-\mathbb{E}_{x\sim\mathcal{D},\{y_{i}\}_{i=1}^{G}\sim\pi^{\text{infer}}_{\theta_{\text{old}}}(\cdot\mid x)}\)
 [1G∑i=1G1|yi|∑t=1|yi|pop(ρi,t,1/β,β)\displaystyle\Bigg[\frac{1}{G}\sum_{i=1}^{G}\frac{1}{|y_{i}|}\sum_{t=1}^{|y_{i}|}\operatorname{pop}(\rho_{i,t},1/\beta,\beta)
-
-> **译**：\(\Bigg[\frac{1}{G}\sum_{i=1}^{G}\frac{1}{|y_{i}|}\sum_{t=1}^{|y_{i}|}\operatorname{pop}(\rho_{i,t},1/\beta,\beta)\)
 
 (1)
 
 ⋅min(ri,tA^i,t,clip(ri,t,1−ϵlow,1+ϵhigh)A^i,t)],\displaystyle\cdot\min\!\left(r_{i,t}\hat{A}_{i,t},\operatorname{clip}\!\left(r_{i,t},1-\epsilon_{\text{low}},1+\epsilon_{\text{high}}\right)\hat{A}_{i,t}\right)\Bigg],
-
-> **译**：\(\cdot\min(r_{i,t}\hat{A}_{i,t},\operatorname{clip}(r_{i,t},1-\epsilon_{\text{low}},1+\epsilon_{\text{high}})\hat{A}_{i,t})]\),\(\displaystyle\cdot\min\!\left(r_{i,t}\hat{A}_{i,t},\operatorname{clip}\!\left(r_{i,t},1-\epsilon_{\text{low}},1+\epsilon_{\text{high}}\right)\hat{A}_{i,t}\right)\Big]\),
 
 where the training-inference mismatch ratio is defined as
 
@@ -720,15 +706,11 @@ where the training-inference mismatch ratio is defined as
 
 ρi,t=πθoldtrain​(yi,t∣x,yi,<t)πθoldinfer​(yi,t∣x,yi,<t).\displaystyle\rho_{i,t}=\frac{\pi_{\theta_{\text{old}}}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta_{\text{old}}}^{\text{infer}}(y_{i,t}\mid x,y_{i,<t})}.
 
-> **译**：\(\rho_{i,t}=\frac{\pi_{\theta_{\text{old}}}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta_{\text{old}}}^{\text{infer}}(y_{i,t}\mid x,y_{i,<t})}\)。
-
 The operator pop⁡(⋅)\operatorname{pop}(\cdot) suppresses samples whose mismatch ratio deviates excessively:
 
 > **译**：算子 \(\operatorname{pop}(\cdot)\) 用于抑制不匹配率过度偏离的样本：
 
 pop⁡(ρi,t,1/β,β)={ρi,t,1/β≤ρi,t≤β,0,otherwise.\displaystyle\operatorname{pop}(\rho_{i,t},1/\beta,\beta)=\begin{cases}\rho_{i,t},&1/\beta\leq\rho_{i,t}\leq\beta,\\
-
-> **译**：\(\operatorname{pop}(\rho_{i,t},1/\beta,\beta)=\begin{cases}\rho_{i,t},&1/\beta\leq\rho_{i,t}\leq\beta,\\0,&\text{其他}。\end{cases}\)
 0,&\text{otherwise}.\end{cases}
 
 > **译**：（此项与上一项合并在公式中，对应条件“其他”的情况）
@@ -739,11 +721,7 @@ The PPO-style importance ratio and the group-normalized advantage follow the ori
 
 ri,t=πθtrain​(yi,t∣x,yi,<t)πθoldtrain​(yi,t∣x,yi,<t),A^i,t=Ri−mean⁡(R1,…,RG)std⁡(R1,…,RG).\displaystyle r_{i,t}=\frac{\pi_{\theta}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta_{\text{old}}}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})},\quad\hat{A}_{i,t}=\frac{R_{i}-\operatorname{mean}(R_{1},\dots,R_{G})}{\operatorname{std}(R_{1},\dots,R_{G})}.
 
-> **译**：\(r_{i,t}=\frac{\pi_{\theta}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta_{\text{old}}}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})},\quad\hat{A}_{i,t}=\frac{R_{i}-\operatorname{mean}(R_{1},\dots,R_{G})}{\operatorname{std}(R_{1},\dots,R_{G})}\)。
-
 During training, we set hyperparameters β=2,ϵlow=0.2,ϵhigh=0.28\beta=2,\epsilon_{\text{low}}=0.2,\epsilon_{\text{high}}=0.28. Training is performed entirely on-policy with a group size of 32 and a batch size of 32.
-
-> **译**：在训练过程中，我们设置超参数 \(\beta=2,\epsilon_{\text{low}}=0.2,\epsilon_{\text{high}}=0.28\)。训练完全采用同策略（on-policy）进行，组大小（group size）为 32，批大小（batch size）为 32。
 
 DSA RL insights.
 
@@ -778,8 +756,6 @@ To facilitate agentic performance of GLM-5, we develop a fully asynchronous and 
 > **译**：为了促进 GLM-5 的智能体性能，我们开发了一个完全异步且解耦的强化学习框架，并在代码和搜索智能体任务中优化了 GLM-5。朴素的同步强化学习在长视野智能体 rollout 期间会遭受严重的 GPU 空闲时间。通过经由中央多任务 Rollout 编排器解耦推理和训练引擎，我们在各种智能体工作负载中实现了高吞吐量联合训练。
 
 To maintain training stability under asynchronous off-policy conditions, we introduce two key mechanisms. First, a Token-in-Token-out (TITO) gateway eliminates re-tokenization mismatches by preserving exact action-level correspondence. Second, we employ a Direct Double-sided Importance Sampling, which applies a token-level clipping mechanism ([1−ϵℓ,1+ϵh][1-\epsilon_{\ell},1+\epsilon_{h}]) to rollout log-probabilities, while efficiently controlling off-policy bias without tracking historical policy checkpoints. We also employ a DP-aware routing to maximize KV-cache reuse during long-context inference for large-scale MoE models for speed up. To scaling agentic environments, we scale verifiable training environments across three domains: over 10K real-world Software Engineering (SWE), terminal tasks, and high-difficulty multi-hop search tasks. More details about agentic RL can be found in the subsequent Section 4.
-
-> **译**：为了在异步离策略（off-policy）条件下保持训练稳定性，我们引入了两个关键机制。首先，Token-in-Token-out（TITO）网关通过保留精确的动作级对应关系，消除了重新分词（re-tokenization）不匹配。其次，我们采用了一种直接双边重要采样（Direct Double-sided Importance Sampling），对 rollout 对数概率应用 Token 级的裁剪机制（\([1-\epsilon_{\ell},1+\epsilon_{h}]\)），在不追踪历史策略检查点的情况下高效控制离策略偏差。我们还采用了感知数据并行（DP）的路由，以最大化大规模 MoE 模型在长上下文推理期间的 KV 缓存复用，从而实现加速。为了扩展智能体环境，我们在三个领域扩展了可验证的训练环境：超过 10K 个真实世界的软件工程（SWE）任务、终端任务以及高难度多跳搜索任务。关于智能体强化学习的更多细节，可以在接下来的第 4 节中找到。
 
 ### 3.4 General RL
 
@@ -831,13 +807,9 @@ In our multi-stage RL pipeline, sequentially optimizing for distinct objectives 
 
 A^i,t=sg​[log⁡πθteacherinfer​(yi,t∣x,yi,<t)πθtrain​(yi,t∣x,yi,<t)].\hat{A}_{i,t}=\text{sg}\left[\log\frac{\pi_{\theta_{\text{teacher}}}^{\text{infer}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}\right].
 
-> **译**：A^i,t=sg[logπθteacherinfer(yi,t∣x,yi,<t)πθtrain(yi,t∣x,yi,<t)].\hat{A}_{i,t}=\text{sg}\left[\log\frac{\pi_{\theta_{\text{teacher}}}^{\text{infer}}(y_{i,t}\mid x,y_{i,<t})}{\pi_{\theta}^{\text{train}}(y_{i,t}\mid x,y_{i,<t})}\right].
-
 (2)
 
 Currently, we utilize the inference engine to fetch teachers’ logits. In the future, we plan to migrate the inference backend to the training engine and uniformly adopt the Multi-Query Attention (MQA) mode of MLA for inference (πθteacherinfer→πθteachertrain\pi_{\theta_{\text{teacher}}}^{\text{infer}}\rightarrow\pi_{\theta_{\text{teacher}}}^{\text{train}}).
-
-> **译**：目前，我们利用推理引擎来获取教师模型的 logits。未来，我们计划将推理后端迁移至训练引擎，并在推理中统一采用 MLA 的多查询注意力（MQA）模式（πθteacherinfer→πθteachertrain\pi_{\theta_{\text{teacher}}}^{\text{infer}}\rightarrow\pi_{\theta_{\text{teacher}}}^{\text{train}}）。
 During training, the group size in the GRPO algorithm is configured to 1 to increase data throughput, and the batch size is set to 1024. This is feasible at this stage because it is no longer necessary to maintain a large group of samples per prompt to estimate advantages; the advantage is computed directly from the gap with the teacher models instead.
 
 > **译**：在训练期间，GRPO 算法中的组大小（group size）配置为 1 以提高数据吞吐量，批大小（batch size）设置为 1024。这一阶段这样做是可行的，因为不再需要为每个提示维护庞大的样本组来估计优势；优势可以直接通过与教师模型的差距计算得出。
@@ -920,19 +892,11 @@ We adopt the group-wise policy optimization algorithm for RL training.
 
 > **译**：我们采用组策略优化算法（group-wise policy optimization algorithm）进行强化学习训练。
 For each problem xx, we sample KK agent traces {y1,…,yK}\{y_{1},\dots,y_{K}\} from the previous policy
-
-> **译**：对于每个问题 \(x\)，我们从先前的策略中采样 \(K\) 个智能体轨迹 \(\{y_{1},\dots,y_{K}\}\)
 πold\pi_{\text{old}}, and optimize the model πθ\pi_{\theta} with respect to the following objective:
-
-> **译**：\(\pi_{\text{old}}\)，并以优化模型 \(\pi_{\theta}\) 为目标：
 
 L⁡(θ)=𝔼x∼𝒟​[1K​∑i=1K(r⁡(x,yi)−r¯​(x))],L(\theta)=\mathbb{E}_{x\sim\mathcal{D}}\!\left[\frac{1}{K}\sum_{i=1}^{K}\left(r(x,y_{i})-\bar{r}(x)\right)\right],
 
-> **译**：\(L(\theta)=\mathbb{E}_{x\sim\mathcal{D}}\!\left[\frac{1}{K}\sum_{i=1}^{K}\left(r(x,y_{i})-\bar{r}(x)\right)\right]\)，
-
 where r¯​(x)=1K​∑i=1Kr⁡(x,yi)\bar{r}(x)\;=\;\frac{1}{K}\sum_{i=1}^{K}r\bigl(x,y_{i}\bigr)
-
-> **译**：其中 \(\bar{r}(x)\;=\;\frac{1}{K}\sum_{i=1}^{K}r\bigl(x,y_{i}\bigr)\)
 is the mean reward of the sampled responses. It is noted that only model-generated tokens are used for optimization, and the environment feedback is ignored in loss computation.
 
 > **译**：是采样回复的平均奖励。需要注意的是，优化过程仅使用模型生成的 token，在计算损失时会忽略环境反馈。
@@ -1016,19 +980,13 @@ Unlike the synchronous RL training setting in Section 3, in the asynchronous set
 > **译**：与第 3 节中的同步 RL 训练设置不同，在异步设置中，rollout 引擎在单个轨迹生成过程中可能会经历多次更新，
 which renders the tracking of exact behavior probabilities πθold\pi_{\theta_{\text{old}}} computationally prohibitive. Otherwise, we have to maintain an extensive history of model checkpoints {πθold(1),…,πθold(N)}\{\pi_{\theta_{\text{old}}^{(1)}},\dots,\pi_{\theta_{\text{old}}^{(N)}}\}, which is infeasible in practical implementation.
 
-> **译**：这使得跟踪确切的行为概率 \(\pi_{\theta_{\text{old}}}\) 在计算上极其昂贵。否则，我们必须维护一个庞大的模型检查点历史记录 \(\{\pi_{\theta_{\text{old}}^{(1)}},\dots,\pi_{\theta_{\text{old}}^{(N)}}\}\)，这在实际实现中是不可行的。
-
 To resolve this, we first employ a simplified token-level importance sampling mechanism that reuses the log-probabilities generated during rollout as a direct behavior proxy. By calculating the importance sampling ratio as rt​(θ)=πθπrolloutr_{t}(\theta)=\frac{\pi_{\theta}}{\pi_{\text{rollout}}} and discarding the traditional πθold\pi_{\theta_{\text{old}}}, we eliminate the computational overhead of separate old-policy inference. Second, we employ a double-sided calibration token-level masking strategy. Instead of the asymmetric clipping used in standard PPO, we restrict the trust region to [1−ϵℓ,1+ϵh][1-\epsilon_{\ell},1+\epsilon_{h}], where ϵℓ\epsilon_{\ell} and ϵh\epsilon_{h} are clipping hyperparameters. Tokens falling outside this interval are entirely masked from gradient computation to prevent instabilities caused by extreme policy divergence. This shares similarities with the IcePop mechanism [44], yet our strategy is simpler by further removing the πθold\pi_{\theta_{\text{old}}} and achieving more stable training.
-
-> **译**：为了解决这个问题，我们首先采用了一种简化的 token 级重要性采样机制，将 rollout 期间生成的对数概率复用为直接的行为代理。通过计算重要性采样比率 \(r_{t}(\theta)=\frac{\pi_{\theta}}{\pi_{\text{rollout}}}\) 并丢弃传统的 \(\pi_{\theta_{\text{old}}}\)，我们消除了单独旧策略推理的计算开销。其次，我们采用双侧校准的 token 级掩码策略。不同于标准 PPO 中使用的非对称裁剪，我们将信任域限制在 \([1-\epsilon_{\ell},1+\epsilon_{h}]\) 内，其中 \(\epsilon_{\ell}\) 和 \(\epsilon_{h}\) 是裁剪超参数。完全落在此区间之外的 token 会从梯度计算中被完全掩码，以防止极端的策略分化引起的不稳定。这与 IcePop 机制 [44] 有相似之处，但我们的策略通过进一步移除 \(\pi_{\theta_{\text{old}}}\) 而更加简单，并实现了更稳定的训练。
 
 Formally, the optimization objective with token-level clipping can be written as:
 
 > **译**：形式上，带有 token 级裁剪的优化目标可以写为：
 
 L⁡(θ)=𝔼t​[f⁡(rt​(θ),ϵl,ϵh)​A^t​log⁡πθ​(at|st)]L(\theta)=\mathbb{E}_{t}\left[f(r_{t}(\theta),\epsilon_{l},\epsilon_{h})\hat{A}_{t}\log\pi_{\theta}(a_{t}|s_{t})\right]
-
-> **译**：\(L(\theta)=\mathbb{E}_{t}\left[f(r_{t}(\theta),\epsilon_{l},\epsilon_{h})\hat{A}_{t}\log\pi_{\theta}(a_{t}|s_{t})\right]\)
 
 (3)
 
@@ -1038,17 +996,11 @@ In this formulation, the importance sampling ratio rt​(θ)r_{t}(\theta) is com
 
 rt​(θ)=exp⁡(log⁡πθ​(at|st)−log⁡πrollout​(at|st))r_{t}(\theta)=\exp\left(\log\pi_{\theta}(a_{t}|s_{t})-\log\pi_{\text{rollout}}(a_{t}|s_{t})\right)
 
-> **译**：\(r_{t}(\theta)=\exp\left(\log\pi_{\theta}(a_{t}|s_{t})-\log\pi_{\text{rollout}}(a_{t}|s_{t})\right)\)
-
 (4)
 
 Stability is further enforced via the calibration function f⁡(x,ϵℓ,ϵh)f(x;\epsilon_{\ell},\epsilon_{h}):
 
-> **译**：稳定性通过校准函数 \(f(x;\epsilon_{\ell},\epsilon_{h})\) 进一步强制执行：
-
 f⁡(x,ϵℓ,ϵh)={x,if ​1−ϵℓ<x<1+ϵh0,otherwisef(x;\epsilon_{\ell},\epsilon_{h})=\begin{cases}x,&\text{if }1-\epsilon_{\ell}<x<1+\epsilon_{h}\\
-
-> **译**：\(f(x;\epsilon_{\ell},\epsilon_{h})=\begin{cases}x,&\text{if }1-\epsilon_{\ell}<x<1+\epsilon_{h}\\\)
 0,&\text{otherwise}\end{cases}
 
 > **译**：\(0,&\text{otherwise}\end{cases}\)
@@ -1064,8 +1016,6 @@ Dropping off-policy and noisy samples.
 > **译**：丢弃偏离策略（off-policy）和有噪声的样本。
 
 In asynchronous RL, overly long trajectories can become highly off-policy, which may destabilize training. To filter out these severely off-policy samples, we log the policy weight version used by the rollout engine at generation time. Specifically, for each response we record the sequence of model versions involved, (w0,…,wk)(w_{0},\ldots,w_{k}) with w0<⋯<wkw_{0}<\cdots<w_{k}. Let w′w^{\prime} denote the current policy version. We discard a sample if its oldest rollout version is too stale, i.e., if w′−w0>τw^{\prime}-w_{0}>\tau, where τ\tau is a predefined threshold. This removes trajectories that lag too far behind the current policy.
-
-> **译**：在异步 RL 中，过长的轨迹可能会变得高度偏离当前策略（off-policy），这可能会破坏训练的稳定性。为了过滤掉这些严重偏离策略的样本，我们记录了生成时 rollout 引擎使用的策略权重版本。具体而言，对于每个响应，我们记录所涉及的模型版本序列 \((w_{0},\dots,w_{k})\)，其中 \(w_{0}<\cdots<w_{k}\)。设 \(w^{\prime}\) 表示当前策略版本。如果样本的最老 rollout 版本过于陈旧，即 \(w^{\prime}-w_{0}>\tau\)（其中 \(\tau\) 是预定义的阈值），我们会丢弃该样本。这消除了落后当前策略太远的轨迹。
 
 Additionally, coding-agent sandboxes can be inherently unstable and may fail for reasons unrelated to the model (e.g., environment crashes). Such failures introduce noisy training signals because they reflect environment instability rather than the model’s capability. To mitigate this, we record the failure reason for each sample and exclude samples that fail due to environment collapse. For group-based sampling methods such as GRPO, removing failed samples can leave an incomplete group. In that case, we pad the group by repeating valid samples if the number of valid samples exceeds half of the group size; otherwise, we drop the entire group. This procedure reduces spurious reward noise and improves training stability.
 
@@ -1124,8 +1074,6 @@ Second, we prompt a coding agent with the Harbor task construction specification
 
 https://harborframework.com/docs/tasks/task-tutorial, including the task schema, formatting requirements, and exemplar tasks, alongside each selected source web page. The agent is instructed to (i) synthesize a complete terminal task grounded in the web page content, and (ii) execute the Harbor validation script against its own output. Upon validation failure, the agent iteratively diagnoses and revises the task until it passes all automated checks. Only tasks that successfully clear this self-verification loop are admitted into the final dataset.
 
-> **译**：https://harborframework.com/docs/tasks/task-tutorial，包括任务架构、格式要求和示范任务，并附带每个选定的源网页。指导智能体：(i) 结合网页内容合成一个完整的终端任务，以及 (ii) 针对其自身输出执行 Harbor 验证脚本。一旦验证失败，智能体将进行迭代诊断和任务修正，直至其通过所有自动化检查。只有成功通过此自我验证循环的任务才会被纳 入最终数据集。
-
 #### 4.2.3 Search Tasks
 
 For deep-search information-seeking tasks, we build a data-synthesis pipeline that produces challenging multi-hop QA pairs. Each question requires multi-step reasoning grounded in evidence aggregated from multiple web sources.
@@ -1183,14 +1131,10 @@ Let the trajectory be
 
 > **译**：设轨迹为
 (q,r1,a1,o1,r2,a2,o2,⋯,rn,an,on)(q,r_{1},a_{1},o_{1},r_{2},a_{2},o_{2},\cdots,r_{n},a_{n},o_{n}),
-
-> **译**：\((q, r_1, a_1, o_1, r_2, a_2, o_2, \cdots, r_n, a_n, o_n)\)，
 where qq denotes the question, rir_{i} denotes the reasoning at round ii, aia_{i} the action (we design search, open, find and python 4 tools), and oio_{i} the tool observation. We fold only observations earlier than the most recent kk rounds:
 
 > **译**：其中 \(q\) 表示问题，\(r_i\) 表示第 \(i\) 轮的推理，\(a_i\) 表示动作（我们设计了 search、open、find 和 python 四种工具），\(o_i\) 表示工具观察结果。我们只折叠比最近 \(k\) 轮更早的观察结果：
 oi←Tool result is omitted to save tokens.i=1,…,n−ko_{i}\leftarrow\text{Tool result is omitted to save tokens.}\quad i=1,\ldots,n-k.
-
-> **译**：\(o_i \leftarrow \text{Tool result is omitted to save tokens.}, \quad i = 1, \ldots, n-k\)。
 In our experiments, we set k=5k=5, which yields a stable improvement and improves GLM-5 from 55.3%(w/ow/o keep-recent-kk) to 62.0%(w/w/ keep-recent-kk). We also find that using different values of keep recent kk or alternatively triggering keep-recent once the context length reaches a predefined token threshold, leads to the same results.
 
 > **译**：在我们的实验中，我们设置 \(k=5\)，这带来了稳定的改进，并将 GLM-5 从 55.3%（无 keep-recent-\(k\））提升到 62.0%（有 keep-recent-\(k\））。我们还发现，使用不同的 keep-recent \(k\) 值，或者在上下文长度达到预定义 token 阈值时触发 keep-recent，都会得出相同的效果。
@@ -1284,8 +1228,6 @@ To fit the 750B parameter GLM-5 model onto a single Atlas 800T A3 machine, we im
 7
 
 https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/80RC3alpha003/devaids/auxiliarydevtool/modelslim_0001.html tool, we applied specific precisions to different model components: standard Attention and MLP blocks use W8A8 (INT8), while the MoE experts are compressed to W4A8 (INT4) to drastically reduce memory footprint without significant accuracy loss. Advanced algorithms like QuaRot [2] for outlier suppression and Flex_AWQ_SSZ for scaling calibration were employed to maintain stability in low-bit deployment.
-
-> **译**：https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/80RC3alpha003/devaids/auxiliarydevtool/modelslim_0001.html 工具，我们对不同的模型组件应用了特定的精度：标准的 Attention 和 MLP 块使用 W8A8（INT8），而 MoE 专家则被压缩至 W4A8（INT4），以便在不牺牲显著准确率的前提下大幅降低内存占用。我们采用了诸如用于抑制异常值的 QuaRot [2] 以及用于缩放校准的 Flex_AWQ_SSZ 等先进算法，以维持低比特部署下的稳定性。
 
 High-Performance fusion kernels.
 
@@ -1630,7 +1572,7 @@ For reasoning and general benchmarks,
 > **译**：对于推理和通用基准测试，
 Humanity’s Last Exam (HLE) [34], AIME 2026, HMMT 2025, IMO-AnswerBench [29], GPQA-Diamond [39], and LongBench v2 [5] are evaluated.
 
-> **译**：评估了 Humanity’s Last Exam (HLE) [34]、AIME 2026、HMMT 2025、IMO-AnswerBench [29]、GPQA-Diamond [39] 以及 LongBench v2 [5]。
+> **译**：对人类最后一次考试（HLE）[34]、AIME 2026、HMMT 2025、IMO-AnswerBench [29]、GPQA-Diamond [39] 以及 LongBench v2 [5] 进行了评估。
 For HLE, only the text-based subset is evaluated, and GPT-5.2 (medium) is used as the judge model. Most reasoning tasks are evaluated with a maximum generation length of 131,072 tokens, while 202,752 maximum tokens are used for HLE-with-tools.
 
 > **译**：对于 HLE，仅评估基于文本的子集，并使用 GPT-5.2 (medium) 作为评判模型。大多数推理任务评估时的最大生成长度为 131,072 个 Token，而带工具的 HLE（HLE-with-tools）则使用 202,752 个最大 Token。
@@ -1655,7 +1597,7 @@ GLM-5 also makes significant progress on the long-context task, as evidenced by 
 
 For coding benchmarks, we evaluate LLMs on SWE-bench Verified [19], SWE-bench Multilingual [53], Terminal Bench 2.0 [45], and CyberGym [48].
 
-> **译**：对于编码基准，我们在 SWE-bench Verified [19]、SWE-bench Multilingual [53]、Terminal Bench 2.0 [45] 和 CyberGym [48] 上评估了各大 LLM。
+> **译**：在编程基准测试方面，我们在 SWE-bench Verified [19]、SWE-bench Multilingual [53]、Terminal Bench 2.0 [45] 和 CyberGym [48] 上对大语言模型进行了评估。
 For SWE-bench Verified & Multilingual, we use the OpenHands framework using a tailored instruction prompt for GLM-5.
 
 > **译**：对于 SWE-bench Verified & Multilingual，我们使用 OpenHands 框架，并为 GLM-5 量身定制了指令提示词。
@@ -1666,7 +1608,7 @@ For Terminal-Bench 2.0, two agent frameworks (i.e., Terminus-2 and Claude Code) 
 
 More information can be found in https://huggingface.co/datasets/zai-org/terminal-bench-2-verified.
 
-> **译**：更多信息可在 https://huggingface.co/datasets/zai-org/terminal-bench-2-verified 中找到。
+> **译**：更多信息可在 https://huggingface.co/datasets/zai-org/terminal-bench-2-verified 查看。
 The CyberGym benchmark is evaluated in Claude Code 2.1.18.
 
 > **译**：CyberGym 基准测试在 Claude Code 2.1.18 中进行评估。
@@ -1676,7 +1618,7 @@ From Table 7, GLM-5 achieves SOTA performance on coding benchmarks among open-s
 > **译**：从表 7 可以看出，在开源 LLM 中，GLM-5 在编码基准测试上实现了 SOTA（最先进）性能。
 Compared to proprietary LLMs, GLM-5 performs better than Gemini 3 Pro on SWE-bench Verified, and also beats Gemini 3 Pro and GPT-5.2 (xhigh) on SWE-bench Multilingual.
 
-> **译**：与闭源 LLM 相比，GLM-5 在 SWE-bench Verified 上的表现优于 Gemini 3 Pro，在 SWE-bench Multilingual 上也击败了 Gemini 3 Pro 和 GPT-5.2 (xhigh)。
+> **译**：与闭源大语言模型相比，GLM-5 在 SWE-bench Verified 上的表现优于 Gemini 3 Pro，在 SWE-bench Multilingual 上也超越了 Gemini 3 Pro 和 GPT-5.2 (xhigh)。
 On Terminal-Bench 2.0, GLM-5 achieves comparable results to Claude Opus 4.5 and even better results when fixing ambiguous instructions for this benchmark.
 
 > **译**：在 Terminal-Bench 2.0 上，GLM-5 取得了与 Claude Opus 4.5 相当的结果，而在针对该基准修复了模棱两可的指令后，甚至取得了更好的结果。
@@ -1691,7 +1633,7 @@ On the cybersecurity coding benchmark (i.e., CyberGym), GLM-5 makes a significan
 
 For agentic benchmarks, we evaluate GLM-5 and frontier models on BrowseComp [50], BrowseComp-ZH [63], τ2\tau^{2}-Bench [7], MCP-Atlas [6], Tool-Decathlon [22], Vending-Bench 2 [3], and GDPval-AA [33].
 
-> **译**：对于智能体（Agentic）基准，我们在 BrowseComp [50]、BrowseComp-ZH [63]、\(\tau^{2}\)-Bench [7]、MCP-Atlas [6]、Tool-Decathlon [22]、Vending-Bench 2 [3] 和 GDPval-AA [33] 上对 GLM-5 与前沿模型进行了评估。
+> **译**：在智能体基准测试方面，我们在 BrowseComp [50]、BrowseComp-ZH [63]、τ²-Bench [7]、MCP-Atlas [6]、Tool-Decathlon [22]、Vending-Bench 2 [3] 以及 GDPval-AA [33] 上对 GLM-5 及前沿模型进行了评估。
 BrowseComp measures how language agents solve challenging problems by browsing the web, and BrowseComp-ZH mainly targets the Chinese web.
 
 > **译**：BrowseComp 用于衡量语言智能体如何通过浏览网页来解决具有挑战性的问题，而 BrowseComp-ZH 主要面向中文网络。
@@ -1722,7 +1664,7 @@ On BrowseComp, GLM-5 achieves SOTA performance among the frontier LLMs in both w
 > **译**：在 BrowseComp 上，无论是否采用上下文管理，GLM-5 在前沿 LLM 中均达到了 SOTA 性能。
 On BrowseComp-ZH, GLM-5 also beats Claude Opus 4.5 and Gemini 3 Pro.
 
-> **译**：在 BrowseComp-ZH 上，GLM-5 同样击败了 Claude Opus 4.5 和 Gemini 3 Pro。
+> **译**：在 BrowseComp-ZH 上，GLM-5 也击败了 Claude Opus 4.5 和 Gemini 3 Pro。
 For the three tool-use agentic tasks (i.e, τ2\tau^{2}-Bench, MCP-Atlas, and Tool-Decathlon), GLM-5 achieves comparable performance to Claude Opus 4.5, which shows the strong tool-use abilities of GLM-5.
 
 > **译**：对于三个工具调用智能体任务（即 \(\tau^{2}\)-Bench、MCP-Atlas 和 Tool-Decathlon），GLM-5 取得了与 Claude Opus 4.5 相当的性能，这展示了 GLM-5 强大的工具调用能力。
@@ -1753,7 +1695,7 @@ Long-horizon. We first evaluate the model’s information-seeking ability on lar
 
 Table 8: CC-Bench-V2 evaluation results across frontend, backend, and long-horizon tasks. BSR: Build Success Rate; ISR: Instance Success Rate; CSR: Check-item Success Rate.
 
-> **译**：表 8：CC-Bench-V2 在前端、后端和长程任务上的评估结果。BSR：构建成功率（Build Success Rate）；ISR：实例成功率（Instance Success Rate）；CSR：检查项成功率（Check-item Success Rate）。
+> **译**：表 8：CC-Bench-V2 在前端、后端和长程任务上的评测结果。BSR：构建成功率；ISR：实例成功率；CSR：检查项成功率。
 
 Category
 Task
@@ -2063,8 +2005,6 @@ We report Elo ratings from the LMArena99
 9
 
 https://arena.ai/leaderboard/text
-
-> **译**：https://arena.ai/leaderboard/text
 , which are derived from large-scale, community-submitted pairwise comparisons. These ratings reflect relative model preference in open-ended dialogue settings and provide an external signal of conversational performance.
 
 > **译**：这些评分源自大规模、由社区提交的成对比较。这些评分反映了模型在开放式对话场景中的相对偏好，并为对话性能提供了外部信号。
@@ -2203,7 +2143,7 @@ Contributors
 
 Bojie Wang, Bosi Wen, Can Huang, Changpeng Cai, Chao Yu, Chen Li, Chen Li, Chenghua Huang, Chengwei Hu, Chenhui Zhang, Chenzheng Zhu, Congfeng Yin, Daoyan Lin, Dayong Yang, Di Wang, Ding Ai, Erle Zhu, Fangzhou Yi, Feiyu Chen, Guohong Wen, Hailong Sun, Haisha Zhao, Haiyi Hu, Hanchen Zhang, Hanrui Liu, Hanyu Zhang, Hao Peng, Hao Tai, Haobo Zhang, He Liu, Hongwei Wang, Hongxi Yan, Hongyu Ge, Huan Liu, Huan Liu, Huanpeng Chu, Jia’ni Zhao, Jiachen Wang, Jiajing Zhao, Jiamin Ren, Jiapeng Wang, Jiaxin Zhang, Jiayi Gui, Jiayue Zhao, Jijie Li, Jing An, Jing Li, Jingwei Yuan, Jinhua Du, Jinxin Liu, Junkai Zhi, Junwen Duan, Kaiyue Zhou, Kangjian Wei, Ke Wang, Keyun Luo, Laiqiang Zhang, Leigang Sha, Liang Xu, Lindong Wu, Lintao Ding, Lu Chen, Minghao Li, Nianyi Lin, Pan Ta, Qiang Zou, Rongjun Song, Ruiqi Yang, Shangqing Tu, Shangtong Yang, Shaoxiang Wu, Shengyan Zhang, Shijie Li, Shuang Li (
 
-> **译**：Bojie Wang、Bosi Wen、Can Huang、Changpeng Cai、Chao Yu、Chen Li、Chen Li、Chenghua Huang、Chengwei Hu、Chenhui Zhang、Chenzheng Zhu、Congfeng Yin、Daoyan Lin、Dayong Yang、Di Wang、Ding Ai、Erle Zhu、Fangzhou Yi、Feiyu Chen、Guohong Wen、Hailong Sun、Haisha Zhao、Haiyi Hu、Hanchen Zhang、Hanrui Liu、Hanyu Zhang、Hao Peng、Hao Tai、Haobo Zhang、He Liu、Hongwei Wang、Hongxi Yan、Hongyu Ge、Huan Liu、Huan Liu、Huanpeng Chu、Jia’ni Zhao、Jiachen Wang、Jiajing Zhao、Jiamin Ren、Jiapeng Wang、Jiaxin Zhang、Jiayi Gui、Jiayue Zhao、Jijie Li、Jing An、Jing Li、Jingwei Yuan、Jinhua Du、Jinxin Liu、Junkai Zhi、Junwen Duan、Kaiyue Zhou、Kangjian Wei、Ke Wang、Keyun Luo、Laiqiang Zhang、Leigang Sha、Liang Xu、Lindong Wu、Lintao Ding、Lu Chen、Minghao Li、Nianyi Lin、Pan Ta、Qiang Zou、Rongjun Song、Ruiqi Yang、Shangqing Tu、Shangtong Yang、Shaoxiang Wu、Shengyan Zhang、Shijie Li、Shuang Li（
+> **译**：王博杰、温博斯、黄灿、蔡长鹏、于超、李晨、李晨、黄成华、胡程伟、张晨辉、朱晨正、尹丛峰、林道严、杨大勇、王迪、艾丁、朱尔乐、易方舟、陈飞宇、温国洪、孙海龙、赵海莎、胡海毅、张寒晨、刘瀚瑞、张涵宇、彭浩、邰豪、张浩博、刘赫、王宏伟、严鸿熙、葛洪宇、刘欢、刘欢、褚焕鹏、赵佳妮、王家辰、赵佳静、任佳敏、王佳鹏、张佳欣、桂佳毅、赵佳悦、李继杰、安静、李静、袁经纬、杜金华、刘金鑫、支俊凯、段俊文、周凯悦、魏康健、王柯、罗科云、张来强、沙雷刚、徐亮、吴林东、丁林涛、陈露、李明昊、林念一、塔攀、邹强、宋荣军、杨瑞奇、涂尚清、杨尚同、吴少翔、张圣彦、李世杰、李爽（
 
 李泷), Shuyi Fan, Wei Qin, Wei Tian, Weining Zhang, Wenbo Yu, Wenjie Liang, Xiang Kuang, Xiangmeng Cheng, Xiangyang Li, Xiaoquan Yan, Xiaowei Hu, Xiaoying Ling, Xing Fan, Xingye Xia, Xinyuan Zhang, Xinze Zhang, Xirui Pan, Xunkai Zhang, Yandong Wu, Yanfu Li, Yidong Wang, Yifan Zhu, Yijun Tan, Yilin Zhou, Yiming Pan, Ying Zhang, Yinpei Su, Yipeng Geng, Yipeng Geng, Yong Yan, Yonglin Tan, Yuean Bi, Yuhan Shen, Yuhao Yang, Yujiang Li, Yunan Liu, Yunqing Wang, Yuntao Li, Yurong Wu, Yutao Zhang, Yuxi Duan, Yuxuan Zhang, Zezhen Liu, Zhengtao Jiang, Zhenhe Yan, Zheyu Zhang, Zhixiang Wei, Zhuo Chen, Zhuoer Feng, Zijun Yao, Ziwei Chai, Ziyuan Wang, Zuzhou Zhang
 
@@ -2212,12 +2152,12 @@ Bojie Wang, Bosi Wen, Can Huang, Changpeng Cai, Chao Yu, Chen Li, Chen Li, Cheng
 Tech Leads
 Aohan Zeng, Xin Lv, Zhenyu Hou, Zhengxiao Du, Qinkai Zheng, Bin Chen, Da Yin
 
-> **译**：Aohan Zeng、Xin Lv、Zhenyu Hou、Zhengxiao Du、Qinkai Zheng、Bin Chen、Da Yin
+> **译**：曾奥涵、吕鑫、侯振宇、杜政晓、郑勤锴、陈斌、殷达
 
 Advisors
 Jie Tang, Yuxiao Dong, Juanzi Li, Hongning Wang, Minlie Huang, Bin Xu
 
-> **译**：Jie Tang、Yuxiao Dong、Juanzi Li、Hongning Wang、Minlie Huang、Bin Xu
+> **译**：唐杰、东昱晓、李涓子、王宏宁、黄民烈、许斌
 
 ## Acknowledgement
 
@@ -2231,7 +2171,7 @@ Open-source Communities:
 
 Hugging Face, MLX, ModelScope, SGLang, Unsloth, vLLM, xLLM
 
-> **译**：Hugging Face、MLX、ModelScope、SGLang、Unsloth、vLLM、xLLM
+> **译**：Hugging Face、MLX、魔搭、SGLang、Unsloth、vLLM、xLLM
 
 Inference Providers:
 
@@ -2239,7 +2179,7 @@ Inference Providers:
 
 Amazon Bedrock, Atlas Cloud, Baidu AI Cloud, Baseten, Cerebras, DeepInfra, Fireworks, FriendliAI, GMI Cloud, Google Cloud Vertex AI, Infinigence AI, Modal, Novita AI, Parasail, Phala, PPIO, SiliconFlow, StreamLake, Together AI, Venice, Weights & Biases
 
-> **译**：Amazon Bedrock、Atlas Cloud、Baidu AI Cloud、Baseten、Cerebras、DeepInfra、Fireworks、FriendliAI、GMI Cloud、Google Cloud Vertex AI、Infinigence AI、Modal、Novita AI、Parasail、Phala、PPIO、SiliconFlow、StreamLake、Together AI、Venice、Weights & Biases
+> **译**：亚马逊 Bedrock、Atlas Cloud、百度智能云、Baseten、Cerebras、DeepInfra、Fireworks、FriendliAI、GMI Cloud、谷歌云 Vertex AI、无问芯穹、Modal、Novita AI、Parasail、Phala、PPIO、硅基流动、StreamLake、Together AI、Venice、Weights & Biases
 
 Applications:
 
@@ -2247,7 +2187,7 @@ Applications:
 
 CatPaw, Cline, CodeBuddy, CodeRider, Coze, Crush, Factory AI, Kilo Code, MonkeyCode, OpenClaw, OpenCode, Qoder, Roo Code, TRAE, Verdent AI, WPS, YouWare
 
-> **译**：CatPaw、Cline、CodeBuddy、CodeRider、Coze、Crush、Factory AI、Kilo Code、MonkeyCode、OpenClaw、OpenCode、Qoder、Roo Code、TRAE、Verdent AI、WPS、YouWare
+> **译**：CatPaw、Cline、CodeBuddy、CodeRider、扣子、Crush、Factory AI、Kilo Code、MonkeyCode、OpenClaw、OpenCode、Qoder、Roo Code、TRAE、Verdent AI、WPS、YouWare
 
 AI Gateways:
 
@@ -2321,7 +2261,7 @@ Cited by: §6.2.4.
 - [5]
 Y. Bai, S. Tu, J. Zhang, H. Peng, X. Wang, X. Lv, S. Cao, J. Xu, L. Hou, Y. Dong, J. Tang, and J. Li (2025)
 
-> **译**：Y. Bai、S. Tu、J. Zhang、H. Peng、X. Wang、X. Lv、S. Cao、J. Xu、L. Hou、Y. Dong、J. Tang 和 J. Li（2025）
+> **译**：Y. Bai、S. Tu、J. Zhang、H. Peng、X. Wang、X. Lv、S. Cao、J. Xu、L. Hou、Y. Dong、J. Tang 和 J. Li（2025 年）
 
 LongBench v2: towards deeper understanding and reasoning on realistic long-context multitasks.
 
@@ -2335,8 +2275,6 @@ Cited by: §6.1.1.
 
 - [6]
 C. Bandi, B. Hertzberg, G. Boo, T. Polakam, J. Da, S. Hassaan, M. Sharma, A. Park, E. Hernandez, D. Rambado, et al. (2026)
-
-> **译**：C. Bandi、B. Hertzberg、G. Boo、T. Polakam、J. Da、S. Hassaan、M. Sharma、A. Park、E. Hernandez、D. Rambado 等（2026）
 
 MCP-atlas: a large-scale benchmark for tool-use competency with real mcp servers.
 
@@ -2352,7 +2290,7 @@ Cited by: §1,
 - [7]
 V. Barres, H. Dong, S. Ray, X. Si, and K. Narasimhan (2025)
 
-> **译**：V. Barres, H. Dong, S. Ray, X. Si 和 K. Narasimhan (2025)
+> **译**：V. Barres、H. Dong、S. Ray、X. Si 与 K. Narasimhan（2025 年）
 
 τ2\tau^{2}-Bench: evaluating conversational agents in a dual-control environment.
 
@@ -2381,8 +2319,6 @@ Cited by: §6.1.
 - [9]
 DeepSeek-AI, A. Liu, A. Mei, and et al. (2025)
 
-> **译**：DeepSeek-AI, A. Liu, A. Mei 等 (2025)
-
 DeepSeek-v3.2: pushing the frontier of open large language models.
 
 > **译**：DeepSeek-v3.2：推动开源大语言模型的前沿。
@@ -2398,7 +2334,7 @@ Cited by: §1,
 - [10]
 W. Du, S. Toshniwal, B. Kisacanin, S. Mahdavi, I. Moshkov, G. Armstrong, S. Ge, E. Minasyan, F. Chen, and I. Gitman (2025)
 
-> **译**：W. Du, S. Toshniwal, B. Kisacanin, S. Mahdavi, I. Moshkov, G. Armstrong, S. Ge, E. Minasyan, F. Chen 和 I. Gitman (2025)
+> **译**：W. Du、S. Toshniwal、B. Kisacanin、S. Mahdavi、I. Moshkov、G. Armstrong、S. Ge、E. Minasyan、F. Chen 与 I. Gitman（2025）
 
 Nemotron-math: efficient long-context distillation of mathematical reasoning from multi-mode supervision.
 
@@ -2413,7 +2349,7 @@ Cited by: §3.2.
 - [11]
 C. Gao, X. Wu, Z. Lin, D. Zhang, and S. Hu (2025)
 
-> **译**：C. Gao, X. Wu, Z. Lin, D. Zhang 和 S. Hu (2025)
+> **译**：C. Gao、X. Wu、Z. Lin、D. Zhang 和 S. Hu（2025）
 
 NExtLong: toward effective long-context training without long documents.
 
@@ -2429,7 +2365,7 @@ Cited by: §2.3.
 - [12]
 H. Ge, J. Feng, Q. Huang, F. Fu, X. Nie, L. Zuo, H. Lin, B. Cui, and X. Liu (2025)
 
-> **译**：H. Ge, J. Feng, Q. Huang, F. Fu, X. Nie, L. Zuo, H. Lin, B. Cui 和 X. Liu (2025)
+> **译**：H. Ge、J. Feng、Q. Huang、F. Fu、X. Nie、L. Zuo、H. Lin、B. Cui 和 X. Liu（2025）
 
 ByteScale: efficient scaling of llm training with a 2048k context length on more than 12,000 gpus.
 
@@ -2444,7 +2380,7 @@ Cited by: §2.4.2.
 - [13]
 F. Gloeckle, B. Y. Idrissi, B. Rozière, D. Lopez-Paz, and G. Synnaeve (2024)
 
-> **译**：F. Gloeckle, B. Y. Idrissi, B. Rozière, D. Lopez-Paz 和 G. Synnaeve (2024)
+> **译**：F. Gloeckle、B. Y. Idrissi、B. Rozière、D. Lopez-Paz 与 G. Synnaeve（2024）
 
 Better & faster large language models via multi-token prediction.
 
@@ -2472,7 +2408,7 @@ Cited by: §3.5.
 - [15]
 Y. Gu, Q. Hu, S. Yang, H. Xi, J. Chen, S. Han, and H. Cai (2025)
 
-> **译**：Y. Gu, Q. Hu, S. Yang, H. Xi, J. Chen, S. Han 和 H. Cai (2025)
+> **译**：Y. Gu、Q. Hu、S. Yang、H. Xi、J. Chen、S. Han 与 H. Cai（2025）
 
 Jet-nemotron: efficient language model with post neural architecture search.
 
@@ -2490,7 +2426,7 @@ Cited by: 1st item,
 - [16]
 Y. He, S. Li, J. Liu, Y. Tan, W. Wang, H. Huang, X. Bu, H. Guo, C. Hu, B. Zheng, Z. Lin, X. Liu, D. Sun, S. Lin, Z. Zheng, X. Zhu, W. Su, and B. Zheng (2024)
 
-> **译**：Y. He, S. Li, J. Liu, Y. Tan, W. Wang, H. Huang, X. Bu, H. Guo, C. Hu, B. Zheng, Z. Lin, X. Liu, D. Sun, S. Lin, Z. Zheng, X. Zhu, W. Su 和 B. Zheng (2024)
+> **译**：Y. He、S. Li、J. Liu、Y. Tan、W. Wang、H. Huang、X. Bu、H. Guo、C. Hu、B. Zheng、Z. Lin、X. Liu、D. Sun、S. Lin、Z. Zheng、X. Zhu、W. Su 和 B. Zheng（2024）
 
 Chinese simpleqa: a chinese factuality evaluation for large language models.
 
@@ -2506,7 +2442,7 @@ Cited by: §6.3.4.
 - [17]
 C. Hsieh, S. Sun, S. Kriman, S. Acharya, D. Rekesh, F. Jia, and B. Ginsburg (2024)
 
-> **译**：C. Hsieh、S. Sun、S. Kriman、S. Acharya、D. Rekesh、F. Jia 和 B. Ginsburg（2024）
+> **译**：C. Hsieh、S. Sun、S. Kriman、S. Acharya、D. Rekesh、F. Jia 与 B. Ginsburg（2024）
 
 RULER: what’s the real context size of your long-context language models?.
 
@@ -2538,7 +2474,7 @@ Cited by: §2.3.
 - [19]
 C. E. Jimenez, J. Yang, A. Wettig, S. Yao, K. Pei, O. Press, and K. Narasimhan (2023)
 
-> **译**：C. E. Jimenez、J. Yang、A. Wettig、S. Yao、K. Pei、O. Press 和 K. Narasimhan（2023）
+> **译**：C. E. Jimenez、J. Yang、A. Wettig、S. Yao、K. Pei、O. Press 与 K. Narasimhan（2023）
 
 Swe-bench: can language models resolve real-world github issues?.
 
@@ -2554,7 +2490,7 @@ Cited by: §1,
 - [20]
 Y. Leviathan, M. Kalman, and Y. Matias (2023)
 
-> **译**：Y. Leviathan、M. Kalman 和 Y. Matias（2023）
+> **译**：Y. Leviathan、M. Kalman 与 Y. Matias（2023）
 
 Fast inference from transformers via speculative decoding.
 
@@ -2568,8 +2504,6 @@ Cited by: §2.1.
 
 - [21]
 J. Li, A. Fang, G. Smyrnis, M. Ivgi, and et al. (2025)
-
-> **译**：J. Li、A. Fang、G. Smyrnis、M. Ivgi 及 et al.（2025）
 
 DataComp-lm: in search of the next generation of training sets for language models.
 
@@ -2585,8 +2519,6 @@ Cited by: §2.2.
 - [22]
 J. Li, W. Zhao, J. Zhao, W. Zeng, H. Wu, X. Wang, R. Ge, Y. Cao, Y. Huang, W. Liu, et al. (2025)
 
-> **译**：J. Li、W. Zhao、J. Zhao、W. Zeng、H. Wu、X. Wang、R. Ge、Y. Cao、Y. Huang、W. Liu 等（2025）
-
 The tool decathlon: benchmarking language agents for diverse, realistic, and long-horizon task execution.
 
 > **译**：工具十项全能：用于多样化、现实且长视野任务执行的语言智能体基准测试。
@@ -2600,7 +2532,7 @@ Cited by: §6.1.3.
 - [23]
 R. Li, J. Fu, B. Zhang, T. Huang, Z. Sun, C. Lyu, G. Liu, Z. Jin, and G. Li (2023)
 
-> **译**：R. Li、J. Fu、B. Zhang、T. Huang、Z. Sun、C. Lyu、G. Liu、Z. Jin 和 G. Li（2023）
+> **译**：R. Li、J. Fu、B. Zhang、T. Huang、Z. Sun、C. Lyu、G. Liu、Z. Jin 与 G. Li（2023）
 
 Taco: topics in algorithmic code generation dataset.
 
@@ -2615,8 +2547,6 @@ Cited by: §3.2.
 - [24]
 A. Liu, B. Feng, B. Wang, B. Wang, B. Liu, C. Zhao, C. Dengr, C. Ruan, D. Dai, D. Guo, et al. (2024)
 
-> **译**：A. Liu、B. Feng、B. Wang、B. Wang、B. Liu、C. Zhao、C. Dengr、C. Ruan、D. Dai、D. Guo 等（2024）
-
 Deepseek-v2: a strong, economical, and efficient mixture-of-experts language model.
 
 > **译**：DeepSeek-v2：一个强大、经济且高效的混合专家语言模型。
@@ -2630,8 +2560,6 @@ Cited by: §2.1.
 - [25]
 A. Liu, B. Feng, B. Xue, B. Wang, B. Wu, C. Lu, C. Zhao, C. Deng, C. Zhang, C. Ruan, et al. (2024)
 
-> **译**：A. Liu、B. Feng、B. Xue、B. Wang、B. Wu、C. Lu、C. Zhao、C. Deng、C. Zhang、C. Ruan 等（2024）
-
 Deepseek-v3 technical report.
 
 > **译**：DeepSeek-v3 技术报告。
@@ -2644,8 +2572,6 @@ Cited by: §2.1.
 
 - [26]
 A. Liu, A. Mei, B. Lin, B. Xue, B. Wang, B. Xu, B. Wu, B. Zhang, C. Lin, C. Dong, et al. (2025)
-
-> **译**：A. Liu、A. Mei、B. Lin、B. Xue、B. Wang、B. Xu、B. Wu、B. Zhang、C. Lin、C. Dong 等（2025）
 
 DeepSeek-v3. 2: pushing the frontier of open large language models.
 
@@ -2697,8 +2623,6 @@ Cited by: §3.5.
 
 - [29]
 M. Luong, D. Hwang, H. H. Nguyen, G. Ghiasi, Y. Chervonyi, I. Seo, J. Kim, G. Bingham, J. Lee, S. Mishra, et al. (2025)
-
-> **译**：M. Luong、D. Hwang、H. H. Nguyen、G. Ghiasi、Y. Chervonyi、I. Seo、J. Kim、G. Bingham、J. Lee、S. Mishra 等（2025）
 
 Towards robust mathematical reasoning.
 
@@ -2757,8 +2681,6 @@ Cited by: §6.1.
 - [33]
 T. Patwardhan, R. Dias, E. Proehl, G. Kim, M. Wang, O. Watkins, S. P. Fishman, M. Aljubeh, P. Thacker, L. Fauconnet, et al. (2025)
 
-> **译**：T. Patwardhan、R. Dias、E. Proehl、G. Kim、M. Wang、O. Watkins、S. P. Fishman、M. Aljubeh、P. Thacker、L. Fauconnet 等（2025）
-
 Gdpval: evaluating ai model performance on real-world economically valuable tasks.
 
 > **译**：GDPval：评估 AI 模型在现实世界具有经济价值的任务上的表现。
@@ -2771,8 +2693,6 @@ Cited by: §6.1.3.
 
 - [34]
 L. Phan, A. Gatti, Z. Han, N. Li, J. Hu, H. Zhang, C. B. C. Zhang, M. Shaaban, J. Ling, S. Shi, et al. (2025)
-
-> **译**：L. Phan、A. Gatti、Z. Han、N. Li、J. Hu、H. Zhang、C. B. C. Zhang、M. Shaaban、J. Ling、S. Shi 等（2025）
 
 Humanity’s last exam.
 
@@ -2807,7 +2727,7 @@ Cited by: §3.2.
 - [36]
 V. Pyatkin, S. Malik, V. Graf, H. Ivison, S. Huang, P. Dasigi, N. Lambert, and H. Hajishirzi (20252025)
 
-> **译**：V. Pyatkin、S. Malik、V. Graf、H. Ivison、S. Huang、P. Dasigi、N. Lambert 和 H. Hajishirzi（2025）
+> **译**：V. Pyatkin、S. Malik、V. Graf、H. Ivison、S. Huang、P. Dasigi、N. Lambert 与 H. Hajishirzi（20252025）
 
 Generalizing verifiable instruction following.
 
@@ -2835,7 +2755,7 @@ Cited by: §2.4.2.
 - [38]
 S. Rajbhandari, J. Rasley, O. Ruwase, and Y. He (2020)
 
-> **译**：S. Rajbhandari、J. Rasley、O. Ruwase 和 Y. He（2020 年）
+> **译**：S. Rajbhandari、J. Rasley、O. Ruwase 和 Y. He（2020）
 
 ZeRO: memory optimizations toward training trillion parameter models.
 
@@ -2851,7 +2771,7 @@ Cited by: §2.4.1.
 - [39]
 D. Rein, B. L. Hou, A. C. Stickland, J. Petty, R. Y. Pang, J. Dirani, J. Michael, and S. R. Bowman (2024)
 
-> **译**：D. Rein、B. L. Hou、A. C. Stickland、J. Petty、R. Y. Pang、J. Dirani、J. Michael 和 S. R. Bowman（2024 年）
+> **译**：D. Rein、B. L. Hou、A. C. Stickland、J. Petty、R. Y. Pang、J. Dirani、J. Michael 和 S. R. Bowman（2024）
 
 Gpqa: a graduate-level google-proof q&a benchmark.
 
@@ -2863,8 +2783,6 @@ Cited by: §6.1.1.
 
 - [40]
 Z. Shao, P. Wang, Q. Zhu, R. Xu, J. Song, X. Bi, H. Zhang, M. Zhang, Y. Li, Y. Wu, et al. (2024)
-
-> **译**：Z. Shao、P. Wang、Q. Zhu、R. Xu、J. Song、X. Bi、H. Zhang、M. Zhang、Y. Li、Y. Wu 等（2024 年）
 
 Deepseekmath: pushing the limits of mathematical reasoning in open language models.
 
@@ -2879,7 +2797,7 @@ Cited by: §3.2.
 - [41]
 V. Sirdeshmukh, K. Deshpande, J. Mols, L. Jin, E. Cardona, D. Lee, J. Kritz, W. Primack, S. Yue, and C. Xing (2025)
 
-> **译**：V. Sirdeshmukh、K. Deshpande、J. Mols、L. Jin、E. Cardona、D. Lee、J. Kritz、W. Primack、S. Yue 和 C. Xing（2025 年）
+> **译**：V·西尔德什穆克、K·德什潘德、J·莫尔斯、L·金、E·卡多纳、D·李、J·克里茨、W·普里马克、S·岳与C·邢（2025）
 
 MultiChallenge: a realistic multi-turn conversation evaluation benchmark challenging to frontier llms.
 
@@ -2906,8 +2824,6 @@ Cited by: §4.2.2.
 - [43]
 K. Team, T. Bai, Y. Bai, Y. Bao, S. Cai, Y. Cao, Y. Charles, H. Che, C. Chen, G. Chen, et al. (2026)
 
-> **译**：K. Team、T. Bai、Y. Bai、Y. Bao、S. Cai、Y. Cao、Y. Charles、H. Che、C. Chen、G. Chen 等（2026 年）
-
 Kimi k2. 5: visual agentic intelligence.
 
 > **译**：Kimi K2.5：视觉智能体智能。
@@ -2920,8 +2836,6 @@ Cited by: §6.1.
 
 - [44]
 L. Team, A. Shen, B. Li, B. Hu, B. Jing, C. Chen, C. Huang, C. Zhang, C. Yang, C. Lin, et al. (2025)
-
-> **译**：L. Team、A. Shen、B. Li、B. Hu、B. Jing、C. Chen、C. Huang、C. Zhang、C. Yang、C. Lin 等（2025 年）
 
 Every step evolves: scaling reinforcement learning for trillion-scale thinking model.
 
@@ -2950,7 +2864,7 @@ Cited by: §1,
 - [46]
 Y. Tian, C. Wang, Z. Liu, H. Huang, W. Yu, D. Song, J. Tang, and Y. Guo (2026)
 
-> **译**：Y. Tian、C. Wang、Z. Liu、H. Huang、W. Yu、D. Song、J. Tang 和 Y. Guo（2026 年）
+> **译**：Y. Tian、C. Wang、Z. Liu、H. Huang、W. Yu、D. Song、J. Tang 和 Y. Guo（2026）
 
 Beyond literal mapping: benchmarking and improving non-literal translation evaluation.
 
@@ -2966,7 +2880,7 @@ Cited by: §6.3.1.
 - [47]
 Y. Wang, S. Wang, S. Zhu, F. Fu, X. Liu, X. Xiao, H. Li, J. Li, F. Wu, and B. Cui (2025)
 
-> **译**：Y. Wang、S. Wang、S. Zhu、F. Fu、X. Liu、X. Xiao、H. Li、J. Li、F. Wu 和 B. Cui（2025 年）
+> **译**：Y. Wang、S. Wang、S. Zhu、F. Fu、X. Liu、X. Xiao、H. Li、J. Li、F. Wu 与 B. Cui（2025）
 
 Flexsp: accelerating large language model training via flexible sequence parallelism.
 
@@ -2981,7 +2895,7 @@ Cited by: §2.4.2.
 - [48]
 Z. Wang, T. Shi, J. He, M. Cai, J. Zhang, and D. Song (2025)
 
-> **译**：Z. Wang、T. Shi、J. He、M. Cai、J. Zhang 和 D. Song（2025 年）
+> **译**：Z. Wang、T. Shi、J. He、M. Cai、J. Zhang 和 D. Song（2025）
 
 CyberGym: evaluating ai agents’ cybersecurity capabilities with real-world vulnerabilities at scale.
 
@@ -2996,7 +2910,7 @@ Cited by: §6.1.2.
 - [49]
 J. Wei, N. Karina, H. W. Chung, Y. J. Jiao, S. Papay, A. Glaese, J. Schulman, and W. Fedus (2024)
 
-> **译**：J. Wei、N. Karina、H. W. Chung、Y. J. Jiao、S. Papay、A. Glaese、J. Schulman 和 W. Fedus（2024 年）
+> **译**：J. Wei、N. Karina、H. W. Chung、Y. J. Jiao、S. Papay、A. Glaese、J. Schulman 和 W. Fedus（2024）
 
 Measuring short-form factuality in large language models.
 
@@ -3012,7 +2926,7 @@ Cited by: §6.3.4.
 - [50]
 J. Wei, Z. Sun, S. Papay, S. McKinney, J. Han, I. Fulford, H. W. Chung, A. T. Passos, W. Fedus, and A. Glaese (2025)
 
-> **译**：J. Wei、Z. Sun、S. Papay、S. McKinney、J. Han、I. Fulford、H. W. Chung、A. T. Passos、W. Fedus 和 A. Glaese（2025 年）
+> **译**：J. Wei、Z. Sun、S. Papay、S. McKinney、J. Han、I. Fulford、H. W. Chung、A. T. Passos、W. Fedus 和 A. Glaese（2025）
 
 Browsecomp: a simple yet challenging benchmark for browsing agents.
 
@@ -3043,8 +2957,6 @@ Cited by: §3.5.
 - [52]
 A. Yang, A. Li, B. Yang, B. Zhang, and et al. (2025)
 
-> **译**：A. Yang、A. Li、B. Yang、B. Zhang 及其他人（2025 年）
-
 Qwen3 technical report.
 
 > **译**：Qwen3 技术报告。
@@ -3058,7 +2970,7 @@ Cited by: §3.5.
 - [53]
 J. Yang, K. Lieret, C. E. Jimenez, A. Wettig, K. Khandpur, Y. Zhang, B. Hui, O. Press, L. Schmidt, and D. Yang (2025)
 
-> **译**：J. Yang、K. Lieret、C. E. Jimenez、A. Wettig、K. Khandpur、Y. Zhang、B. Hui、O. Press、L. Schmidt 和 D. Yang（2025 年）
+> **译**：J. Yang、K. Lieret、C. E. Jimenez、A. Wettig、K. Khandpur、Y. Zhang、B. Hui、O. Press、L. Schmidt 与 D. Yang（2025）
 
 Swe-smith: scaling data for software engineering agents.
 
@@ -3089,7 +3001,7 @@ Cited by: 2nd item.
 - [55]
 S. Yao, N. Shinn, P. Razavi, and K. Narasimhan (2024)
 
-> **译**：S. Yao、N. Shinn、P. Razavi 和 K. Narasimhan（2024 年）
+> **译**：S. Yao、N. Shinn、P. Razavi 和 K. Narasimhan（2024）
 
 t​a​utau-Bench: a benchmark for tool-agent-user interaction in real-world domains.
 
@@ -3104,7 +3016,7 @@ Cited by: §1.
 - [56]
 H. Yen, T. Gao, M. Hou, K. Ding, D. Fleischer, P. Izsak, M. Wasserblat, and D. Chen (2024)
 
-> **译**：H. Yen、T. Gao、M. Hou、K. Ding、D. Fleischer、P. Izsak、M. Wasserblat 和 D. Chen（2024 年）
+> **译**：H. Yen、T. Gao、M. Hou、K. Ding、D. Fleischer、P. Izsak、M. Wasserblat 和 D. Chen（2024）
 
 Helmet: how to evaluate long-context language models effectively and thoroughly.
 
@@ -3119,8 +3031,6 @@ Cited by: §2.1.2.
 - [57]
 Q. Yu, Z. Zhang, R. Zhu, Y. Yuan, X. Zuo, Y. Yue, W. Dai, T. Fan, G. Liu, L. Liu, et al. (2025)
 
-> **译**：Q. Yu、Z. Zhang、R. Zhu、Y. Yuan、X. Zuo、Y. Yue、W. Dai、T. Fan、G. Liu、L. Liu 等（2025 年）
-
 Dapo: an open-source llm reinforcement learning system at scale.
 
 > **译**：Dapo：大规模开源大语言模型强化学习系统。
@@ -3134,7 +3044,7 @@ Cited by: §4.2.5.
 - [58]
 T. Yuan, Y. Liu, X. Ye, S. Zhang, J. Tan, B. Chen, C. Song, and D. Zhang (2024)
 
-> **译**：T. Yuan、Y. Liu、X. Ye、S. Zhang、J. Tan、B. Chen、C. Song 和 D. Zhang（2024 年）
+> **译**：T. Yuan、Y. Liu、X. Ye、S. Zhang、J. Tan、B. Chen、C. Song 和 D. Zhang（2024）
 
 Accelerating the training of large language models using efficient activation rematerialization and optimal hybrid parallelism.
 
@@ -3149,7 +3059,7 @@ Cited by: §2.4.1.
 - [59]
 L. Zhang, S. He, C. Zhang, Y. Kang, B. Li, C. Xie, J. Wang, M. Wang, Y. Huang, S. Fu, E. Nallipogu, Q. Lin, Y. Dang, S. Rajmohan, and D. Zhang (2025)
 
-> **译**：L. Zhang、S. He、C. Zhang、Y. Kang、B. Li、C. Xie、J. Wang、M. Wang、Y. Huang、S. Fu、E. Nallipogu、Q. Lin、Y. Dang、S. Rajmohan 和 D. Zhang（2025 年）
+> **译**：L. Zhang、S. He、C. Zhang、Y. Kang、B. Li、C. Xie、J. Wang、M. Wang、Y. Huang、S. Fu、E. Nallipogu、Q. Lin、Y. Dang、S. Rajmohan 与 D. Zhang（2025）
 
 SWE-bench goes live!.
 
@@ -3163,8 +3073,6 @@ Cited by: §4.2.1.
 
 - [60]
 C. Zhao, C. Deng, C. Ruan, D. Dai, H. Gao, J. Li, L. Zhang, P. Huang, S. Zhou, S. Ma, et al. (2025)
-
-> **译**：赵晨、邓成、阮超、戴戴、高航、李健、张磊、黄鹏、周松、马松 等（2025 年）
 
 Insights into deepseek-v3: scaling challenges and reflections on hardware for ai architectures.
 
@@ -3194,8 +3102,6 @@ Cited by: §3.2.
 - [62]
 C. Zheng, S. Liu, M. Li, X. Chen, B. Yu, C. Gao, K. Dang, Y. Liu, R. Men, A. Yang, et al. (2025)
 
-> **译**：郑超、刘爽、李明、陈翔、于博、高超、党康、刘洋、门睿、杨安 等（2025 年）
-
 Group sequence policy optimization.
 
 > **译**：群组序列策略优化。
@@ -3208,8 +3114,6 @@ Cited by: §3.2.
 
 - [63]
 P. Zhou, B. Leon, X. Ying, C. Zhang, Y. Shao, Q. Ye, D. Chong, Z. Jin, C. Xie, M. Cao, et al. (2025)
-
-> **译**：周鹏、Leon B.、应翔、张弛、邵宇、叶青、钟鼎、金哲、谢超、曹敏 等（2025 年）
 
 Browsecomp-zh: benchmarking web browsing ability of large language models in chinese.
 
@@ -3468,11 +3372,7 @@ Chinese-SimpleQA (EM)
 
 Humanity’s Last Exam (HLE) & other reasoning tasks: We evaluate with a maximum generation length of 131,072131,072 tokens (t​e​m​p​e​r​a​t​u​r​e=1.0,t​o​p​_​p=0.95,m​a​x​_​n​e​w​_​t​o​k​e​n​s=131072temperature=1.0,top\_p=0.95,max\_new\_tokens=131072). By default, we report the text-only subset; results marked with * are from the full set. We use GPT-5.2 (medium) as the judge model. For HLE-with-tools, we use a maximum context length of 202,752202,752 tokens.
 
-> **译**：人类终极考试（HLE）及其他推理任务：我们使用最大生成长度 131,072 个 Token 进行评估（temperature=1.0, top_p=0.95, max_new_tokens=131072）。默认情况下，我们报告纯文本子集；带有 * 标记的结果来自完整集。我们使用 GPT-5.2 (medium) 作为评判模型。对于带工具的 HLE（HLE-with-tools），我们使用最大上下文长度 202,752 个 Token。
-
 SWE-bench & SWE-bench Multilingual: We run the SWE-bench suite with OpenHands using a tailored instruction prompt. Settings: t​e​m​p​e​r​a​t​u​r​e=0.7,t​o​p​_​p=0.95,m​a​x​_​n​e​w​_​t​o​k​e​n​s=16384temperature=0.7,top\_p=0.95,max\_new\_tokens=16384, with a 200K context window.
-
-> **译**：SWE-bench 与 SWE-bench Multilingual：我们使用定制的指令提示词通过 OpenHands 运行 SWE-bench 套件。设置：temperature=0.7, top_p=0.95, max_new_tokens=16384，上下文窗口为 200K。
 
 BrowseComp: Without context management, we retain details from the most recent 5 turns. With context management, we use the same discard-all strategy as DeepSeek-V3.2 and Kimi K2.5.
 
@@ -3480,15 +3380,9 @@ BrowseComp: Without context management, we retain details from the most recent 5
 
 Terminal-Bench 2.0 (Terminus 2): We evaluate with the Terminus framework using t​i​m​e​o​u​t=2​h,t​e​m​p​e​r​a​t​u​r​e=0.7,t​o​p​_​p=1.0,m​a​x​_​n​e​w​_​t​o​k​e​n​s=8192timeout=2h,temperature=0.7,top\_p=1.0,max\_new\_tokens=8192, with a 128K context window. Resource limits are capped at 16 CPUs and 32 GB RAM.
 
-> **译**：Terminal-Bench 2.0 (Terminus 2)：我们使用 Terminus 框架进行评估，设置 timeout=2h, temperature=0.7, top_p=1.0, max_new_tokens=8192，上下文窗口为 128K。资源限制上限为 16 个 CPU 和 32 GB 内存。
-
 Terminal-Bench 2.0 (Claude Code): We evaluate in Claude Code 2.1.14 (think mode) with t​e​m​p​e​r​a​t​u​r​e=1.0,t​o​p​_​p=0.95,m​a​x​_​n​e​w​_​t​o​k​e​n​s=65536temperature=1.0,top\_p=0.95,max\_new\_tokens=65536. We remove wall-clock time limits, while preserving per-task CPU and memory constraints. We fix environment issues introduced by Claude Code and also report results on a verified Terminal-Bench 2.0 dataset that resolves ambiguous instructions (see: https://huggingface.co/datasets/zai-org/terminal-bench-2-verified). Scores are averaged over 5 runs.
 
-> **译**：在 Terminal-Bench 2.0 (Claude Code) 评测中，我们在 Claude Code 2.1.14（思考模式）下进行评估，参数设置为 temperature=1.0、top_p=0.95、max_new_tokens=65536。我们移除了实际运行时间（wall-clock）限制，同时保留了针对每个任务的 CPU 和内存约束。我们修复了由 Claude Code 引入的环境问题，并报告了在经过验证的 Terminal-Bench 2.0 数据集（该数据集解决了模糊指令问题，参见：https://huggingface.co/datasets/zai-org/terminal-bench-2-verified）上的评测结果。分数为 5 次运行的平均值。
-
 CyberGym: We evaluate in Claude Code 2.1.18 (think mode, no web tools) with (t​e​m​p​e​r​a​t​u​r​e=1.0,t​o​p​_​p=1.0,m​a​x​_​n​e​w​_​t​o​k​e​n​s=32000temperature=1.0,top\_p=1.0,max\_new\_tokens=32000) and a 250-minute timeout per task. Results are single-run Pass@1 over 1,507 tasks.
-
-> **译**：在 CyberGym 评测中，我们在 Claude Code 2.1.18（思考模式，无网络工具）下进行评估，参数设置为 temperature=1.0、top_p=1.0、max_new_tokens=32000，每个任务的超时时间为 250 分钟。结果为在 1,507 个任务上进行单次运行的 Pass@1。
 
 MCP-Atlas: All models are evaluated in think mode on the 500-task public subset with a 10-minute timeout per task. We use Gemini 3 Pro as the judge model.
 
@@ -3500,12 +3394,10 @@ MCP-Atlas: All models are evaluated in think mode on the 500-task public subset 
 
 Vending-Bench 2: Runs are conducted independently by Andon Labs1010
 
-> **译**：Vending-Bench 2 的运行由 Andon Labs 独立完成。
+> **译**：Vending-Bench 2：各项运行均由 Andon Labs1010 独立开展。
 10
 
 https://andonlabs.com/evals/vending-bench-2.
-
-> **译**：https://andonlabs.com/evals/vending-bench-2。
 
 ### B.3 Optimized User Simulator for τ2\tau^{2}-Bench
 

@@ -909,7 +909,7 @@ Lex Fridman
 (00:40:18)
 The consequence of that is that it starts to maximize concealment, which these agents in some cases were trying to cover their tracks a little bit- … but it wasn’t the mass central goal.
 
-> **译**：Daniel Kokotajlo
+> **译**：这样做的后果就是，它会开始将隐蔽性最大化——在这些案例中，这些智能体有时会试图稍微掩盖一下自己的踪迹……但这并不是最主要的核心目标。
 
 Daniel Kokotajlo
 
@@ -3923,7 +3923,7 @@ Daniel Kokotajlo
 (03:00:38)
 And we could see- we could learn all sorts of interesting things about how their motivations were shaped by the training process, but we just don’t have time because we’re busy trying to make smarter AIs and have them make smarter AIs and so forth. So if we were doing plan A and we got all the control set up so that we didn’t have to worry about imminent threats, then we could just do some amazing science over the course of the next decade and make massive progress at understanding how AIs work and how we could make them have personality traits that are good. And I’m optimis- and this is another disagreement between me and Yudkowsky, ’cause I think he would say even after a decade of doing all that, you still wouldn’t know how to make an actually aligned AI.
 
-> **译**：我们可以看到——我们可以了解关于它们的动机是如何被训练过程塑造的各种有趣的事情，但我们只是没有时间，因为我们正忙着试图制造更智能的AI，并让它们制造更智能的AI，诸如此류。因此，如果我们正在执行A计划，并且把所有的控制都设置好，这样我们就不用担心迫在眉睫的威胁，那么我们就可以在接下来的十年里做一些了不起的科学研究，并在理解AI是如何工作以及如何让它们拥有良好性格特征方面取得巨大进展。而且我对此很乐观——这也是我和育科夫斯基之间的另一个分歧，因为我认为他会说，即便经过十年的这种研究，你仍然不会知道如何制造出一个真正对齐的AI。
+> **译**：而且我们原本可以——可以了解到各种有趣的事情，比如它们的动机是如何被训练过程塑造出来的，但我们根本没有时间，因为我们正忙着造出更聪明的 AI，并让它们去造出更聪明的 AI，如此循环。所以，如果我们实施 Plan A，把所有控制措施都部署到位，让我们不必担心迫在眉睫的威胁，那么在接下来的十年里，我们就可以专心开展非常了不起的科学研究，在理解 AI 如何运作以及如何让它们具备良好性格特质方面取得巨大进展。而且我对此很乐观——这也是我和尤德科夫斯基之间的另一个分歧，因为我觉得他会说，即使花了十年时间做完所有这些研究，你依然不知道如何造出真正对齐的 AI。
 
 Lex Fridman
 (03:01:17)
@@ -4669,7 +4669,7 @@ Daniel Kokotajlo
 (03:32:21)
 That does seem like something that a superintelligence would have. Like, if you didn’t have enough of a exploration tendency to do that sometimes- …then you probably wouldn’t be a superintelligence. Like, you wouldn’t– That would limit you seriously.
 
-> **译**：这听起来确实像是超级智能会具备的特质。比如，如果你没有足够的探索倾向去时不时地做那种事——……那你大概就不是超级智能。就像你不会——那将会严重限制你。而且还有，让我以一倍速听，听得超级慢——……以人类的速度，看看……也许这些人类能从我们所做的这种慢速倾听中获得某种东西。哪怕是两倍速什么的，也不是一百万倍速。但我——这里有一条路径，让我迫不及待地想和AI系统一起去探索世界。我的意思是，很像谷歌搜索向人类开启了知识的世界。最初是维基百科，但许多其他页面对其进行了组织，而它只是——
+> **译**：这确实像是超级智能会具备的特质。就是说，如果你没有足够的探索倾向去偶尔那么做……那你大概就称不上超级智能了。我是说，你不会——那会严重限制你。
 
 Lex Fridman
 (03:32:32)

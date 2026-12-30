@@ -10,7 +10,7 @@
 
 Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg* (Anthropic), Guy Weissenberg (EPFL)
 
-> **译**：Alex Allain（Anthropic）、Alessandro Chiesa（EPFL、StarkWare）、Miranda Christ（MIT、RESI）、Rahul Dalal（Anthropic）、Giacomo Fenzi（EPFL）、Ben Mayer（Anthropic Fellows Program、MIT）、Roy Rinberg*（Anthropic）、Guy Weissenberg（EPFL）
+> **译**：Alex Allain（Anthropic）、Alessandro Chiesa（洛桑联邦理工学院、StarkWare）、Miranda Christ（麻省理工学院、RESI）、Rahul Dalal（Anthropic）、Giacomo Fenzi（洛桑联邦理工学院）、Ben Mayer（Anthropic 研究员项目、麻省理工学院）、Roy Rinberg*（Anthropic）、Guy Weissenberg（洛桑联邦理工学院）
 
 Authors are listed in alphabetical order. *Lead author.
 
@@ -393,7 +393,7 @@ For concreteness, we describe a class containing multiple models, similar to Lla
 
 model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
 
-> **译**：model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
+> **译**：模型 LlamaLike { ... 私有参数 d_model <= 5632，私有参数 heads <= 512，私有参数 kv_heads <= 32，私有参数 d_ff <= 32768，私有参数 experts <= 256，私有参数 d_expert <= 8192，私有参数 depth <= 48；attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...)；mlp = MLP(hidden = d_ff, ...)；half = MLP(hidden = d_expert, ...)；moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half)；layers = depth * [[attn, mlp | moe]] }；模型 NemotronLike { ... }；模型类 Class = LlamaLike | NemotronLike
 
 In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
 

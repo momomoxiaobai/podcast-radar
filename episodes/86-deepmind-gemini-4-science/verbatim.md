@@ -10,7 +10,6 @@
 
 Dec 15, 2026
 
-|
 - x.com
 - Facebook
 - LinkedIn
@@ -25,7 +24,6 @@ Google DeepMind Science team
 
 > **译**：Google DeepMind 科学团队
 
- Share
 - x.com
 - Facebook
 - LinkedIn
@@ -103,7 +101,7 @@ Read the full report.
 
 H2423 — Epidemic C. difficile R20291 Surface Coat
 
-> **译**：H2423 — 艰难梭菌 R20291 表面外壳（C. difficile R20291 Surface Coat）
+> **译**：H2423 — 流行性艰难梭菌 R20291 表面被膜
 
 ## Engineering enzymes — from industrial reactions to Rubisco
 

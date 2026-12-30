@@ -732,7 +732,7 @@
 
 **Lex** `[01:04:51]`: Arvid, you wrote a blog post Shadow Workspace: Iterating on Code in the Background. So what&#8217;s going on [inaudible 01:04:59]?
 
-> **译**：Lex：`[01:04:51]`: Arvid，你写过一篇博客文章《影子工作空间：在后台迭代代码》（Shadow Workspace: Iterating on Code in the Background）。那么这里面究竟是怎么回事 `[inaudible 01:04:59]`？
+> **译**：`[01:04:51]`：Arvid，你写了一篇博客文章《Shadow Workspace：在后台迭代代码》。那么这到底是怎么回事（听不清 01:04:59）？
 
 **Arvid** `[01:04:58]`: So to be clear, we want there to be a lot of stuff happening in the background, and we&#8217;re experimenting with a lot of things. Right now, we don&#8217;t have much stuff happening other than the cache warming or figuring out the right context that goes into your command key prompts for example. But the idea is if you can actually spend computation in the background, then you can help the user maybe at a slightly longer time horizon than just predicting the next few lines that you&#8217;re going to make. But actually in the next 10 minutes, what are you going to make? And by doing it in background, you can spend more computation doing that. And so the idea of the Shadow Workspace that we implemented, and we use it internally for experiments is that to actually get advantage of doing stuff in the background, you want some kind of feedback signal to give back to the model because otherwise you can get higher performance by just letting the model think for longer, and so o1 is a good example of that.
 

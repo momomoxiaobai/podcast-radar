@@ -10,7 +10,7 @@
 
 Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli
 
-> **译**：Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain 和 Deep Ganguli
+> **译**：安德鲁·霍尔、海伦·王、卡罗琳·邹、迈尔斯·麦凯恩和迪普·甘古利
 
 Political economy is the study of how human societies make collective decisions and govern themselves. A foundational idea in the field is that people with a shared goal can produce bad results for the group even when they each act sensibly. At Anthropic, we’ve seen similar collective failures emerge in our internal multi-agent systems—where groups of AI agents work together in teams ranging from a few to thousands.
 
@@ -591,16 +591,14 @@ See Appendices A–D here, and view the code here.
 
 Written by Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, and Deep Ganguli.
 
-> **译**：作者：Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain 和 Deep Ganguli。
+> **译**：由 Andrew Hall、Helen Wang、Carolyn Zou、Miles McCain 和 Deep Ganguli 撰写。
 
 ### Acknowledgments
 
 We’re also grateful to Matt Botvinick, Keir Bradwell, Jack Clark, Adam Farina, Sofia Feld, Daniel Ford, Hanah Ho, Andrew Koh, Kerry Persen, Heather Whitney, Blake Wilson, and Charles Yang for their contributions.
 
-> **译**：我们还要感谢 Matt Botvinick、Keir Bradwell、Jack Clark、Adam Farina、Sofia Feld、Daniel Ford、Hanah Ho、Andrew Koh、Kerry Persen、Heather Whitney、Blake Wilson 和 Charles Yang 的贡献。
+> **译**：我们也感谢 Matt Botvinick、Keir Bradwell、Jack Clark、Adam Farina、Sofia Feld、Daniel Ford、Hanah Ho、Andrew Koh、Kerry Persen、Heather Whitney、Blake Wilson 和 Charles Yang 所作的贡献。
 
 ### Citation
 
 @online{anthropic2026multiagentgovernance, author = {Andrew Hall and Helen Wang and Carolyn Zou and Miles McCain and Deep Ganguli}, title = {The political economy of multi-agent governance}, date = {2026-12-09}, year = {2026}, url = {https://www.anthropic.com/research/multi-agent-governance}, }
-
-> **译**：@online{anthropic2026multiagentgovernance, author = {Andrew Hall and Helen Wang and Carolyn Zou and Miles McCain and Deep Ganguli}, title = {The political economy of multi-agent governance}, date = {2026-12-09}, year = {2026}, url = {https://www.anthropic.com/research/multi-agent-governance}, }

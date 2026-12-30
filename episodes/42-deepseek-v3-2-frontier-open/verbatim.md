@@ -8,8 +8,6 @@
 
 \reportnumber
 
-> **译**：\reportnumber
-
 001
 
 # DeepSeek-V3.2: Pushing the Frontier of Open
@@ -63,21 +61,15 @@ Prototype of DSA.
 
 The prototype of DSA primarily consists of two components: a lightning indexer and a fine-grained token selection mechanism.
 
-> **译**：DSA 的原型主要由两部分组成：闪电索引器（lightning indexer）和细粒度词元选择机制（fine-grained token selection mechanism）。
+> **译**：DSA 的原型主要由两个组件构成：闪电索引器和细粒度 token 选择机制。
 
 The lightning indexer computes the index score It,sI_{t,s} between the query token 𝐡t∈ℝd\mathbf{h}_{t}\in\mathbb{R}^{d} and a preceding token 𝐡s∈ℝd\mathbf{h}_{s}\in\mathbb{R}^{d}, determining which tokens to be selected by the query token:
-
-> **译**：闪电索引器计算查询词元（query token）\(\mathbf{h}_{t}\in\mathbb{R}^{d}\) 与先前词元（preceding token）\(\mathbf{h}_{s}\in\mathbb{R}^{d}\) 之间的索引分数 \(I_{t,s}\)，从而决定哪些词元应被查询词元选中：
 
  |  | It,s=∑j=1HIwt,jI⋅ReLU​(𝐪t,jI⋅𝐤sI),I_{t,s}=\sum_{j=1}^{H^{I}}w_{t,j}^{I}\cdot\text{ReLU}\left(\mathbf{q}^{I}_{t,j}\cdot\mathbf{k}^{I}_{s}\right), |  | (1)
 
 where HIH^{I} denotes the number of indexer heads; 𝐪t,jI∈ℝdI\mathbf{q}^{I}_{t,j}\in\mathbb{R}^{d^{I}} and wt,jI∈ℝw_{t,j}^{I}\in\mathbb{R} are derived from the query token 𝐡t\mathbf{h}_{t}; and 𝐤sI∈ℝdI\mathbf{k}^{I}_{s}\in\mathbb{R}^{d^{I}} is derived from the preceding token 𝐡s\mathbf{h}_{s}. We choose ReLU as the activation function for throughput consideration. Given that the lightning indexer has a small number of heads and can be implemented in FP8, its computational efficiency is remarkable.
 
-> **译**：其中 \(H^{I}\) 表示索引器头数；\(\mathbf{q}^{I}_{t,j}\in\mathbb{R}^{d^{I}}\) 和 \(w_{t,j}^{I}\in\mathbb{R}\) 衍生自查询词元 \(\mathbf{h}_{t}\)；\(\mathbf{k}^{I}_{s}\in\mathbb{R}^{d^{I}}\) 衍生自先前词元 \(\mathbf{h}_{s}\)。出于吞吐量的考虑，我们选择 ReLU 作为激活函数。鉴于闪电索引器具有较少的头数且可以以 FP8 实现，其计算效率非常显著。
-
 Given the index scores {It,s}\{I_{t,s}\} for each query token 𝐡t\mathbf{h}_{t}, our fine-grained token selection mechanism retrieves only the key-value entries {𝐜s}\{\mathbf{c}_{s}\} corresponding to the top-k index scores. Then, the attention output 𝐮t\mathbf{u}_{t} is computed by applying the attention mechanism between the query token 𝐡t\mathbf{h}_{t} and the sparsely selected key-value entries {𝐜s}\{\mathbf{c}_{s}\}:
-
-> **译**：给定每个查询词元 \(\mathbf{h}_{t}\) 的索引分数 \(\{I_{t,s}\}\)，我们的细粒度词元选择机制仅检索与 top-k 索引分数对应的键值条目（key-value entries） \(\{\mathbf{c}_{s}\}\)。然后，通过在查询词元 \(\mathbf{h}_{t}\) 与稀疏选定的键值条目 \(\{\mathbf{c}_{s}\}\) 之间应用注意力机制，计算出注意力输出 \(\mathbf{u}_{t}\)：
 
  |  | 𝐮t=Attn(𝐡t,{𝐜s|It,s∈Top-k(It,:)}).\mathbf{u}_{t}=\text{Attn}\quantity(\mathbf{h}_t, \qty{ \mathbf{c}_s \, \middle| \, I_{t, s} \in\text{Top-k} \qty(I_{t, :}) } ). |  | (2)
 
@@ -105,8 +97,6 @@ Dense Warm-up Stage.
 
 We first use a short warm-up stage to initialize the lightning indexer. In this stage, we keep dense attention and freeze all model parameters except for the lightning indexer. To align the indexer outputs with the main attention distribution, for the tt-th query token, we first aggregate the main attention scores by summing across all attention heads. This sum is then L1-normalized along the sequence dimension to produce a target distribution pt,:∈ℝtp_{t,:}\in\mathbb{R}^{t}. Based on pt,:p_{t,:}, we set a KL-divergence loss as the training objective of the indexer:
 
-> **译**：我们首先使用一个简短的预热阶段来初始化 lightning 索引器。在此阶段中，我们保持稠密注意力，并冻结除 lightning 索引器之外的所有模型参数。为了将索引器的输出与主注意力分布对齐，对于第 \(t\) 个查询标记，我们首先跨所有注意力head求和来聚合主注意力得分。然后，该总和沿序列维度进行 L1 归一化，以产生目标分布，基于此，我们设定 KL 散度损失作为索引器的训练目标：
-
  |  | ℒI=∑t𝔻KL(pt,:∥Softmax(It,:)).\mathcal{L}^{I}=\sum_{t}\mathbb{D}_{\mathrm{KL}}\left(p_{t,:}\,\middle\|\,\text{Softmax}\quantity({I}_{t,:})\right). |  | (3)
 
 For warm-up, we use a learning rate of 10−310^{-3}. We train the indexer for only 1000 steps, with each step consisting of 16 sequences of 128K tokens, resulting in a total of 2.1B tokens.
@@ -118,8 +108,6 @@ Sparse Training Stage.
 > **译**：稀疏训练阶段。
 
 Following indexer warm-up, we introduce the fine-grained token selection mechanism and optimize all model parameters to adapt the model to the sparse pattern of DSA. In this stage, we also keep aligning the indexer outputs to the main attention distribution, but considering only the selected token set 𝒮t={s|It,s∈Top-k(It,:)}\mathcal{S}_{t}=\quantity{s \, \middle| \, I_{t,s} \in\text{Top-k} \qty(I_{t,:})}:
-
-> **译**：在索引器预热之后，我们引入细粒度标记选择机制并优化所有模型参数，使模型适应 DSA 的稀疏模式。在此阶段，我们同样保持将索引器输出与主注意力分布对齐，但仅考虑所选标记集：
 
  |  | ℒI=∑t𝔻KL​(pt,𝒮t∥Softmax​(It,𝒮t)).\mathcal{L}^{I}=\sum_{t}\mathbb{D}_{\mathrm{KL}}\left(p_{t,\mathcal{S}_{t}}\,\middle\|\,\text{Softmax}\quantity(I_{t,\mathcal{S}_t})\right). |  | (4)
 
@@ -156,8 +144,6 @@ Following the release of DeepSeek-V3.2-Exp, several independent long-context eva
 ### 2.3 Inference Costs
 
 DSA reduces the core attention complexity of the main model from 𝒪⁡(L2)\order{L^2} to 𝒪⁡(L​k)\order{L k}, where kk (≪L\ll L) is the number of selected tokens. Although the lightning indexer still has a complexity of 𝒪⁡(L2)\order{L^2}, it requires much less computation compared with MLA in DeepSeek-V3.1-Terminus. Combined with our optimized implementation, DSA achieves a significant end-to-end speedup in long-context scenarios. Figure 3 presents how token costs of DeepSeek-V3.1-Terminus and DeepSeek-V3.2 vary with the token position in the sequence. These costs are estimated from benchmarking the actual service deployed on H800 GPUs, at a rental price of 2 USD per GPU hour. Note that for short-sequence prefilling, we specially implement a masked MHA mode to simulate DSA, which can achieve higher efficiency under short-context conditions.
-
-> **译**：DSA 将主模型的核心注意力复杂度从平方阶降低到线性乘以 \(k\) 阶，其中 \(k\) 远小于 \(L\)，为所选标记的数量。尽管 lightning indexer 仍然具有平方阶的复杂度，但与 DeepSeek-V3.1-Terminus 中的 MLA 相比，它所需的计算量要少得多。结合我们优化的实现，DSA 在长文本场景中实现了显著的端到端加速。图 3 展示了 DeepSeek-V3.1-Terminus 和 DeepSeek-V3.2 的标记成本如何随序列中的标记位置而变化。这些成本是通过对部署在 H800 GPU（租用价格为每 GPU 小时 2 美元）上的实际服务进行基准测试估计得出的。注意，对于短序列预填充，我们专门实现了一种掩码 MHA 模式来模拟 DSA，这可以在短文本条件下实现更高的效率。
 
 (a)Prefilling(b)DecodingFigure 3:  Inference costs of DeepSeek-V3.1-Terminus and DeepSeek-V3.2 on H800 clusters.
 
@@ -201,8 +187,6 @@ We would like to highlight our efforts in how to create a stable recipe to scale
 
 We first review the objective of GRPO. GRPO optimizes the policy model πθ\pi_{\theta} by maximizing the following objective on a group of responses {o1,⋯,oG}\{o_{1},\cdots,o_{G}\} sampled from the old policy πold\pi_{\mathrm{old}} given each question qq:
 
-> **译**：我们首先回顾 GRPO 的目标。GRPO 通过在从旧策略 \(\pi_{\mathrm{old}}\) 针对每个问题 \(q\) 采样的一组响应 \(\{o_1, \cdots, o_G\}\) 上最大化以下目标，来优化策略模型 \(\pi_{\theta}\)：
-
  |  | 𝒥GRPO​(θ)=\displaystyle\mathcal{J}_{\mathrm{GRPO}}(\theta)=\kern 5.0pt | 𝔼q∼P(Q),{oi}i=1G∼πold(⋅|q)[1G∑i=1G1|oi|∑t=1|oi|\displaystyle\mathbb{E}_{q\sim P(Q),\{o_{i}\}_{i=1}^{G}\sim\pi_{\mathrm{old}}(\cdot|q)}\Bigg[\frac{1}{G}\sum_{i=1}^{G}\frac{1}{|o_{i}|}\sum_{t=1}^{|o_{i}|} |
 
  |  |  | min(ri,t(θ)A^i,t,clip(ri,t(θ),1−ε,1+ε)A^i,t)−β𝔻KL(πθ(oi,t)∥πref(oi,t))],\displaystyle\min\left(r_{i,t}(\theta)\hat{A}_{i,t},\text{clip}\left(r_{i,t}(\theta),1-\varepsilon,1+\varepsilon\right)\hat{A}_{i,t}\right)-\beta\mathbb{D}_{\mathrm{KL}}\left(\pi_{\theta}(o_{i,t})\,\middle\|\,\pi_{\mathrm{ref}}(o_{i,t})\right)\Bigg], |  | (5)
@@ -212,8 +196,6 @@ where
  |  | ri,t​(θ)=πθ​(oi,t|q,oi,<t)πold​(oi,t|q,oi,<t)r_{i,t}(\theta)=\frac{\pi_{\theta}(o_{i,t}|q,o_{i,<t})}{\pi_{\mathrm{old}}(o_{i,t}|q,o_{i,<t})} |  | (6)
 
 is the importance sampling ratio between the current and old policy. ε\varepsilon and β\beta are hyper-parameters controlling the clipping range and KL penalty strength, respectively. A^i,t\hat{A}_{i,t} is the advantage of oi,to_{i,t} which is estimated by normalizing the outcome reward within each group. Specifically, a set of reward models are used to score an outcome reward RiR_{i} for each output oio_{i} in the group, yielding GG rewards 𝑹={R1,⋯,RG}\boldsymbol{R}=\{R_{1},\cdots,R_{G}\} respectively. The advantage of oi,to_{i,t} is calculated by subtracting the average reward of the group from the reward of output oio_{i}, i.e., A^i,t=Ri−mean​(𝑹)\hat{A}_{i,t}=R_{i}-\text{mean}(\boldsymbol{R}).
-
-> **译**：是当前策略与旧策略之间的重要性采样比率。\(\varepsilon\) 和 \(\beta\) 分别是控制裁剪范围和 KL 惩罚强度的超参数。\(\hat{A}_{i,t}\) 是 \(o_{i,t}\) 的优势值，通过对每个群组内的结果奖励进行归一化来估计。具体而言，使用一组奖励模型对群组中的每个输出 \(o_i\) 评分得到结果奖励 \(R_i\)，从而分别产生 \(G\) 个奖励 \(\boldsymbol{R}=\{R_1, \cdots, R_G\}\)。\(o_{i,t}\) 的优势值通过用输出 \(o_i\) 的奖励减去该群组的平均奖励来计算，即 \(\hat{A}_{i,t} = R_i - \text{text}(\boldsymbol{R})\)（注：此处应为 \(\text{mean}(\boldsymbol{R})\)）。
 
 In the following, we outline additional strategies that stabilize RL scaling, directly building on the GRPO algorithm.
 
@@ -225,21 +207,15 @@ Unbiased KL Estimate
 
 Given oi,to_{i,t} is sampled from the old policy πold(⋅|q,oi,<t)\pi_{\mathrm{old}}(\cdot|q,o_{i,<t}), we correct the K3 estimator (Schulman, 2020) to obtain an unbiased KL estimate using the importance-sampling ratio between the current policy πθ\pi_{\theta} and the old policy πold\pi_{\mathrm{old}} .
 
-> **译**：鉴于 \(o_{i,t}\) 是从旧策略 \(\pi_{\mathrm{old}}(\cdot|q, o_{i,<t})\) 中采样的，我们修正了 K3 估计器（Schulman，2020 年），利用当前策略 \(\pi_{\theta}\) 与旧策略 \(\pi_{\mathrm{old}}\) 之间的重要性采样比率来获得无偏的 KL 估计。
-
  |  | 𝔻KL​(πθ​(oi,t)∥πref​(oi,t))=πθ​(oi,t|q,oi,<t)πold​(oi,t|q,oi,<t)​(πref​(oi,t|q,oi,<t)πθ​(oi,t|q,oi,<t)−log⁡πref​(oi,t|q,oi,<t)πθ​(oi,t|q,oi,<t)−1).\mathbb{D}_{\mathrm{KL}}\left(\pi_{\theta}(o_{i,t})\,\middle\|\,\pi_{\mathrm{ref}}(o_{i,t})\right)=\frac{\pi_{\theta}(o_{i,t}|q,o_{i,<t})}{\pi_{\mathrm{old}}(o_{i,t}|q,o_{i,<t})}\left(\frac{\pi_{\mathrm{ref}}(o_{i,t}|q,o_{i,<t})}{\pi_{\theta}(o_{i,t}|q,o_{i,<t})}-\log\frac{\pi_{\mathrm{ref}}(o_{i,t}|q,o_{i,<t})}{\pi_{\theta}(o_{i,t}|q,o_{i,<t})}-1\right). |  | (7)
 
 As a direct result of this adjustment, the gradient of this KL estimator becomes unbiased, which eliminates systematic estimation errors, thereby facilitating stable convergence. This contrasts sharply with the original K3 estimator, particularly when the sampled tokens have substantially lower probabilities under the current policy than the reference policy, i.e., πθ≪πref\pi_{\theta}\ll\pi_{\mathrm{ref}}. In such cases, the gradient of the K3 estimator assigns disproportionately large, unbounded weights to maximize the likelihood of these tokens, resulting in noisy gradient updates that accumulate to degrade sample quality in subsequent iterations and lead to unstable training dynamics. In practice, we find that different domains benefit from varying strengths of KL regularization. For certain domains, such as mathematics, applying a relatively weak KL penalty or even omitting it entirely can yield improved performance.
 
-> **译**：作为这一调整的直接结果，该 KL 估计器的梯度变成了无偏的，从而消除了系统性估计误差，进而促进了稳定的收敛。这与原始的 K3 估计器形成了鲜明对比，特别是在当前策略下采样标记的概率远低于参考策略（即 \(\pi_{\theta} \ll \pi_{\ref}\)，注：此处原文为 \(\pi_{\text{ref}}\)）的情况下。在这种情况下，K3 估计器的梯度会赋予不成比例的、无界的大权重来最大化这些标记的概率，从而导致噪声梯度更新，这些更新会在后续迭代中累积，降低样本质量并导致不稳定的训练动态。在实践中，我们发现不同领域受益于不同强度的 KL 正则化。对于某些领域（如数学），应用相对较弱的 KL 惩罚甚至完全省略它，都可以带来更好的性能。
-
 Off-Policy Sequence Masking
 
-> **译**：异策略序列掩码（Off-Policy Sequence Masking）
+> **译**：离策略序列掩码
 
 To improve the efficiency of RL systems, we typically generate a large batch of rollout data, which is subsequently split into multiple mini-batches for several gradient update steps. This practice inherently introduces off-policy behavior. Additionally, inference frameworks used for efficient data generation are often highly optimized, which may differ in implementation details from training frameworks. Such training-inference inconsistency further exacerbates the degree of off-policyness. To stabilize training and improve tolerance for off-policy updates, we mask negative sequences that introduce significant policy divergence, as measured by the KL divergence between the data-sampling policy πold\pi_{\mathrm{old}} and the current policy πθ\pi_{\theta}. More specifically, we introduce a binary mask MM into the GRPO loss:
-
-> **译**：为了提高强化学习系统的效率，我们通常会生成一大批 rollout 数据，随后将其拆分为多个小批量（mini-batches）用于数个梯度更新步骤。这种做法天然地引入了异策略（off-policy）行为。此外，用于高效数据生成的推理框架通常经过高度优化，其实现细节可能与训练框架有所不同。这种训练与推理的不一致性进一步加剧了异策略的程度。为了稳定训练并提高对异策略更新的容忍度，我们通过数据采样策略 \(\pi_{\mathrm{old}}\) 与当前策略 \(\pi_{\theta}\) 之间的 KL 散度来衡量，将引入显著策略分歧的负向序列进行掩码（mask）。更具体地说，我们在 GRPO 损失中引入了一个二元掩码 \(M\)：
 
  |  | 𝒥GRPO​(θ)=\displaystyle\mathcal{J}_{\mathrm{GRPO}}(\theta)=\kern 5.0pt | 𝔼q∼P(Q),{oi}i=1G∼πold(⋅|q)[1G∑i=1G1|oi|∑t=1|oi|\displaystyle\mathbb{E}_{q\sim P(Q),\{o_{i}\}_{i=1}^{G}\sim\pi_{\mathrm{old}}(\cdot|q)}\Bigg[\frac{1}{G}\sum_{i=1}^{G}\frac{1}{|o_{i}|}\sum_{t=1}^{|o_{i}|} |
 
@@ -251,25 +227,21 @@ where
 
 and δ\delta is a hyper-parameter that controls the threshold of policy divergence. Note that πold\pi_{\mathrm{old}} here denotes the sampling probability directly returned by the inference framework, thus the KL divergence between the old and current policy accounts for both sources of off-policyness mentioned above. It is also worth noting that we only mask sequences with negative advantages.
 
-> **译**：且 \(\delta\) 是控制策略分歧阈值的超参数。请注意，这里的 \(\pi_{\mathrm{old}}\) 表示由推理框架直接返回的采样概率，因此旧策略与当前策略之间的 KL 散度考虑了上述两种来源的异策略性。同样值得注意的是，我们仅对具有负优势值的序列进行掩码。
-
 Intuitively, the model benefits the most by learning from its own mistakes, whereas highly off-policy negative samples can be detrimental, potentially misleading or destabilizing the optimization process. We empirically observe that this Off-Policy Sequence Masking operation improves stability in certain training scenarios that would otherwise exhibit instability.
 
-> **译**：直观地说，模型通过从自身的错误中学习获益最多，而高度异策略的负样本则可能有害，甚至会误导或破坏优化过程。我们从经验中观察到，这种异策略序列掩码操作提高了在其他情况下容易表现出不稳定的某些训练场景的稳定性。
+> **译**：直觉上，模型从自身错误中学习获益最大，而高度离策略的负样本可能会带来负面影响，甚至误导优化过程或使其失去稳定性。我们在实验中观察到，这种离策略序列掩码操作能够提升某些原本会出现不稳定现象的训练场景的稳定性。
 
 Keep Routing
 
 Mixture-of-Experts (MoE) models improve computational efficiency by activating only a subset of expert modules during inference. However, discrepancies between inference and training frameworks, compounded by policy updates, can result in inconsistent expert routing during inference and training even for identical inputs. Such inconsistency induces abrupt shifts in the active parameter subspace, which destabilizes optimization and exacerbates off-policy issues. To mitigate this, we preserve the expert routing paths used during sampling in the inference framework and enforce the same routing paths during training, ensuring that identical expert parameters are optimized. This Keep Routing operation was found crucial for RL training stability of MoE models, and has been adopted in our RL training pipeline since DeepSeek-V3-0324.
 
-> **译**：保持路由（Keep Routing）
+> **译**：混合专家（MoE）模型通过在推理阶段仅激活部分专家模块来提升计算效率。然而，推理框架与训练框架之间的差异叠加策略更新的影响，可能导致即使输入完全相同，推理和训练过程中的专家路由也会出现不一致。这种不一致会引发激活参数子空间的剧烈变化，从而破坏优化稳定性并加剧离策略问题。为缓解这一问题，我们保留推理框架在采样阶段使用的专家路由路径，并在训练阶段强制沿用相同的路由路径，以确保对同一组专家参数进行优化。研究发现，这一保留路由操作对 MoE 模型的 RL 训练稳定性至关重要，并已自 DeepSeek-V3-0324 起应用于我们的 RL 训练流程中。
 
 Keep Sampling Mask
 
-> **译**：混合专家（MoE）模型通过在推理过程中仅激活一部分专家模块来提高计算效率。然而，推理框架与训练框架之间的差异，再加上策略更新，即使对于相同的输入，也可能导致推理和训练期间的专家路由不一致。这种不一致会导致活动参数子空间的突发性转变，从而破坏优化过程并加剧异策略问题。为了缓解这一问题，我们保留了推理框架在采样期间使用的专家路由路径，并在训练期间强制执行相同的路由路径，从而确保优化相同的专家参数。我们发现这种“保持路由”操作对于 MoE 模型强化学习训练的稳定性至关重要，并且自 DeepSeek-V3-0324 以来已被采用到我们的强化学习训练管线中。
+> **译**：保留采样掩码
 
 Top-p and top-k sampling are widely used sampling strategies to enhance the quality of responses generated by LLMs. Employing these strategies in RL training is also advantageous, as it avoids sampling extremely low-probability tokens that would be used as optimization targets. While such truncation preserves sample quality, it introduces a mismatch between the action spaces of πold\pi_{\mathrm{old}} and πθ\pi_{\theta}, which violates the principles of importance sampling and destabilizes training. To address this, we preserve the truncation masks during sampling from πold\pi_{\mathrm{old}} and apply them to πθ\pi_{\theta} during training, ensuring both policies share identical action subspaces. Empirically, we find that combining top-p sampling with the Keep Sampling Mask strategy effectively preserves language consistency during RL training.
-
-> **译**：保持采样掩码（Keep Sampling Mask）
 
 ### 3.2 Thinking in Tool-Use
 
@@ -277,7 +249,7 @@ Top-p and top-k sampling are widely used sampling strategies to enhance the qual
 
 DeepSeek-R1 has demonstrated that incorporating a thinking process can significantly enhance a model’s ability to solve complex problems. Building on this insight, we aim to integrate thinking capabilities into tool-calling scenarios.
 
-> **译**：Top-p 和 top-k 采样是广泛使用的采样策略，可用于提高大语言模型生成响应的质量。在强化学习训练中采用这些策略同样是有益的，因为它可以避免采样那些会被用作优化目标的极低概率标记。虽然这种截断保留了样本质量，但它引入了 \(\pi_{\mathrm{old}}\) 与 \(\pi_{\theta}\) 动作空间之间的不匹配，这违背了重要性采样的原则并破坏了训练的稳定性。为了解决这个问题，我们在从 \(\pi_{\mathrm{old}}\) 采样时保留截断掩码，并在训练期间将其应用于 \(\pi_{\theta}\)，从而确保两个策略共享相同的动作子空间。从经验来看，我们发现将 top-p 采样与“保持采样掩码”策略相结合，能有效在强化学习训练期间保持语言一致性。
+> **译**：DeepSeek-R1 已经证明，引入思考过程能够显著提升模型解决复杂问题的能力。基于这一认识，我们旨在将思考能力融入工具调用场景。
 
 We observed that replicating DeepSeek-R1’s strategy—discarding reasoning content upon the arrival of the second round of messages—results in significant token inefficiency. This approach forces the model to redundantly re-reason through the entire problem for each subsequent tool call. To mitigate this, we developed a context management strictly tailored for tool-calling scenarios as shown in Fig 4:
 
@@ -385,15 +357,11 @@ To create tasks that are both challenging and automatically verifiable, the agen
 
 Following this workflow, we obtain thousands of ⟨​environment,tools,task,verifier​⟩\textlangle\text{environment},\text{tools},\text{task},\text{verifier}\textrangle tuples. We then perform RL on this dataset using DeepSeek-V3.2 and retain only instances with non-zero pass@100, resulting in 1,827 environments and their corresponding tasks (4,417 in total). A synthetic trip-planning example is illustrated below. This example highlights that, while searching the large combinatorial space for a trip plan that satisfies all constraints is challenging, checking whether a given candidate solution satisfies these constraints is relatively straightforward.
 
-> **译**：遵循这一工作流，我们获得了数千个 \(\langle\text{environment},\text{tools},\text{task},\text{verifier}\rangle\) 元组。接着，我们使用 DeepSeek-V3.2 在该数据集上进行强化学习（RL），并仅保留 pass@100 不为零的实例，从而得到 1,827 个环境及其对应的任务（总计 4,417 个）。下方展示了一个合成的行程规划示例。该示例表明，尽管在庞大的组合空间中搜索满足所有约束的行程计划极具挑战性，但检查给定的候选解是否满足这些约束则相对直接。
-
 ## 4 Evaluation
 
 ### 4.1 Main Results
 
 We evaluate models on MMLU-Pro (Wang et al., 2024), GPQA Diamond (Rein et al., 2023), Human Last Exam (HLE) Text-only (Phan et al., 2025), LiveCodeBench (2024.08-2025.04), Codeforces, Aider-Polyglot, AIME 2025, HMMT Feb 2025, HMMT Nov 2025 (Balunović et al., 2025), IMOAnswerBench (Luong et al., 2025), Terminal Bench 2.0, SWE-Verified (OpenAI, 2024a), SWE Multilingual (Yang et al., 2025), BrowseComp (Wei et al., 2025), BrowseCompZh (Zhou et al., 2025), τ2\tau^{2}-bench (Barres et al., 2025), MCP-Universe (Luo et al., 2025), MCP-Mark (EvalSys, 2025), and Tool-Decathlon (Li et al., 2025). Tool-use benchmarks are evaluated using the standard function call format, wherein models are configured to thinking mode. For MCP-Universe (Luo et al., 2025) and MCP-Mark (EvalSys, 2025), we evaluate all models with our internal environment, because the search and playwright environment might be slightly different from the official setting. We set the temperature to 1.0, and the context window to 128K tokens. For math-related tasks such as AIME, HMMT, IMOAnswerBench, and HLE, we eval with the following template: "{question}\nPlease reason step by step, and put your final answer within \boxed{}." In the case of HLE, we additionally assessed DeepSeek-V3.2-Thinking using the official template, resulting in a score of 23.923.9.
-
-> **译**：我们在以下数据集上对模型进行了评估：MMLU-Pro (Wang et al., 2024)、GPQA Diamond (Rein et al., 2023)、Human Last Exam (HLE) 纯文本版 (Phan et al., 2025)、LiveCodeBench (2024.08-2025.04)、Codeforces、Aider-Polyglot、AIME 2025、HMMT Feb 2025、HMMT Nov 2025 (Balunović et al., 2025)、IMOAnswerBench (Luong et al., 2025)、Terminal Bench 2.0、SWE-Verified (OpenAI, 2024a)、SWE Multilingual (Yang et al., 2025)、BrowseComp (Wei et al., 2025)、BrowseCompZh (Zhou et al., 2025)、\(\tau^{2}\)-bench (Barres et al., 2025)、MCP-Universe (Luo et al., 2025)、MCP-Mark (EvalSys, 2025) 以及 Tool-Decathlon (Li et al., 2025)。工具使用基准采用标准函数调用格式进行评估，其中模型被配置为思考模式。对于 MCP-Universe (Luo et al., 2025) 和 MCP-Mark (EvalSys, 2025)，由于搜索和 Playwright 环境可能与官方设置略有不同，我们使用内部环境评估了所有模型。我们将温度设为 1.0，上下文窗口设为 128K tokens。对于 AIME、HMMT、IMOAnswerBench 和 HLE 等数学相关任务，我们使用以下模板进行评估：“{question}\nPlease reason step by step, and put your final answer within \boxed{}。” 在 HLE 的情况下，我们还使用官方模板额外评估了 DeepSeek-V3.2-Thinking，得分为 23.9。
 
 Table 2:  Comparison between DeepSeek-V3.2 and closed/open models. For open models, we just compare with models supports thinking in tooluse. Numbers in bold represent the best scores within each model class (open-source and closed-source). The τ2\tau^{2}-Bench result is computed by the average of each category. Regarding BrowseComp, the performance with the context management technique is noted with *.
 

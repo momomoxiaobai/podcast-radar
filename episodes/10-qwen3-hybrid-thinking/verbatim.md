@@ -149,7 +149,7 @@ Below is a simple guide for you to use Qwen3 on different frameworks. First of a
 
 from modelscope import AutoModelForCausalLM, AutoTokenizer
 
-> **译**：from modelscope import AutoModelForCausalLM, AutoTokenizer
+> **译**：从 modelscope 导入 AutoModelForCausalLM 和 AutoTokenizer
 
 model_name = "Qwen/Qwen3-30B-A3B"
 
@@ -158,10 +158,10 @@ model_name = "Qwen/Qwen3-30B-A3B"
 # load the tokenizer and the model
 tokenizer = AutoTokenizer.from_pretrained(model_name)
 
-> **译**：tokenizer = AutoTokenizer.from_pretrained(model_name)
+> **译**：加载分词器：tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForCausalLM.from_pretrained(
 
-> **译**：model = AutoModelForCausalLM.from_pretrained(
+> **译**：模型 = AutoModelForCausalLM.from_pretrained(
 model_name,
 torch_dtype="auto",
 
@@ -196,7 +196,7 @@ enable_thinking=True # Switch between thinking and non-thinking modes. Default i
 )
 model_inputs = tokenizer([text], return_tensors="pt").to(model.device)
 
-> **译**：model_inputs = tokenizer([text], return_tensors="pt").to(model.device)
+> **译**：通过分词器将文本转换为 PyTorch 张量并移至模型所在设备以生成模型输入：model_inputs = tokenizer([text], return_tensors="pt").to(model.device)
 
 # conduct text completion
 generated_ids = model.generate(
@@ -209,14 +209,14 @@ max_new_tokens=32768
 )
 output_ids = generated_ids[0][len(model_inputs.input_ids[0]):].tolist()
 
-> **译**：output_ids = generated_ids[0][len(model_inputs.input_ids[0]):].tolist()
+> **译**：将 generated_ids[0][len(model_inputs.input_ids[0]):].tolist() 赋值给 output_ids。
 
 # parsing thinking content
 try:
 # rindex finding 151668 (</think>)
 index = len(output_ids) - output_ids[::-1].index(151668)
 
-> **译**：index = len(output_ids) - output_ids[::-1].index(151668)
+> **译**：计算索引位置：index = len(output_ids) - output_ids[::-1].index(151668)
 except ValueError:
 
 > **译**：except ValueError:
@@ -224,7 +224,7 @@ index = 0
 
 thinking_content = tokenizer.decode(output_ids[:index], skip_special_tokens=True).strip("\n")
 
-> **译**：thinking_content = tokenizer.decode(output_ids[:index], skip_special_tokens=True).strip("\n")
+> **译**：将 tokenizer.decode(output_ids[:index], skip_special_tokens=True).strip("\n") 的解码结果赋值给思考内容 thinking_content。
 content = tokenizer.decode(output_ids[index:], skip_special_tokens=True).strip("\n")
 
 > **译**：content = tokenizer.decode(output_ids[index:], skip_special_tokens=True).strip("\n")
@@ -274,28 +274,22 @@ Here is an example of a multi-turn conversation:
 
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-> **译**：from transformers import AutoModelForCausalLM, AutoTokenizer
+> **译**：从 transformers 导入 AutoModelForCausalLM 和 AutoTokenizer
 
 class QwenChatbot:
-
-> **译**：class QwenChatbot:
 def __init__(self, model_name="Qwen/Qwen3-30B-A3B"):
-
-> **译**：def __init__(self, model_name="Qwen/Qwen3-30B-A3B"):
 self.tokenizer = AutoTokenizer.from_pretrained(model_name)
 
-> **译**：self.tokenizer = AutoTokenizer.from_pretrained(model_name)
+> **译**：通过 AutoTokenizer.from_pretrained(model_name) 加载预训练分词器并赋值给 self.tokenizer。
 self.model = AutoModelForCausalLM.from_pretrained(model_name)
 
-> **译**：self.model = AutoModelForCausalLM.from_pretrained(model_name)
+> **译**：通过 AutoModelForCausalLM.from_pretrained(model_name) 加载模型并赋值给 self.model。
 self.history = []
 
 def generate_response(self, user_input):
-
-> **译**：def generate_response(self, user_input):
 messages = self.history + [{"role": "user", "content": user_input}]
 
-> **译**：messages = self.history + [{"role": "user", "content": user_input}]
+> **译**：将消息列表设为 messages = self.history + [{"role": "user", "content": user_input}]
 
 text = self.tokenizer.apply_chat_template(
 
@@ -311,25 +305,23 @@ add_generation_prompt=True
 
 inputs = self.tokenizer(text, return_tensors="pt")
 
-> **译**：inputs = self.tokenizer(text, return_tensors="pt")
+> **译**：调用 self.tokenizer(text, return_tensors="pt") 对文本进行分词，并将返回的 PyTorch 张量赋值给 inputs。
 response_ids = self.model.generate(**inputs, max_new_tokens=32768)[0][len(inputs.input_ids[0]):].tolist()
 
-> **译**：response_ids = self.model.generate(**inputs, max_new_tokens=32768)[0][len(inputs.input_ids[0]):].tolist()
+> **译**：调用 self.model.generate(**inputs, max_new_tokens=32768) 生成结果，从首条输出中截取 inputs.input_ids[0] 长度之后的部分并调用 .tolist() 转为列表，赋值给 response_ids。
 response = self.tokenizer.decode(response_ids, skip_special_tokens=True)
 
-> **译**：response = self.tokenizer.decode(response_ids, skip_special_tokens=True)
+> **译**：使用 `self.tokenizer.decode(response_ids, skip_special_tokens=True)` 对 `response_ids` 进行解码并跳过特殊标记，将结果赋值给 `response`。
 
 # Update history
 self.history.append({"role": "user", "content": user_input})
 
-> **译**：self.history.append({"role": "user", "content": user_input})
+> **译**：将 {"role": "user", "content": user_input} 追加到 self.history 中。
 self.history.append({"role": "assistant", "content": response})
 
-> **译**：self.history.append({"role": "assistant", "content": response})
+> **译**：将 {"role": "assistant", "content": response} 追加到 self.history 中
 
 return response
-
-> **译**：return response
 
 # Example Usage
 if __name__ == "__main__":
@@ -340,13 +332,13 @@ chatbot = QwenChatbot()
 # First input (without /think or /no_think tags, thinking mode is enabled by default)
 user_input_1 = "How many r's in strawberries?"
 
-> **译**：user_input_1 = "How many r's in strawberries?"
+> **译**：user_input_1 = "strawberries 中有多少个 r？"
 print(f"User: {user_input_1}")
 
 > **译**：print(f"User: {user_input_1}")
 response_1 = chatbot.generate_response(user_input_1)
 
-> **译**：response_1 = chatbot.generate_response(user_input_1)
+> **译**：将 chatbot.generate_response(user_input_1) 生成的回复赋值给 response_1
 print(f"Bot: {response_1}")
 
 > **译**：print(f"Bot: {response_1}")
@@ -355,13 +347,13 @@ print("----------------------")
 # Second input with /no_think
 user_input_2 = "Then, how many r's in blueberries? /no_think"
 
-> **译**：user_input_2 = "Then, how many r's in blueberries? /no_think"
+> **译**：user_input_2 = "那么，blueberries 里有几个 r？ /no_think"
 print(f"User: {user_input_2}")
 
 > **译**：print(f"User: {user_input_2}")
 response_2 = chatbot.generate_response(user_input_2)
 
-> **译**：response_2 = chatbot.generate_response(user_input_2)
+> **译**：回复_2 = 聊天机器人.生成回复(用户输入_2)
 print(f"Bot: {response_2}")
 
 > **译**：print(f"Bot: {response_2}")
@@ -376,7 +368,7 @@ print(f"User: {user_input_3}")
 > **译**：print(f"User: {user_input_3}")
 response_3 = chatbot.generate_response(user_input_3)
 
-> **译**：response_3 = chatbot.generate_response(user_input_3)
+> **译**：调用 chatbot.generate_response(user_input_3) 生成 response_3。
 print(f"Bot: {response_3}")
 
 > **译**：print(f"Bot: {response_3}")
@@ -408,7 +400,7 @@ llm_cfg = {
 # Use a custom endpoint compatible with OpenAI API:
 'model_server': 'http://localhost:8000/v1', # api_base
 
-> **译**：'model_server': 'http://localhost:8000/v1', # api_base
+> **译**：'model_server': 'http://localhost:8000/v1', # API 基础地址
 'api_key': 'EMPTY',
 
 # Other parameters:
@@ -428,7 +420,7 @@ tools = [
 'command': 'uvx',
 'args': ['mcp-server-time', '--local-timezone=Asia/Shanghai']
 
-> **译**：'args': ['mcp-server-time', '--local-timezone=Asia/Shanghai']
+> **译**：参数 'args'：['mcp-server-time', '--local-timezone=Asia/Shanghai']
 },
 "fetch": {
 "command": "uvx",
@@ -446,15 +438,13 @@ tools = [
 # Define Agent
 bot = Assistant(llm=llm_cfg, function_list=tools)
 
-> **译**：bot = Assistant(llm=llm_cfg, function_list=tools)
+> **译**：创建 Assistant 助手实例 bot，将大语言模型参数 llm 设为 llm_cfg，函数列表参数 function_list 设为 tools。
 
 # Streaming generation
 messages = [{'role': 'user', 'content': 'https://qwenlm.github.io/blog/ Introduce the latest developments of Qwen'}]
 
-> **译**：messages = [{'role': 'user', 'content': 'https://qwenlm.github.io/blog/ Introduce the latest developments of Qwen'}]
+> **译**：messages = [{'role': 'user', 'content': 'https://qwenlm.github.io/blog/ 介绍 Qwen 的最新进展'}]
 for responses in bot.run(messages=messages):
-
-> **译**：for responses in bot.run(messages=messages):
 pass
 print(responses)
 

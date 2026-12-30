@@ -448,21 +448,21 @@ Artificial Analysis Intelligence Index v4.1.1
 
 CodingGPT‑6 AstraGPT‑5.6 SolClaude Fable 5.1Claude Fable 5Claude Opus 5Gemini 3.8 Flash
 
-> **译**：CodingGPT-6 AstraGPT-5.6 SolClaude Fable 5.1Claude Fable 5Claude Opus 5Gemini 3.8 Flash
+> **译**：编程：GPT-6 Astra、GPT-5.6 Sol、Claude Fable 5.1、Claude Fable 5、Claude Opus 5、Gemini 3.8 Flash
 
 Terminal-Bench 4.057.9%37.3%55.8%44.5%52.6%19.1%
 
-> **译**：Terminal-Bench 4.0 57.9% 37.3% 55.8% 44.5% 52.6% 19.1%
+> **译**：Terminal-Bench 4.0 基准测试：57.9%、37.3%、55.8%、44.5%、52.6%、19.1%
 
 DeepSWE v1.174.1%72.7%67.4%69.9%73.7%73.8%
 
 FrontierCode 1.1 Extended (score)64.5% 860.6%63.6%64.9%63.6%56.3%
 
-> **译**：FrontierCode 1.1 扩展版（得分） 64.5% 860.6% 63.6% 64.9% 63.6% 56.3%
+> **译**：FrontierCode 1.1 扩展版（得分）64.5% 860.6%63.6%64.9%63.6%56.3%
 
 FrontierCode 1.1 Main (score)53.3% 847.5%50.9%53.5%53.4%43.6%
 
-> **译**：FrontierCode 1.1 主版本（得分） 53.3% 847.5% 50.9% 53.5% 53.4% 43.6%
+> **译**：FrontierCode 1.1 主集（得分）53.3% 847.5% 50.9% 53.5% 53.4% 43.6%
 
 Internal Database Migration Tasks63.9%42.7%57.8%50.3%--
 
@@ -470,7 +470,7 @@ Internal Database Migration Tasks63.9%42.7%57.8%50.3%--
 
 Artificial Analysis Coding Agent Index v1.467.065.1-67.268.161.2
 
-> **译**：Artificial Analysis 编码智能体指数 v1.4 67.0 65.1 - 67.2 68.1 61.2
+> **译**：Artificial Analysis 编程智能体指数 v1.467.065.1-67.268.161.2
 
 ### Academic
 
@@ -554,7 +554,7 @@ Humanity's Last Exam (w/ tools)
 
 Science and HealthGPT‑6 AstraGPT‑5.6 SolClaude Fable 5.1Claude Fable 5Claude Opus 5Gemini 3.8 Flash
 
-> **译**：科学与健康 GPT-6 AstraGPT-5.6 SolClaude Fable 5.1Claude Fable 5Claude Opus 5Gemini 3.8 Flash
+> **译**：科学与健康：GPT-6 Astra、GPT-5.6 Sol、Claude Fable 5.1、Claude Fable 5、Claude Opus 5、Gemini 3.8 Flash
 
 GeneBench Pro37.1%32.3%----
 

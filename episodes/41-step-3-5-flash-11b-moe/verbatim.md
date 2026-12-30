@@ -142,8 +142,6 @@ We use loss-free load-balancing [29, 64] to encourage global token balance acros
 
 EP partitions experts ℰ\mathcal{E} into GG disjoint groups {ℰg}g=1G\{\mathcal{E}_{g}\}_{g=1}^{G} across ranks. For token tt, let StS_{t} denote the top-KK experts (mask st,e=𝟏[e∈St]s_{t,e}=\mathbf{1}[e\in S_{t}]) and pt,⋅p_{t,\cdot} the routing probabilities. Then, the EP load balancing loss ℒE​P\mathcal{L}_{EP} is:
 
-> **译**：EP 将专家集合 \(\mathcal{E}\) 跨秩划分为 \(G\) 个不相交的组 \(\{\mathcal{E}_{g}\}_{g=1}^{G}\)。对于 token \(t\)，设 \(S_{t}\) 表示 top-K 专家（掩码 \(s_{t,e}=\mathbf{1}[e\in S_{t}]\)），\(p_{t,\cdot}\) 表示路由概率。那么，EP 负载均衡损失 \(\mathcal{L}_{EP}\) 为：
-
  |  | pe=1T​∑t=1Tpt,e,\displaystyle p_{e}=\frac{1}{T}\sum_{t=1}^{T}p_{t,e}, |  | fe=1T​K​∑t=1Tst,e,\displaystyle f_{e}=\frac{1}{TK}\sum_{t=1}^{T}s_{t,e}, |  | pg=∑e∈ℰgpe,\displaystyle p_{g}=\sum_{e\in\mathcal{E}_{g}}p_{e}, |  | fg=∑e∈ℰgfe,\displaystyle f_{g}=\sum_{e\in\mathcal{E}_{g}}f_{e}, |  | ℒEP\displaystyle\mathcal{L}_{\mathrm{EP}} | =G​∑g=1Gfg​pg.\displaystyle=G\sum_{g=1}^{G}f_{g}\,p_{g}. |  | (1)
 
 Multi-token Prediction (MTP).
@@ -151,8 +149,6 @@ Multi-token Prediction (MTP).
 > **译**：多token预测（MTP）。
 
 To speedup speculative decoding on long-context agentic workloads, we attach three lightweight multi-token prediction (MTP) heads. Each MTP head consists of a SWA and a dense FFN, adding only 0.81B parameters (∼\sim0.41%). We index these heads by their additional prediction offset beyond the standard LM head: for h∈{1,2,3}h\in\{1,2,3\}, MTP-hh predicts the token xt+1+hx_{t+1+h} conditioned on the backbone hidden states at position tt. To control training overhead, we activate and optimize only MTP-11 in most training stages. Once the backbone is well-trained, we initialize MTP-22 and MTP-33 from MTP-11 and jointly train all MTP heads in a lightweight post-training phase. Inspired by Fast-MTP [65], we adopt position-dependent loss reweighting across prediction offsets in MTP heads to prevent over-optimizing for distant-token predictions.
-
-> **译**：为了加速长文本智能体工作负载上的投机解码，我们附加了三个轻量级多token预测（MTP）头。每个 MTP 头由一个 SWA 和一个稠密 FFN 组成，仅增加了 0.81B 参数（\(\sim 0.41\%\)）。我们根据它们超出标准 LM 头的额外预测偏移量来对这些头进行索引：对于 \(h\in\{1,2,3\}\)，MTP-\(h\) 根据位置 \(t\) 处的主干隐藏状态预测 token \(x_{t+1+h}\)。为了控制训练开销，我们在大多数训练阶段仅激活和优化 MTP-1。一旦主干网络训练良好，我们就从 MTP-1 初始化 MTP-2 和 MTP-3，并在轻量级后训练阶段联合训练所有 MTP 头。受 Fast-MTP [65] 的启发，我们在 MTP 头的各个预测偏移量之间采用与位置相关的损失重加权，以防止过度优化远距离 token 的预测。
 
 ### 2.3 Architecture Ablations and Results
 
@@ -169,8 +165,6 @@ We train a 30B-A3B model through the full pipeline (1.4T-token pretraining follo
 > **译**：我们通过完整流水线（1.4T token 预训练，随后进行 SFT）训练了一个 30B-A3B 模型，以评估混合注意力对推理和长上下文性能的端到端影响。我们对四种注意力布局进行了消融：全注意力（FFFFFFFF）、交替式 SWA/全注意力（S1F1S1F1）、3:1 的 SWA 与全注意力布局（S3F1S3F1），以及增加了 SWA 查询头的 S3F1S3F1 变体（S3F1S3F1+Head）。为了隔离注意力结构的影响，我们将 SWA 窗口大小固定为 \(W=512\) 并禁用了 MTP（参见附录表 9 和表 10）。
 
 Table 1 shows a clear cost–quality trade-off across layouts. S​3​F​1S3F1 achieves the lowest normalized attention-side FLOPs (normalized to 1.00 for prefill and 1.00 for decode separately), whereas F​F​F​FFFFF is ∼\sim2.68×\times/2.90×\times as expensive as S​3​F​1S3F1; however, S​3​F​1S3F1 exhibits a consistent quality degradation (e.g., LongCtx drops from 28.8 to 27.5).
-
-> **译**：表 1 展示了不同布局之间的清晰成本与质量权衡。S3F1S3F1 实现了最低的归一化注意力侧 FLOPs（预填充和解码分别归一化为 1.00），而 FFFFFFFF 的计算成本约为 S3F1S3F1 的 \(2.68\times/2.90\times\)；然而，S3F1S3F1 表现出持续的质量下降（例如，LongCtx 从 28.8 下降到 27.5）。
 
 Increasing the number of SWA query heads largely compensates for this loss. Notably, S​3​F​1S3F1+Head already surpasses F​F​F​FFFFF during pretraining (55.7 vs. 54.1), and remains competitive after post-training: LongCtx improves from 27.5 to 28.2 and Sci from 42.4 to 44.0, closing most of the gap to the F​F​F​FFFFF baseline with negligible additional attention cost. The remaining downside is limited and localized (e.g., a modest drop on Code to 18.3), while overall quality trends favor S​3​F​1S3F1+Head.
 
@@ -342,8 +336,6 @@ Figure 4 illustrates this failure mode. Remarkably, this internal instability is
 
 Weight clipping on expert projections: We constrain the norm of the MoE FFN expert projection matrices. For each expert projection matrix WW, if its maximum activation norm maxx⁡∥W​x∥\max_{x}\lVert Wx\rVert exceeds a threshold τ\tau, we rescale it via W←W⋅τmaxx⁡∥W​x∥W\leftarrow W\cdot\frac{\tau}{\max_{x}\lVert Wx\rVert}. This is similar to MuonClip in attention [5], but we perform clipping offline on the checkpoint rather than on-the-fly.
 
-> **译**：专家投影的权重裁剪（Weight clipping on expert projections）：我们约束 MoE FFN 专家投影矩阵的范数。对于每个专家投影矩阵 \(W\)，若其最大激活范数 \(\max_{x}\lVert Wx\rVert\) 超过阈值 \(\tau\)，我们通过 \(W\leftarrow W\cdot\frac{\tau}{\max_{x}\lVert Wx\rVert}\) 对其进行重新缩放。这类似于注意力机制中的 MuonClip [5]，但我们在检查点上离线进行裁剪，而不是在训练过程中动态进行。
-
 - •
 
 Activation clipping inside experts: We apply element-wise clipping directly to the MoE FFN intermediate activations prior to the output projection, as in [33].
@@ -454,15 +446,11 @@ Pre-training hyper-parameters.
 
 We use the Muon optimizer [34] throughout pre-training, set weight decay to 0.1 and gradeint clip to 1.0. The learning rate is linearly warmed up from 0 to 2.5×10−42.5\times 10^{-4} over the first 2,000 steps and then cosine-decayed to 5×10−55\times 10^{-5} over Pre-training Stage 1. In Pre-training Stage 2, we apply a secondary cosine decay from 5×10−55\times 10^{-5} to 2×10−52\times 10^{-5} over the 4k portion (2T tokens) and keep the learning rate fixed at 2×10−52\times 10^{-5} for the 32k portion (1T tokens). The global batch size gradually increases from 4096 to 16384 over the first 400B tokens, and keeps 16384 in the remaining training, and is set to 2k for the 32k portion of annealing. The MTP loss weight is set to 0.3 in Pre-training Stage 1 and 0.1 in Pre-training Stage 2, following [29]. For loss-free load balancing, the bias update rate is 0.001 for the first 14.6T tokens and decays to 0.0 during annealing, and an EP-group balance loss with coefficient 0.001 is applied throughout pre-training. For RoPE [83], we use θ=10,000\theta=10{,}000 for both full attention and sliding window attention (SWA) during 4k training, and set θFull=1,000,000\theta_{\mathrm{Full}}=1{,}000{,}000 only for full attention and maintain θSWA=10,000\theta_{\mathrm{SWA}}=10{,}000 for the 32k portion of annealing.
 
-> **译**：我们在预训练全过程中使用 Muon 优化器 [34]，将权重衰减（weight decay）设为 0.1，梯度裁剪（gradient clip）设为 1.0。学习率在最初的 2,000 步中从 0 线性预热至 \(2.5\times 10^{-4}\)，随后在预训练第一阶段（Pre-training Stage 1）以余弦衰减降至 \(5\times 10^{-5}\)。在预训练第二阶段（Pre-training Stage 2），我们在 4k 部分（2T tokens）应用从 \(5\times 10^{-5}\) 到 \(2\times 10^{-5}\) 的二次余弦衰减，并在 32k 部分（1T tokens）将学习率保持固定在 \(2\times 10^{-5}\)。全局批次大小在前 400B tokens 内从 4096 逐渐增加到 16384，并在其余训练中保持 16384，而在 32k 退火部分则设为 2k。仿照 [29]，MTP 损失权重在预训练第一阶段设为 0.3，在预训练第二阶段设为 0.1。对于无损负载均衡，前 14.6T tokens 的偏置更新率（bias update rate）为 0.001，并在退火阶段衰减至 0.0，同时在整个预训练过程中应用系数为 0.001 的 EP 组平衡损失。对于 RoPE [83]，在 4k 训练期间，全注意力（full attention）和滑动窗口注意力（SWA）均采用 \(\theta=10{,}000\)，仅在 32k 退火部分的完整注意力中将 \(\theta_{\mathrm{Full}}=1{,}000{,}000\)，同时保持 \(\theta_{\mathrm{SWA}}=10{,}000\)。
-
 Mid-training hyper-parameters.
 
 > **译**：中期训练超参数。
 
 We continue to use Muon [34] during mid-training. We freeze the MoE router weights and disable the EP-group balance loss and fix the MTP loss weight to 0.1 for both mid-training stages. The learning rate is warmed up from 0 to 2×10−52\times 10^{-5} over the first 3% of iterations, kept constant in Mid-training Stage 1, and decayed to 7.3×10−67.3\times 10^{-6} in Mid-training Stage 2. For RoPE selective scaling, we set θFull=1,000,000\theta_{\mathrm{Full}}=1{,}000{,}000 at 32k (Mid-training Stage 1) and increase to θFull=5,000,000\theta_{\mathrm{Full}}=5{,}000{,}000 at 128k (Mid-training Stage 2), while keeping θSWA=10,000\theta_{\mathrm{SWA}}=10{,}000 throughout mid-training [84].
-
-> **译**：在中期训练中，我们继续使用 Muon [34]。我们冻结 MoE 路由器权重，禁用 EP 组平衡损失，并在两个中期训练阶段中将 MTP 损失权重固定为 0.1。学习率在前 3% 的迭代中从 0 线性预热至 \(2\times 10^{-5}\)，在中期训练第一阶段保持恒定，并在中期训练第二阶段衰减至 \(7.3\times 10^{-6}\)。关于 RoPE 选择性缩放，我们在 32k（中期训练第一阶段）时设 \(\theta_{\mathrm{Full}}=1{,}000{,}000\)，在 128k（中期训练第二阶段）时增加至 \(\theta_{\mathrm{Full}}=5{,}000{,}000\)，同时在整个中期训练过程中保持 \(\theta_{\mathrm{SWA}}=10{,}000\) [84]。
 
 ## 5 Post-Training
 
@@ -486,13 +474,9 @@ Hyper-Parameters.
 
 The Muon optimizer [34] is employed with a 3%3\% warmup and a cosine decay from 1.0×10−51.0\times 10^{-5} to 5.0×10−65.0\times 10^{-6}. We freeze the MoE router weights and disable the EP-group balance loss similar to mid-training. The SFT training is executed with an MTP loss weight of 0.1, a global batch size of 32, and a global sequence length of 128​k128\text{k}. Regarding Rotary Position Embeddings (RoPE) [83], we maintain θS​W​A=10,000\theta_{SWA}=10,000 and adjust θF​u​l​l=5,000,000\theta_{Full}=5,000,000 to accommodate the 128k context length [84].
 
-> **译**：采用 Muon 优化器 [34]，具有 3% 的预热期以及从 \(1.0\times 10^{-5}\) 到 \(5.0\times 10^{-6}\) 的余弦衰减。类似于中期训练，我们冻结 MoE 路由器权重并禁用 EP 组平衡损失。SFT 训练执行时的 MTP 损失权重为 0.1，全局批次大小为 32，全局序列长度为 128k。关于旋转位置编码（RoPE）[83]，我们维持 \(\theta_{\mathrm{SWA}}=10{,}000\)，并调整 \(\theta_{\mathrm{Full}}=5{,}000{,}000\) 以适应 128k 的上下文长度 [84]。
-
 ### 5.2 Scalable RL
 
 In RL for LLMs, we optimize a policy πθ\pi_{\theta} to maximize terminal rewards over trajectories τ=(s0,a0,…,sT)\tau=(s_{0},a_{0},\dots,s_{T}), where ata_{t} denotes the token generated at state sts_{t}. For reasoning tasks, however, this process faces severe instability arising from high gradient variance, further amplified by extremely long horizons and model scale (Figure 5 (2)). This variance primarily from infrastructure divergence between high-throughput inference engines and training frameworks, as well as the off-policy misalignment inherent to iterative updates. In such settings, importance sampling is inherently unstable, as minor token-level probability shifts compound into noisy gradients that impede convergence.
-
-> **译**：在面向 LLM 的强化学习中，我们优化策略 \(\pi_{\theta}\) 以最大化轨迹 \(\tau=(s_0, a_0, \dots, s_T)\) 上的终端奖励，其中 \(a_t\) 表示在状态 \(s_t\) 生成的 token。然而，对于推理任务而言，由于高梯度方差，该过程面临着严重的训练不稳定问题，而极长的视界和模型规模（图 5 (2)）进一步放大了这一问题。这种方差主要源于高吞吐量推理引擎与训练框架之间的基础设施差异，以及迭代更新固有的离线策略不对齐。在此类设置中，重要性采样本质上是不稳定的，因为微小的 token 级概率偏移会复合为嘈杂的梯度，从而阻碍收敛。
 
 Figure 5: Scalability comparison between MIS-PO and PPO on our internal model. (1) Efficiency: MIS-PO demonstrates superior sample efficiency, achieving higher reward plateaus with an accelerated convergence trend. (2) Stability: MIS-PO significantly stabilizes training dynamics by suppressing gradient noise and eliminating the large spikes in the policy gradient norm. (3) Exploration Persistence: MIS-PO exhibits slower entropy decay, enabling a better exploration–exploitation balance.
 
@@ -502,11 +486,9 @@ Figure 5: Scalability comparison between MIS-PO and PPO on our internal model. (
 
 To address these stability challenges, we propose MIS-PO, a method inspired by Metropolis Independence Sampling (MIS) [39, 40]. We treat the inference policy as a proposal distribution and the training policy as the target, restricting updates to samples that remain sufficiently close to the target distribution. Unlike importance sampling, which scales gradients by bounded ratios and often suffers from high variance, MIS-PO applies binary masking to filter off-distribution samples and treats retained trajectories as effectively on-policy, resulting in significantly reduced gradient variance and stable optimization.
 
-> **译**：为了解决这些稳定性挑战，我们提出了 MIS-PO，这是一种受大都市独立抽样（Metropolis Independence Sampling, MIS）[39, 40] 启发的Точ. 我们将推理策略视为提议分布（proposal distribution），将训练策略视为目标分布，并将更新限制在充分接近目标分布的样本上。与通过有界比率缩放梯度且通常遭受高方差之苦的重要性采样不同，MIS-PO 应用二元掩码来过滤分布外样本，并将保留的轨迹视为实质上的同策略（on-policy），从而显著降低了梯度方差并实现了稳定的优化。
+> **译**：为应对这些稳定性挑战，我们提出了 MIS-PO，这是一种受 Metropolis 独立采样（MIS）[39, 40] 启发的方法。我们将推理策略视为提议分布，将训练策略视为目标分布，将更新限制在与目标分布保持足够接近的样本上。与通过有界比率缩放梯度且常受高方差困扰的重要性采样不同，MIS-PO 采用二值掩码来过滤偏离分布的样本，并将保留的轨迹视为等效的同策略（on-policy）数据，从而显著降低梯度方差并实现稳定优化。
 
 Formally, we define a binary indicator function 𝕀(x)=𝟙[ρmin≤x≤ρmax]\mathbb{I}(x)=\mathbb{1}[\rho_{\min}\leq x\leq\rho_{\max}] and apply it at two distinct granularities. At the token level, the function filters the probability ratio xt=πθold​(at|st)/πθvllm​(at|st)x_{t}=\pi_{\theta_{\text{old}}}(a_{t}|s_{t})/\pi_{\theta_{\text{vllm}}}(a_{t}|s_{t}) to suppress localized mismatches between the training and inference policies [37]. At the trajectory level, we apply the same indicator to the geometric mean ratio ρ¯​(τ)=(∏txt)1T\bar{\rho}(\tau)=(\prod_{t}x_{t})^{\frac{1}{T}}, effectively discarding entire trajectories that have drifted significantly from the target distribution. The reformulated actor loss replaces continuous importance weights with these dual-level discrete masks:
-
-> **译**：形式上，我们定义了一个二元指示函数 \(\mathbb{I}(x)=\mathbb{1}[\rho_{\min}\le x\le \rho_{\max}]\)，并将其应用于两个不同的粒度。在 token 级别，该函数过滤概率比率 \(x_t = \pi_{\theta_{\text{old}}}(a_t|s_t) / \pi_{\theta_{\text{vllm}}}(a_t|s_t)\)，以抑制训练策略和推理策略之间的局部失配 [37]。在轨迹级别，我们将相同的指示器应用于几何平均比率 \(\bar{\rho}(\tau) = (\prod_t x_t)^{\frac{1}{T}}\)，从而有效地丢弃了显著偏离目标分布的整个轨迹。重构后的动作损失用这些双级离散掩码代替了连续重要性权重：
 
  |  | ℒa​c​t​o​r=−𝔼τ∼πθvllm​[𝕀⁡(xt)⋅𝕀⁡(ρ¯​(τ))⋅log⁡πθ​(at|st)⋅A^t].\mathcal{L}_{actor}=-\mathbb{E}_{\tau\sim\pi_{\theta_{\text{vllm}}}}\left[\mathbb{I}(x_{t})\cdot\mathbb{I}(\bar{\rho}(\tau))\cdot\log\pi_{\theta}(a_{t}|s_{t})\cdot\hat{A}_{t}\right]. |  | (2)
 
@@ -591,8 +573,6 @@ We initialize the GenRM by fine-tuning our SFT model with RM-specific prompts. F
 #### 5.2.3 Hyper-Parameters
 
 For rollout, we set both the sampling temperature and top-pp to 1.0 with a maximum sequence length of 128k tokens. Per generation, we sample 256 unique prompts with 16 responses each for reasoning tasks, 512 unique prompts with 8 responses each for human preference tasks, and 128 unique prompts with 8 responses each for tool-use tasks. After rollout, completed samples are partitioned into mini-batches and used for training over a single epoch, with 4 mini-batches for the actor and 12 mini-batches for the critic. Optimization is performed using the Muon optimizer with a weight decay of 0.1. The actor is trained with a learning rate of 2×10−62\times 10^{-6} and 20 warmup steps, while the critic uses a learning rate of 5×10−65\times 10^{-6} with 50 warmup steps. Following ORZ [90], we set both γ\gamma and λ\lambda to 1. We further adopt an unbiased KL loss [85] with a coefficient of 0.001 in the final stage. For Equation (2), the token-level and trajectory-level masking bounds are set to [0.5,2][0.5,2] and [0.996,1.001][0.996,1.001], respectively.
-
-> **译**：对于 rollout，我们将采样温度和 top-p 均设为 1.0，最大序列长度为 128k token。在每次生成中，推理任务采样 256 个唯一提示词、每个提示词 16 个响应，人类偏好任务采样 512 个唯一提示词、每个提示词 8 个响应，工具使用任务采样 128 个唯一提示词、每个提示词 8 个响应。Rollout 结束后，完成的样本被划分为小批量（mini-batch），并在单个 epoch 内用于训练，其中 actor 使用 4 个 mini-batch，critic 使用 12 个 mini-batch。优化使用 Muon 优化器进行，权重衰减为 0.1。Actor 的训练学习率为 \(2\times 10^{-6}\)，带有 20 个预热步数；critic 的学习率为 \(5\times 10^{-6}\)，带有 50 个预热步数。参考 ORZ [90]，我们将 \(\gamma\) 和 \(\lambda\) 均设为 1。我们在最终阶段进一步采用系数为 0.001 的无偏 KL 损失 [85]。对于公式 (2)，token 级和轨迹级的掩码边界分别设为 \([0.5, 2]\) 和 \([0.996, 1.001]\)。
 
 ### 5.3 Data Synthesis & Curation
 
@@ -750,7 +730,7 @@ Table 4 summarizes the pre-training evaluation of Step 3.5 Flash across general 
 
 We evaluate Step 3.5 Flash on representative benchmarks, including the reasoning oritend HLE (text subset) [154], MMLU-Pro [139], GPQA-Diamond [142], AIME2025 [10], HMMT [11], IMO-AnswerBench [91]; the coding related LiveCodeBench-v6 (2024.08-2025.05) [12], CF-Div2-Stepfun444 https://huggingface.co/datasets/stepfun-ai/CF-Div2-Stepfun, SWE-Bench Verified [13] and SWE-Bench Multilingual [14]; the agent series τ2\tau^{2}-Bench [15], Terminal-Bench 2.0 [16], GAIA [19], BrowseComp [17], xbench-DeepSearch [20], BrowseComp-zh [18], and ResearchRubrics[21]; the general related ArenaHard v2 [155], IFBench [156] and MultiChallenge [157]; and the long-context related LongBench v2 [158], MRCR [159]555 https://huggingface.co/datasets/openai/mrcr, FRAMES [160] and RepoQA [161].
 
-> **译**：我们在具有代表性的基准测试上评估了 Step 3.5 Flash，包括侧重推理的 HLE（文本子集）[154]、MMLU-Pro [139]、GPQA-Diamond [142]、AIME2025 [10]、HMMT [11]、IMO-AnswerBench [91]；编程相关的 LiveCodeBench-v6 (2024.08-2025.05) [12]、CF-Div2-Stepfun444（https://huggingface.co/datasets/stepfun-ai/CF-Div2-Stepfun）、SWE-Bench Verified [13] 和 SWE-Bench Multilingual [14]；智能体系列的 \(\tau^{2}\)-Bench [15]、Terminal-Bench 2.0 [16]、GAIA [19]、BrowseComp [17]、xbench-DeepSearch [20]、BrowseComp-zh [18] 和 ResearchRubrics [21]；通用相关的 ArenaHard v2 [155]、IFBench [156] 和 MultiChallenge [157]；以及长文本相关的 LongBench v2 [158]、MRCR [159] 555（https://huggingface.co/datasets/openai/mrcr）、FRAMES [160] 和 RepoQA [161]。
+> **译**：我们在具有代表性的基准测试上对 Step 3.5 Flash 进行了评估，其中包括：面向推理的 HLE（文本子集）[154]、MMLU-Pro [139]、GPQA-Diamond [142]、AIME2025 [10]、HMMT [11]、IMO-AnswerBench [91]；编程相关的 LiveCodeBench-v6（2024.08-2025.05）[12]、CF-Div2-Stepfun（https://huggingface.co/datasets/stepfun-ai/CF-Div2-Stepfun）、SWE-Bench Verified [13] 和 SWE-Bench Multilingual [14]；Agent 系列的 τ²-Bench [15]、Terminal-Bench 2.0 [16]、GAIA [19]、BrowseComp [17]、xbench-DeepSearch [20]、BrowseComp-zh [18] 和 ResearchRubrics [21]；通用能力相关的 ArenaHard v2 [155]、IFBench [156] 和 MultiChallenge [157]；以及长上下文相关的 LongBench v2 [158]、MRCR [159]（https://huggingface.co/datasets/openai/mrcr）、FRAMES [160] 和 RepoQA [161]。
 
 We further investigate the test-time scaling properties of Step 3.5 Flash on reasoning, general, and long-context benchmarks by adopting the Parallel Coordinated Reasoning (PaCoRe) paradigm [42]. Leveraging Step 3.5 Flash’s extreme inference efficiency, this approach decouples reasoning capacity from context limitations by launching parallel reasoning trajectories and synthesizing their insights into higher-fidelity solutions via multi round coordination. Specifically, we employ a multi-round PaCoRe trajectory configuration as K→=[4,4,4,4]\vec{K}=[4,4,4,4], yielding significant gains across benchmarks.
 
@@ -1220,8 +1200,6 @@ Each attention head is assigned a lightweight, input-dependent scalar gate, allo
 
 Formally, for a (single) head of dimension dd, let 𝒒i,𝒌j,𝒗j∈ℝd\boldsymbol{q}_{i},\boldsymbol{k}_{j},\boldsymbol{v}_{j}\in\mathbb{R}^{d} denote the query vector at position ii and the key and value vectors at position jj, the scaled dot-product scores ss, the corresponding attention weights α\alpha and the outputs 𝒚\boldsymbol{y} are computed as follows:
 
-> **译**：形式化地，对于维度为 \(d\) 的单个头，设 \(\boldsymbol{q}_{i}, \boldsymbol{k}_{j}, \boldsymbol{v}_{j} \in \mathbb{R}^{d}\) 分别表示位置 \(i\) 处的查询向量以及位置 \(j\) 处的键和值向量，缩放点积得分 \(s\)、对应的注意力权重 \(\alpha\) 以及输出 \(\y\) 的计算方式如下：
-
  |  | si,j=⟨𝒒i,𝒌j⟩/d,Zi=∑j′exp⁡(si,j′),αi,j=exp⁡(si,j)/Zi,𝒚i=∑jαi,j​𝒗j.s_{i,j}=\langle\boldsymbol{q}_{i},\boldsymbol{k}_{j}\rangle/\sqrt{d},\qquad Z_{i}=\sum_{j^{\prime}}\exp(s_{i,j^{\prime}}),\qquad\alpha_{i,j}=\exp(s_{i,j})/Z_{i},\qquad\boldsymbol{y}_{i}=\sum_{j}\alpha_{i,j}\,\boldsymbol{v}_{j}. |  | (4)
 
 Given the input representation 𝒙i\boldsymbol{x}_{i} at position ii, we compute a head-wise gate gig_{i} to modulate the head output:
@@ -1232,11 +1210,7 @@ Given the input representation 𝒙i\boldsymbol{x}_{i} at position ii, we comput
 
 where σ⁡(⋅)\sigma(\cdot) is the sigmoid function and 𝒘g​a​t​e\boldsymbol{w}_{gate} is a learnable vector.
 
-> **译**：其中 \( \sigma(\cdot) \) 是 sigmoid 函数，\( \boldsymbol{w}_{gate} \) 是一个可学习的向量。
-
 Head-wise gated attention can be viewed as introducing an input-dependent sink token[33] into the attention mechanism. Substituting σ⁡(g)=11+exp⁡(−g)\sigma(g)=\frac{1}{1+\exp(-g)} into Equation 5, we have
-
-> **译**：逐头门控注意力机制可以被视为向注意力机制中引入了一个依赖于输入的沉没标记（sink token）[33]。将 \( \sigma(g)=\frac{1}{1+\exp(-g)} \) 代入公式 5，我们得到
 
  |  | 𝒐igate=∑jexp⁡(si,j)Zi+e−gi​Zi​𝒗j,\boldsymbol{o}^{\mathrm{gate}}_{i}=\sum_{j}\frac{\exp(s_{i,j})}{Z_{i}+e^{-g_{i}}Z_{i}}\boldsymbol{v}_{j}, |  | (6)
 
@@ -1297,8 +1271,6 @@ Recent literature [163, 164, 165] has shown both theoretically and empirically t
 > **译**：近期文献 [163, 164, 165] 在理论和实证上均表明，在预训练序列前置结构化元数据可以提高数据效率并加速收敛：通过显式呈现高层属性（例如模态、语言、领域），元数据提供了全局线索，从而降低了对后续内容的 không chắc chắn（不确定性），进而使下一个标记预测（next-token prediction）变得更加容易。
 
 Motivated by this paradigm, we associate each training example with a metadata string 𝐌\mathbf{M} in a human-readable format, including content type (e.g., Code, Book, Paper, Web), language (e.g., EN, ZH), domain, and source. We then prepend 𝐌\mathbf{M} to the original token sequence 𝐱\mathbf{x}, forming a single training sequence 𝐬=[𝐌;𝐱]\mathbf{s}=[\mathbf{M};\mathbf{x}]. During pre-training, the model is trained to maximize the likelihood of 𝐬\mathbf{s}:
-
-> **译**：受此范式的启发，我们将每个训练样本与一个人类可读格式的元数据字符串 \( \mathbf{M} \) 关联起来，包括内容类型（如代码、书籍、论文、网页）、语言（如英文、中文）、领域和来源。然后，我们将 \( \mathbf{M} \) 前置到原始标记序列 \( \mathbf{x} \) 中，形成一个单一的训练序列 \( \mathbf{s}=[\mathbf{M};\mathbf{x}] \)。在预训练期间，模型被训练以最大化 \( \mathbf{s} \) 的似然度：
 
  |  | ℒfull(θ)=−∑t=1|𝐬|logPθ(st∣𝐬<t).\mathcal{L}_{\text{full}}(\theta)=-\sum_{t=1}^{|\mathbf{s}|}\log P_{\theta}(s_{t}\mid\mathbf{s}_{<t}). |  | (7)
 
@@ -1396,19 +1368,19 @@ The post-training results in Table 1 are aggregated as follows:
 
 Reasoning: The average of MMLU-Pro [139], GPQA-Diamond [142], LiveCodeBench v6 [12], and LiveBench[168].
 
-> **译**：推理能力（Reasoning）：MMLU-Pro [139]、GPQA-Diamond [142]、LiveCodeBench v6 [12] 和 LiveBench [168] 的平均值。
+> **译**：推理：MMLU-Pro [139]、GPQA-Diamond [142]、LiveCodeBench v6 [12] 和 LiveBench[168] 的平均值。
 
 - •
 
 Math: The average of AIME 2024 [169], AIME 2025 [170], HMMT 2025 Feb. [171], and CNMO 2024666 https://www.cms.org.cn/Home/comp/comp/cid/12.html.
 
-> **译**：数学能力（Math）：AIME 2024 [169]、AIME 2025 [170]、HMMT 2025 年 2 月 [171] 和 CNMO 2024 (https://www.cms.org.cn/Home/comp/comp/cid/12.html) 的平均值。
+> **译**：数学：AIME 2024 [169]、AIME 2025 [170]、HMMT 2025 年 2 月 [171] 和 CNMO 2024666（https://www.cms.org.cn/Home/comp/comp/cid/12.html）的平均值。
 
 - •
 
 Code: The average of CF-Div2-Stepfun and LiveCodeBench v6 [12].
 
-> **译**：代码能力（Code）：CF-Div2-Stepfun 和 LiveCodeBench v6 [12] 的平均值。
+> **译**：代码：CF-Div2-Stepfun 与 LiveCodeBench v6 [12] 的平均值。
 
 - •
 
@@ -1420,7 +1392,7 @@ Sci: Represented by GPQA-Diamond [142].
 
 General: The average of IFEval [172], IFBench[156], WildBench[173], Arena-Hard [155], and MultiChallenge [157].
 
-> **译**：通用能力（General）：IFEval [172]、IFBench [156]、WildBench [173]、Arena-Hard [155] 和 MultiChallenge [157] 的平均值。
+> **译**：通用：IFEval [172]、IFBench[156]、WildBench[173]、Arena-Hard [155] 与 MultiChallenge [157] 的平均值。
 
 - •
 
@@ -1448,8 +1420,6 @@ where attn, MoE, expert represent the output hidden states of their respective m
 
 where we decouple 𝒉outlier\boldsymbol{h}_{\text{outlier}} to the magnitude cc and the unit vector 𝒉^outlier\hat{\boldsymbol{h}}_{\text{outlier}} denoting the direction.
 
-> **译**：其中我们将 𝒉outlier\boldsymbol{h}_{\text{outlier}} 解耦为幅值 cc 和表示方向的单位向量 𝒉^outlier\hat{\boldsymbol{h}}_{\text{outlier}}。
-
 SwiGLU [78], the expert architecture in Step 3.5 Flash, provides a way to generate large outputs, even when the weight decay effectively suppresses the weight norms. SwiGLU is defined as follows:
 
 > **译**：SwiGLU [78] 是 Step 3.5 Flash 中的专家架构，它提供了一种生成大输出的方法，即使权重衰减有效地抑制了权重范数时也是如此。SwiGLU 定义如下：
@@ -1458,23 +1428,15 @@ SwiGLU [78], the expert architecture in Step 3.5 Flash, provides a way to genera
 
 We analyze the activation norms of 𝑾gate​𝒙\boldsymbol{W}_{\text{gate}}\boldsymbol{x} and 𝑾up​𝒙\boldsymbol{W}_{\text{up}}\boldsymbol{x} and find no significant differences between outlier experts and normal experts. However, the element-wise product produces abnormal outputs, which have
 
-> **译**：我们分析了 𝑾gate𝒙\boldsymbol{W}_{\text{gate}}\boldsymbol{x} 和 𝑾up𝒙\boldsymbol{W}_{\text{up}}\boldsymbol{x} 的激活范数，发现离群专家（outlier experts）与普通专家之间没有显著差异。然而，逐元素乘积会产生异常输出，这些输出具有
-
  |  | ‖SiLU​(𝑾gate​𝒙)‖⋅‖𝑾up​𝒙‖≈‖SiLU​(𝑾gate​𝒙)⋅𝑾up​𝒙‖,\|\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x})\|\cdot\|\boldsymbol{W}_{\text{up}}\boldsymbol{x}\|\approx\|\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x})\cdot\boldsymbol{W}_{\text{up}}\boldsymbol{x}\|, |  | (12)
 
 in outlier experts. It can be achieved only if SiLU​(𝑾gate​𝒙)\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x}) and 𝑾up​𝒙\boldsymbol{W}_{\text{up}}\boldsymbol{x} are highly aligned and concentrate on a very limited number of dimensions. Consequently, only a limited number of rows from 𝑾up\boldsymbol{W}_{\text{up}} are utilized due to the sparse input. This observation leads us to prefer activation clipping over weight clipping, as activation’s numerical property directly contribute to the blow-up and the sparsity, and activation clipping can promptly address these issues. Besides, activation clipping has negligible negative effects, as well-behaved activations rarely exceed the threshold.
 
-> **译**：在离群专家中。只有当 SiLU(𝑾gate𝒙)\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x}) 和 𝑾up𝒙\boldsymbol{W}_{\text{up}}\boldsymbol{x} 高度对齐且集中在极少数维度上时，这才能实现。因此，由于稀疏输入，𝑾up\boldsymbol{W}_{\text{up}} 中只有极少数的行被利用。这一观察结果促使我们倾向于激活裁剪（activation clipping）而非权重裁剪，因为激活的数值属性直接导致了数值爆炸和稀疏性，而激活裁剪可以迅速解决这些问题。此外，激活裁剪的负面影响微乎其微，因为表现良好的激活很少会超过阈值。
-
 When using the Muon optimizer, gated linear units, such as SwiGLU, are susceptible to logit explosion. This vulnerability arises from similar mechanisms that cause explosion in attention, as reported in [5]. For an outlier expert specialized to some specific bi-gram, hidden states routed to it are expected to be closely aligned to its router embedding. We validate this by inputting the router embedding into a outlier expert and directly predicting outputs based on this expert’s output. The predicted distribution aligns with that of the real data and the entire network’s performance. Combined with the overly single training target (to predict the second token in the bi-gram), we argue that gradients w.r.t. the outlier expert’s parameters, 𝑾gate\boldsymbol{W}_{\text{gate}}, 𝑾up\boldsymbol{W}_{\text{up}} and 𝑾down\boldsymbol{W}_{\text{down}}, are not only abnormally low rank (denoted as rr), but also consistently point in a direction that emphasizes the magnitude as analyzed in the first factor, without rotation. Let the update matrices of a parameter matrix 𝑾∈ℝN×N\boldsymbol{W}\in\mathbb{R}^{N\times N} to be
-
-> **译**：在使用 Muon 优化器时，诸如 SwiGLU 之类的门控线性单元容易发生 Logit 爆炸。这种脆弱性源于导致注意力机制中发生爆炸的相似机制，正如 [5] 中所报道的那样。对于专门针对某些特定二元语法（bi-gram）的离群专家，路由到它的隐藏状态预计将与其路由器嵌入（router embedding）紧密对齐。我们通过将路由器嵌入输入到离群专家中并直接根据该专家的输出预测结果来验证这一点。预测的分布与真实数据以及整个网络性能的分布相吻合。结合过于单一的训练目标（预测二元语法中的第二个 token），我们认为，关于离群专家参数 𝑾gate\boldsymbol{W}_{\text{gate}}、𝑾up\boldsymbol{W}_{\text{up}} 和 𝑾down\boldsymbol{W}_{\text{down}} 的梯度不仅具有异常低的秩（记为 rr），而且一致地指向一个强调幅值（如第一因素中所分析的那样）而没有旋转的方向。设参数矩阵 𝑾∈ℝN×N\boldsymbol{W}\in\mathbb{R}^{N\times N}$ 的更新矩阵为
 
  |  | Δ​𝑾=∑iσi​𝒖i​𝒗i⊤=∑i=1rσi​𝒖i​𝒗i⊤⏟low rank signal+∑j=r+1Nσj​𝒖j​𝒗j⊤⏟noise\Delta\boldsymbol{W}=\sum_{i}\sigma_{i}\boldsymbol{u}_{i}\boldsymbol{v}_{i}^{\top}=\underbrace{\sum_{i=1}^{r}\sigma_{i}\boldsymbol{u}_{i}\boldsymbol{v}_{i}^{\top}}_{\text{low rank signal}}+\underbrace{\sum_{j=r+1}^{N}\sigma_{j}\boldsymbol{u}_{j}\boldsymbol{v}_{j}^{\top}}_{\text{noise}} |  | (13)
 
 Accumulating updates over optimization steps will rapidly increase the singular value of the low-rank signals, resulting in an explosion of the weight parameter. In the GLU structure, ‖SiLU​(𝑾gate​𝒙)⋅𝑾up​𝒙‖\|\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x})\cdot\boldsymbol{W}_{\text{up}}\boldsymbol{x}\| squares the spectral norm in our strong alignment case, making the progress more sharp. Additionally, Muon completely eliminates the influence of gradient magnitudes. During the blow-up process, RMSNorm reduces the gradients of large inputs. When using the Adam optimizer, its ϵ\epsilon acts as a threshold to filter out small gradients during the learning rate adaptation, which can hinder the progress. In contrast, Muon consistently and effectively orthogonalizes the gradients, resulting in more aggressive updates.
-
-> **译**：跨优化步骤累积更新将迅速增加低秩信号的奇异值，导致权重参数爆炸。在 GLU 结构中，在我们的强对齐情况下，‖SiLU(𝑾gate𝒙)⋅𝑾up𝒙‖\|\text{SiLU}(\boldsymbol{W}_{\text{gate}}\boldsymbol{x})\cdot\boldsymbol{W}_{\text{up}}\boldsymbol{x}\| 使谱范数平方，从而使进展更加剧烈。此外，Muon 完全消除了梯度幅值的影响。在数值爆炸过程中，RMSNorm 减少了大输入的梯度。当使用 Adam 优化器时，其 ϵ\epsilon 在学习率自适应期间充当过滤掉小梯度的阈值，这可能会阻碍进展。相比之下，Muon 持续且有效地将梯度正交化，从而产生更激进的更新。
 
 ## Appendix C Step Pre-training Data Foundation
 
@@ -1646,8 +1608,6 @@ For STEM tasks, we employ gpt-oss-120b [33] as the verifier model, using the fol
 
 MIS-PO vs. GSPO.(a)Comparison on the dense model. While GSPO also effectively reduces the variance of the actor gradient norm, its efficiency is inferior to that of MIS-PO. Under the same iteration budget, MIS-PO achieves higher rewards and all acceptance ratio.(b)Comparison on the MoE model.(1) Efficiency: MIS-PO demonstrates superior sample efficiency, achieving higher rewards with accelerated convergence, whereas GSPO plateaus around iteration 200. (2) Stability: GSPO exhibits an increasing training-inference discrepancy during training, quantified by the density ratio πθold/πθvllm\pi_{\theta_{\text{old}}}/\pi_{\theta_{\text{vllm}}} (where πθvllm\pi_{\theta_{\text{vllm}}} is the rollout policy in the inference backend and πθold\pi_{\theta_{\text{old}}} is the pre-update policy snapshot in the training backend). Conversely, MIS-PO consistently maintains this discrepancy within a stable range.Figure 7: Performance comparison between MIS-PO and GSPO. The top figure (a) shows results on the dense model, and the bottom figure (b) shows results on the MoE model. MIS-PO consistently outperforms GSPO in both efficiency and stability across different architectures.
 
-> **译**：MIS-PO 与 GSPO 的对比。(a) 密集模型的对比。虽然 GSPO 同样有效地降低了动作梯度范数的方差，但其效率逊于 MIS-PO。在相同的迭代预算下，MIS-PO 实现了更高的奖励和全接受率。(b) MoE 模型的对比。(1) 效率：MIS-PO 展现出更优的样本效率，以更快的收敛速度实现更高的奖励，而 GSPO 在迭代 200 左右进入平台期。(2) 稳定性：GSPO 在训练过程中表现出不断增加的训练-推理差异，通过密度比 \(\pi_{\theta_{\text{old}}}/\pi_{\theta_{\text{vllm}}}\)（其中 \(\pi_{\theta_{\text{vllm}}}\) 是推理后端的 rollout 策略，\(\pi_{\theta_{\text{old}}}\) 是训练后端的更新前策略快照）进行量化。相反，MIS-PO 始终将该差异保持在稳定范围内。图 7：MIS-PO 与 GSPO 的性能对比。上方图 (a) 显示了密集模型的结果，下方图 (b) 显示了 MoE 模型的结果。在不同架构下，MIS-PO 在效率和稳定性上均持续优于 GSPO。
-
 To rigorously validate the effectiveness of our method, we benchmark MIS-PO against GSPO [36] on both Dense and MoE architectures. We select GSPO as the primary baseline because it represents a competitive strategy for reducing the gradient variance inherent in importance sampling. In our implementation, we extend the original GSPO estimator to the actor-critic setting by integrating its Generalized Importance Sampling mechanism into the actor loss. Specifically, we replace the standard token-level importance sampling ratio with the geometric mean of trajectory-level ratios. The resulting actor loss is formulated as follows (γ=λ=1\gamma=\lambda=1):
 
 > **译**：为了严格验证我们方法的有效性，我们在密集模型和 MoE 架构上将 MIS-PO 与 GSPO [36] 进行了基准测试。我们选择 GSPO 作为主要基线，因为它代表了一种用于减少重要性采样固有的梯度方差的竞争性策略。在我们的实现中，通过将广义重要性采样机制集成到动作损失中，我们将原始的 GSPO 估计器扩展到动作-评论家（actor-critic）设置。具体而言，我们用轨迹级比率的几何平均值替代了标准的标记级重要性采样比率。由此产生的动作损失公式如下（\(\gamma=\lambda=1\)）：
@@ -1659,8 +1619,6 @@ To rigorously validate the effectiveness of our method, we benchmark MIS-PO agai
  |  | ℒactorGSPO=−𝔼τ∼πθvllm​[𝕀⁡(xt)⋅𝕀⁡(ρ¯​(τ))⋅min⁡(rτ​(θ)​A^t,clip​(rτ​(θ),1−ϵ,1+ϵ)​A^t)]\displaystyle\mathcal{L}^{\text{GSPO}}_{\text{actor}}=-\mathbb{E}_{\tau\sim\pi_{\theta_{\text{vllm}}}}\left[\mathbb{I}(x_{t})\cdot\mathbb{I}(\bar{\rho}(\tau))\cdot\min(r_{\tau}(\theta)\hat{A}_{t},\text{clip}(r_{\tau}(\theta),1-\epsilon,1+\epsilon)\hat{A}_{t})\right] |  | (16)
 
 To ensure a fair comparison, we apply the same token- and sample-level masking strategies used in MIS-PO to exclude data with significant training–inference mismatches. Regarding the clip ratio ϵ\epsilon, we conduct a grid search over {1,2,3,4}×10−4\{1,2,3,4\}\times 10^{-4}. We adopt ϵ=10−4\epsilon=10^{-4} for all experiments primarily because it achieves the best benchmark performance after 200 RL training steps. Additionally, we observe that this setting yields a clip fraction of approximately 15%, consistent with the original GSPO [36].
-
-> **译**：为了确保公平比较，我们应用了与 MIS-PO 相同的标记级和样本级掩码策略，以剔除存在显著训练-推理不匹配的数据。关于裁剪比率 \(\epsilon\)，我们在 \(\{1,2,3,4\}\times 10^{-4}\) 范围内进行了网格搜索。我们为所有实验采用 \(\epsilon=10^{-4}\)，主要是因为它在经过 200 个强化学习训练步后获得了最佳的基准测试性能。此外，我们观察到此设置产生的裁剪比例约为 15%，这与原始的 GSPO [36] 一致。
 
 Figure 7 presents the comparative results. Empirically, MIS-PO demonstrates superior sample efficiency and scalability compared to GSPO. Crucially, MIS-PO effectively constrains the training-inference mismatch within a stable range. This stability proves particularly critical for the large-scale RL training of MoE models, where the baseline GSPO fails to maintain consistent convergence.
 
@@ -1725,8 +1683,6 @@ This metric decouples the model’s inherent knowledge from its ability to dynam
 > **译**：该指标将模型的固有知识与其动态利用外部工具的能力解耦。如表 11 详述，Step 3.5 Flash 展现出最强大的利用外部信息的能力，实现了最高的平均增益（52.0），并在 GAIA 和 xbench-DeepSearch 等复杂基准测试中大幅领先。
 
 This distinction is critical because high absolute scores on benchmarks like BrowseComp can sometimes stem from strong internalized knowledge rather than effective search strategies. A smaller Δtool\Delta_{\text{tool}} in a high-performing model may ambiguously indicate either high efficiency (the model already “knows” the answer) or a failure to effectively utilize tools to improve results. Conversely, a large Δtool\Delta_{\text{tool}} explicitly signals the model’s proficiency in bridging knowledge gaps through retrieval. Therefore, we argue that future optimization should not merely chase higher absolute scores (“benchmark grinding”), but should aim to maximize this Δtool\Delta_{\text{tool}} in long-context, evidence-critical scenarios. This ensures the agent is truly mastering the process of information retrieval and reasoning, rather than overfitting to static knowledge or benchmark artifacts.
-
-> **译**：这一区别至关重要，因为像 BrowseComp 等基准测试中的高绝对得分有时可能源于模型强大的内部化知识，而非有效的搜索策略。在高性能模型中，较小的 \(\Delta_{\text{tool}}\) 可能含糊地暗示了两种情况：要么是高效率（模型已经“知道”答案），要么是未能有效利用工具来改善结果。相反，较大的 \(\Delta_{\text{tool}}\) 明确地表明了模型通过检索来弥补知识差距的熟练程度。因此，我们认为未来的优化不应仅仅追求更高的绝对分数（“刷榜”），而应在长上下文、证据至关重要的场景中最大化这个 \(\Delta_{\text{tool}}\)。这确保了智能体真正掌握了信息检索和推理的过程，而不是对静态知识或基准测试伪影进行过拟合。
 
 ### D.3 Tool-integrated Reasoning and Parallel Reasoning
 
@@ -1844,7 +1800,7 @@ BBH.
 
 We use the official CoT-prompts 777 https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/cot-prompts of BBH [136], with only "Q:" and "A:" replaced by "Problem:" and "Solution:" as follows:
 
-> **译**：我们使用了 BBH [136] 的官方 CoT 提示词 777（https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/cot-prompts），仅将 “Q:” 和 “A:” 分别替换为 “Problem:” 和 “Solution:”，具体如下：
+> **译**：我们采用 BBH [136] 的官方 CoT-prompts 777 https://github.com/suzgunmirac/BIG-Bench-Hard/tree/main/cot-prompts，仅将其中的“Q:”和“A:”替换为“Problem:”和“Solution:”，具体如下：
 
 MMLU.
 
