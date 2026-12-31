@@ -1,0 +1,38 @@
+{
+  "id": "122-lenny-deepmind-frontier",
+  "number": "122",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "foundation",
+  "title": "宁舍 2% 跑分也要更好用：Gemini 后训练掌门 Melvin Johnson 拆解 DeepMind 绝地反击、品味工程学与物理世界前沿",
+  "originalTitle": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+  "subtitle": "从低谷零流失重启 2–3 周连发与 Neon 宁舍 2% 跑分换体感，到 10 万工程师狗粮、设计师纠偏闭环、28 年沙盒零分重罪榜与物理世界 Rollout 拐点",
+  "show": "Lenny's Podcast",
+  "speakers": [
+    "Melvin Johnson",
+    "Lenny Rachitsky"
+  ],
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "1 小时 15 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=eXGdh10NuRs",
+  "youtubeId": "eXGdh10NuRs",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Melvin Johnson",
+    "Google DeepMind",
+    "Gemini Neon",
+    "后训练与 RL",
+    "品味与判断指标化",
+    "AI 对齐与沙盒",
+    "物理世界前沿"
+  ],
+  "stats": {
+    "digestChars": 4030,
+    "transcriptChars": 11261,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

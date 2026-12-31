@@ -1,0 +1,38 @@
+{
+  "id": "134-zxj-106-wang-he-embodied-ai",
+  "number": "134",
+  "kind": "podcast",
+  "region": "domestic",
+  "section": "ai",
+  "category": "world-models",
+  "title": "五年不落地万台，就全是泡沫：王鹤深度拆解具身智能学术边缘史、合成数据壁垒与“生产力即产品”",
+  "originalTitle": "106. 和王鹤聊，具身智能的学术边缘史和资本轰炸后的人为乱象",
+  "subtitle": "从计算机视觉“感知—行动闭环”、斯坦福转行开创 NOCS，到算清万台真机遥操成本墙、拆解真实数据不足 1% 的合成管线，直击资本轰炸下的暗箱遥操乱象与五年万台生死考",
+  "show": "张小珺 Jùn｜商业访谈录 #106",
+  "speakers": [
+    "王鹤（北京大学助理教授、智源学者、银河通用创始人兼 CTO）",
+    "张小珺"
+  ],
+  "date": "2025-06-20",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "约 2 小时 10 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=Puptr04av5g",
+  "youtubeId": "Puptr04av5g",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "王鹤",
+    "银河通用",
+    "具身智能",
+    "合成数据与 Sim-to-Real",
+    "VLA 与多模态",
+    "人形机器人商业化",
+    "感知行动闭环"
+  ],
+  "stats": {
+    "digestChars": 3774,
+    "transcriptChars": 11889,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "127-nopriors-max-jaderberg-isomorphic",
+  "number": "127",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "safety-ai4s",
+  "title": "走出湿实验物理时钟：Isomorphic Labs 总裁 Max Jaderberg 拆解 AI 制药复利引擎、30% 大鼠魔咒与多药向量疗法",
+  "originalTitle": "Powering AI-Driven Drug Discovery with President of Isomorphic Labs Max Jaderberg",
+  "subtitle": "从牛津冠军被 Demis 招揽“解决 AGI”，到以“实验精度虚线”走出湿实验时钟、打破大鼠 30% 毒性魔咒、不卖 Token 双轨管线、直击 RAS 根节点与延展健康寿命",
+  "show": "No Priors",
+  "speakers": [
+    "Max Jaderberg",
+    "Elad Gil"
+  ],
+  "date": "2026-11-12",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "39 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=IiKf3BgBezE",
+  "youtubeId": "IiKf3BgBezE",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Max Jaderberg",
+    "Isomorphic Labs",
+    "AI for Science",
+    "AI 制药与分子设计",
+    "AlphaFold",
+    "临床毒性预测",
+    "长寿与健康寿命"
+  ],
+  "stats": {
+    "digestChars": 3517,
+    "transcriptChars": 10929,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "131-sequoia-rich-sutton-continual-learning",
+  "number": "131",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "rl-reasoning",
+  "title": "奇怪的不是我，是冻结权重的 AI 行业：Rich Sutton 与 Khurram Javed 深度拆解大世界假说、治愈灾难性遗忘与 Oak Lab 20 瓦蓝图",
+  "originalTitle": "Rich Sutton and Khurram Javed: Why AI Models Stop Learning, and How to Start It Again",
+  "subtitle": "从 2003 年抗癌重返阿尔伯塔、26 词重述《苦涩的教训》、否定合成数据与失本体感觉重学行走，到逐权重元步长、Nature 持续反传与十年百亿参数 20 瓦多心智蓝图",
+  "show": "Sequoia Training Data",
+  "speakers": [
+    "Rich Sutton",
+    "Khurram Javed",
+    "Sonya Huang",
+    "Alfred Lin"
+  ],
+  "date": "2026-08-18",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "53 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=xH7U7w9Qzlo",
+  "youtubeId": "xH7U7w9Qzlo",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Rich Sutton",
+    "Khurram Javed",
+    "持续学习",
+    "大世界假说",
+    "苦涩的教训",
+    "Oak Lab",
+    "持续反向传播"
+  ],
+  "stats": {
+    "digestChars": 3351,
+    "transcriptChars": 11989,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

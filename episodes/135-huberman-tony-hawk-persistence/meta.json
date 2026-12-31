@@ -1,0 +1,37 @@
+{
+  "id": "135-huberman-tony-hawk-persistence",
+  "number": "135",
+  "kind": "podcast",
+  "region": "international",
+  "section": "life",
+  "category": "human-future",
+  "title": "无人泳池里的多巴胺与 55 岁重返 540：托尼·霍克与胡伯曼拆解终身热爱的神经底层",
+  "originalTitle": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+  "subtitle": "从 14 岁转职业仅赚 600 美元、17 岁晚熟突长与无人泳池多巴胺印记，到 540 McTwist 股骨骨不连硬扛教训、2 个月停滑科学复出，及资助近千座公共滑板场",
+  "show": "Huberman Lab",
+  "speakers": [
+    "Tony Hawk",
+    "Andrew Huberman"
+  ],
+  "date": "2026-12-24",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "36 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=VOfwbcveP84",
+  "youtubeId": "VOfwbcveP84",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Tony Hawk",
+    "Andrew Huberman",
+    "终身热爱与内驱力",
+    "技能习得与睡眠",
+    "股骨康复与自律",
+    "滑板文化与公益"
+  ],
+  "stats": {
+    "digestChars": 4318,
+    "transcriptChars": 9547,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

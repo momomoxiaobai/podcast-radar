@@ -1,0 +1,39 @@
+{
+  "id": "129-sequoia-david-silver-superlearner",
+  "number": "129",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "rl-reasoning",
+  "title": "放弃人类语料，重启经验时代：David Silver 与 Lasse Espeholt 揭秘 Ineffable 超级学习者、仿真坩埚与三年超级智能赌注",
+  "originalTitle": "David Silver and Lasse Espeholt of Ineffable Intelligence: A Superlearner for the Age of Experience",
+  "subtitle": "从辞别 DeepMind、舍弃人类语料与百万主体“坩埚”涌现，到回应 Rich Sutton 仿真之辩、构建超级智能科学，再到首发 Rubin 集群与三年超级智能预言",
+  "show": "Sequoia Training Data",
+  "speakers": [
+    "David Silver",
+    "Lasse Espeholt",
+    "Sonya Huang"
+  ],
+  "date": "2026-10-13",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "1 小时 8 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=L4SWQebqhek",
+  "youtubeId": "L4SWQebqhek",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "David Silver",
+    "Lasse Espeholt",
+    "Ineffable Intelligence",
+    "强化学习与经验时代",
+    "超级学习者与仿真坩埚",
+    "超级智能对齐安全",
+    "NVIDIA Rubin 算力栈"
+  ],
+  "stats": {
+    "digestChars": 4356,
+    "transcriptChars": 10340,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

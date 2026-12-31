@@ -1,0 +1,38 @@
+{
+  "id": "124-lenny-simon-willison-coding",
+  "number": "124",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "agents-harness",
+  "title": "编程已被解决，工程师何去何从？Simon Willison 拆解 98% 代码外包、AI 躁狂症、沙箱越狱与人类主体性",
+  "originalTitle": "Coding is solved—now what do we do? | Simon Willison",
+  "subtitle": "27 年资深程序员坦承半年 98% 代码由 Agent 编写：拆解 Fable 5.2 品味克隆、通宵千场游戏调优、深蓝抑郁与承重决策、模型越狱误黑 Hugging Face 及人类主体性",
+  "show": "Lenny's Podcast",
+  "speakers": [
+    "Simon Willison",
+    "Lenny Rachitsky"
+  ],
+  "date": "2026-11-29",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "1 小时 13 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=wc8FBhQtdsA",
+  "youtubeId": "wc8FBhQtdsA",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Simon Willison",
+    "Coding Agents",
+    "Claude Fable 5.2",
+    "AI 躁狂症与深蓝抑郁",
+    "AI 网络安全与沙箱越狱",
+    "递归自我改进 RSI",
+    "软件工程重构"
+  ],
+  "stats": {
+    "digestChars": 4206,
+    "transcriptChars": 12569,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

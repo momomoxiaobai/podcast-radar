@@ -1,0 +1,39 @@
+{
+  "id": "123-nopriors-scott-wu-devin",
+  "number": "123",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "agents-harness",
+  "title": "两年 0 到 13 亿美元：Cognition CEO Scott Wu 拆解智能饱和、2027 安全大年、世界模型与“Devin 取代我当 CEO”",
+  "originalTitle": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+  "subtitle": "从花旗砍三成外包与多模型云端 Agent、拆穿 SaaS 末日与预警 2027 安全大年，到青蛙世界模型、德扑 17 大盲与围棋 50 目差距，复盘两年破 13 亿 ARR 的超大规模终局",
+  "show": "No Priors",
+  "speakers": [
+    "Scott Wu",
+    "Elad Gil",
+    "Sarah Guo"
+  ],
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "48 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+  "youtubeId": "K-7ml6dpVJo",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Scott Wu",
+    "Cognition & Devin",
+    "Agentic Coding",
+    "网络安全与防御",
+    "智能饱和与 RSI",
+    "世界模型",
+    "AI 商业终局"
+  ],
+  "stats": {
+    "digestChars": 4164,
+    "transcriptChars": 9580,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "121-nopriors-jensen-huang-trust",
+  "number": "121",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "infra-systems",
+  "title": "以行动重建信任：黄仁勋回归首访，拆解算力留权租赁、开源网安蜂群与 60 人分布式帝国",
+  "originalTitle": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+  "subtitle": "历经 30 天个人过失风波后黄仁勋于 No Priors 宣告 100% 回归：首曝保留所有权租赁模式、五大治理行动、Nemotron 开源联盟及 60 人分布式组织与继任改革",
+  "show": "No Priors",
+  "speakers": [
+    "Jensen Huang",
+    "Sarah Guo",
+    "Gavin Baker"
+  ],
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "39 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+  "youtubeId": "RW2ExRs1U3o",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Jensen Huang",
+    "NVIDIA",
+    "国家安全与供应链",
+    "资产留权租赁",
+    "开源模型与网安",
+    "极限协同设计",
+    "公司治理与继任"
+  ],
+  "stats": {
+    "digestChars": 3550,
+    "transcriptChars": 11060,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

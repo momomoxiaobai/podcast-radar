@@ -1,0 +1,38 @@
+{
+  "id": "125-sequoia-noam-brown-openai",
+  "number": "125",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "rl-reasoning",
+  "title": "为什么博弈论没能通向通用智能：OpenAI 推理核心 Noam Brown 复盘信仰危机、测试时算力与人马时代",
+  "originalTitle": "OpenAI’s Noam Brown: Why Game Theory Didn’t Lead to General Intelligence",
+  "subtitle": "从扑克 CFR 自博弈、最后通牒博弈击穿理性假设与《外交》信仰危机，到 RL 思维链解锁测试时算力、Astra 与锯齿状智能、RSI 瓶颈及劝学生辍学加入前沿实验室的直白忠告",
+  "show": "Sequoia Training Data",
+  "speakers": [
+    "Noam Brown",
+    "Alfred Lin"
+  ],
+  "date": "2026-11-24",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "30 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=tRaFbDFBl_A",
+  "youtubeId": "tRaFbDFBl_A",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Noam Brown",
+    "OpenAI",
+    "测试时算力",
+    "强化学习与推理",
+    "博弈论与外交",
+    "锯齿状智能",
+    "递归自我改进"
+  ],
+  "stats": {
+    "digestChars": 3712,
+    "transcriptChars": 10388,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

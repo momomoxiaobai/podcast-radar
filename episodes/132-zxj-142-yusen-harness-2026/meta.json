@@ -1,0 +1,38 @@
+{
+  "id": "132-zxj-142-yusen-harness-2026",
+  "number": "132",
+  "kind": "podcast",
+  "region": "domestic",
+  "section": "ai",
+  "category": "agents-harness",
+  "title": "Harness 成为新操作系统：戴雨森深度复盘 AI 回报错配、下一个字节为何不再像字节与 Agency 护城河",
+  "originalTitle": "142. 雨森的创投观察第2集：Harness、下一个字节、2026大机会和Stanley Druckenmiller",
+  "subtitle": "直面看空“被打脸”与 Druckenmiller 法则，拆解 7,000 亿硬件账单与“背锅上限”、Harness 新 OS、下一个字节为何不再像字节及 Agency 护城河",
+  "show": "张小珺 Jùn｜商业访谈录 #142",
+  "speakers": [
+    "戴雨森（真格基金管理合伙人）",
+    "张小珺"
+  ],
+  "date": "2026-05-26",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "约 2 小时 40 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/142.%20%E9%9B%A8%E6%A3%AE%E7%9A%84%E5%88%9B%E6%8A%95%E8%A7%82%E5%AF%9F%E7%AC%AC2%E9%9B%86%EF%BC%9AHarness%E3%80%81%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%AD%97%E8%8A%82%E3%80%812026%E5%A4%A7%E6%9C%BA%E4%BC%9A%E5%92%8CStanley%20Druckenmiller",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "戴雨森",
+    "Harness 编排工程",
+    "AI 回报与估值",
+    "OpenClaw",
+    "AI 创投观察",
+    "具身与世界模型",
+    "Agency 与思想健身房"
+  ],
+  "stats": {
+    "digestChars": 4230,
+    "transcriptChars": 11412,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}

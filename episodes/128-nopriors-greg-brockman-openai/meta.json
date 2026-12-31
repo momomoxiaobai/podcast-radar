@@ -1,0 +1,39 @@
+{
+  "id": "128-nopriors-greg-brockman-openai",
+  "number": "128",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "safety-ai4s",
+  "title": "安全支出终将反超软件支出：Greg Brockman 深度拆解数学 400 题突破、新药研发管线、无 UI 主动代理与网安物理学剧变",
+  "originalTitle": "The Changing Physics of Cybersecurity and Drug Development with OpenAI President Greg Brockman",
+  "subtitle": "OpenAI 总裁做客 No Priors，详解 GPT-6 推送、近 400 道数学开放题突破、15 年 15 亿美元制药管线重构、全天候主动代理 Dots 与“防御者窗口期”安全饱和战",
+  "show": "No Priors",
+  "speakers": [
+    "Greg Brockman",
+    "Sarah Guo",
+    "Elad Gil"
+  ],
+  "date": "2026-10-15",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "39 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=AwuTTOJGEi0",
+  "youtubeId": "AwuTTOJGEi0",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Greg Brockman",
+    "OpenAI",
+    "网络安全",
+    "AI for Science",
+    "新药研发",
+    "主动代理 Dots",
+    "GPT-6"
+  ],
+  "stats": {
+    "digestChars": 4200,
+    "transcriptChars": 9363,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

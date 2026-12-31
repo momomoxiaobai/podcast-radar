@@ -1,0 +1,39 @@
+{
+  "id": "126-nopriors-bob-mcgrew-arda",
+  "number": "126",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "world-models",
+  "title": "超级智能绕不开物理世界：前 OpenAI 首席研究官 Bob McGrew 深度拆解 RSI 谬误、Arda 7 天可重构工厂与星际自复制文明",
+  "originalTitle": "Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew",
+  "subtitle": "以 OpenAI 算力实战驳斥纯数字 RSI 硬起飞，拆解 iPhone 换型死结、Arda 7 天可重构产线与 Anduril 90 分钟闭环，从 FDE 飞轮推演至光速星际文明波",
+  "show": "No Priors",
+  "speakers": [
+    "Bob McGrew",
+    "Sarah Guo",
+    "Elad Gil"
+  ],
+  "date": "2026-11-19",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "59 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=_wLzJINt9iQ",
+  "youtubeId": "_wLzJINt9iQ",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Bob McGrew",
+    "Arda",
+    "物理智能与制造",
+    "具身机器人",
+    "前沿部署工程 FDE",
+    "超级智能与 RSI",
+    "Anduril"
+  ],
+  "stats": {
+    "digestChars": 4225,
+    "transcriptChars": 11604,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

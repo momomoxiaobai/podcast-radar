@@ -1,0 +1,38 @@
+{
+  "id": "130-sequoia-amin-vahdat-google-infra",
+  "number": "130",
+  "kind": "podcast",
+  "region": "international",
+  "section": "ai",
+  "category": "infra-systems",
+  "title": "每瓦有效产出决定终局：Google AI 基建掌门 Amin Vahdat 拆解 2000 亿美元机房、TPU 8i/8t、全光微镜与太空算力",
+  "originalTitle": "Google's AI Infrastructure Chief, Amin Vahdat, on the Physics & Economics of Frontier AI",
+  "subtitle": "从十万卡常态故障下的 Goodput/W 问责与每半年翻倍引擎，到 TPU 8i/8t 分化、DeepMind 同楼拦截流片、长周期 Agent、OCS 微镜自愈、并网电力复用与太空算力",
+  "show": "Sequoia Training Data",
+  "speakers": [
+    "Amin Vahdat",
+    "Sonya Huang"
+  ],
+  "date": "2026-10-06",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "1 小时 4 分钟",
+  "sourceUrl": "https://www.youtube.com/watch?v=bGph8GwB3Sk",
+  "youtubeId": "bGph8GwB3Sk",
+  "bilibiliUrl": null,
+  "cover": "assets/cover.jpg",
+  "tags": [
+    "Amin Vahdat",
+    "Google TPU",
+    "AI 基础设施",
+    "Goodput 与可靠性",
+    "全光电路交换 OCS",
+    "电力与轨道算力",
+    "软硬协同设计"
+  ],
+  "stats": {
+    "digestChars": 3707,
+    "transcriptChars": 13458,
+    "svgCount": 3,
+    "figureCount": 6
+  }
+}

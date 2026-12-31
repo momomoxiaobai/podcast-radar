@@ -1,0 +1,38 @@
+{
+  "id": "140-zxj-141-freda-tokenmaxxing-connection",
+  "number": "140",
+  "kind": "podcast",
+  "region": "domestic",
+  "section": "life",
+  "category": "human-future",
+  "title": "Tokenmaxxing 之后：Freda Duan 拆解 AI 算力账本、组织重构与不确定时代的连接",
+  "originalTitle": "141. Freda的投资札记第2集：Tokenmaxxing、把电机塞进蒸汽机、接力赛变篮球赛、孤独、人的连接",
+  "subtitle": "从 Token 计量误区与按效果付费、Coding 自我迭代与 30–40 万亿白领 TAM，到电机塞进蒸汽机、篮球赛小队与云厂负现金流，以及装不上 OpenClaw 痛哭后的情感连接",
+  "show": "张小珺 Jùn｜商业访谈录 #141",
+  "speakers": [
+    "Freda Duan（Altimeter Capital 合伙人）",
+    "张小珺"
+  ],
+  "date": "2026-05-19",
+  "updatedAt": "2026-12-31",
+  "durationOrReadTime": "约 1 小时 30 分钟",
+  "sourceUrl": "https://github.com/learner20230724/zhangxiaojun-transcripts/tree/main/%E5%BC%A0%E5%B0%8F%E7%8F%BA%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/141.%20Freda%E7%9A%84%E6%8A%95%E8%B5%84%E6%9C%AD%E8%AE%B0%E7%AC%AC2%E9%9B%86%EF%BC%9ATokenmaxxing%E3%80%81%E6%8A%8A%E7%94%B5%E6%9C%BA%E5%A1%9E%E8%BF%9B%E8%92%B8%E6%B1%BD%E6%9C%BA%E3%80%81%E6%8E%A5%E5%8A%9B%E8%B5%9B%E5%8F%98%E7%AF%AE%E7%90%83%E8%B5%9B%E3%80%81%E5%AD%A4%E7%8B%AC%E3%80%81%E4%BA%BA%E7%9A%84%E8%BF%9E%E6%8E%A5",
+  "youtubeId": null,
+  "bilibiliUrl": null,
+  "cover": "assets/cover.svg",
+  "tags": [
+    "Freda Duan",
+    "Tokenmaxxing",
+    "Coding Agent",
+    "AI 组织重构",
+    "Neo Labs",
+    "云厂 CAPEX",
+    "孤独与人的连接"
+  ],
+  "stats": {
+    "digestChars": 4382,
+    "transcriptChars": 11560,
+    "svgCount": 3,
+    "figureCount": 4
+  }
+}
